@@ -11,6 +11,8 @@ How the report gets from this architecture to a reviewed draft. Chapter-level in
 | Re-read filed sources for each open contradiction | Research agent | GAP-008 |
 | Reconcile the two tail-cost estimates and the two venture cost models, or fix which is cited | Research agent | GAP-019, GAP-020 |
 | Extract the tables that exhibits need but that have no dataset | Research agent | Exhibit register "additional work" |
+| Add a "governing finding" field to each argument and cap the evidence rows a writer must read; change the strength tally to count distinct analyses and exclude restatements and internal-process documents | Tool maintainer | Review findings ED-08, ED-14 |
+| Rebuild the break-even exhibit from the three named models, or withdraw it | Research agent | EXH-035, CON-014, CON-027 |
 | Fix the vocabulary sheet and segment definitions from chapter DAF-02.01 and DAF-02.03 and circulate to all writers | Lead editor | Consistency |
 
 Stage 0 does not block drafting of chapters whose evidence is unaffected; the production queue marks which chapters wait.

@@ -7,7 +7,7 @@ Publish as **a comprehensive master report with a separately bound executive rep
 | Component | Content | Length (words) | Audience |
 |---|---|---|---|
 | Executive report | Part 1, written last, with the four diagnoses and two candidate diagnoses in brief and the disclosure of what is not known | About 4,600 (DAF-01 as outlined: ten findings at 200 words each, evidence boundary, independence statement and six reader guides) | Executives, boards, journalists |
-| Master report | Parts 2 to 12 | 100,000 to 110,000 as outlined; see "Length" | Practitioners, analysts, researchers |
+| Master report | Parts 2 to 12 | About 115,000 as outlined; see "Length" | Practitioners, analysts, researchers |
 | Appendices | AP.01 to AP.09 | 20,000 to 25,000 plus tables | Specialists, reviewers |
 | Evidence base | A redacted evidence export built from the registers in `report/evidence/` (condition 3 below) | Data | Anyone checking a claim |
 | Derivative briefs (later) | Grant side for nonprofits; economics for sponsors and community foundations; regulation and governance for policy readers; technology and AI for vendors | 4,000 to 6,000 each | Named audiences |
