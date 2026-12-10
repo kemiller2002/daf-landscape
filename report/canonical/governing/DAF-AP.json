@@ -1,0 +1,170 @@
+[
+ {
+  "outline_id": "DAF-AP.01.01.01",
+  "governing": "R-DOC-015-F01",
+  "governing_note": "Research protocol: evidence is graded A (statute, regulator, IRS data, court record) to E (directory, social post, anecdote; discovery only); unit of analysis is the legal entity.",
+  "evidence_basis": "editorial",
+  "would_change": "Use of non-public sources (interviews, contracts, logged-in products) or a changed grading rule."
+ },
+ {
+  "outline_id": "DAF-AP.01.02.01",
+  "governing": "R-DAT-001-F01",
+  "governing_note": "Owner direction of 2026-11-14: research targets the current market (2021 onward); questions depending mainly on earlier history are marked deprioritised and not scheduled.",
+  "evidence_basis": "editorial",
+  "would_change": "A decision to research pre-2021 history."
+ },
+ {
+  "outline_id": "DAF-AP.01.02.02",
+  "governing": "R-MIS-001-F04",
+  "governing_note": "Research plan: tasks were ranked by a score multiplying importance, chance of changing a conclusion, evidence gap, commercial impact and source availability, divided by effort.",
+  "evidence_basis": "editorial",
+  "would_change": "A re-ranking of tasks without the commercial-impact term, showing which topics were under-researched."
+ },
+ {
+  "outline_id": "DAF-AP.02.01.01",
+  "governing": "R-MIS-156-F01",
+  "governing_note": "Example from a re-check within the research programme: the relationship graph has 1,051 edges between 893 nodes, with status counts (958 confirmed, 47 inferred and others).",
+  "evidence_basis": "editorial",
+  "would_change": "A complete provenance and defect audit of every exhibit dataset."
+ },
+ {
+  "outline_id": "DAF-AP.02.02.01",
+  "governing": "R-MIS-241-F08",
+  "governing_note": "A re-check within the research programme reproduced the datasets script byte-identically (1,372 rows, 0 recompute mismatches).",
+  "evidence_basis": "editorial",
+  "would_change": "A reproduction by a party outside the research programme, from raw filings."
+ },
+ {
+  "outline_id": "DAF-AP.03.01.01",
+  "governing": "R-TEV-001-F02",
+  "governing_note": "Research protocol statement: all analytical passes were produced by one AI model family; no human reviewer, auditor, counsel or sponsor reviewed the work.",
+  "evidence_basis": "editorial",
+  "would_change": "A review by a human expert, auditor or counsel with no role in the research."
+ },
+ {
+  "outline_id": "DAF-AP.03.01.02",
+  "governing": "R-MIS-154-F09",
+  "governing_note": "One research document proposes, but does not apply, corrections to the main report and three other notes (for example a delivery table moving from 15/10/12 to 17/11/9).",
+  "evidence_basis": "editorial",
+  "would_change": "A sweep applying every listed correction to all affected documents."
+ },
+ {
+  "outline_id": "DAF-AP.03.02.01",
+  "governing": "R-MIS-245-F11",
+  "governing_note": "Material corrections table (waves 14-21), for example FY2024 grants $66.44bn gross to $58.41bn netted and payout 25.9% to 22.8%; it governs over earlier text.",
+  "evidence_basis": "editorial",
+  "would_change": "Adding the account-growth basis correction (CON-036) and any later superseded figures to the register."
+ },
+ {
+  "outline_id": "DAF-AP.04.01.01",
+  "governing": "R-MIS-048-F07",
+  "governing_note": "74 lines in 37 repository files cite one host whose robots rules disallow all agents, read on 2026-11-14 with no robots check logged. The 2026-11-20 owner decision is R-MIS-084-F05.",
+  "evidence_basis": "editorial",
+  "would_change": "A complete audit of fetches against each host's robots rules and terms, and removal from repository history."
+ },
+ {
+  "outline_id": "DAF-AP.04.01.02",
+  "governing": "R-MIS-275-F10",
+  "governing_note": "A re-check within the research programme found a research script sent a user-agent disclosing the project name to an outside service; the 403 finding is R-MIS-279-F10.",
+  "evidence_basis": "editorial",
+  "would_change": "A log review of every script's requests and user-agent strings."
+ },
+ {
+  "outline_id": "DAF-AP.04.02.01",
+  "governing": "R-MIS-320-F07",
+  "governing_note": "A re-check within the research programme flagged that one flow dataset retains individual donor names in about 176 rows; it was not edited.",
+  "evidence_basis": "editorial",
+  "would_change": "A complete inventory of personal data in the repository and a recorded decision on each class."
+ },
+ {
+  "outline_id": "DAF-AP.05.01.01",
+  "governing": "R-ROOT-045-F01",
+  "governing_note": "Example profile figure: one sponsor's tax-year 2024 Schedule D Part I reports 4,134 DAFs, $5.83bn contributions, $3.07bn grants and $12.64bn year-end value, matched to the IRS e-file.",
+  "evidence_basis": "filed-document",
+  "would_change": "Later returns or audits, or sponsor terms that were not read."
+ },
+ {
+  "outline_id": "DAF-AP.05.02.01",
+  "governing": "R-ROOT-062-F03",
+  "governing_note": "Example of profile content: one vendor received investments on 2023-07-26 and a growth investment on 2025-10-28, per public announcements (ownership chronology).",
+  "evidence_basis": "secondary-report",
+  "would_change": "Executed contracts or vendor filings showing ownership, clients and terms first-hand."
+ },
+ {
+  "outline_id": "DAF-AP.06.01.01",
+  "governing": "R-AIN-043-F01",
+  "governing_note": "Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. The $10,000 manager-tax cap is R-MIS-005-F01 (CON-045).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of the tables, or final section 4966 regulations."
+ },
+ {
+  "outline_id": "DAF-AP.06.02.01",
+  "governing": "R-AIN-043-F04",
+  "governing_note": "Commissioning-programme desk map: sixteen commonly assumed requirements are classed as not legally applying to a sponsor. Not reviewed by counsel; its anti-money-laundering entry is overridden by CON-034.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's opinion on the twelve deferred questions."
+ },
+ {
+  "outline_id": "DAF-AP.06.02.02",
+  "governing": "R-MIS-005-F04",
+  "governing_note": "Per CON-034 the cautious reading governs: whether a standalone sponsor is subject to anti-money-laundering programme requirements was not established; sanctions obligations apply regardless.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's opinion or regulator guidance on whether a standalone sponsor is a covered financial institution."
+ },
+ {
+  "outline_id": "DAF-AP.07.01.01",
+  "governing": "R-MIS-133-F10",
+  "governing_note": "Model document: an earlier error-rate anchor is withdrawn and a prior range widened from 0.21-0.49 to 0.20-0.80 on back-of-envelope reasoning.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured error and detection rates from a sponsor's review process."
+ },
+ {
+  "outline_id": "DAF-AP.07.02.01",
+  "governing": "R-CAC-093-F08",
+  "governing_note": "Model comparison: the rebuilt zero-based figures are lower than the earlier package's for administration fixed cost ($0.94m against $2.5m+) and variable cost per account ($64 against $147). Unreconciled (CON-027).",
+  "evidence_basis": "model-estimate",
+  "would_change": "A line-by-line reconciliation of the three models."
+ },
+ {
+  "outline_id": "DAF-AP.07.02.02",
+  "governing": "R-CAC-107-F01",
+  "governing_note": "Grants per account-year are 7.1, 8, 9 or 10 across the corpus's own models; 183 and 260 minutes and the 6% share are in R-CAC-011-F01, R-COM-050-F01 and R-CDP-011-F04. '50.7' and 'about half' are untraced.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A time study at one sponsor giving handling minutes and grants per account."
+ },
+ {
+  "outline_id": "DAF-AP.07.03.01",
+  "governing": "R-AIN-045-F01",
+  "governing_note": "Of the enterprise model's 30 parameters, 7 are sourced from repository evidence and 23 are assumptions; no measured time-and-motion, break-cost or contact-volume data exists.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured operating data from one or more sponsors to replace the assumed parameters."
+ },
+ {
+  "outline_id": "DAF-AP.08.01.01",
+  "governing": "R-MIS-087-F01",
+  "governing_note": "Research plan: the structural-or-habit test classes a behaviour as structural when a legal or financial origin holds it in place. The commit identifiers and seven claim states are in no traced finding.",
+  "evidence_basis": "editorial",
+  "would_change": "Adding the framework repositories' version records to the inventory."
+ },
+ {
+  "outline_id": "DAF-AP.08.02.01",
+  "governing": "R-CAC-092-F01",
+  "governing_note": "Example process document: one phase of work was done on one day (2026-11-26) by parallel AI agents, with 130 first-round challenges recorded.",
+  "evidence_basis": "editorial",
+  "would_change": "A change to the disposition of process documents."
+ },
+ {
+  "outline_id": "DAF-AP.08.02.02",
+  "governing": "R-MIS-176-F02",
+  "governing_note": "Four of five material position changes between scoring versions came from rule changes or the handling of unknowns, not new facts; 30 of 42 providers kept their quadrant (R-MIS-176-F01).",
+  "evidence_basis": "editorial",
+  "would_change": "A scoring rubric validated against outcomes, or scorers outside the research programme."
+ },
+ {
+  "outline_id": "DAF-AP.09.01.01",
+  "governing": "",
+  "governing_note": "Navigation item with no traced finding: a glossary; terms follow the editorial standards' terminology table. No home item.",
+  "evidence_basis": "editorial",
+  "would_change": "A change to the editorial standards' terminology table."
+ }
+]

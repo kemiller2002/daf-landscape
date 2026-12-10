@@ -89,9 +89,9 @@
    "Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors",
    "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets; recipients face identity and data gaps as well as payment-method cost",
    "Administration is priced mainly on assets; that cost follows accounts and grants is a premise of models built for the commissioning party, with the cost side unmeasured: an open hypothesis, not a finding",
-   "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns",
+   "Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns",
    "Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance",
-   "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years",
+   "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years",
    "None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right; public template terms give short post-termination access and paid export",
    "None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope",
    "On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3%",
@@ -208,15 +208,15 @@
  },
  {
   "id": "DAF-01.01.01.04",
-  "title": "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns",
+  "title": "Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns",
   "purpose": "Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns"
+   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: legal review and right of reply required before publication. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: disposition recorded in the publication risk register. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).",
   "depends_on": [
    "DAF-03.05.02",
    "DAF-02.03.03",
@@ -254,10 +254,10 @@
  },
  {
   "id": "DAF-01.01.01.06",
-  "title": "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years",
+  "title": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years",
   "purpose": "Establish, qualify or reject this observation within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years"
+   "What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years"
   ],
   "arguments": [],
   "contradictory": "",

@@ -112,7 +112,7 @@
   ],
   "arguments": [
    "Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns",
-   "A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
+   "A change of ownership or financing at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -150,15 +150,15 @@
  },
  {
   "id": "DAF-12.01.02.02",
-  "title": "A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report",
+  "title": "A change of ownership or financing at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report",
   "purpose": "Establish, qualify or reject this hypothesis within 'Market-structure scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
+   "What evidence supports, qualifies or contradicts the claim: A change of ownership or financing at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Vendor financial condition is partly unknown (GAP-023). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Vendor financial condition is partly unknown (GAP-023). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -284,7 +284,7 @@
   "arguments": [
    "On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m",
    "Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m",
-   "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+   "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation",
    "None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)",
    "None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only"
   ],
@@ -348,10 +348,10 @@
  },
  {
   "id": "DAF-12.02.01.03",
-  "title": "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+  "title": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation",
   "purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks"
+   "What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation"
   ],
   "arguments": [],
   "contradictory": "",
@@ -419,7 +419,7 @@
   "arguments": [
    "Published headline figures exceed their netted equivalents: FY2024 grants are about $58bn after removing sponsor-to-sponsor transfers against about $66bn gross, and corrected accounts are 3.3m, or under 1m without micro-account processors",
    "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets",
-   "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
+   "Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
    "About 7% to 8% of recipient lines and 11% to 12% of dollars at top-fifty sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, not a measured exception rate"
   ],
   "contradictory": "",
@@ -483,15 +483,15 @@
  },
  {
   "id": "DAF-12.02.02.03",
-  "title": "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
+  "title": "Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
   "purpose": "Establish, qualify or reject this estimate within 'Probable', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns"
+   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.05.02, DAF-02.03.03 and DAF-10.06. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.05.02, DAF-02.03.03 and DAF-10.06. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
@@ -676,7 +676,7 @@
    "What should be researched next?"
   ],
   "arguments": [
-   "The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points"
+   "The research that would most change this report is primary interviews, measured operating data from sponsors, and review by people independent of the research programme; the open legal points stay open on a desk reading"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -693,15 +693,15 @@
  },
  {
   "id": "DAF-12.04.01.01",
-  "title": "The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points",
+  "title": "The research that would most change this report is primary interviews, measured operating data from sponsors, and review by people independent of the research programme; the open legal points stay open on a desk reading",
   "purpose": "Establish, qualify or reject this recommendation within 'Priority research', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points"
+   "What evidence supports, qualifies or contradicts the claim: The research that would most change this report is primary interviews, measured operating data from sponsors, and review by people independent of the research programme; the open legal points stay open on a desk reading"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Signal: the critical gaps in the register (GAP-001, GAP-002, GAP-004, GAP-016); Trade-off: interviews require lifting the research rule against outreach and cost time and money not evidenced; operating data needs a sponsor's cooperation; Posture: proceed with interviews and independent review before publication (high impact, and the report cannot be corrected after reliance); Reconsider if: the gaps are closed or shown not to affect a conclusion.",
+  "limitations": "Signal: the gaps in the register that no public record can close (GAP-001, GAP-002, GAP-004, GAP-016); Trade-off: interviews and operating data need contact with organisations, which requires the owner's authorisation, and cost time and money not evidenced; Posture: publish with these limits stated claim by claim (publication risk register); independent human review is desirable, subject to owner confirmation, and external counsel review is not required for publication (owner decisions of 2026-12-10); Reconsider if: the gaps are closed or shown not to affect a conclusion.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",

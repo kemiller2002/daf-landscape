@@ -1,0 +1,247 @@
+[
+ {
+  "outline_id": "DAF-09.01.01.01",
+  "governing": "R-MIS-102-F01",
+  "governing_note": "No DAF sponsor publishes donor age or gender; the only holder figure is a 2026 bank survey of 1,431 respondents with at least $3m investable.",
+  "evidence_basis": "web-observation",
+  "would_change": "A sponsor publishing donor age, gender or wealth distributions for its account holders."
+ },
+ {
+  "outline_id": "DAF-09.01.01.02",
+  "governing": "R-MIS-210-F06",
+  "governing_note": "No probability-sample survey measuring DAF ownership was found; the 2022 Survey of Consumer Finances has no DAF item, so penetration figures come from convenience samples.",
+  "evidence_basis": "web-observation",
+  "would_change": "A probability-sample household survey with a DAF item (SCF, PSID or HRS)."
+ },
+ {
+  "outline_id": "DAF-09.01.02.01",
+  "governing": "R-MIS-022-F10",
+  "governing_note": "Median three-year account payout 9% (15% excluding inactive; mean 18%), voluntary sample of 111 programmes and just over 50,000 accounts, 2020-22, denominator unstated, against 685,120 non-processor accounts.",
+  "evidence_basis": "secondary-report",
+  "would_change": "Account-level payout data from a national sponsor or a stated denominator from the dataset's authors."
+ },
+ {
+  "outline_id": "DAF-09.01.02.02",
+  "governing": "R-MIS-022-F04",
+  "governing_note": "Of the 14.9-point FY2023 gap between 23.9% aggregate and 9% median account payout, a 6.6-point residual (44%) is not attributable to processors, denominator or sponsor weighting.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Within-sponsor account payout distributions from one or more large sponsors."
+ },
+ {
+  "outline_id": "DAF-09.01.03.01",
+  "governing": "R-MIS-103-F05",
+  "governing_note": "267 of 476 sponsor-feature cells (28 sponsors, 17 features) could not be assessed from readable public pages; six sponsor sites could not be read at all.",
+  "evidence_basis": "web-observation",
+  "would_change": "Logged-in product access or sponsor-supplied feature lists for the unread cells."
+ },
+ {
+  "outline_id": "DAF-09.01.03.02",
+  "governing": "R-MIS-043-F04",
+  "governing_note": "Of 42 classified findings on rank 11-25 sponsor tax pages: 18 correct, 13 outdated (pre-2026 law), 1 arithmetic error, the rest ambiguous. A second base of 58 audited statements carries the same counts (CON-035).",
+  "evidence_basis": "web-observation",
+  "would_change": "A re-read after sponsors update pages for 2026 law, or a correction published by a named sponsor."
+ },
+ {
+  "outline_id": "DAF-09.02.01.01",
+  "governing": "R-MIS-179-F02",
+  "governing_note": "Adviser fees on DAF assets in six 2025-26 Form ADV documents range from 0% to a 2.00% general-schedule ceiling; DAF-specific rates sit at or below 1%.",
+  "evidence_basis": "filed-document",
+  "would_change": "Executed adviser-fee agreements or a sponsor disclosing fees actually paid per account."
+ },
+ {
+  "outline_id": "DAF-09.02.01.02",
+  "governing": "R-MIS-143-F04",
+  "governing_note": "Form 990 Part VII-B top-five contractor lines: $5.93m (FY2021) to $11.76m (FY2025) to one wealth firm at the largest sponsor; $1.67m-$2.92m a year at another. Purpose of payment not stated.",
+  "evidence_basis": "filed-document",
+  "would_change": "The underlying service contracts, or a sponsor statement of what the contractor lines pay for."
+ },
+ {
+  "outline_id": "DAF-09.02.01.03",
+  "governing": "R-MIS-143-F01",
+  "governing_note": "Inference from: adviser-managed programme held $37.14bn of $79.23bn investments at the largest sponsor (46.9%, June 2025), up from 40.4% in 2022, per audited statements.",
+  "evidence_basis": "filed-document",
+  "would_change": "A fall in the adviser-managed share in later audits, or evidence the same advisers do not run rival programmes."
+ },
+ {
+  "outline_id": "DAF-09.02.02.01",
+  "governing": "R-COM-043-F05",
+  "governing_note": "Three routes for a wealth firm: refer to an open-architecture national sponsor, white-label on a sponsor of record, or form an affiliated charity (scale players only); from public programme documents.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Executed sponsor-of-record agreements showing who controls the programme in practice."
+ },
+ {
+  "outline_id": "DAF-09.02.02.02",
+  "governing": "R-MIS-152-F01",
+  "governing_note": "No 2021+ filing or page read (five 10-Ks, three 10-Qs, ADV brochures, Form CRS, sponsor audits FY2021-24, CY2024 Form 990) names the sponsor, administrator or vendor of the firm's private DAF.",
+  "evidence_basis": "filed-document",
+  "would_change": "A filing, programme circular or firm statement naming the legal sponsor."
+ },
+ {
+  "outline_id": "DAF-09.02.02.03",
+  "governing": "R-MIS-152-F10",
+  "governing_note": "Form 990 top-five contractor lines show banks and wealth firms paid $185,314 to $967,803 a year as investment managers or custodians at five community foundations; fees cover the whole foundation.",
+  "evidence_basis": "filed-document",
+  "would_change": "Returns or contracts that split manager and custodian fees between DAF and non-DAF funds."
+ },
+ {
+  "outline_id": "DAF-09.02.02.04",
+  "governing": "",
+  "governing_note": "Gap-only item with no traced finding: the comparison is compiled from findings mapped to DAF-07.01, DAF-09.02.01, DAF-05.03.01 and DAF-08.04.02.",
+  "evidence_basis": "editorial",
+  "would_change": "Reading the unread half of the top-twenty sponsors' programme terms."
+ },
+ {
+  "outline_id": "DAF-09.02.03.01",
+  "governing": "R-COM-043-F04",
+  "governing_note": "Retention evidence is one sponsor-funded stated-preference survey (75% of high-net-worth clients more likely to choose a philanthropy-knowledgeable adviser); no longitudinal or causal study found.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A matched longitudinal cohort comparing client retention with and without a DAF."
+ },
+ {
+  "outline_id": "DAF-09.02.03.02",
+  "governing": "R-MIS-007-F02",
+  "governing_note": "2026 adviser study: convenience sample of 669 advisers, unweighted, funded by a national sponsor; 35% recommend DAFs most of the time or always.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A probability sample of advisers, or weighting to a known adviser population."
+ },
+ {
+  "outline_id": "DAF-09.02.03.03",
+  "governing": "R-MIS-210-F07",
+  "governing_note": "Across 11 public adviser-education outlines, payout distribution, fees, portability and inactivity rules are absent as teaching items; paid course content was not inspected.",
+  "evidence_basis": "web-observation",
+  "would_change": "Inspection of the paid course materials behind the public outlines."
+ },
+ {
+  "outline_id": "DAF-09.03.01.01",
+  "governing": "R-MIS-070-F02",
+  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only; 61 after removing investment fees, R-MIS-276-F08). The 81 bps fee (94% imputed) is R-MIS-057-F03.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A time study or audited functional-cost allocation at one or more tail community foundations."
+ },
+ {
+  "outline_id": "DAF-09.03.01.02",
+  "governing": "R-MIS-085-F05",
+  "governing_note": "DAF value is about 78% of total assets at one large community foundation ($9.58bn of $12.30bn, CY2024) and about 15% at another ($493m of $3.29bn).",
+  "evidence_basis": "filed-document",
+  "would_change": "Community-foundation returns or audits reporting cost and grants separately for DAFs."
+ },
+ {
+  "outline_id": "DAF-09.03.02.01",
+  "governing": "R-MIS-160-F04",
+  "governing_note": "24 geographic community foundations filed an exit return in 2021-2026, 19 outside the industry panel; within the 803-filer panel only 5 flagged a disposition or final return (R-MIS-098-F05).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A complete community-foundation register, so the name/NTEE screen and 2026 returns can be closed."
+ },
+ {
+  "outline_id": "DAF-09.04.01.01",
+  "governing": "R-MIS-198-F06",
+  "governing_note": "The $20.18bn faith-affiliated segment (186 sponsors, FY2024) shares no common platform: largest shares 27.1%, about 14.8% and 9.7%; 14-18% unresolved. Platform ownership is from Schedule R (R-MIS-166-F03).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor confirmation of platform for the unresolved 14-18%, or ledger-level rather than portal-level evidence."
+ },
+ {
+  "outline_id": "DAF-09.04.01.02",
+  "governing": "R-MIS-125-F13",
+  "governing_note": "The same person and pay are filed on two Form 990 returns at two pairs of related sponsors (TY2024), so summing officer pay across sponsors double-counts.",
+  "evidence_basis": "filed-document",
+  "would_change": "Schedule J or related-organisation disclosures showing the pay is split, not duplicated."
+ },
+ {
+  "outline_id": "DAF-09.05.01.01",
+  "governing": "R-MIS-198-F05",
+  "governing_note": "Five pass-through sponsors tied to giving-software owners made about $4.32bn of FY2024 DAF grants; three are affiliated with the platform owner and two are vendor-customer links (home statement DAF-03.03.05.01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Later returns after one sponsor's reclassification of point-of-donation accounts; ownership or control filings."
+ },
+ {
+  "outline_id": "DAF-09.05.01.02",
+  "governing": "R-MIS-072-F01",
+  "governing_note": "Of 68 Fortune 100 matching-gift employers, 10 (14.7%) state DAF grants can be matched, 6 (8.8%) exclude them, 12 are silent and 40 (58.8%) publish no guideline text.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Guideline text from the 40 employers that publish none, or processor data on matched DAF grants."
+ },
+ {
+  "outline_id": "DAF-09.05.01.03",
+  "governing": "R-MIS-046-F02",
+  "governing_note": "Corporate DAFs are 3.9% (CY2024) and 3.4% (CY2025) of grants pooled across the two sponsors that publish a split; share-funded programmes are 15 of 49 (R-MIS-100-F05).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "More sponsors publishing a corporate split, or any sponsor publishing corporate-advised assets."
+ },
+ {
+  "outline_id": "DAF-09.05.02.01",
+  "governing": "R-MIS-145-F01",
+  "governing_note": "Processors' published terms hold small balances by rule: one pays an unenrolled charity by cheque only at $100 and sweeps $20+ balances about yearly. Home statement: DAF-05.04.03.01.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Operational data showing actual holding periods and redirected amounts, not policy text."
+ },
+ {
+  "outline_id": "DAF-09.05.02.02",
+  "governing": "R-MIS-207-F08",
+  "governing_note": "The cited fall in decline rate from 30% to under 3% is a vendor figure for matching requests at one client; it is not a false-approval or charity-vetting rate.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Independent measurement of the product's error rates across clients."
+ },
+ {
+  "outline_id": "DAF-09.06.01.01",
+  "governing": "R-COM-027-F01",
+  "governing_note": "Inference from: at the three affiliated national sponsors technology is run by the parent firm and purchasing decisions sit there, read from Form 990 cost lines; no buyer was interviewed.",
+  "evidence_basis": "filed-document",
+  "would_change": "Interviews with buyers or procurement records showing who signs technology contracts."
+ },
+ {
+  "outline_id": "DAF-09.06.01.02",
+  "governing": "R-COM-060-F01",
+  "governing_note": "Research log: buyer pricing conversations, a time study and other permissioned or primary data were not obtained; no interview, survey, RFP response or quote exists for any segment.",
+  "evidence_basis": "editorial",
+  "would_change": "Any documented buyer interview, quote or RFP response."
+ },
+ {
+  "outline_id": "DAF-09.06.02.01",
+  "governing": "R-CAC-006-F03",
+  "governing_note": "99 of 3,056 education and health public charities with at least $100m total assets (3%) show any DAF signal; 159 of 7,233 at $10m or more.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A direct census of institutional programme pages rather than a filing-based signal."
+ },
+ {
+  "outline_id": "DAF-09.06.02.02",
+  "governing": "R-CAC-006-F08",
+  "governing_note": "No public evidence shows institutions without a programme want one; the institutional segment's assets grew 11% over FY2021-24 against 38% for the market.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A survey of, or interviews with, institutions that have no DAF programme."
+ },
+ {
+  "outline_id": "DAF-09.06.02.03",
+  "governing": "R-CAC-006-F01",
+  "governing_note": "Research's reading of IRC 4966(d)(1): a sponsoring organisation must be a section 170(c) organisation, not a governmental unit or private foundation, so banks and advisory firms cannot sponsor.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "IRS guidance or a ruling treating a for-profit financial institution as a sponsoring organisation."
+ },
+ {
+  "outline_id": "DAF-09.06.02.04",
+  "governing": "R-MIS-078-F02",
+  "governing_note": "Twelve of 18 institutional DAF programme pages read state a minimum share for the host, most often 50%; range 25% to 60%.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Filings or programme data showing what share actually stays with the host."
+ },
+ {
+  "outline_id": "DAF-09.07.01.01",
+  "governing": "R-DCP-005-F01",
+  "governing_note": "Of 22 named experts by current affiliation: 6 at one administrator firm, 2 at national sponsors, 2 at a community foundation or international provider (6+2+2 = 10). The 0-68% bound is from R-MIS-213-F09.",
+  "evidence_basis": "web-observation",
+  "would_change": "The college publishing employers for all 22 named people."
+ },
+ {
+  "outline_id": "DAF-09.07.01.02",
+  "governing": "R-DCP-005-F03",
+  "governing_note": "Inference from: the credential is marketed as neutral but shows no expert employers and publishes no conflict-of-interest or content-governance policy; a governance gap, not evidence of biased content.",
+  "evidence_basis": "web-observation",
+  "would_change": "A published content-governance policy, or documented sponsor review of course content."
+ },
+ {
+  "outline_id": "DAF-09.07.01.03",
+  "governing": "R-DCP-002-F06",
+  "governing_note": "As of 2026-11-20 no enrolment, completion or holder figure had been published; two people self-identify as holders and an inaugural cohort of 70 is unverified.",
+  "evidence_basis": "web-observation",
+  "would_change": "Published enrolment or holder counts, or job postings naming the credential."
+ }
+]

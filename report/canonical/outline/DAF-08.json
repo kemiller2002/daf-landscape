@@ -77,11 +77,11 @@
   ],
   "arguments": [
    "Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement",
-   "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+   "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates",
    "Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face"
   ],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 700,
@@ -102,7 +102,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "Cite the statutory table in DAF-AP.06.01, taken from the statute text, not individual research notes: one note gives the section 4967 manager tax without its $10,000 cap. On whom the 125% tax can fall and how sections 4967 and 4958 interact are reviewer points not evidenced in the repository and are questions for counsel (GAP-016).",
   "depends_on": [],
   "words": 350,
@@ -116,15 +116,15 @@
  },
  {
   "id": "DAF-08.01.01.02",
-  "title": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+  "title": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates",
   "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged"
+   "What evidence supports, qualifies or contradicts the claim: Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Both supporting rows are a commissioning-party package's reading of the revenue procedure, cited by section; not reviewed by counsel (GAP-016).",
+  "limitations": "Both supporting rows are a commissioning-party package's reading of the revenue procedure, cited by section; not reviewed by counsel (GAP-016). No finding states whether Rev. Proc. 2026-8 amends Rev. Proc. 2018-32, so the earlier wording that the reliance procedure is 'unchanged' was removed; the statement on subordinates is the research's reading of sections 6.01 and 6.03.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
@@ -145,7 +145,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Desk reading of the reliance procedure and of one licence; whether the conflict matters in practice is a question for counsel (GAP-016). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Desk reading of the reliance procedure and of one licence; whether the conflict matters in practice is a question for counsel (GAP-016). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready",
@@ -165,7 +165,7 @@
   ],
   "arguments": [
    "The 2023 proposed regulations are neither final nor withdrawn",
-   "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+   "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -203,15 +203,15 @@
  },
  {
   "id": "DAF-08.01.02.02",
-  "title": "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read",
+  "title": "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees",
   "purpose": "Establish, qualify or reject this observation within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+   "What evidence supports, qualifies or contradicts the claim: The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016).",
+  "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016). Rule text read on govinfo.gov on 2026-12-10; the research's own findings rest on secondary summaries. A desk reading of a proposed rule, not legal advice; status last checked 2026-12-10 (still proposed on the evidence read).",
   "depends_on": [],
   "words": 300,
   "readiness": "needs-research",
@@ -350,7 +350,7 @@
    "No donor-level penalty count was found in the IRS data read"
   ],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 600,
@@ -371,7 +371,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -392,7 +392,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -413,7 +413,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -601,7 +601,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 150,
@@ -622,7 +622,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 150,
@@ -644,7 +644,7 @@
   "arguments": [
    "California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance",
    "State platform and disclosure law is the nearer regulatory exposure for new products",
-   "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+   "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -703,15 +703,15 @@
  },
  {
   "id": "DAF-08.03.02.03",
-  "title": "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read",
+  "title": "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only",
   "purpose": "Establish, qualify or reject this observation within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Sourced from press reports and an attorney-general release; the penalty figure is carried elsewhere as a secondary source, unverified. Read and cite the primary order and complaint before publication. No individual is named (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Sourced from press reports and an attorney-general release; the penalty figure is carried elsewhere as a secondary source, unverified. Read and cite the primary order and complaint before publication. No individual is named (GAP-006). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 150,
   "readiness": "needs-research",
@@ -894,7 +894,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "The count of seven matters comes from a re-check within the research programme (R-MIS-322-F04); the findings read from court opinions name three cases: one dismissed for standing and affirmed, one judgment for the sponsor after trial, and one pending whose status was not re-checked.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -914,7 +914,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -1048,7 +1048,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "No motive is attributed: 'reputational' was the research's inference, rated suggestive. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "No motive is attributed: 'reputational' was the research's inference, rated suggestive. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 100,
   "readiness": "ready-with-caveats",
@@ -1213,7 +1213,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Cross-reference: the finding is stated in full once, at DAF-03.06.01.01; this item states only what this chapter adds and repeats no figure on a different basis. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-03.06.01.01; this item states only what this chapter adds and repeats no figure on a different basis. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [
    "DAF-03.06.01.01"
   ],
@@ -1302,7 +1302,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "The filings do not show a failed test in the transfer year and the transfers began before the year's ratio could be known; any causal reading is inference. Stated once at DAF-03.07.02.02; here for the governance point only. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "The filings do not show a failed test in the transfer year and the transfers began before the year's ratio could be known; any causal reading is inference. Stated once at DAF-03.07.02.02; here for the governance point only. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [
    "DAF-03.07.02.02"
   ],
@@ -1324,7 +1324,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -1401,7 +1401,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "The Canadian and Australian rules are traced to legislation. The statement that the UK has no payout rule appears only in a synthesis and a re-check within the research programme (R-MIS-109-F02, R-MIS-262-F07); the US statement is a desk reading, not legal advice.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1462,11 +1462,11 @@
    "What do polls and research say?"
   ],
   "arguments": [
-   "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+   "Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support",
    "No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read"
   ],
   "contradictory": "Poll results conflict by sponsor of the poll.",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 600,
@@ -1480,15 +1480,15 @@
  },
  {
   "id": "DAF-08.06.02.01",
-  "title": "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+  "title": "Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support",
   "purpose": "Establish, qualify or reject this industry-claim within 'Public opinion and academic evidence', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Advocate-run polls show majority support for a payout rule; the one probability survey points the other way"
+   "What evidence supports, qualifies or contradicts the claim: Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low",
+  "limitations": "The poll question bundles foundations with donor-advised funds and followed advocacy-framed preambles. No finding in the research records a probability survey of opinion on a payout rule, so the earlier wording that one 'points the other way' was removed. All supporting rows are a synthesis or re-checks.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1508,7 +1508,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 300,
@@ -1554,7 +1554,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "No inference of bias is drawn from sponsorship acknowledgements; the report relies on the same dataset. Personal names in lobbying material must be removed (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "No inference of bias is drawn from sponsorship acknowledgements; the report relies on the same dataset. Personal names in lobbying material must be removed (GAP-006). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1652,7 +1652,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Adjacent grantmaking and fundraising cases; press-sourced amounts; allegations in the state matter are not adjudicated. No individual is named (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Adjacent grantmaking and fundraising cases; press-sourced amounts; allegations in the state matter are not adjudicated. No individual is named (GAP-006). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -1673,7 +1673,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Two state registers read (Massachusetts and Vermont, 2021–2026); absence of a sponsor's name is not absence of exposure. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Two state registers read (Massachusetts and Vermont, 2021–2026); absence of a sponsor's name is not absence of exposure. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
@@ -1694,7 +1694,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Filed figures; the state matter is press-sourced and unadjudicated; no individual is named (GAP-006). Custody and valuation practice at other sponsors was not researched. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Filed figures; the state matter is press-sourced and unadjudicated; no individual is named (GAP-006). Custody and valuation practice at other sponsors was not researched. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
@@ -1714,7 +1714,7 @@
   ],
   "arguments": [
    "Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone",
-   "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
+   "Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1739,7 +1739,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Forward reference to DAF-10.06, not a separate diagnosis. Shared infrastructure across programmes is not evidenced; the hosting-only link must not be described as administration (GAP-003). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Forward reference to DAF-10.06, not a separate diagnosis. Shared infrastructure across programmes is not evidenced; the hosting-only link must not be described as administration (GAP-003). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [
    "DAF-03.05.02",
    "DAF-10.06"
@@ -1755,10 +1755,10 @@
  },
  {
   "id": "DAF-08.07.02.02",
-  "title": "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed",
+  "title": "Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed",
   "purpose": "Establish, qualify or reject this observation within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
+   "What evidence supports, qualifies or contradicts the claim: Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1832,7 +1832,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "No detection-probability estimate appears in Part 8: the 0.1%–1% bound uses average-filer coverage, examinations are not random, and press, attorney-general and whistleblower channels are excluded; if retained it sits in DAF-AP.07 with those caveats. Low reported excise is equally consistent with effective review. The proportionality question is a candidate diagnosis in DAF-10.05, not a finding (GAP-002).",
+  "limitations": "No detection-probability estimate appears in Part 8: the 0.1%–1% bound uses average-filer coverage, examinations are not random, and press, attorney-general and whistleblower channels are excluded; if retained it sits in DAF-AP.07 with those caveats. Low reported excise is equally consistent with effective review. The proportionality question is a candidate diagnosis in DAF-10.05, not a finding (GAP-002). The 0.12% to 0.29% is examined Form 990, 990-EZ and 990-N returns over e-filed 990 and 990-EZ returns, FY2021 to FY2025, for all exempt organisations, not donor-advised fund sponsors; examinations are not random.",
   "depends_on": [
    "DAF-08.02.01"
   ],
@@ -1855,7 +1855,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "Register entry pointing to where the evidence sits; which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading pending counsel (GAP-016).",
+  "limitations": "Register entry pointing to where the evidence sits; which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading, not legal advice (GAP-016).",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",

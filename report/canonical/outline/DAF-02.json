@@ -93,7 +93,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "Where a sponsor's refusal of a recommended grant is used to illustrate legal control, state what was done and by whom only; the sponsors' reasons are not in the public record read.",
   "depends_on": [],
   "words": 350,
@@ -134,8 +134,8 @@
    "Which products are reported as DAFs by choice rather than by necessity?"
   ],
   "arguments": [
-   "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
-   "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
+   "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
+   "On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance",
    "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
    "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
   ],
@@ -154,10 +154,10 @@
  },
  {
   "id": "DAF-02.01.02.01",
-  "title": "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
+  "title": "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed"
+   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3"
   ],
   "arguments": [],
   "contradictory": "",
@@ -175,15 +175,15 @@
  },
  {
   "id": "DAF-02.01.02.02",
-  "title": "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
+  "title": "On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance"
+   "What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Do not state tax consequences for donors (for example for IRA distributions) as fact; the platform's terms page was not read. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Do not state tax consequences for donors (for example for IRA distributions) as fact; the platform's terms page was not read. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -224,7 +224,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -290,7 +290,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.",
   "depends_on": [],
   "words": 250,
@@ -335,7 +335,7 @@
    "How did the present structure come about?"
   ],
   "arguments": [
-   "The modern statutory framework dates from the Pension Protection Act of 2006",
+   "The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history",
    "In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research"
   ],
   "contradictory": "",
@@ -353,10 +353,10 @@
  },
  {
   "id": "DAF-02.02.01.01",
-  "title": "The modern statutory framework dates from the Pension Protection Act of 2006",
+  "title": "The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history",
   "purpose": "Establish, qualify or reject this fact within 'A short history to 2020', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The modern statutory framework dates from the Pension Protection Act of 2006"
+   "What evidence supports, qualifies or contradicts the claim: The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history"
   ],
   "arguments": [],
   "contradictory": "",
@@ -401,8 +401,8 @@
    "What explains contribution growth and volatility since 2021?"
   ],
   "arguments": [
-   "Contributions track market conditions and tax-law changes",
-   "Part of reported growth is the same dollars circulating between sponsors",
+   "One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only",
+   "Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed",
    "From 2026 the non-itemiser deduction excludes gifts to DAFs",
    "A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type"
   ],
@@ -421,10 +421,10 @@
  },
  {
   "id": "DAF-02.02.02.01",
-  "title": "Contributions track market conditions and tax-law changes",
+  "title": "One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only",
   "purpose": "Establish, qualify or reject this observation within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Contributions track market conditions and tax-law changes"
+   "What evidence supports, qualifies or contradicts the claim: One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only"
   ],
   "arguments": [],
   "contradictory": "",
@@ -442,10 +442,10 @@
  },
  {
   "id": "DAF-02.02.02.02",
-  "title": "Part of reported growth is the same dollars circulating between sponsors",
+  "title": "Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed",
   "purpose": "Establish, qualify or reject this inference within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Part of reported growth is the same dollars circulating between sponsors"
+   "What evidence supports, qualifies or contradicts the claim: Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed"
   ],
   "arguments": [],
   "contradictory": "",
@@ -539,7 +539,7 @@
   ],
   "arguments": [
    "The roles are separable and are bought separately by large sponsors",
-   "The brand a donor sees is often not the sponsor of record"
+   "In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -577,10 +577,10 @@
  },
  {
   "id": "DAF-02.03.01.02",
-  "title": "The brand a donor sees is often not the sponsor of record",
+  "title": "In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists",
   "purpose": "Establish, qualify or reject this observation within 'Nine roles', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The brand a donor sees is often not the sponsor of record"
+   "What evidence supports, qualifies or contradicts the claim: In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists"
   ],
   "arguments": [],
   "contradictory": "",
@@ -765,11 +765,11 @@
    "Who holds the money at each stage?"
   ],
   "arguments": [
-   "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+   "A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)",
    "Intake is pooled receipt followed by attribution to a fund"
   ],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 450,
@@ -783,14 +783,14 @@
  },
  {
   "id": "DAF-02.04.01.01",
-  "title": "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+  "title": "A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)",
   "purpose": "Establish, qualify or reject this fact within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation"
+   "What evidence supports, qualifies or contradicts the claim: A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 350,
@@ -811,7 +811,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "See also DAF-04.02.01.01.",
   "depends_on": [],
   "words": 100,
@@ -832,7 +832,7 @@
   ],
   "arguments": [
    "Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions",
-   "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+   "Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which",
    "Private foundations pay material sums into DAF sponsors"
   ],
   "contradictory": "The California Attorney General's 18% figure for community foundations exceeds filing-based estimates.",
@@ -871,10 +871,10 @@
  },
  {
   "id": "DAF-02.04.02.02",
-  "title": "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+  "title": "Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which",
   "purpose": "Establish, qualify or reject this observation within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy, and a single filing line can conceal many transfers"
+   "What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which"
   ],
   "arguments": [],
   "contradictory": "",
@@ -899,7 +899,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 300,
@@ -1018,7 +1018,7 @@
   "arguments": [
    "Sponsor counts depend on which Form 990 field is used",
    "The DAFRC dataset contains imputations and coding choices that have been corrected in the research",
-   "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
+   "The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced"
   ],
   "contradictory": "",
   "strength": "high",
@@ -1077,15 +1077,15 @@
  },
  {
   "id": "DAF-02.05.01.03",
-  "title": "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced",
+  "title": "The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced",
   "purpose": "Establish, qualify or reject this observation within 'Sources and their coverage', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
+   "What evidence supports, qualifies or contradicts the claim: The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: disposition recorded in the publication risk register. The research document names one sponsor and one vendor among the supporters; the report's acknowledgements page, read 2026-12-10, lists eleven supporters. The research's cited lines say the sponsor 'hosts' the adviser study; 'funded' comes from a later correction in the same document.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
@@ -1239,7 +1239,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "State action against this filer is known from press reports and an attorney-general release; the order and complaint were not read and the allegations are not adjudicated. Do not name any individual (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "State action against this filer is known from press reports and an attorney-general release; the order and complaint were not read and the allegations are not adjudicated. Do not name any individual (GAP-006). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
@@ -1326,7 +1326,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.",
   "depends_on": [],
   "words": 250,
@@ -1375,7 +1375,7 @@
   ],
   "arguments": [
    "Administrative and advisory fees are charged mainly on assets",
-   "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
+   "Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1413,14 +1413,14 @@
  },
  {
   "id": "DAF-02.06.01.02",
-  "title": "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less",
+  "title": "Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced",
   "purpose": "Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
+   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 350,

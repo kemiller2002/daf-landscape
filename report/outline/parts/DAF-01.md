@@ -2,6 +2,8 @@
 
 [Master outline](../master-outline.md)
 
+*Evidence base lines count independent supporting documents: research documents with a `supports` row whose finding restates nothing, excluding syntheses, validation re-checks, indexes, plans, process logs and internal-process documents. The strength ceiling is derived from that count; re-checks of the same evidence never raise it.*
+
 <a id="DAF-01"></a>
 
 # DAF-01 — Executive intelligence
@@ -46,7 +48,7 @@
 
 **Research limitations:** A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Derived from the gap register. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
-**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 <a id="DAF-01.01.01"></a>
 
@@ -63,19 +65,21 @@
 - Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors
 - Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets; recipients face identity and data gaps as well as payment-method cost
 - Administration is priced mainly on assets; that cost follows accounts and grants is a premise of models built for the commissioning party, with the cost side unmeasured: an open hypothesis, not a finding
-- Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
+- Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
 - Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance
-- All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years
+- Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years
 - None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right; public template terms give short post-termination access and paid export
 - None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope
 - On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3%
 - About 8% of Schedule I recipient lines and 12% of dollars at top-50 sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, and what review sponsors actually perform is unmeasured
 
-**Evidence strength:** low (5 high, 6 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,000 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (9 high, 10 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,000 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 21 trace rows; 14 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
 **Research limitations:** A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
-**Depends on:** [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 **Additional research required:** none registered.
 
@@ -89,15 +93,28 @@
 
 - What evidence supports, qualifies or contradicts the claim: Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors
 
-**Claim class:** estimate. **Evidence strength:** low-medium (1 medium-high).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 3 medium-high).
+
+**Evidence base:** 4 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 1.2 Results [C], L69–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L69-L76) (R-MIS-202-F02, estimate, medium-high) — Governing finding of DAF-02.05.03.02: FY2024 grants $58.41bn netted (central tier) against $66.44bn corrected gross; published gross $64.60bn (R-MIS-178-F01). Accounts 3.31m corrected, 787,283 without three processors (R-MIS-206-F02).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Form 990 Schedule D and Schedule I totals; sponsor-disclosed inter-sponsor transfers.
 
 **Supporting research:**
 
-- R-MIS-202 [queue-batch34-netting-filings.md](../../../research/mission-2026-11-14/queue-batch34-netting-filings.md): [§ 1.2 Results [C], L60–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L60-L67) (R-MIS-202-F01, supports, medium-high)
+- R-MIS-202 [queue-batch34-netting-filings.md](../../../research/mission-2026-11-14/queue-batch34-netting-filings.md): [§ 1.2 Results [C], L60–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L60-L67) (R-MIS-202-F01, supports, medium-high); [§ 1.2 Results [C], L69–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L69-L76) (R-MIS-202-F02, supports, medium-high)
+- R-MIS-178 [quantitative-datasets-and-data-dictionary.md](../../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md): [§ 4. Key quantitative findings (with caveats), L113–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L113-L115) (R-MIS-178-F01, supports, medium-high)
+- R-MIS-206 [queue-batch35-panel-screens.md](../../../research/mission-2026-11-14/queue-batch35-panel-screens.md): [§ 2.3 Effect on market totals [C], L93–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-panel-screens.md#L93-L108) (R-MIS-206-F02, supports, high)
 
 **Original external evidence:**
 
+- DAFRC 2025 Updated Analysis memo and dataset (Form 990 Schedule D Part I by EIN x FY); recomputed by script
 - mission_market_netting.py over Schedule I lines
+- Same; corrected asset base
+- dafrc-corrected-market-totals.csv; filed Schedule D
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
@@ -113,11 +130,24 @@
 
 - What evidence supports, qualifies or contradicts the claim: Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets; recipients face identity and data gaps as well as payment-method cost
 
-**Claim class:** inference. **Evidence strength:** low-medium (1 medium-high).
+**Claim class:** inference. **Evidence strength:** low-medium (2 medium-high).
+
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Summary by assets, L82–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b44n28-01-donor-info-defaults.md#L82-L93) (R-MIS-062-F01, direct-observation, medium-high) — Governing finding of DAF-05.03.01.01 and DAF-10.03.01.01: FY2024 top 20 ($250.63bn), full-contact default 33.2% of assets, withholding 17.2%, required choice 5.0%, undocumented 44.6% (20.9% no stated default, 23.7% not determinable).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Reading the largest undetermined sponsor's terms (16.3% of the base); counts of grants arriving without donor identity.
 
 **Supporting research:**
 
+- R-MIS-062 [b44n28-01-donor-info-defaults.md](../../../research/mission-2026-11-14/b44n28-01-donor-info-defaults.md): [§ 3. Summary by assets, L82–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b44n28-01-donor-info-defaults.md#L82-L93) (R-MIS-062-F01, supports, medium-high)
 - R-MIS-278 [validation-wave34a-report.md](../../../research/mission-2026-11-14/validation-wave34a-report.md): [§ 2. Donor-information defaults, L139–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34a-report.md#L139-L148) (R-MIS-278-F07, supports, medium-high)
+
+**Original external evidence:**
+
+- first-party sponsor documents read 2026-11-19; league-table FY2024 assets
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Not 'the recipient does not know who gave': the largest sponsor reports 80% of grants carrying donor name and address. Charity-side evidence is vendor-sourced (GAP-014).
 
@@ -133,15 +163,25 @@
 
 - What evidence supports, qualifies or contradicts the claim: Administration is priced mainly on assets; that cost follows accounts and grants is a premise of models built for the commissioning party, with the cost side unmeasured: an open hypothesis, not a finding
 
-**Claim class:** hypothesis. **Evidence strength:** low (1 medium-high).
+**Claim class:** hypothesis. **Evidence strength:** low (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.1 Fee incentives: asset-based administration and affiliat…, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L60-L66) (R-MIS-161-F01, established-fact, high) — Governing finding of DAF-02.06.01.01: large national sponsors charge administrative fees as tiered basis points on balances (60/30/20/15 bps at three). It covers the pricing clause only; the cost clause is a model premise (DAF-10.07).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A time study at one sponsor showing whether cost follows accounts, grants or assets.
 
 **Supporting research:**
 
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 3.1 Fee incentives: asset-based administration and affiliat…, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L60-L66) (R-MIS-161-F01, supports, high)
 
 **Original external evidence:**
 
 - Regression M4
+- Fidelity Charitable FY2025 audit Note 7; published fee schedules; RCF FY2024 audit
 
 **Contradictory and qualifying evidence:** 
 
@@ -149,25 +189,39 @@
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Candidate diagnosis that does not meet the observed-outcome test; support is mainly models built for the commissioning party (GAP-002). No modelled figure appears in Part 1.
 
-**Depends on:** [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 <a id="DAF-01.01.01.04"></a>
 
-#### DAF-01.01.01.04 — Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
+#### DAF-01.01.01.04 — Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
+- What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns
 
-**Claim class:** estimate. **Evidence strength:** low-medium (1 medium).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium).
+
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Validation corrections (wave 5, 2026-11-14) — governing, L338–344](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L338-L344) (R-MIS-132-F07, direct-observation, high) — Governing finding of DAF-03.05.02.01: 18 sponsors holding $30.18bn (9.2% of $327.87bn) name the vendor in their latest return; 19 sponsors, $31.56bn (9.6%) counting a merged sponsor's final return (R-MIS-277-F11). Link tiers: R-MIS-156-F03.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** An executed contract or vendor customer list; FY2025 Part VII-B lines.
 
 **Supporting research:**
 
+- R-MIS-132 [full-universe-990-harvest-and-corrected-totals.md](../../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md): [§ Validation corrections (wave 5, 2026-11-14) — governing, L338–344](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L338-L344) (R-MIS-132-F07, supports, high)
+- R-MIS-156 [gap19-graph-consolidation.md](../../../research/mission-2026-11-14/gap19-graph-consolidation.md): [§ 4. Dependency and concentration figures, L109–123](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123) (R-MIS-156-F03, supports, medium)
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L28–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55) (R-MIS-245-F04, supports, medium)
 
-**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: legal review and right of reply required before publication. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).
+**Original external evidence:**
+
+- Graph edges x DAFRC FY2024 Schedule D assets by EIN
+
+**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: disposition recorded in the publication risk register. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).
 
 **Depends on:** [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06)
 
@@ -183,6 +237,14 @@
 
 **Claim class:** observation. **Evidence strength:** high (1 high).
 
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, direct-observation, high) — Summarises DAF-07.01.01: across 34 top-100 community foundations publishing a full fee schedule (43.0% of top-100 community-foundation DAF assets), median administrative fee 100 bps at $100k, 100 at $1m, 67 at $10m.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Fee schedules from the non-publishing majority; realised rather than list fees.
+
 **Supporting research:**
 
 - R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, supports, high)
@@ -195,15 +257,23 @@
 
 <a id="DAF-01.01.01.06"></a>
 
-#### DAF-01.01.01.06 — All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years
+#### DAF-01.01.01.06 — Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years
+- What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years
 
 **Claim class:** observation. **Evidence strength:** medium-high (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Summary, L34–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L34-L36) (R-CAD-011-F03, direct-observation, high) — Governing finding of DAF-04.08.01.01: six sponsor migration notices; every cutover froze grant processing, from 4 days to about 5.5 weeks (about 9 weeks in R-CDP-030-F04).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Conversions without public notices; vendor implementation records.
 
 **Supporting research:**
 
@@ -229,6 +299,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high).
 
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, established-fact, high) — Summarises DAF-06.03.02 and DAF-04.08.02: no sponsor of eight reviewed publishes an outbound DAF-to-DAF transfer procedure or a history-export right; template exit terms are governed by R-CDP-030-F05.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Two unread programme circulars; an executed contract's exit terms.
+
 **Supporting research:**
 
 - R-MIS-236 [queue-state-filings-transfer-terms.md](../../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md): [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, supports, high)
@@ -251,6 +329,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high).
 
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1.2 Results, L60–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (R-MIS-183-F01, direct-observation, medium-high) — Summarises DAF-06.04.01: none of 13 vendors publishes a scoped assurance report; five state a report type without public period or scope, three rest on marketing claims, five show no claim.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Sight of any vendor's assurance report with period and scope.
+
 **Supporting research:**
 
 - R-MIS-183 [queue-assurance-everyorg-givinga-monitoring.md](../../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md): [§ 1.2 Results, L60–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (R-MIS-183-F01, supports, medium-high)
@@ -271,16 +357,27 @@
 
 - What evidence supports, qualifies or contradicts the claim: On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3%
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 1 medium-high).
+
+**Evidence base:** 4 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4. Key quantitative findings (with caveats), L117–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L117-L121) (R-MIS-178-F03, direct-observation, medium-high) — Governing finding of DAF-03.02.01.02: published FY2024 panel, three largest sponsors hold 45.5% of DAF assets (HHI 830). Top 50 at 83.1-85.5% is R-MIS-111-F02; 81.9% of sponsors under $50m holding 2.84% is R-MIS-112-F01.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D; the sponsor-level panel recomputed on corrected totals.
 
 **Supporting research:**
 
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ Top-50 aggregates, L123–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L123-L130) (R-MIS-111-F02, supports, high)
+- R-MIS-112 [direction-long-tail-sponsors.md](../../../research/mission-2026-11-14/direction-long-tail-sponsors.md): [§ 2. Size and share (FY2024, corrected), L100–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L100-L117) (R-MIS-112-F01, supports, high)
 - R-MIS-156 [gap19-graph-consolidation.md](../../../research/mission-2026-11-14/gap19-graph-consolidation.md): [§ 4. Dependency and concentration figures, L107–107](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L107) (R-MIS-156-F04, supports, high)
+- R-MIS-178 [quantitative-datasets-and-data-dictionary.md](../../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md): [§ 4. Key quantitative findings (with caveats), L117–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L117-L121) (R-MIS-178-F03, supports, medium-high)
 
 **Original external evidence:**
 
 - dafrc-sponsor-schedule-d-fy2019-2024.csv
+- DAFRC sponsor dataset via derived-metrics.csv
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.02.01, DAF-03.04.01.
 
@@ -295,6 +392,14 @@
 - What evidence supports, qualifies or contradicts the claim: About 8% of Schedule I recipient lines and 12% of dollars at top-50 sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, and what review sponsors actually perform is unmeasured
 
 **Claim class:** estimate. **Evidence strength:** medium (1 medium-high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Answers in brief, L27–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md#L27-L29) (R-MIS-140-F05, estimate, medium-high) — Governing finding of DAF-04.04.03.01: core review-need union 7.76% of top-50 Schedule I lines and 11.61% of dollars (608,610 lines, $92.72bn); a screen, not observed review.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A sponsor's measured exception or manual-review rate.
 
 **Supporting research:**
 
@@ -321,7 +426,9 @@
 - No interview, executed contract, measured operating data, product test or authenticated system access informs the report
 - Checks described as validation were re-runs by agents of one model family, re-checked within the research programme; no independent human or expert reviewed the findings
 
-**Evidence strength:** high (3 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (4 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 5 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Derived from the gap register. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
@@ -329,7 +436,7 @@
 
 **Recommended exhibits:** EXH-041 How each kind of claim is evidenced (bar chart)
 
-**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 
 <a id="DAF-01.01.02.01"></a>
 
@@ -342,6 +449,14 @@
 - What evidence supports, qualifies or contradicts the claim: No interview, executed contract, measured operating data, product test or authenticated system access informs the report
 
 **Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 1.3 Method limits carried from the repo, L63–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L63-L67) (R-AIN-001-F02, direct-observation, high) — Summarises DAF-AP.03.01: all repository evidence is public-source; no vendor tests, sponsor interviews, executed contracts or sponsor operating data were obtained (restating synthesis of the research's own status record).
+
+**Evidence basis:** editorial
+
+**Would change if:** Any interview, executed contract, operating dataset or product test added to the research.
 
 **Supporting research:**
 
@@ -367,16 +482,26 @@
 
 - What evidence supports, qualifies or contradicts the claim: Checks described as validation were re-runs by agents of one model family, re-checked within the research programme; no independent human or expert reviewed the findings
 
-**Claim class:** observation. **Evidence strength:** high (2 high).
+**Claim class:** observation. **Evidence strength:** high (3 high).
+
+**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, direct-observation, high) — Governing finding of DAF-AP.03.01.01: all analytical passes were produced by one AI model family (role-separated self-critique, not independent validation); no human reviewer, auditor, counsel or sponsor reviewed any conclusion.
+
+**Evidence basis:** editorial
+
+**Would change if:** A review of the findings by an independent human or domain expert.
 
 **Supporting research:**
 
 - R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): [§ 1.3 Method limits carried from the repo, L63–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L63-L67) (R-AIN-001-F02, supports, high)
 - R-CDP-002 [01-existing-research-synthesis.md](../../../research/competitive-displacement/01-existing-research-synthesis.md): [§ 4. Method for Phase II, L48–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/01-existing-research-synthesis.md#L48-L53) (R-CDP-002-F04, supports, high)
+- R-TEV-001 [00-program-charter.md](../../../research/theoretical-enterprise-validation/00-program-charter.md): [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, supports, high)
 
 **Original external evidence:**
 
 - FINAL-STATUS limits section
+- charter
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Never describe these re-checks as independent, confirmed or verified (GAP-004).
 
@@ -399,9 +524,11 @@
 
 **Evidence strength:** low (2 high, 1 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. The commissioning party should see and sign this statement before publication.
 
-**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-11.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
+**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-AP.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
 
 **Additional research required:** none registered.
 
@@ -417,6 +544,14 @@
 
 **Claim class:** observation. **Evidence strength:** low (2 high).
 
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Editorial: shares are counts of 'supports' rows from venture research packages in the traceability matrix (Part 11 82%, Part 7 49%), not a finding. Summarises DAF-11.04, DAF-07.05, DAF-10.05, DAF-10.07, DAF-06.06, DAF-04.04.02.
+
+**Evidence basis:** editorial
+
+**Would change if:** Recomputing the shares from the trace at publication; adding non-venture evidence to the affected chapters.
+
 **Supporting research:**
 
 - R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): [§ 4.3 Commercial-opportunity agenda (2026-11-20) — explicitly…, L305–310](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L305-L310) (R-AIN-001-F10, context, high)
@@ -429,7 +564,7 @@
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Shares are of 'supports' rows in the traceability matrix from the venture research packages, by part: 02 6%, 03 14%, 04 25%, 05 24%, 06 31%, 07 49%, 08 12%, 09 23-26%, 10 33%, 11 82%; recompute at publication. Name the chapters: DAF-04.04.02, DAF-06.06, DAF-07.05, DAF-10.05, DAF-10.07 (two candidate diagnoses resting mainly on the venture's models and design baseline), DAF-11.01 to DAF-11.04. The sentence 'a reader who removes those sections loses no industry finding' is not to be used.
 
-**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-11.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
+**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-AP.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
 
 <a id="DAF-01.01.03.02"></a>
 
@@ -442,6 +577,14 @@
 - What evidence supports, qualifies or contradicts the claim: Question selection, not only conclusions, reflects that interest; several options discussed in Part 11 coincide with the commissioning party's approved product direction
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium).
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 1. Approved decisions (owner, 2026-11-26), L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L7-L24) (R-CAC-002-F01, direct-observation, medium) — Summarises DAF-11.01 (DAF-11.01.01.04): the commissioning party's decision record shows its owner approved twelve direction-only decisions on 2026-11-26, including partner-first entry and licensing before asset-based fees.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A change to the ratified direction; review of question selection by a party with no commercial interest.
 
 **Supporting research:**
 
@@ -481,7 +624,7 @@
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05](../../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-04](../../../report/outline/parts/DAF-04.md#DAF-04), [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-07](../../../report/outline/parts/DAF-07.md#DAF-07), [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-08.02](../../../report/outline/parts/DAF-08.md#DAF-08.02), [DAF-08.05](../../../report/outline/parts/DAF-08.md#DAF-08.05), [DAF-08.07](../../../report/outline/parts/DAF-08.md#DAF-08.07), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
+**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05](../../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-04](../../../report/outline/parts/DAF-04.md#DAF-04), [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-07](../../../report/outline/parts/DAF-07.md#DAF-07), [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-08.02](../../../report/outline/parts/DAF-08.md#DAF-08.02), [DAF-08.05](../../../report/outline/parts/DAF-08.md#DAF-08.05), [DAF-08.07](../../../report/outline/parts/DAF-08.md#DAF-08.07), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
 
 <a id="DAF-01.02.01"></a>
 
@@ -498,6 +641,8 @@
 - For sponsors and community foundations the most relevant material is the operating lifecycle, the cost evidence and the risk register
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -516,6 +661,14 @@
 - What evidence supports, qualifies or contradicts the claim: For sponsors and community foundations the most relevant material is the operating lifecycle, the cost evidence and the risk register
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item: points sponsors and community foundations to DAF-04, DAF-07 and DAF-08.07.
+
+**Evidence basis:** editorial
+
+**Would change if:** Not an evidential claim; changes only if the chapters it points to change.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -538,6 +691,8 @@
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
@@ -556,6 +711,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
+
+**Governing finding:** none — Navigation item: points advisers, wealth firms and donors to DAF-07.01, DAF-06.03 and DAF-09.02.
+
+**Evidence basis:** editorial
+
+**Would change if:** Not an evidential claim; changes only if the chapters it points to change.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
@@ -571,6 +734,14 @@
 - What evidence supports, qualifies or contradicts the claim: For banks, trust companies and broker-dealers deciding whether to build, white-label or refer, the relevant material is the sponsor-of-record evidence, exit and export terms and the cutover record; published sponsor-of-record terms have not been compared side by side
 
 **Claim class:** observation. **Evidence strength:** gap (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
+
+**Governing finding:** none — Navigation item with a gap statement: published sponsor-of-record terms have not been compared side by side (see DAF-04.01.02.03, DAF-11.05.01.04); points to DAF-04.08.
+
+**Evidence basis:** editorial
+
+**Would change if:** Reading the unread half of the top-twenty sponsors' programme terms.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own. The comparison this reader needs does not exist in the research: half the top twenty sponsors' terms were unread and migration cost was not measured.
 
@@ -592,6 +763,8 @@
 
 **Evidence strength:** low-medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06)
@@ -609,6 +782,14 @@
 - What evidence supports, qualifies or contradicts the claim: For nonprofits and recipient-side platforms the most relevant material is recipient identity, payment rails and intermediary cost
 
 **Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item: points nonprofits and recipient-side platforms to DAF-05.03, DAF-05.04 and DAF-05.06.
+
+**Evidence basis:** editorial
+
+**Would change if:** Not an evidential claim; changes only if the chapters it points to change.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -630,9 +811,11 @@
 
 **Evidence strength:** low (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05)
+**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05)
 
 **Additional research required:** none registered.
 
@@ -648,9 +831,17 @@
 
 **Claim class:** observation. **Evidence strength:** low (no finding-level rows).
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item: points vendors, investors and entrants to DAF-03.05, DAF-03.07 and DAF-07.05 (the last mostly model output).
+
+**Evidence basis:** editorial
+
+**Would change if:** Not an evidential claim; changes only if the chapters it points to change.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05)
+**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05)
 
 <a id="DAF-01.02.05"></a>
 
@@ -667,6 +858,8 @@
 - For regulators, researchers and journalists the most relevant material is what the numbers count, the enforcement data and the governance findings
 
 **Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -685,6 +878,14 @@
 - What evidence supports, qualifies or contradicts the claim: For regulators, researchers and journalists the most relevant material is what the numbers count, the enforcement data and the governance findings
 
 **Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item: points regulators, researchers and journalists to DAF-02.05, DAF-08.02 and DAF-08.05.
+
+**Evidence basis:** editorial
+
+**Would change if:** Not an evidential claim; changes only if the chapters it points to change.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 

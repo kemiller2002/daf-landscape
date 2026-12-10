@@ -1,0 +1,212 @@
+[
+ {
+  "outline_id": "DAF-11.01.01.01",
+  "governing": "R-MIS-074-F03",
+  "governing_note": "Inference from: no top-20 sponsor or payment rail publishes a mandatory callback to a known contact before every charity bank-detail change (a 2026 federal inspector-general benchmark).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's internal payee-change procedure, or counsel's and an auditor's view on change-triggered status checks."
+ },
+ {
+  "outline_id": "DAF-11.01.01.02",
+  "governing": "R-ZBE-033-F01",
+  "governing_note": "Inference from: a fund must be 'owned and controlled' by the sponsor, which keeps final authority over grants; this bounds every option. No traced finding states the postures themselves.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A sponsor trialling one of the options and reporting cost, error and recipient effects."
+ },
+ {
+  "outline_id": "DAF-11.01.01.03",
+  "governing": "R-MIS-150-F01",
+  "governing_note": "Inference from a restating synthesis: community-foundation DAF fees sit well above nationals'; the gap is classed mixed, leaning structural on cost level, low-to-medium confidence.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A like-for-like DAF cost comparison, or results from an operating shared back office."
+ },
+ {
+  "outline_id": "DAF-11.01.01.04",
+  "governing": "R-CAC-002-F01",
+  "governing_note": "The commissioning party's decision record: its owner approved twelve decisions on 2026-11-26 as direction only, including partner-first entry and change-driven re-vetting within a 180-day validity policy.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A change to the ratified strategy, or review of this chapter by a party with no interest."
+ },
+ {
+  "outline_id": "DAF-11.01.02.01",
+  "governing": "R-MIS-024-F04",
+  "governing_note": "Inference from: no sponsor, intermediary, standards body or regulator has reviewed, endorsed or adopted the research's draft grant-record schema.",
+  "evidence_basis": "web-observation",
+  "would_change": "A standards body, rail or group of sponsors proposing or adopting a remittance or transfer standard."
+ },
+ {
+  "outline_id": "DAF-11.01.02.02",
+  "governing": "R-CDP-014-F07",
+  "governing_note": "Commissioning-party analysis: only an adopted standard would create a network effect, and no regulator or industry body sponsors one. Home statement: DAF-05.02.02.02.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Observed adoption of a standard and its effect on switching or integration cost."
+ },
+ {
+  "outline_id": "DAF-11.01.02.03",
+  "governing": "R-CDP-014-F07",
+  "governing_note": "Disclosure of interest: the statement that incumbents have no reason to adopt a standard is the research's hypothesis for the commissioning party's plan, not an observation.",
+  "evidence_basis": "editorial",
+  "would_change": "Analysis of who gains from a standard by a party with no commercial interest."
+ },
+ {
+  "outline_id": "DAF-11.01.03.01",
+  "governing": "R-MIS-116-F03",
+  "governing_note": "Inference from: 36% of scanned donate pages display the charity's own EIN, the identifier a donor needs to recommend a grant through a sponsor portal.",
+  "evidence_basis": "web-observation",
+  "would_change": "Measured misrouting or cheque rates before and after recipients publish an EIN or enrol for electronic payment."
+ },
+ {
+  "outline_id": "DAF-11.01.04.01",
+  "governing": "R-MIS-039-F04",
+  "governing_note": "Inference from: Schedule I cannot show donor restriction, grant-level purpose or DAF against non-DAF grants; 20 sponsors use the general terms the instructions say not to use.",
+  "evidence_basis": "filed-document",
+  "would_change": "A compiler's netted series, or a proposed revision of the return, with estimated filing burden."
+ },
+ {
+  "outline_id": "DAF-11.02.01.01",
+  "governing": "R-CDP-012-F01",
+  "governing_note": "Inference from four lines of evidence in filings and public documents that distribution, not technology, is the primary barrier to entry in administration; rated a hypothesis.",
+  "evidence_basis": "filed-document",
+  "would_change": "Win/loss records or interviews showing which barrier decided actual platform choices."
+ },
+ {
+  "outline_id": "DAF-11.02.01.02",
+  "governing": "R-CAC-018-F01",
+  "governing_note": "Corrected FY2024 panel: 33 sponsors report at least 2,646 accounts (threshold from the party's revenue requirement); 17 or 10 plausible buyers per R-CAC-073-F01; 164 (R-CDP-013-F01) or 156 addressable (R-COM-048-F05) hold $100m or more (CON-042).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Buyer interviews establishing which sponsors would consider a platform change, replacing the analyst's screen."
+ },
+ {
+  "outline_id": "DAF-11.02.02.01",
+  "governing": "R-ROOT-018-F01",
+  "governing_note": "A wealth manager launched a programme on 2026-09-28 with an existing sponsor of record, a services firm's technology and its own affiliate as investment adviser; one of several such cases.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An entrant reaching scale without an established sponsor, services firm or niche channel."
+ },
+ {
+  "outline_id": "DAF-11.02.02.02",
+  "governing": "R-ROOT-016-F05",
+  "governing_note": "Research inference: the claim that start-ups remove administrative cost is unsupported; the alternative is that cost moves to subscriptions, asset fees, service-provider fees or recipient-paid fees. No entrant cost data read.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An entrant's audited cost per account compared with an incumbent's on the same scope."
+ },
+ {
+  "outline_id": "DAF-11.03.01.01",
+  "governing": "R-CDP-015-F06",
+  "governing_note": "Model: the conventional full-service administrator is the most capital-intensive entry unit ($4.5m founder-led to about $10.3m at market pay). No finding states all four clauses; CON-015 unreconciled.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Buyer evidence (interviews, tenders, quotes) for any of the four entry models."
+ },
+ {
+  "outline_id": "DAF-11.03.01.02",
+  "governing": "R-COM-036-F02",
+  "governing_note": "One package recommends an advisory practice and deferring software; another recommends administration first (R-COM-053-F03). Not reconciled by the research (CON-015).",
+  "evidence_basis": "editorial",
+  "would_change": "A reconciliation of the packages, or buyer evidence favouring one route."
+ },
+ {
+  "outline_id": "DAF-11.03.01.03",
+  "governing": "R-COM-042-F04",
+  "governing_note": "Commissioning-party analysis: taking paid work from platform vendors while publishing comparisons of them would be read as capture. Hypothetical; no such assessor exists in the research read.",
+  "evidence_basis": "editorial",
+  "would_change": "An operating assessor's funding disclosures and buyers' stated trust in its ratings."
+ },
+ {
+  "outline_id": "DAF-11.03.02.01",
+  "governing": "R-COM-047-F10",
+  "governing_note": "No executed servicing contract, minimum, implementation fee or termination price is public and no procurement record was found; no interview, RFP response or quote exists (R-COM-034-F10).",
+  "evidence_basis": "web-observation",
+  "would_change": "Any documented buyer interview, tender or quoted price."
+ },
+ {
+  "outline_id": "DAF-11.03.02.02",
+  "governing": "R-COM-035-F06",
+  "governing_note": "A re-check within the research programme listed 11 overreach items in the commercial report, including ability to pay treated as willingness.",
+  "evidence_basis": "editorial",
+  "would_change": "Evidence of willingness to pay, such as a signed engagement or quote."
+ },
+ {
+  "outline_id": "DAF-11.04.01.01",
+  "governing": "R-ZBE-034-F04",
+  "governing_note": "The venture's own record: no design-partner sponsor will be available, no counsel or independent-review spending is authorised, and one person holds every accountable role.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A production deployment, a first customer or measured productivity from the venture."
+ },
+ {
+  "outline_id": "DAF-11.04.01.02",
+  "governing": "R-COM-002-F01",
+  "governing_note": "The owner brief fixed 20 bps as the primary working commercial assumption. Observed comparators of 18.5 and 13-14 bps for staffed outsourced administration are in R-CAD-023-F07.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An executed administration contract or a quoted price from a buyer."
+ },
+ {
+  "outline_id": "DAF-11.04.02.01",
+  "governing": "R-COM-019-F01",
+  "governing_note": "Model, all inputs assumed: break-even at 20 bps, 5 sponsors, $250k balances is $1.37bn-$1.85bn lean and $2.46bn-$2.65bn full scope. $0.33bn is in R-CAC-100-F02 (traced as contradicting); $9.8bn is untraced.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A line-by-line reconciliation of the models, and measured handling minutes at one sponsor."
+ },
+ {
+  "outline_id": "DAF-11.04.02.02",
+  "governing": "R-CAC-100-F01",
+  "governing_note": "Model: licensing cost per customer falls from $202k ($672 per account) at one customer to $57k ($48) at ten. The $150-$300 variants appear only in rows traced as contradicting.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A reconciled model, or an executed licence showing price per account and build cost."
+ },
+ {
+  "outline_id": "DAF-11.04.02.03",
+  "governing": "R-CAC-107-F01",
+  "governing_note": "The corpus's own models use contradictory volume parameters, for example grants per account-year of 7.1, 8, 9 or 10.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A line-by-line reconciliation, or measured volumes from one sponsor's event log."
+ },
+ {
+  "outline_id": "DAF-11.04.03.01",
+  "governing": "R-AIN-095-F01",
+  "governing_note": "After an internal audit the experiments document accepts that most simulation results follow from chosen parameters, not the mechanism tested; one 'experiment' is a table of assumed values.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A shadow replay of a sponsor's historical grants with timed human review."
+ },
+ {
+  "outline_id": "DAF-11.04.03.02",
+  "governing": "R-TEV-001-F02",
+  "governing_note": "Research protocol statement: all analytical passes were produced by one AI model family; separate passes are role-separated self-critique, and no human reviewer, auditor, counsel or sponsor reviewed the work.",
+  "evidence_basis": "editorial",
+  "would_change": "A review by a human expert, auditor or sponsor with no role in the research."
+ },
+ {
+  "outline_id": "DAF-11.04.04.01",
+  "governing": "R-AIN-055-F04",
+  "governing_note": "Inference from a commissioning-party synthesis: binding constraints are said to be non-technical (exception rate, year-end specialist capacity, liquidity, data access, distribution). No input was measured.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured exception rates, handling minutes and customer sizes from a pilot at one or more sponsors."
+ },
+ {
+  "outline_id": "DAF-11.05.01.01",
+  "governing": "R-CAD-011-F12",
+  "governing_note": "Inference from: vendors market migration, but none publishes history-depth commitments, reconciliation proofs or freeze durations.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Providers' actual assurance reports and contracts, read under access."
+ },
+ {
+  "outline_id": "DAF-11.05.01.02",
+  "governing": "R-MIS-183-F01",
+  "governing_note": "None of 13 DAF or philanthropy vendors publishes a scoped SOC report; five state a SOC 2 Type 2 without public period or scope. Reports themselves were not read.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Reading the reports under non-disclosure terms."
+ },
+ {
+  "outline_id": "DAF-11.05.01.03",
+  "governing": "R-FIS-003-F06",
+  "governing_note": "One 2026 cutover: blackout 23 March to 6 April, only 2024-2026 grant history carried over. Freezes of 4 days to about 9 weeks are R-CAD-011-F03 and R-CDP-030-F04.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A full list of cutovers with freeze dates and history depth from vendors or sponsors."
+ },
+ {
+  "outline_id": "DAF-11.05.01.04",
+  "governing": "",
+  "governing_note": "Gap-only item with no supporting trace: no published comparison of sponsor-of-record terms was found and half the top-twenty sponsors' terms were not read (GAP-017).",
+  "evidence_basis": "editorial",
+  "would_change": "Reading the unread half of the top-twenty sponsors' terms."
+ }
+]

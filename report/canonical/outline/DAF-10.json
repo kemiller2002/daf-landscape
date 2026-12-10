@@ -81,7 +81,7 @@
    "The framework is the commissioning party's own; its labels are internal, not an industry standard; its own record says three preregistered benchmarks found it did not improve a language model's diagnoses and that its value to human analysts is untested"
   ],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 500,
@@ -102,7 +102,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "The test is this report's rule. The research applied earlier versions of the framework and did not record a system context or a sufficiency statement for every outcome; where it did not, the chapter says so.",
   "depends_on": [],
   "words": 250,
@@ -123,7 +123,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "Source for the evidence boundary is the framework repository's own statement of evidence maturity (commit 2ec513e), which is outside the research inventory, so no inventory finding supports that clause. The structural, habit or mixed test is the research programme's addition and is not part of the framework.",
   "depends_on": [],
   "words": 250,
@@ -364,7 +364,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "Single acknowledgement line. No inference about motive or influence is supported and none is made; the item is kept only so that the reader knows who funds the compiler. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Single acknowledgement line. No inference about motive or influence is supported and none is made; the item is kept only so that the reader knows who funds the compiler. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -425,7 +425,7 @@
    "Where could the outcome be changed, by whom, and is the evidence sufficient?"
   ],
   "arguments": [
-   "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+   "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)",
    "Diagnostic sufficiency: the evidence is sufficient to advise readers to use netted figures and to ask compilers for a netted series; it is insufficient to explain why gross reporting persists"
   ],
   "contradictory": "",
@@ -443,10 +443,10 @@
  },
  {
   "id": "DAF-10.02.03.01",
-  "title": "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+  "title": "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)",
   "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants"
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)"
   ],
   "arguments": [],
   "contradictory": "",
@@ -531,7 +531,7 @@
    "What does the recipient fail to learn, and what does it cost?"
   ],
   "arguments": [
-   "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default",
+   "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2%, required donor choice for 5.0% and none is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address, 5% anonymous; one survey finds 36% of sponsors send full contact by default",
    "Some charities pay a checkout intermediary a percentage fee on DAF gifts; the research infers that attribution is part of what they buy"
   ],
   "contradictory": "",
@@ -549,14 +549,14 @@
  },
  {
   "id": "DAF-10.03.01.01",
-  "title": "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default",
+  "title": "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2%, required donor choice for 5.0% and none is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address, 5% anonymous; one survey finds 36% of sponsors send full contact by default",
   "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default"
+   "What evidence supports, qualifies or contradicts the claim: By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2%, required donor choice for 5.0% and none is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address, 5% anonymous; one survey finds 36% of sponsors send full contact by default"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "Three different bases (assets, one sponsor's grants, sponsor count) that must not be merged. The undocumented 44.6% is 20.9% with no stated default and 23.7% not determinable from documents read; withholding could reach 54.4% on one reading. Charity reports of being unable to identify donors come from vendor surveys and complaint samples (GAP-014).",
   "depends_on": [],
   "words": 250,
@@ -687,7 +687,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
+  "strength": "low",
   "limitations": "Mechanism inferred from complaint samples and vendor material (GAP-014); frequency unmeasured.",
   "depends_on": [],
   "words": 150,
@@ -813,7 +813,7 @@
    "How do we know accounts and platforms rarely move?"
   ],
   "arguments": [
-   "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years"
+   "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in about two years"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -830,10 +830,10 @@
  },
  {
   "id": "DAF-10.04.01.01",
-  "title": "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years",
+  "title": "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in about two years",
   "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years"
+   "What evidence supports, qualifies or contradicts the claim: None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in about two years"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1279,7 +1279,7 @@
   ],
   "contradictory": "The largest inferred dependency has no second source.",
   "strength": "low-medium",
-  "limitations": "Absence from the return is uninformative for software and hosting bought as a licence. One large administrator relationship is disclosed in the sponsor's audit and return, so 'hidden' is not used. The largest inferred relationship rests on hosting evidence and has no second source (GAP-003). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Absence from the return is uninformative for software and hosting bought as a licence. One large administrator relationship is disclosed in the sponsor's audit and return, so 'hidden' is not used. The largest inferred relationship rests on hosting evidence and has no second source (GAP-003). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [
    "DAF-10.01"
   ],
@@ -1336,7 +1336,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "'Administrator' is used only where a document shows administration services; a hosting-only link is called a hosting link. Not appearing in a return is consistent with a licence booked as a purchase and is not evidence of concealment. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "'Administrator' is used only where a document shows administration services; a hosting-only link is called a hosting link. Not appearing in a return is consistent with a licence booked as a purchase and is not evidence of concealment. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -1683,7 +1683,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 250,

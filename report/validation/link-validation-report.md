@@ -2,13 +2,13 @@
 
 # Link validation report
 
-Scope: every Markdown file under `report/` (36 files). Relative links are resolved against the working tree; commit-pinned permalinks to `kemiller2002/daf-landscape` are checked for path existence and line range at the baseline; anchors into report files are checked against headings and explicit anchors. Other external URLs (1) are not fetched here: they are quoted from the research, whose own link-health records are inventoried.
+Scope: every Markdown file under `report/` (49 files). Relative links are resolved against the working tree; commit-pinned permalinks to `kemiller2002/daf-landscape` are checked for path existence and line range at the baseline; anchors into report files are checked against headings and explicit anchors. Other external URLs (1) are not fetched here: they are quoted from the research, whose own link-health records are inventoried.
 
 | Check | Count |
 |---|---|
-| Links examined | 14592 |
-| Relative links | 9430 |
-| Commit-pinned permalinks | 5161 |
+| Links examined | 15809 |
+| Relative links | 10016 |
+| Commit-pinned permalinks | 5792 |
 | Broken | 0 |
 
 No broken internal links.

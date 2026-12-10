@@ -119,7 +119,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -161,7 +161,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 200,
@@ -206,7 +206,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -414,7 +414,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -524,7 +524,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 100,
@@ -679,7 +679,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -700,7 +700,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -777,7 +777,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "An asset-weighted share of sponsors' documented defaults, not a share of grants: the largest sponsor reports 80% of its grants carrying donor name and address, 15% name only and 5% anonymous. The result hinges on one sponsor holding 16.3%. An earlier coding splits the undocumented group into 'no default stated or donor must choose' and 'not read by the research'; print the split. No sponsor defaults to anonymous. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).",
+  "limitations": "An asset-weighted share of sponsors' documented defaults, not a share of grants: the largest sponsor reports 80% of its grants carrying donor name and address, 15% name only and 5% anonymous. The result hinges on one sponsor holding 16.3%. An earlier coding splits the undocumented group into 'no default stated or donor must choose' and 'not read by the research'; print the split. No sponsor defaults to anonymous. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004). The 5.0% and 44.6% figures are the re-check's coding (R-MIS-278-F07); the original analysis (R-MIS-062-F01) codes 25.9% as no stated default or donor must choose and 23.7% as not determinable, the same 49.6% in total.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1000,7 +1000,7 @@
   ],
   "arguments": [
    "The rail operates on donor credentials rather than sponsor APIs",
-   "At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled",
+   "At default list prices the rail costs a charity about the same as card ($29 against $29.30 per $1,000), and more than card on the five platforms with a quantified comparison when the donor does not cover fees; a modelled all-in cost of about $32 rests on assumed staff time",
    "The vendor's fee-free usage share and electronic share are self-reported"
   ],
   "contradictory": "The privacy policy says credentials are not stored and also describes their storage; two shares of fee-free use are reported.",
@@ -1039,15 +1039,15 @@
  },
  {
   "id": "DAF-05.04.01.02",
-  "title": "At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled",
+  "title": "At default list prices the rail costs a charity about the same as card ($29 against $29.30 per $1,000), and more than card on the five platforms with a quantified comparison when the donor does not cover fees; a modelled all-in cost of about $32 rests on assumed staff time",
   "purpose": "Establish, qualify or reject this estimate within 'The checkout rail', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled"
+   "What evidence supports, qualifies or contradicts the claim: At default list prices the rail costs a charity about the same as card ($29 against $29.30 per $1,000), and more than card on the five platforms with a quantified comparison when the donor does not cover fees; a modelled all-in cost of about $32 rests on assumed staff time"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "List prices from platform pages read in 2026, some card rates assumed; card fees are often covered by the donor. For a donor who already has a donor-advised fund the comparator is a free sponsor payment, not a card. Staff minutes in the modelled figure are assumed, not measured.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1156,7 +1156,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). The claim concerns two sponsors, not the channel as a whole; one sponsor's terms are uncleared material under GAP-005. The reading that the warranty cannot hold is the researcher's, untested. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). The claim concerns two sponsors, not the channel as a whole; one sponsor's terms are uncleared material under GAP-005. The reading that the warranty cannot hold is the researcher's, untested. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "blocked",
@@ -1243,7 +1243,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "An inference from venue-driven complaint records and published processor terms; no sponsor timing data exist (GAP-013).",
   "depends_on": [],
   "words": 250,
@@ -1293,7 +1293,7 @@
   ],
   "arguments": [
    "Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced",
-   "Sponsors' reported legal method and their filings do not always agree"
+   "At one national sponsor the filed answer on grants to related organisations and the routing of some foreign grants through its disregarded UK entity do not obviously agree; the findings concern that sponsor only"
   ],
   "contradictory": "One sponsor's foreign share differs many-fold between its programme report and its return.",
   "strength": "medium",
@@ -1331,15 +1331,15 @@
  },
  {
   "id": "DAF-05.05.01.02",
-  "title": "Sponsors' reported legal method and their filings do not always agree",
+  "title": "At one national sponsor the filed answer on grants to related organisations and the routing of some foreign grants through its disregarded UK entity do not obviously agree; the findings concern that sponsor only",
   "purpose": "Establish, qualify or reject this observation within 'Grants abroad', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors' reported legal method and their filings do not always agree"
+   "What evidence supports, qualifies or contradicts the claim: At one national sponsor the filed answer on grants to related organisations and the routing of some foreign grants through its disregarded UK entity do not obviously agree; the findings concern that sponsor only"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "One sponsor; the routed amount is an upper bound. Not a finding of error: whether the filing is wrong turns on an unsettled form instruction and the IRS has not ruled.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
@@ -1561,7 +1561,7 @@
    "What does it cost a nonprofit to process a DAF grant?"
   ],
   "arguments": [
-   "Staff reconciliation time is the main recipient-side cost and is unmeasured",
+   "Staff reconciliation time is a recipient-side cost that no finding measures; that it is the main cost, ahead of fees, is an assumption",
    "Cost per $1,000 received differs by rail"
   ],
   "contradictory": "",
@@ -1579,15 +1579,15 @@
  },
  {
   "id": "DAF-05.06.01.01",
-  "title": "Staff reconciliation time is the main recipient-side cost and is unmeasured",
+  "title": "Staff reconciliation time is a recipient-side cost that no finding measures; that it is the main cost, ahead of fees, is an assumption",
   "purpose": "Establish, qualify or reject this assumption within 'Reconciliation burden', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Staff reconciliation time is the main recipient-side cost and is unmeasured"
+   "What evidence supports, qualifies or contradicts the claim: Staff reconciliation time is a recipient-side cost that no finding measures; that it is the main cost, ahead of fees, is an assumption"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "No time-and-motion data exist; the source reasoning states that the evidence is insufficient to rank who bears most cost.",
   "depends_on": [],
   "words": 180,
   "readiness": "needs-research",
@@ -1745,9 +1745,9 @@
   ],
   "arguments": [
    "The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor",
-   "Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
+   "Seven of 5,272 returns filed by 1,512 sponsors (FY2022 to FY2025) disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
    "Cheque fraud is a large reported category across the banking system",
-   "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority"
+   "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; sponsor-published charity-side checks were found for two sponsors (29.8% of assets); absence of publication is not absence of control, and no verification method proves both account ownership and authority"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1785,15 +1785,15 @@
  },
  {
   "id": "DAF-05.07.01.02",
-  "title": "Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
+  "title": "Seven of 5,272 returns filed by 1,512 sponsors (FY2022 to FY2025) disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
   "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector"
+   "What evidence supports, qualifies or contradicts the claim: Seven of 5,272 returns filed by 1,512 sponsors (FY2022 to FY2025) disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "The seven are returns, not sponsors (0.13% of returns); none was filed by a national or processor sponsor.",
   "depends_on": [],
   "words": 100,
   "readiness": "ready-with-caveats",
@@ -1827,10 +1827,10 @@
  },
  {
   "id": "DAF-05.07.01.04",
-  "title": "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority",
+  "title": "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; sponsor-published charity-side checks were found for two sponsors (29.8% of assets); absence of publication is not absence of control, and no verification method proves both account ownership and authority",
   "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority"
+   "What evidence supports, qualifies or contradicts the claim: No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; sponsor-published charity-side checks were found for two sponsors (29.8% of assets); absence of publication is not absence of control, and no verification method proves both account ownership and authority"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1880,7 +1880,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Docket mostly inaccessible; no ruling on title to donations. Do not name the principal or describe alleged insider transfers (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Docket mostly inaccessible; no ruling on title to donations. Do not name the principal or describe alleged insider transfers (GAP-006). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",

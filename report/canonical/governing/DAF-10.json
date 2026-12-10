@@ -1,0 +1,394 @@
+[
+ {
+  "outline_id": "DAF-10.01.01.01",
+  "governing": "R-COM-021-F09",
+  "governing_note": "Report rule, inference from: a programme re-check found the framework applicable only to observed outcomes and rated claims without an observed outcome as unsupported.",
+  "evidence_basis": "editorial",
+  "would_change": "A recorded system context and sufficiency statement for every research run that used the framework."
+ },
+ {
+  "outline_id": "DAF-10.01.01.02",
+  "governing": "R-ROOT-037-F04",
+  "governing_note": "Closest traced finding: the pilot's own requirement of a pre-registered blind reviewer trial. The three-benchmark result is from the framework repository (commit 2ec513e), outside the inventory; not in any traced finding.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Adding the framework's evidence-maturity statement to the inventory, or a blind trial with human analysts."
+ },
+ {
+  "outline_id": "DAF-10.01.02.01",
+  "governing": "R-MIS-153-F06",
+  "governing_note": "Editorial selection; inference from: no sponsor publishes how it routes grants, how many exceptions it handles or how long review takes, so review effort is not an observed outcome.",
+  "evidence_basis": "editorial",
+  "would_change": "Measured review effort or cost-against-price at one or more sponsors, which would let the two candidates be opened."
+ },
+ {
+  "outline_id": "DAF-10.01.02.02",
+  "governing": "R-CAC-008-F05",
+  "governing_note": "Observed premise: no incumbent publicly documents replayable eligibility decisions, versioned policy packs, migration outcome metrics or append-only financial histories; absence from public documents only.",
+  "evidence_basis": "web-observation",
+  "would_change": "Vendor or sponsor documentation, under access, showing the capability exists or does not."
+ },
+ {
+  "outline_id": "DAF-10.01.02.03",
+  "governing": "R-MIS-161-F12",
+  "governing_note": "The research's own summary classification table of practices (structural; mixed, leaning habit; habit), the run this part regroups; classifications are medium confidence at best.",
+  "evidence_basis": "editorial",
+  "would_change": "A re-run of the seven diagnoses on the current framework version with recorded sufficiency statements."
+ },
+ {
+  "outline_id": "DAF-10.02.01.01",
+  "governing": "R-MIS-202-F02",
+  "governing_note": "FY2024 grants $58.41bn netted of sponsor-to-sponsor transfers against $66.44bn corrected gross; payout 25.9% gross, 22.8% netted. Transfer range $7.0bn-$9.4bn: R-MIS-202-F01, R-MIS-080-F06. Account bases: R-MIS-209-F02, R-MIS-245-F01.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A transfer line reported by the largest sponsors, replacing the Schedule I matching estimate."
+ },
+ {
+  "outline_id": "DAF-10.02.02.01",
+  "governing": "R-MIS-211-F03",
+  "governing_note": "Inference from: none of the top 50 sponsors by FY2024 DAF assets (57 returns read) reports sponsor-to-sponsor grants as a separate line or note.",
+  "evidence_basis": "filed-document",
+  "would_change": "A return or audit that lines out transfers, or a compiler statement on why gross totals are reproduced."
+ },
+ {
+  "outline_id": "DAF-10.02.02.02",
+  "governing": "R-ROOT-052-F02",
+  "governing_note": "Two national sponsors appear as financial supporters in the acknowledgements of the 2025 annual industry report; amounts and share of funding are not published.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The compiler publishing its funding sources and amounts, or its methods-governance policy."
+ },
+ {
+  "outline_id": "DAF-10.02.02.03",
+  "governing": "R-MIS-203-F02",
+  "governing_note": "Inference from: one processor moved 751,746 accounts and $935.7m of grants to the return's other-funds column in its year ended March 2026, leaving 695 DAFs.",
+  "evidence_basis": "filed-document",
+  "would_change": "Research into pre-2021 reporting history, or a compiler or regulator statement on the conventions' origin."
+ },
+ {
+  "outline_id": "DAF-10.02.02.04",
+  "governing": "R-MIS-080-F06",
+  "governing_note": "Sponsor-to-sponsor grants among itemising sponsors were $7.03bn, $8.21bn, $5.14bn and $9.36bn (DAF-weighted, FY2021-24); keeping them roughly doubles the public-society-benefit share (25.29% in FY2024).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor-reported transfer totals that differ materially from the Schedule I matching estimate."
+ },
+ {
+  "outline_id": "DAF-10.02.03.01",
+  "governing": "R-MIS-018-F07",
+  "governing_note": "Inference from: the research recommends two reporting views, one counting and one dropping sponsor-to-sponsor grants. The 11% to 14% is derived: $6.95bn-$9.42bn (R-MIS-202-F01) over $66.44bn corrected gross FY2024 grants.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A compiler or large sponsor publishing a netted series; a proposal to change the return."
+ },
+ {
+  "outline_id": "DAF-10.02.03.02",
+  "governing": "R-MIS-227-F01",
+  "governing_note": "Inference from: pooled FY2021-24 excluding processors, aggregate payout is 23.9% gross and 21.5% net of grants to national sponsors (20.8% on a wider netting).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Evidence on why compilers and sponsors report gross, such as a compiler's methods statement."
+ },
+ {
+  "outline_id": "DAF-10.03.01.01",
+  "governing": "R-MIS-062-F01",
+  "governing_note": "FY2024 top-20 sponsors ($250.63bn): full-contact default 33.2% of assets, withholding 17.2%, donor-must-choose or no stated default 25.9% (5.0% + 20.9%), not determinable 23.7%; 20.9 + 23.7 = 44.6% undocumented.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Reading the largest undetermined sponsor's terms (16.3% of the base), which could move full contact to 33-50%."
+ },
+ {
+  "outline_id": "DAF-10.03.01.02",
+  "governing": "R-MIS-224-F07",
+  "governing_note": "Inference from: a checkout intermediary charges 2.9% on DAF gifts although the money still arrives on the sponsor's own rail; the fee is read as paying for attribution and conversion.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Charity buyers' stated reasons for paying, or the vendor's contract terms."
+ },
+ {
+  "outline_id": "DAF-10.03.02.01",
+  "governing": "R-MIS-101-F01",
+  "governing_note": "Inference from: no open, multi-sponsor grant-request standard was found; the one shared widget is closed, has three sponsors and no public API or specification.",
+  "evidence_basis": "web-observation",
+  "would_change": "Publication of an open multi-sponsor remittance or grant-request specification, or its adoption by a rail."
+ },
+ {
+  "outline_id": "DAF-10.03.02.02",
+  "governing": "R-MIS-062-F06",
+  "governing_note": "Inference from: 5 of 15 determinable top-20 sponsors (33%) default to full contact, others withhold, under one legal regime; a manager survey reports 36% (n=128).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor changing its default and publishing the before-and-after disclosure split."
+ },
+ {
+  "outline_id": "DAF-10.03.02.03",
+  "governing": "R-MIS-161-F10",
+  "governing_note": "Inference from: recipients do not choose the sponsor, rail or data fields and do not pay sponsors, so sponsor revenue does not depend on recipient satisfaction (desk structural analysis).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Any sponsor statement of why it withholds or supplies donor data."
+ },
+ {
+  "outline_id": "DAF-10.03.02.04",
+  "governing": "R-MIS-117-F01",
+  "governing_note": "Inference from: identity and data issues are 15 of 34 coded recipient complaint rows (excluding one processor), ahead of restrictions (8) and delay or cheques (7); a small coded sample.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A probability sample of recipients measuring how often grants arrive without donor identity."
+ },
+ {
+  "outline_id": "DAF-10.03.03.01",
+  "governing": "R-MIS-023-F09",
+  "governing_note": "Inference from: about $105bn (47.1%) of top-10 FY2024 DAF assets sits at six sponsors that pay by ACH with undisclosed addenda; non-adoption of the draft schema is R-MIS-024-F04.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor publishing its ACH addenda content, or any body adopting a remittance schema."
+ },
+ {
+  "outline_id": "DAF-10.03.03.02",
+  "governing": "R-MIS-062-F01",
+  "governing_note": "Inference from: at the FY2024 top 20 ($250.63bn) full-contact default covers 33.2% of assets, withholding 17.2%, required choice or no stated default 25.9%, not determinable 23.7%; re-checked in R-MIS-278-F07.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A count of grants arriving without donor identity from one or more sponsors or recipients."
+ },
+ {
+  "outline_id": "DAF-10.04.01.01",
+  "governing": "R-MIS-236-F01",
+  "governing_note": "None of eight sponsors reviewed publishes an outbound transfer procedure or a history-export right; the twelve-sponsor read is R-MIS-242-F08. Freezes of 4 days to 9 weeks: R-CAD-011-F03, R-CDP-030-F04; two changes in two years: R-ROOT-046-F03.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An executed programme circular with outbound terms, or a complete list of platform conversions with freeze dates."
+ },
+ {
+  "outline_id": "DAF-10.04.02.01",
+  "governing": "R-MIS-161-F09",
+  "governing_note": "Research's reading: the sponsor owns the assets and a closing grant needs the releasing sponsor's approval, so donor switching friction is structural at the legal layer and mixed operationally.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Executed vendor contracts showing exit terms, or a ruling that compels a sponsor to release a fund."
+ },
+ {
+  "outline_id": "DAF-10.04.02.02",
+  "governing": "R-CAD-025-F01",
+  "governing_note": "No win/loss or switching-reason evidence exists for national, faith or adviser-distributed sponsors, so the binding barrier cannot be identified.",
+  "evidence_basis": "web-observation",
+  "would_change": "Win/loss records or interviews with sponsors that stayed and that switched."
+ },
+ {
+  "outline_id": "DAF-10.04.02.03",
+  "governing": "R-FIS-003-F06",
+  "governing_note": "One sponsor's 2026 platform move: blackout 23 March to 6 April, only 2024-2026 grant history carried over, adviser new-account submission blocked for two weeks; from public notices.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Measured cost to a sponsor of a cutover: delayed grants, support contacts and staff time."
+ },
+ {
+  "outline_id": "DAF-10.04.03.01",
+  "governing": "R-CDP-014-F07",
+  "governing_note": "Inference from: no regulator, industry body or incumbent has adopted a migration or evidence standard, and incumbents have no stated reason to adopt one.",
+  "evidence_basis": "web-observation",
+  "would_change": "A regulator, industry body or large sponsor adopting or proposing a transfer standard."
+ },
+ {
+  "outline_id": "DAF-10.04.03.02",
+  "governing": "R-MIS-236-F01",
+  "governing_note": "Inference from: none of eight sponsors reviewed publishes an outbound transfer procedure or history-export right; no switching rate or win/loss record exists.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A measured switching rate with reasons, which would test lock-in against satisfaction."
+ },
+ {
+  "outline_id": "DAF-10.05.01.01",
+  "governing": "R-MIS-136-F01",
+  "governing_note": "The tax authority examined 666-1,383 exempt-organisation returns a year in FY2021-25, 0.12%-0.29% of e-filed returns. Status change of 0.024% in one month is R-CAD-007-F01; that review practice is unmeasured is R-MIS-153-F06.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Measured review routing and re-check practice at several sponsors."
+ },
+ {
+  "outline_id": "DAF-10.05.01.02",
+  "governing": "R-CAD-010-F01",
+  "governing_note": "Documented grant losses follow one pattern, bank-detail substitution after compromise of a grantee's email or login (a $1m loss at a private foundation, 2023); none at a DAF sponsor.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A disclosed DAF grant diversion, or loss data from a sponsor or insurer."
+ },
+ {
+  "outline_id": "DAF-10.05.02.01",
+  "governing": "R-MIS-161-F04",
+  "governing_note": "Inference from the research's reading of sections 4966 and 4967: 20% tax on the sponsor for a taxable distribution; grants to listed public charities are excepted. Effect on review practice unmeasured.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Sponsor, manager or auditor statements on why every grant is reviewed and documented."
+ },
+ {
+  "outline_id": "DAF-10.05.02.02",
+  "governing": "R-AIN-054-F02",
+  "governing_note": "Inference from an internal re-check: 'conventions carry no hidden risk value' is rated unsupported, since two-person review may incidentally catch fraud patterns. No observed outcome.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Error and loss rates measured under different review regimes at comparable sponsors."
+ },
+ {
+  "outline_id": "DAF-10.05.02.03",
+  "governing": "R-MIS-119-F01",
+  "governing_note": "The 2023 proposed section 4966 regulations remain proposed as of 2026-11-15, neither final nor withdrawn; a July 2026 final-action target passed without a rule.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Final or withdrawn regulations, or a sponsor statement linking the pending rules to its procedures."
+ },
+ {
+  "outline_id": "DAF-10.05.03.01",
+  "governing": "R-CDP-022-F02",
+  "governing_note": "Commissioning-party synthesis: auditor acceptance of change-driven re-vetting is untested; no auditor or counsel was consulted.",
+  "evidence_basis": "editorial",
+  "would_change": "An auditor's letter or counsel's opinion on change-triggered checking."
+ },
+ {
+  "outline_id": "DAF-10.05.03.02",
+  "governing": "R-MIS-153-F06",
+  "governing_note": "Inference from: no sponsor publishes how it routes grants, how many exceptions it handles or how long review takes, so the outcome is not observed; a role-play re-check (R-CAC-033-F03) says the same.",
+  "evidence_basis": "editorial",
+  "would_change": "Measured review routing and re-check practice at several sponsors."
+ },
+ {
+  "outline_id": "DAF-10.06.01.01",
+  "governing": "R-MIS-083-F04",
+  "governing_note": "Fourteen of the top 50 sponsors report zero employees with documented affiliate staffing; affiliate- and zero-staff sponsors report 84% less operating cost than own-staff sponsors of equal scale and type.",
+  "evidence_basis": "filed-document",
+  "would_change": "Sponsors disclosing affiliate service agreements and in-pool fees, or audited functional cost by affiliate."
+ },
+ {
+  "outline_id": "DAF-10.06.02.01",
+  "governing": "R-MIS-026-F09",
+  "governing_note": "Inference from: sponsors account for the internal DAF fee in four different ways on their returns and audits, so it is rarely visible.",
+  "evidence_basis": "filed-document",
+  "would_change": "A change to return instructions, or a regulator statement on contractor and related-party reporting."
+ },
+ {
+  "outline_id": "DAF-10.06.02.02",
+  "governing": "R-MIS-026-F03",
+  "governing_note": "The largest sponsor charged $121.2m (FY2023) and $139.7m (FY2024) in administrative fees and paid its parent a fee 'equal to' the fee charged.",
+  "evidence_basis": "filed-document",
+  "would_change": "The services agreements, or parent-level cost for the charity's operations."
+ },
+ {
+  "outline_id": "DAF-10.06.02.03",
+  "governing": "R-MIS-234-F04",
+  "governing_note": "A live vendor login page is weak evidence of a current client: legacy pages for four sponsors still answer after a switch, and one sponsor family's hosts redirect to its own-branded portal.",
+  "evidence_basis": "web-observation",
+  "would_change": "A contract, filing or sponsor statement naming or denying the platform vendor."
+ },
+ {
+  "outline_id": "DAF-10.06.02.04",
+  "governing": "R-MIS-132-F08",
+  "governing_note": "985 of 1,512 panel sponsors (holding $25.3bn, 7.7% of assets) list no Part VII-B contractor in any year.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor disclosure of vendor and affiliate arrangements for a majority of assets."
+ },
+ {
+  "outline_id": "DAF-10.06.03.01",
+  "governing": "R-MIS-132-F08",
+  "governing_note": "Inference from: 985 of 1,512 panel sponsors list no Part VII-B contractor in any year. The top-five-over-$100,000 reporting rule is stated in R-MIS-234-F05.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A proposal to change the return lines, or voluntary disclosure by several large sponsors."
+ },
+ {
+  "outline_id": "DAF-10.06.03.02",
+  "governing": "R-MIS-229-F05",
+  "governing_note": "Inference from: all seven sponsors examined file audited statements, but no return names the platform vendor at several of them and the form does not ask for the auditor's name.",
+  "evidence_basis": "filed-document",
+  "would_change": "Sponsor-supplied administrator arrangements, which would allow the unseen cost to be sized."
+ },
+ {
+  "outline_id": "DAF-10.07.01.01",
+  "governing": "R-ROOT-026-F03",
+  "governing_note": "Observed: published schedules of 60-65 falling to 15-20 bps with $100-$250 annual minimums; at a $10,000 balance the minimums equal 1% and 2.5% a year. The $50m threshold is a model output (R-COM-048-F05).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Measured cost by account and grant at one or more sponsors."
+ },
+ {
+  "outline_id": "DAF-10.07.02.01",
+  "governing": "R-MIS-131-F07",
+  "governing_note": "Inference from: asset-based adviser fees on DAF assets (55 bps and 50 bps base at two programmes, from adviser filings and programme documents) depend on sponsor permission.",
+  "evidence_basis": "filed-document",
+  "would_change": "Historical research on when sponsors adopted asset-based fees, and why."
+ },
+ {
+  "outline_id": "DAF-10.07.02.02",
+  "governing": "R-COM-018-F02",
+  "governing_note": "Model row only: per-account pricing would halve one administrator's revenue on one named low-balance book (40 to 20 bps); no evidence of any party's intent.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Executed administration contracts showing the price basis and who set it."
+ },
+ {
+  "outline_id": "DAF-10.07.02.03",
+  "governing": "R-ROOT-075-F01",
+  "governing_note": "One flat-fee sponsor reported $2bn of charitable assets in September 2026, up from $720m in 2025; company-reported, not audited. No donor evidence on price-basis preference.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "A donor survey or choice experiment on fee basis, or audited growth at non-asset-priced sponsors."
+ },
+ {
+  "outline_id": "DAF-10.07.03.01",
+  "governing": "R-COM-047-F08",
+  "governing_note": "Observed: fees are tiered on account balance, with per-account minimums of $100-$360 at national programmes and activity charges of $2,000-$3,500 per non-standard grant (one 2019 circular).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A time study at one sponsor showing whether cost follows accounts, grants or assets."
+ },
+ {
+  "outline_id": "DAF-10.07.03.02",
+  "governing": "R-MIS-161-F02",
+  "governing_note": "Inference from: asset-based fees create an incentive tilt for every party paid on assets, rated suggestive only (medium confidence it exists, low that it causes outcomes).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Measured cost by account and grant at one or more sponsors."
+ },
+ {
+  "outline_id": "DAF-10.08.01.01",
+  "governing": "R-MIS-161-F12",
+  "governing_note": "The research's own summary classification table: structural (no payout rule, adviser fees on assets, edge-case review, weak recipient leverage); mixed, leaning habit (paper cheques, manual review of listed charities).",
+  "evidence_basis": "editorial",
+  "would_change": "Sponsor-level evidence of why each practice persists, such as interviews or policy histories."
+ },
+ {
+  "outline_id": "DAF-10.08.01.02",
+  "governing": "R-MIS-207-F03",
+  "governing_note": "One sponsor's published API scopes are data scopes only and none narrows grant submission; a second sponsor's keys carry no scope (R-MIS-205-F02). About half the top twenty's terms were read.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Reading the remaining sponsors' terms, or counsel's opinion on whether an agent can hold advisory privileges."
+ },
+ {
+  "outline_id": "DAF-10.08.01.03",
+  "governing": "R-CDP-005-F01",
+  "governing_note": "Research's reading of Rev. Proc. 2018-32: reliance turns on status at the time of each grant and no IRS rule requires periodic re-review. Under CON-022 a 180-day cycle is not an observed practice.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of the reliance reading, and measured re-check practice at sponsors."
+ },
+ {
+  "outline_id": "DAF-10.08.01.04",
+  "governing": "R-MIS-044-F03",
+  "governing_note": "Of the top 30 university and medical gift offices, 2 follow the notice, 8 forbid DAF pledge payments or book DAF commitments as non-binding, and 20 are unknown.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Final regulations replacing the interim notice, or gift policies from the 20 unclear offices."
+ },
+ {
+  "outline_id": "DAF-10.08.02.01",
+  "governing": "R-MIS-005-F01",
+  "governing_note": "Research's reading of statute: section 4966 taxes the sponsor 20% and a knowingly agreeing manager 5% (capped at $10,000); exclusive legal control is from sections 4966(d)(2) and 170(f)(18)(B) (R-ZBE-007-F01).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's opinion, or an auditor accepting an alternative control design."
+ },
+ {
+  "outline_id": "DAF-10.08.02.02",
+  "governing": "R-MIS-231-F10",
+  "governing_note": "Inference from: the largest sponsor publicly retreated from a hard electronic-payment cutoff, read as recipient enrolment being a binding constraint. Fee-gap classification is in R-MIS-083-F09.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Recipient enrolment rates by sponsor, and a like-for-like DAF cost comparison between sponsor types."
+ },
+ {
+  "outline_id": "DAF-10.08.02.03",
+  "governing": "R-MIS-101-F01",
+  "governing_note": "No open multi-sponsor grant-request standard was found: the one shared widget is closed, with three sponsors and no public specification. The coordination-gap classification is the research's own (R-MIS-150-F03, a restating synthesis).",
+  "evidence_basis": "web-observation",
+  "would_change": "A sponsor or rail publishing an open standard, or evidence a sponsor declined one for stated reasons."
+ },
+ {
+  "outline_id": "DAF-10.09.01.01",
+  "governing": "R-MIS-024-F04",
+  "governing_note": "Inference from: no sponsor, intermediary, standards body or regulator has reviewed, endorsed or adopted the research's draft grant-record schema.",
+  "evidence_basis": "web-observation",
+  "would_change": "Any compiler, sponsor group or rule-maker taking ownership of one of the three changes."
+ },
+ {
+  "outline_id": "DAF-10.09.01.02",
+  "governing": "R-MIS-062-F03",
+  "governing_note": "Inference from: one sponsor preselects full acknowledgement on every grant and publishes the result (80% name and address, 15% account name only, 5% anonymous, 2025), showing a default is a single-sponsor setting.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor changing one of the three settings and reporting the cost and effect."
+ },
+ {
+  "outline_id": "DAF-10.09.01.03",
+  "governing": "R-MIS-024-F04",
+  "governing_note": "Disclosure of interest, resting on: the draft schema is the research programme's own and no outside party has reviewed, endorsed or adopted it.",
+  "evidence_basis": "editorial",
+  "would_change": "Outside review or adoption of the schema, or an analysis of the standards by a party with no interest."
+ }
+]

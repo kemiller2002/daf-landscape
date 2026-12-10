@@ -1,0 +1,422 @@
+[
+ {
+  "outline_id": "DAF-03.01.01.01",
+  "governing": "R-MIS-209-F02",
+  "governing_note": "FY2024 mean year-end balance per account: $97,680 on all corrected accounts (3.31m), $124,808 on the ongoing-advisory basis (2.59m), $410,174 excluding two workplace-giving sponsors (0.79m); corrected panel.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D totals and account counts; processors' filed account definitions."
+ },
+ {
+  "outline_id": "DAF-03.01.01.02",
+  "governing": "R-MIS-202-F02",
+  "governing_note": "FY2024 grant growth +21.2% gross and +15.0% netted (FY2023: -1.4% gross, +3.2% netted, R-MIS-257-F02). Account growth 20.6%, 32.1% and 9.7% a year by basis is R-MIS-209-F02 (CON-036).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D and Schedule I; a different netting tier; processors' account reclassification."
+ },
+ {
+  "outline_id": "DAF-03.01.02.01",
+  "governing": "R-MIS-111-F08",
+  "governing_note": "Filed FY2025 year-end DAF assets: $85.48bn, $55.90bn, $47.35bn and $27.01bn at the four largest sponsors; 26 of the top 50 had not filed; later recovery raised coverage from 94 to 113 of 250 (R-MIS-202-F07).",
+  "evidence_basis": "filed-document",
+  "would_change": "Calendar-year filers' FY2025 returns, due through late 2026."
+ },
+ {
+  "outline_id": "DAF-03.01.03.01",
+  "governing": "R-MIS-265-F04",
+  "governing_note": "FY2024 netted DAF grants of $58.41bn equal 9.86% of CY2024 US total giving ($592.50bn) and 14.88% of individual giving; un-netted, 11.21% of total. Fiscal against calendar year; not true shares.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A giving series that separates DAF contributions from DAF grants on one year basis."
+ },
+ {
+  "outline_id": "DAF-03.02.01.01",
+  "governing": "R-MIS-111-F02",
+  "governing_note": "Top 50 sponsors hold 83.1-85.5% of DAF assets (corrected panel, FY2021-24); the largest holds 20.5-21.7% (R-MIS-111-F01). About 30% of FY2024 panel assets were imputed (R-MIS-178-F01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 filed Schedule D values replacing imputed rows; affiliate-consolidated sponsor totals."
+ },
+ {
+  "outline_id": "DAF-03.02.01.02",
+  "governing": "R-MIS-178-F03",
+  "governing_note": "Published FY2024 panel, all rows: three largest sponsors hold 45.5% of DAF assets (HHI 830); $327.87bn total is R-MIS-178-F01. Corrected CR3 46.2% is R-MIS-111-F03; affiliate-administered 39.4% is R-MIS-241-F02.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor-level panel recomputed on the corrected $323.27bn total; FY2025 Schedule D."
+ },
+ {
+  "outline_id": "DAF-03.02.02.01",
+  "governing": "R-MIS-111-F04",
+  "governing_note": "Corrected league-table basis, FY2021-24: grant CR5 fell from 53.6% to 46.6% (HHI 803 to 653) while asset CR5 rose from 51.0% to 56.9% (R-MIS-111-F03). Gross grants include DAF-to-DAF.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Concentration recomputed on netted grants and on one stated panel basis; FY2025 data."
+ },
+ {
+  "outline_id": "DAF-03.02.02.02",
+  "governing": "R-MIS-178-F03",
+  "governing_note": "FY2024, all panel rows including imputed values: CR1 20.2%, CR3 45.5%, CR5 55.8%, HHI 830 on sponsor DAF assets; nationals only CR3 63.2%, HHI 1,566.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Filed values replacing imputed FY2024 rows; consolidation of affiliated sponsors."
+ },
+ {
+  "outline_id": "DAF-03.02.03.01",
+  "governing": "R-MIS-331-F02",
+  "governing_note": "One vendor's portal platform fronts sponsors it does not sponsor (three named programmes, live portals read 2026-11); ledger and administration scope per sponsor unverified. Concentration by layer is not computable (R-MIS-331-F06).",
+  "evidence_basis": "web-observation",
+  "would_change": "Executed platform contracts, or vendor or sponsor statements of ledger and administration scope."
+ },
+ {
+  "outline_id": "DAF-03.03.01.01",
+  "governing": "R-MIS-125-F01",
+  "governing_note": "Ten of the 12 affiliated-commercial sponsors in the top 50 report no paid top officer on their own TY2024 Form 990; staff are employees of the parent or administrator under services agreements.",
+  "evidence_basis": "filed-document",
+  "would_change": "Services agreements between sponsors and affiliates; FY2025 Part VII and Schedule O."
+ },
+ {
+  "outline_id": "DAF-03.03.01.02",
+  "governing": "R-MIS-127-F08",
+  "governing_note": "Sponsors grew strongly on $0 or near-$0 of reported advertising over TY2021-24 (accounts +40%, +95%, +96% at three affiliated nationals); the tie to adviser distribution is inferred, not measured.",
+  "evidence_basis": "filed-document",
+  "would_change": "Account openings by referral source at any affiliated sponsor; adviser-channel share of contributions."
+ },
+ {
+  "outline_id": "DAF-03.03.02.01",
+  "governing": "R-MIS-331-F01",
+  "governing_note": "At least eleven wealth-distribution brands route clients to one independent sponsor of record and its vendor's portal (branded portals, programme guides and circulars re-read 2026-11-14).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Programme circulars or sponsorship agreements for each branded programme; resolution of one bank programme's sponsor (CON-006)."
+ },
+ {
+  "outline_id": "DAF-03.03.02.02",
+  "governing": "R-MIS-199-F09",
+  "governing_note": "NPT is the main net receiver of inter-sponsor flows: +$1.89bn over FY2023-24, including one $1.59bn Schedule I line in 2024; that a line is DAF money is inference.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule I lines; recipient-side disclosure of transfers received."
+ },
+ {
+  "outline_id": "DAF-03.03.03.01",
+  "governing": "R-MIS-050-F01",
+  "governing_note": "96 of the 100 largest community foundations (FY2023-24, $22.07bn of Schedule I lines): median own-state share of grant dollars 83.1%, pooled 65.3%. The 60.0%/71.2% against 7.6% comparison is R-MIS-108-F04 (22 foundations, 16 nationals).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Place-of-benefit rather than recipient-address data; DAF-only grant lines at community foundations."
+ },
+ {
+  "outline_id": "DAF-03.03.03.02",
+  "governing": "R-MIS-112-F05",
+  "governing_note": "Corrected FY2024 panel: the median tail sponsor (under $50m) runs 24 DAF accounts (community foundations 36); the top-50 median is 1,464 accounts.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D counts; a top-50 community-foundation-only median, which the finding does not give."
+ },
+ {
+  "outline_id": "DAF-03.03.04.01",
+  "governing": "R-MIS-198-F06",
+  "governing_note": "The $20.18bn faith-affiliated segment (186 sponsors, FY2024) shares no common platform: one captive build holds 27.1%, three vendors 14.8%, 9.7% and 5.1%; 14-18% unresolved. Portal is not ledger.",
+  "evidence_basis": "web-observation",
+  "would_change": "Sponsor or vendor confirmation of ledger and contract; resolution of the largest unassigned faith sponsor."
+ },
+ {
+  "outline_id": "DAF-03.03.04.02",
+  "governing": "R-COM-015-F06",
+  "governing_note": "Commissioning-party tabulation of the public panel: nine faith federations, median $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total (R-CAC-018-F02). Not segment research.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Segment research on federations and university- or hospital-hosted programmes."
+ },
+ {
+  "outline_id": "DAF-03.03.05.01",
+  "governing": "R-MIS-198-F05",
+  "governing_note": "Five pass-through sponsors tied to giving-software owners made about $4.32bn of FY2024 DAF grants on filed returns; two ties are vendor-customer links and one has been controlled by an unrelated nonprofit since 2024-06.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Later returns after one sponsor's reclassification of point-of-donation accounts; ownership or control filings."
+ },
+ {
+  "outline_id": "DAF-03.03.05.02",
+  "governing": "R-MIS-085-F10",
+  "governing_note": "Filed Schedule D, CY2024: one processor reports 1,421,011 accounts with $1.95m of value; another 380,644 accounts with $97m at year end; a third 695 DAF accounts plus 751,746 other accounts.",
+  "evidence_basis": "filed-document",
+  "would_change": "Processors' definitions of an account; later Schedule D counts after reclassification."
+ },
+ {
+  "outline_id": "DAF-03.04.01.01",
+  "governing": "R-MIS-112-F01",
+  "governing_note": "1,240 of 1,514 FY2024 sponsors (81.9%) hold under $50m of DAF assets, together $9.18bn, 2.84% of corrected market assets.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D; inclusion of the 400-odd filers outside the compiler's panel."
+ },
+ {
+  "outline_id": "DAF-03.04.01.02",
+  "governing": "R-CAC-018-F01",
+  "governing_note": "Corrected FY2024 panel: 33 sponsors report at least 2,646 DAF accounts and 25 reach 5,291; thresholds are a commissioning-party screen.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 account counts; exclusion of donation processors, whose accounts are not comparable."
+ },
+ {
+  "outline_id": "DAF-03.04.02.01",
+  "governing": "R-MIS-057-F03",
+  "governing_note": "Realised-rate fee pool for tail community foundations: $49.4m central (81 bps on $6.10bn), range $38.5m-$61.5m; 94% is band-median imputation; floor from 47 disclosers $3.2m. Whole tail $49.4m-$74.3m (R-MIS-303-F02).",
+  "evidence_basis": "model-estimate",
+  "would_change": "Fee revenue disclosed by more than 47 tail foundations; audited fee-income notes."
+ },
+ {
+  "outline_id": "DAF-03.04.02.02",
+  "governing": "R-MIS-070-F02",
+  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only; 61 after removing investment fees, R-MIS-276-F08). All allocations are inferences from Form 990 Part IX.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A time study or functional cost allocation at one tail community foundation."
+ },
+ {
+  "outline_id": "DAF-03.04.02.03",
+  "governing": "R-MIS-112-F06",
+  "governing_note": "FY2024 median payout: 11.7% for tail sponsors against 19.6% for the top 50; 26.8% of tail sponsors paid out under 5% (corrected panel).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D; separation of endowed or designated funds misreported as DAFs."
+ },
+ {
+  "outline_id": "DAF-03.05.01.01",
+  "governing": "R-MIS-085-F04",
+  "governing_note": "Community-foundation software centres on one fund-accounting suite (vendor-stated 700+ clients) with two rivals; national programmes buy an integrated administration bundle (R-ROOT-005-F03). No single finding states the split.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A vendor-by-sponsor census of contract scope (administration against software licence)."
+ },
+ {
+  "outline_id": "DAF-03.05.01.02",
+  "governing": "R-MIS-218-F02",
+  "governing_note": "First pass, 2026-11-14: one vendor's suite at 361 community foundations (45.0% of 803) with 32.7% of their DAF assets. Closure pass: 373 (46.5%; 33.7%), 250 unmapped (R-MIS-189-F01, F02). Portal vendor, not ledger.",
+  "evidence_basis": "web-observation",
+  "would_change": "Vendor customer lists or contracts; ledger identification; the later closure pass (unmapped 31.1%)."
+ },
+ {
+  "outline_id": "DAF-03.05.01.03",
+  "governing": "R-MIS-225-F01",
+  "governing_note": "Eleven sponsors have a named Salesforce-centred ledger at high or medium confidence, holding $3.53bn of FY2024 DAF assets; five dated moves since 2021 are in R-MIS-225-F03 (dates partly inferred).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sponsor confirmation of general ledger and go-live dates; audited IT disclosures."
+ },
+ {
+  "outline_id": "DAF-03.05.02.01",
+  "governing": "R-MIS-132-F07",
+  "governing_note": "18 sponsors holding $30.18bn (9.2% of the $327.87bn panel) name the vendor in their latest return; 19 sponsors, $31.56bn (9.6%) counting a merged sponsor's final return (re-check R-MIS-277-F11). Link tiers 19.4% and 12.8%: R-MIS-156-F03; CON-003.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "An executed contract or vendor customer list; FY2025 Part VII-B lines of the largest clients."
+ },
+ {
+  "outline_id": "DAF-03.05.02.02",
+  "governing": "R-MIS-229-F01",
+  "governing_note": "Convergent hosting evidence (portal name, a vendor status page, an API serving fund activity) ties the vendor to one sponsor (12.8% of FY2024 assets, R-MIS-157-F02); no contract, fee or sponsor document names it.",
+  "evidence_basis": "web-observation",
+  "would_change": "A sponsor or vendor document naming the relationship; a Part VII-B payee line; an executed contract."
+ },
+ {
+  "outline_id": "DAF-03.05.02.03",
+  "governing": "R-ROOT-070-F04",
+  "governing_note": "One vendor's own pages give $200bn+ assets and 150+ programmes, $175bn+ and 2.2m grants a year elsewhere, and 1.7m or 2m grants across snapshots; no denominator is stated.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Audited or contract-evidenced client assets and grant counts with a stated denominator."
+ },
+ {
+  "outline_id": "DAF-03.05.03.01",
+  "governing": "R-MIS-194-F07",
+  "governing_note": "Across 15 tenants of one fund portal ($2.46bn DAF assets), 52.5% of assets sit over another vendor's ledger, 37.0% over it with product inferred, 10.4% have no ledger evidence, none on the portal vendor's.",
+  "evidence_basis": "web-observation",
+  "would_change": "Sponsor confirmation of general ledger; Part VII-B payee lines for the unresolved tenants."
+ },
+ {
+  "outline_id": "DAF-03.05.03.02",
+  "governing": "R-MIS-225-F05",
+  "governing_note": "Across 32 portal-layer community-foundation rows ($31.0bn), the ledger is named at high or medium confidence for 10 rows holding $6.60bn (21%); 14 rows ($5.6bn) have no evidence.",
+  "evidence_basis": "web-observation",
+  "would_change": "Sponsor disclosure of general-ledger vendor at the largest portal-layer foundations."
+ },
+ {
+  "outline_id": "DAF-03.05.04.01",
+  "governing": "R-CAD-008-F01",
+  "governing_note": "'Networked partners' are three structurally different things: partner-account rails, pass-through intermediary charities, and a third category, read from vendor terms and documentation.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Executed vendor agreements; ownership and revenue data for checkout, processor and data vendors."
+ },
+ {
+  "outline_id": "DAF-03.06.01.01",
+  "governing": "R-MIS-223-F01",
+  "governing_note": "Schedule R, CY2020-24: the vendor is 99% owned by one sponsor's trust; the trust's Form 990-T books partnership losses of $494,509 (CY2023) and $2,718,246 (CY2024).",
+  "evidence_basis": "filed-document",
+  "would_change": "The vendor's own financial statements; the CY2025 Schedule R and 990-T; identity of the 1% holder."
+ },
+ {
+  "outline_id": "DAF-03.06.01.02",
+  "governing": "R-MIS-225-F06",
+  "governing_note": "No public evidence shows a sale or recapitalisation after the vendor's 2022 purchase of two products for about $6.4m; the 2026 owner is unconfirmed (low confidence; state registries not reachable).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A state registry read or the vendor's own ownership statement."
+ },
+ {
+  "outline_id": "DAF-03.06.01.03",
+  "governing": "R-MIS-166-F02",
+  "governing_note": "Neither private-equity owner has routed its wealth platform's DAF business to its own DAF vendor, on public partnership announcements only (labelled inference); both platforms are on a second or third owner since 2020 (R-MIS-131-F02).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Distribution agreements between each owner's wealth platform and DAF vendors."
+ },
+ {
+  "outline_id": "DAF-03.06.02.01",
+  "governing": "R-MIS-232-F02",
+  "governing_note": "Lenders' SEC filings: 2021 unitranche maturing 9/2027, marked below par in 2022-23, amended in 2023 with an 8.00% payment-in-kind incremental loan, exited in 2025; a 2032 facility is most likely its refinancing.",
+  "evidence_basis": "filed-document",
+  "would_change": "A lender filing or borrower statement naming the 2032 facility's borrower."
+ },
+ {
+  "outline_id": "DAF-03.06.02.02",
+  "governing": "R-MIS-223-F08",
+  "governing_note": "One sponsor's recordkeeper is owned by a competing sponsor; continuity depends on a charity funding a loss-making subsidiary (analysis from filings). The other platform's loans are carried at par in a lender's Q3-2026 filing (R-MIS-329-F01).",
+  "evidence_basis": "filed-document",
+  "would_change": "The vendors' own accounts; the recordkeeping contract's continuity and data-access terms."
+ },
+ {
+  "outline_id": "DAF-03.06.02.03",
+  "governing": "R-MIS-232-F04",
+  "governing_note": "One vendor shows the only current below-97 mark outside the stressed facility: its largest 2031 tranches at 96.1% at 2026-09-30 (lender 10-Q); eight vendors have no lender in BDC filings (R-MIS-232-F05).",
+  "evidence_basis": "filed-document",
+  "would_change": "Private-fund or bank-club loan data, which public lender filings do not cover."
+ },
+ {
+  "outline_id": "DAF-03.06.03.01",
+  "governing": "R-ROOT-005-F02",
+  "governing_note": "Audited statements, Note 9: the sponsor pays its administrator a share of administrative fees from individual fundholder accounts, 95% in FY2020-22 and 98% from FY2023; FY2024 fee income $19,617,095.",
+  "evidence_basis": "filed-document",
+  "would_change": "The administrative services agreement itself; FY2025 audited statements."
+ },
+ {
+  "outline_id": "DAF-03.06.03.02",
+  "governing": "R-MIS-212-F01",
+  "governing_note": "Form 990 Part VII-B lines naming the vendor across 1,512 panel sponsors total $44.98m for TY2024 from 18 sponsors (floor on named receipts); three relationships are 85.8% (R-MIS-212-F02).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The vendor's own revenue; TY2025 Part VII-B lines; payments below the reporting threshold."
+ },
+ {
+  "outline_id": "DAF-03.07.01.01",
+  "governing": "R-MIS-158-F01",
+  "governing_note": "Of 18 DAF and DAF-adjacent entrants of 2021-26, at 2026-11-19: 10 active, 1 acquired, 1 pivoted, 6 unknown, none with a documented shutdown; survival 66.7%-100%.",
+  "evidence_basis": "web-observation",
+  "would_change": "Status confirmation for the six unknown entrants; a full entrant census with a survivor denominator."
+ },
+ {
+  "outline_id": "DAF-03.07.01.02",
+  "governing": "R-ROOT-074-F01",
+  "governing_note": "TY2024 Form 990: a $653,137 platform fee with no payee named; Schedule O says the president is compensated by a foundation-services firm ($163,944 via its subsidiary). Payee is not stated (CON-023).",
+  "evidence_basis": "filed-document",
+  "would_change": "The services agreement or a return naming the payee of the platform fee."
+ },
+ {
+  "outline_id": "DAF-03.07.01.03",
+  "governing": "R-MIS-244-F07",
+  "governing_note": "Of 253 first appearances in the panel in FY2020-24, 201 are long-exempt organisations new to the panel; only 38 were ruled exempt within a year of entry (about 0.5% of the at-risk base a year).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A full-population Schedule D series independent of the compiler's panel coverage."
+ },
+ {
+  "outline_id": "DAF-03.07.02.01",
+  "governing": "R-MIS-199-F03",
+  "governing_note": "Re-testing 100 exit candidates lowers the central annual exit rate from 1.20% to 0.91% and the upper bound from 1.48% to 0.99% (5,746 sponsor-years, FY2020-23 exits); lower bound 0.19% (R-MIS-244-F01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Resolution of the twenty undetermined sponsors; FY2024-25 exits, which are right-censored."
+ },
+ {
+  "outline_id": "DAF-03.07.02.02",
+  "governing": "R-MIS-203-F07",
+  "governing_note": "Filed returns 2020-23: a sponsor with $1.43bn and seven DAFs saw its public-support ratio fall to 13.15% in 2022, transferred $1.319bn to two sponsors (93% in kind), then filed a final private-foundation return.",
+  "evidence_basis": "filed-document",
+  "would_change": "A statement of reasons from the sponsor or its adviser; none is public."
+ },
+ {
+  "outline_id": "DAF-03.07.02.03",
+  "governing": "R-MIS-244-F04",
+  "governing_note": "All 11 ceased sponsors filed a final Form 990 with Schedule N naming recipient charities; donor assets moved to another charity in every documented case (two differ in recipient type).",
+  "evidence_basis": "filed-document",
+  "would_change": "Final returns of exits not yet documented; exits where no Schedule N was filed."
+ },
+ {
+  "outline_id": "DAF-03.07.03.01",
+  "governing": "R-CDP-030-F06",
+  "governing_note": "About 30 platform-level institutional switches found for 2015-26, almost all at community foundations and faith or single-issue sponsors (44-event log from public notices); destination pattern in R-CDP-007-F01.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A complete switch census including national sponsors; vendor win/loss records."
+ },
+ {
+  "outline_id": "DAF-03.07.03.02",
+  "governing": "R-CDP-008-F01",
+  "governing_note": "Public-evidence census: of 57 sponsors on the vendor's platform, 6 left in 2023-26, being 5 of 28 community foundations and 1 of 26 national or faith sponsors.",
+  "evidence_basis": "web-observation",
+  "would_change": "The vendor's client roster by year; confirmation of the unobserved ledger change at one national sponsor."
+ },
+ {
+  "outline_id": "DAF-03.07.03.03",
+  "governing": "R-CDP-008-F04",
+  "governing_note": "24 of 44 switch records state no reason; stated reasons were found in three cases (need for an integrated platform); price and exit terms were not observed as stated reasons.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Interviews with switching sponsors or procurement records; none exists in the research."
+ },
+ {
+  "outline_id": "DAF-03.07.04.01",
+  "governing": "R-CDP-012-F01",
+  "governing_note": "Four lines of public evidence (fee entanglement with distributors, distributors adding providers, locked channels, switchers choosing broad incumbents) point to distribution as the primary barrier; medium confidence, no win/loss data.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Win/loss or switching-reason evidence for national, faith or adviser-distributed sponsors."
+ },
+ {
+  "outline_id": "DAF-03.07.04.02",
+  "governing": "R-CAD-011-F06",
+  "governing_note": "Switching cost shows up as client labour and consulting: 2022 implementation fees of several thousand to over $20,000, against Part VII-B consultant lines of $115k-$724k a year at four foundations.",
+  "evidence_basis": "filed-document",
+  "would_change": "Migration cost per account at any sponsor; a self-administered sponsor's own account of why it did not switch."
+ },
+ {
+  "outline_id": "DAF-03.07.04.03",
+  "governing": "R-CDP-008-F05",
+  "governing_note": "The research's unsourced reasoning: those who experience documented pain (donors, charities, operations staff) are not those who control the purchase (sponsor executive and board, or the wealth firm).",
+  "evidence_basis": "editorial",
+  "would_change": "Buyer interviews or procurement records showing who decides and on what criteria."
+ },
+ {
+  "outline_id": "DAF-03.07.04.04",
+  "governing": "R-CAC-014-F09",
+  "governing_note": "Commissioning-party model reasoning: a rational incumbent concedes price at the contested renewal, extends contracts and bundles; acquisition is the modal documented exit for six startups (R-MIS-130-F02, acquirer releases).",
+  "evidence_basis": "model-estimate",
+  "would_change": "Contract end dates and renewal terms at sponsors; any observed incumbent response to an entrant's quote."
+ },
+ {
+  "outline_id": "DAF-03.08.01.01",
+  "governing": "R-CDP-008-F03",
+  "governing_note": "Two public cases: one adviser platform kept its existing sponsor-run fund and added a second provider (2026); another stayed on its vendor through an acquisition.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A census of adviser platforms by number of DAF providers over time."
+ },
+ {
+  "outline_id": "DAF-03.08.01.02",
+  "governing": "R-MIS-143-F04",
+  "governing_note": "Form 990 Part VII-B, FY2021-25: one sponsor paid a wealth firm $5.93m, $7.85m and $11.76m and another $3.41m; a second sponsor paid a consulting arm $1.67m-$2.92m every year. Purpose not stated.",
+  "evidence_basis": "filed-document",
+  "would_change": "The service agreements behind the payee lines; Schedule O descriptions of the services."
+ },
+ {
+  "outline_id": "DAF-03.08.02.01",
+  "governing": "R-MIS-154-F03",
+  "governing_note": "Of 57 tracked 2021-26 product announcements, 25 delivered on public evidence, 14 partial, 16 no public evidence yet, 2 contradicted (first-party pages read 2026-11-19).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Hands-on product tests or customer confirmation of delivery."
+ },
+ {
+  "outline_id": "DAF-03.08.02.02",
+  "governing": "R-MIS-103-F05",
+  "governing_note": "267 of 476 sponsor-feature cells could not be assessed because no readable public page covered them; six sponsor sites could not be read at all.",
+  "evidence_basis": "web-observation",
+  "would_change": "Authenticated portal access or product demonstrations at the unassessed sponsors."
+ },
+ {
+  "outline_id": "DAF-03.08.03.01",
+  "governing": "R-MIS-144-F04",
+  "governing_note": "One processor has only an upper bound of 2.32 complaints per 10,000 grants a year; per-dollar (processor about 13 times worse) and per-account (largest sponsor worse) rankings bracket it.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Complaint counts with matched grant, account and dollar denominators from one venue."
+ },
+ {
+  "outline_id": "DAF-03.08.03.02",
+  "governing": "R-MIS-231-F03",
+  "governing_note": "No sponsor publishes a grant-timing service-level commitment; each gives 'generally' or 'typically' ranges on different clocks (four national sponsors' pages fetched 2026-11-14).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor agreement or programme circular with a binding turnaround commitment."
+ }
+]

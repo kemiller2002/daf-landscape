@@ -93,4 +93,4 @@ Each chapter opens with a boxed summary: findings (three to six), evidence stren
 
 ## 10. Naming policy
 
-An organisation is named only for what a cited public record shows; no motive is imputed. Every such item carries the line "Named-party statement: legal review and right of reply required before publication."
+An organisation is named only for what a cited public record shows; no motive is imputed. Every such item carries the line "Named-party statement: disposition recorded in the publication risk register", and the [register](../planning/publication-risk-register.md) records, claim by claim, whether it is published as written, qualified, rewritten, held for more evidence, held for a right of reply or excluded. The owner has decided that external legal counsel review is not required for publication; the register is a research-based check and is not legal advice. No organisation is contacted without the owner's authorisation.

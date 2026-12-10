@@ -95,7 +95,7 @@
 {"ref": "R-MIS-185-F09", "outline_id": "DAF-09.01.03.01", "relation": "context", "note": "DAFgiving360 and Vanguard Charitable have no standalone iOS app"}
 {"ref": "R-MIS-186-F01", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Complaint records per 10,000 accounts: Daffy 11.2, Vanguard 5.4, Fidelity 2.3 (1.1 excluding app reviews), DAFgiving360 1.3; nine sponsors have zero records"}
 {"ref": "R-MIS-186-F02", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "No public venue offers sponsor-level complaint sampling frame with denominators (no CFPB company entries, no BBB profiles)"}
-{"ref": "R-MIS-186-F03", "outline_id": "DAF-04.05.03.03", "relation": "method", "note": "Scan of 785 returns from 200 largest sponsors: at least 34 sponsors (17%) itemise a void or refund figure; floors"}
+{"ref": "R-MIS-186-F03", "outline_id": "DAF-04.05.03.03", "relation": "supports", "note": "Scan of 785 returns from 200 largest sponsors: at least 34 sponsors (17%) itemise a void or refund figure; floors"}
 {"ref": "R-MIS-186-F04", "outline_id": "DAF-04.05.03.03", "relation": "supports", "note": "Source of median 0.30% of grants paid (IQR 0.13-1.05%); nationals 0.15%, community foundations about 0.28%"}
 {"ref": "R-MIS-186-F05", "outline_id": "DAF-04.05.03.03", "relation": "qualifies", "note": "Disclosure reflects accounting treatment, not incidence; several large nationals itemise nothing and probably net voids inside grants paid"}
 {"ref": "R-MIS-186-F06", "outline_id": "DAF-04.05.03.03", "relation": "context", "note": "Further itemised lines, including one impact sponsor's returned grants at 3.3% of grants (TY2022)"}
@@ -120,7 +120,7 @@
 {"ref": "R-MIS-188-F08", "outline_id": "DAF-04.02.02.01", "relation": "context", "note": "Acquirer's earnout for a crypto-donation vendor settled at $10.4M against a $246M maximum"}
 {"ref": "R-MIS-188-F09", "outline_id": "DAF-04.06.02.02", "relation": "supports", "note": "Endaoment returns: Schedule D Part I blank in FY2023; Schedule D DAF contributions exceed Part VIII contributions in two years"}
 {"ref": "R-MIS-188-F10", "outline_id": "DAF-04.02.02.01", "relation": "supports", "note": "Large sponsors liquidate crypto on receipt; one administrator (15% liquid floor, 1.5-2.5% wrap fee) and one fintech let donors hold it"}
-{"ref": "R-MIS-189-F01", "outline_id": "DAF-03.05.01.02", "relation": "method", "note": "Vendor map covers 803 community foundations; unmapped 31.1% by count, 2.8% of CF DAF assets ($66.14bn)"}
+{"ref": "R-MIS-189-F01", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Vendor map covers 803 community foundations; unmapped 31.1% by count, 2.8% of CF DAF assets ($66.14bn)"}
 {"ref": "R-MIS-189-F02", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Foundant 373 foundations, 46.5% by count and 33.7% of DAF assets; Salesforce 2.6% by count but 24.8% of assets. Portal, not ledger"}
 {"ref": "R-MIS-189-F03", "outline_id": "DAF-03.05.01.02", "relation": "qualifies", "note": "Some foundations have no online fund portal (5 of 12 hand-checked), so unmapped is not always a missed vendor"}
 {"ref": "R-MIS-189-F04", "outline_id": "DAF-03.05.03.01", "relation": "supports", "note": "None of 14 Foundation Cloud tenants evidenced as an NPact ledger; 5 run over Blackbaud ($1.91bn); later count in R-MIS-194-F07 governs"}

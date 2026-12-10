@@ -2,6 +2,8 @@
 
 [Master outline](../master-outline.md)
 
+*Evidence base lines count independent supporting documents: research documents with a `supports` row whose finding restates nothing, excluding syntheses, validation re-checks, indexes, plans, process logs and internal-process documents. The strength ceiling is derived from that count; re-checks of the same evidence never raise it.*
+
 <a id="DAF-AP"></a>
 
 # DAF-AP — Appendices
@@ -32,7 +34,7 @@
 - Research process record
 - Glossary
 
-**Estimated length:** 20,000 words.
+**Estimated length:** 25,800 words.
 
 <a id="DAF-AP.01"></a>
 
@@ -66,7 +68,9 @@
 
 - The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
-**Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 38 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Additional research required:** none registered.
 
@@ -80,7 +84,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
-**Claim class:** observation. **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low).
+**Claim class:** observation. **Evidence strength:** low (12 high, 7 medium-high, 18 medium, 1 low).
+
+**Evidence base:** 38 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Evidence hierarchy, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/methodology.md#L9-L17) (R-DOC-015-F01, direct-observation, high) — Research protocol: evidence is graded A (statute, regulator, IRS data, court record) to E (directory, social post, anecdote; discovery only); unit of analysis is the legal entity.
+
+**Evidence basis:** editorial
+
+**Would change if:** Use of non-public sources (interviews, contracts, logged-in products) or a changed grading rule.
 
 **Supporting research:**
 
@@ -137,7 +149,9 @@
 - Pre-2021 history was deliberately deprioritised
 - The ranking of research tasks carried a commercial-impact term
 
-**Evidence strength:** high (1 high, 4 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (1 high, 4 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Additional research required:** none registered.
 
@@ -151,7 +165,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Pre-2021 history was deliberately deprioritised
 
-**Claim class:** observation. **Evidence strength:** high (1 high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 3 medium).
+
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Research queue proposals, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/mission-2026-11-14/queue-proposals-README.md#L16) (R-DAT-001-F01, direct-observation, medium) — Owner direction of 2026-11-14: research targets the current market (2021 onward); questions depending mainly on earlier history are marked deprioritised and not scheduled.
+
+**Evidence basis:** editorial
+
+**Would change if:** A decision to research pre-2021 history.
 
 **Supporting research:**
 
@@ -175,7 +197,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term
 
-**Claim class:** observation. **Evidence strength:** high (1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium).
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 4. Prioritization method, L79–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L79-L85) (R-MIS-001-F04, direct-observation, medium) — Research plan: tasks were ranked by a score multiplying importance, chance of changing a conclusion, evidence gap, commercial impact and source availability, divided by effort.
+
+**Evidence basis:** editorial
+
+**Would change if:** A re-ranking of tasks without the commercial-impact term, showing which topics were under-researched.
 
 **Supporting research:**
 
@@ -217,7 +247,9 @@
 
 - Each exhibit dataset is listed with provenance and known defects
 
-**Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (11 high, 10 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 28 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Additional research required:** none registered.
 
@@ -231,7 +263,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Each exhibit dataset is listed with provenance and known defects
 
-**Claim class:** observation. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low (11 high, 10 medium-high, 5 medium, 1 low-medium).
+
+**Evidence base:** 28 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 1. Summary, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L9-L17) (R-MIS-156-F01, direct-observation, medium-high) — Example from a re-check within the research programme: the relationship graph has 1,051 edges between 893 nodes, with status counts (958 confirmed, 47 inferred and others).
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete provenance and defect audit of every exhibit dataset.
 
 **Supporting research:**
 
@@ -280,7 +320,9 @@
 
 - Reproduction notes exist for the main filing analyses
 
-**Evidence strength:** medium (7 high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (7 high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Additional research required:** none registered.
 
@@ -294,7 +336,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reproduction notes exist for the main filing analyses
 
-**Claim class:** observation. **Evidence strength:** medium (7 high, 1 medium).
+**Claim class:** observation. **Evidence strength:** low (7 high, 1 medium).
+
+**Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Results, L9–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L9-L16) (R-MIS-241-F08, direct-observation, high) — A re-check within the research programme reproduced the datasets script byte-identically (1,372 rows, 0 recompute mismatches).
+
+**Evidence basis:** editorial
+
+**Would change if:** A reproduction by a party outside the research programme, from raw filings.
 
 **Supporting research:**
 
@@ -356,7 +406,9 @@
 - All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 - Lists of corrections exist that were not applied to all affected documents
 
-**Evidence strength:** high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 111 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -364,7 +416,7 @@
 
 **Recommended exhibits:** EXH-041 How each kind of claim is evidenced (bar chart)
 
-**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-009](../../planning/research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place; [GAP-009](../../planning/research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 
 <a id="DAF-AP.03.01.01"></a>
 
@@ -376,7 +428,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 
-**Claim class:** observation. **Evidence strength:** high (67 high, 11 medium-high, 10 medium).
+**Claim class:** observation. **Evidence strength:** low (67 high, 11 medium-high, 10 medium).
+
+**Evidence base:** 89 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, direct-observation, high) — Research protocol statement: all analytical passes were produced by one AI model family; no human reviewer, auditor, counsel or sponsor reviewed the work.
+
+**Evidence basis:** editorial
+
+**Would change if:** A review by a human expert, auditor or counsel with no role in the research.
 
 **Supporting research:**
 
@@ -423,7 +483,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Lists of corrections exist that were not applied to all affected documents
 
-**Claim class:** observation. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (11 high, 6 medium-high, 3 medium).
+
+**Evidence base:** 21 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Proposed Find/Replace corrections (not applied), L159–184](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L159-L184) (R-MIS-154-F09, direct-observation, medium-high) — One research document proposes, but does not apply, corrections to the main report and three other notes (for example a delivery table moving from 15/10/12 to 17/11/9).
+
+**Evidence basis:** editorial
+
+**Would change if:** A sweep applying every listed correction to all affected documents.
 
 **Supporting research:**
 
@@ -468,7 +536,9 @@
 
 - A register of superseded figures and governing replacements is maintained
 
-**Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 175 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Additional research required:** [GAP-008](../../planning/research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-009](../../planning/research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 
@@ -482,7 +552,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: A register of superseded figures and governing replacements is maintained
 
-**Claim class:** observation. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
+**Claim class:** observation. **Evidence strength:** medium-high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
+
+**Evidence base:** 175 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ (c) Material corrections to earlier headline numbers, L494–523](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L494-L523) (R-MIS-245-F11, direct-observation, medium-high) — Material corrections table (waves 14-21), for example FY2024 grants $66.44bn gross to $58.41bn netted and payout 25.9% to 22.8%; it governs over earlier text.
+
+**Evidence basis:** editorial
+
+**Would change if:** Adding the account-growth basis correction (CON-036) and any later superseded figures to the register.
 
 **Supporting research:**
 
@@ -552,9 +630,11 @@
 - Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 - One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
 
-**Evidence strength:** high (21 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (21 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+**Evidence base:** 30 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
 <a id="DAF-AP.04.01.01"></a>
 
@@ -566,7 +646,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 
-**Claim class:** observation. **Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (19 high, 3 medium-high, 4 medium, 2 low-medium).
+
+**Evidence base:** 28 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Limits and process notes, L76–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L76-L78) (R-MIS-048-F07, direct-observation, high) — 74 lines in 37 repository files cite one host whose robots rules disallow all agents, read on 2026-11-14 with no robots check logged. The 2026-11-20 owner decision is R-MIS-084-F05.
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete audit of fetches against each host's robots rules and terms, and removal from repository history.
 
 **Supporting research:**
 
@@ -597,7 +685,7 @@
 - Repository shared rules as recorded in this document
 - Google Public DNS CNAME lookups; portal page title
 
-**Research limitations:** Counts in the research's own re-checks: 74 lines in 37 files cite one disallowing host; 27 scripted requests went to one site whose terms bar automated extraction; of 70 claims resting only on certificate logs, 20 were re-sourced and the rest downgraded. An owner decision is not permission from the site operator. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Counts in the research's own re-checks: 74 lines in 37 files cite one disallowing host; 27 scripted requests went to one site whose terms bar automated extraction; of 70 claims resting only on certificate logs, 20 were re-sourced and the rest downgraded. An owner decision is not permission from the site operator. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-AP.04.01.02"></a>
 
@@ -609,7 +697,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
 
-**Claim class:** observation. **Evidence strength:** high (2 high).
+**Claim class:** observation. **Evidence strength:** low (2 high).
+
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 3. Findings: P-GAP19-14 (50-state check), L85–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave32b-report.md#L85) (R-MIS-275-F10, direct-observation, high) — A re-check within the research programme found a research script sent a user-agent disclosing the project name to an outside service; the 403 finding is R-MIS-279-F10.
+
+**Evidence basis:** editorial
+
+**Would change if:** A log review of every script's requests and user-agent strings.
 
 **Supporting research:**
 
@@ -634,7 +730,9 @@
 
 - Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
-**Evidence strength:** high (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists
 
@@ -648,7 +746,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
-**Claim class:** observation. **Evidence strength:** high (2 high, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 1 low-medium).
+
+**Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Findings, L89–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave49b-report.md#L89-L93) (R-MIS-320-F07, direct-observation, high) — A re-check within the research programme flagged that one flow dataset retains individual donor names in about 176 rows; it was not edited.
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete inventory of personal data in the repository and a recorded decision on each class.
 
 **Supporting research:**
 
@@ -700,7 +806,9 @@
 
 **Evidence strength:** medium-high (5 high, 7 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 3,000 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+**Evidence base:** 20 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
 <a id="DAF-AP.05.01.01"></a>
 
@@ -713,6 +821,14 @@
 - What evidence supports, qualifies or contradicts the claim: Profiles compile filed figures, platforms, rails and terms for each major sponsor
 
 **Claim class:** fact. **Evidence strength:** medium-high (5 high, 7 medium-high, 8 medium).
+
+**Evidence base:** 20 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ Validation correction (2026-11-14, independent validation w…, L53–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/goldman-sachs-two-daf-programs-2026-11-11.md#L53) (R-ROOT-045-F01, established-fact, high) — Example profile figure: one sponsor's tax-year 2024 Schedule D Part I reports 4,134 DAFs, $5.83bn contributions, $3.07bn grants and $12.64bn year-end value, matched to the IRS e-file.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Later returns or audits, or sponsor terms that were not read.
 
 **Supporting research:**
 
@@ -761,9 +877,11 @@
 
 - Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+**Evidence base:** 17 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
 <a id="DAF-AP.05.02.01"></a>
 
@@ -775,13 +893,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Claim class:** fact. **Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low).
+**Claim class:** fact. **Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 2 low-medium, 1 low).
+
+**Evidence base:** 17 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Ownership and financing chronology, L79–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-contract-durability-concentration-2026-11-11.md#L79-L87) (R-ROOT-062-F03, established-fact, medium-high) — Example of profile content: one vendor received investments on 2023-07-26 and a growth investment on 2025-10-28, per public announcements (ownership chronology).
+
+**Evidence basis:** secondary-report
+
+**Would change if:** Executed contracts or vendor filings showing ownership, clients and terms first-hand.
 
 **Supporting research:**
 
 - R-MIS-129 [evidence-quadrant-methodology.md](../../../research/mission-2026-11-14/evidence-quadrant-methodology.md): [§ 1. Market areas (each scored separately; never compare acro…, L12–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L12-L22) (R-MIS-129-F01, method, high); [§ 4. Computation (`scripts/mission_quadrants.py`), L56–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L56-L67) (R-MIS-129-F02, method, high); [§ 3. Evidence admissibility (a score needs at least one of th…, L49–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L49-L54) (R-MIS-129-F03, method, high)
 - R-MIS-255 [validation-wave17-report.md](../../../research/mission-2026-11-14/validation-wave17-report.md): [§ Verdicts, L51–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L51) (R-MIS-255-F07, context, high); [§ Verdicts, L50–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L50) (R-MIS-255-F08, context, high)
-- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, supports, medium-high)
+- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, qualifies, medium-high)
 - R-CAD-003 [02-ren-network-decomposition.md](../../../research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md): [§ 5. How the network grows, L113–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md#L113-L119) (R-CAD-003-F09, context, medium)
 - R-MIS-162 [monitoring-sweep-2026-11-19.md](../../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md): [§ Per-item results, L95–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/monitoring-sweep-2026-11-19.md#L95) (R-MIS-162-F03, context, medium)
 - R-MIS-248 [validation-wave10-report.md](../../../research/mission-2026-11-14/validation-wave10-report.md): [§ Verdicts, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave10-report.md#L14) (R-MIS-248-F07, context, high)
@@ -790,6 +916,7 @@
 - R-ROOT-034 [daf-vendor-dns-cname-reconnaissance-2026-11-11.md](../../../research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md): [§ Repeatable public-DNS workflow, L35–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md#L35-L42) (R-ROOT-034-F04, method, medium)
 - R-ROOT-042 [expanded-daf-ecosystem-2026-11-11.md](../../../research/expanded-daf-ecosystem-2026-11-11.md): [§ 4. GivingTech DAFtech: an emerging operational-platform can…, L52–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-daf-ecosystem-2026-11-11.md#L52-L56) (R-ROOT-042-F11, context, low)
 - R-ROOT-057 [phase-1-four-provider-comparison-2026-11-12.md](../../../research/phase-1-four-provider-comparison-2026-11-12.md): [§ TIFIN Give, L17–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/phase-1-four-provider-comparison-2026-11-12.md#L17) (R-ROOT-057-F03, context, low-medium)
+- R-ROOT-062 [ren-contract-durability-concentration-2026-11-11.md](../../../research/ren-contract-durability-concentration-2026-11-11.md): [§ 4. Ownership and financing chronology, L79–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-contract-durability-concentration-2026-11-11.md#L79-L87) (R-ROOT-062-F03, supports, medium-high)
 - R-ROOT-068 [ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md](../../../research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md): [§ Entity mapping, L41–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md#L41-L46) (R-ROOT-068-F02, context, medium-high)
 - R-ROOT-070 [ren-tifin-chariot-deep-dive-2026-11-11.md](../../../research/ren-tifin-chariot-deep-dive-2026-11-11.md): [§ 5. Scale, adoption, and claims that cannot be fairly ranked, L99–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-tifin-chariot-deep-dive-2026-11-11.md#L99-L100) (R-ROOT-070-F05, context, low-medium)
 
@@ -803,6 +930,10 @@
 - Clearlake 13F; Blackbaud 2026 DEF 14A and Q3-2026 10-Q
 - SEC Form D and submissions JSON
 - GivingTech product pages [TA12,TA13]; data/provider-technology-evidence-matrix-2026.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-034-F02 (qualifies): Ren received a Bain Capital Tech Opportunities-led growth investment in July 2023 and a Great Hill Partners growth investment announced 2025-10-28; Blackbaud's EVERFI purchase price of about $742.8M is confirmed by its FY2023 10-K, while the YourCause price a…
 
 <a id="DAF-AP.06"></a>
 
@@ -838,7 +969,9 @@
 
 - Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
-**Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (3 high, 4 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
+
+**Evidence base:** 11 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Recommended exhibits:** EXH-037 State instruments affecting DAFs (map)
 
@@ -854,7 +987,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
-**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 4 medium-high, 4 medium).
+
+**Evidence base:** 11 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, inference, medium-high) — Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. The $10,000 manager-tax cap is R-MIS-005-F01 (CON-045).
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's review of the tables, or final section 4966 regulations.
 
 **Supporting research:**
 
@@ -862,6 +1003,7 @@
 - R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, supports, medium-high)
 - R-AIN-068 [W10-compliance-evidence.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md): [§ W10: compliance evidence, audit, filings and state registra…, L5–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md#L5-L11) (R-AIN-068-F02, context, medium)
 - R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 4. Assurance, L52–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L52-L54) (R-CAC-107-F05, supports, medium)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14) (R-MIS-005-F01, supports, medium-high)
 - R-MIS-012 [b3946-02-canada-carry-forward.md](../../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md): [§ 1.3 Law (primary text), L71–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b3946-02-canada-carry-forward.md#L71-L75) (R-MIS-012-F07, context, high)
 - R-MIS-016 [b39n3-0406-canada-netting-dq.md](../../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md): [§ 1.3 DQ rules (primary sources), L61–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L61-L78) (R-MIS-016-F13, context, high)
 - R-MIS-017 [b39n3-canada-australia.md](../../../research/mission-2026-11-14/b39n3-canada-australia.md): [§ 1.2 Canada, L66–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L66-L78) (R-MIS-017-F13, context, medium-high)
@@ -872,11 +1014,11 @@
 - IRC; REG rows
 - REG-053, REG-054
 - 31 CFR 501.601; Phase II event model
+- 26 USC 4966, 4967, 4958
 - ITA s.149.1(1),(20),(21); CRA dictionary 1.4.5
 - Income Tax Act s.149.1 (current to 2026-10-29); Regulations s.3701; CRA data dictionary v2.0
 - CRA open-data dictionary v2.0; T3010 guide quoted via Blumberg-Pasha
 - P.L. 119-21 section 70426 (govinfo, 139 Stat. 237-238); 26 USC 170(a)(2), (b)(2), (d)(2)
-- state-daf-law-50-state-check CSV
 
 **Contradictory and qualifying evidence:**  Registered: [CON-045](../../evidence/contradictory-evidence.md#CON-045) (resolved).
 
@@ -895,11 +1037,13 @@
 **Expected findings and arguments:**
 
 - A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
-- Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
+- Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs
 
 **Evidence strength:** medium (2 high, 6 medium-high, 10 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-016](../../planning/research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion
+**Evidence base:** 20 trace rows; 11 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
+
+**Additional research required:** [GAP-016](../../planning/research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open
 
 <a id="DAF-AP.06.02.01"></a>
 
@@ -912,6 +1056,14 @@
 - What evidence supports, qualifies or contradicts the claim: A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
 
 **Claim class:** inference. **Evidence strength:** low-medium (2 high, 5 medium-high, 7 medium, 1 low-medium).
+
+**Evidence base:** 16 trace rows; 9 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, inference, medium-high) — Commissioning-programme desk map: sixteen commonly assumed requirements are classed as not legally applying to a sponsor. Not reviewed by counsel; its anti-money-laundering entry is overridden by CON-034.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's opinion on the twelve deferred questions.
 
 **Supporting research:**
 
@@ -949,15 +1101,23 @@
 
 <a id="DAF-AP.06.02.02"></a>
 
-#### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
+#### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
+- What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs
 
 **Claim class:** inference. **Evidence strength:** medium (1 medium-high, 3 medium).
+
+**Evidence base:** 4 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 2. Regulatory and standards baseline, L43–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43) (R-MIS-005-F04, direct-observation, medium) — Per CON-034 the cautious reading governs: whether a standalone sponsor is subject to anti-money-laundering programme requirements was not established; sanctions obligations apply regardless.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's opinion or regulator guidance on whether a standalone sponsor is a covered financial institution.
 
 **Supporting research:**
 
@@ -1015,6 +1175,8 @@
 
 **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** echelon-commercial (labelled).
 
+**Evidence base:** 24 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
 **Additional research required:** [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-AP.07.01.01"></a>
@@ -1028,6 +1190,14 @@
 - What evidence supports, qualifies or contradicts the claim: The model's priors, calibration attempts and withdrawn anchors are documented
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low).
+
+**Evidence base:** 24 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 5. What changes in earlier conclusions, L308–313](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L308-L313) (R-MIS-133-F10, inference, medium) — Model document: an earlier error-rate anchor is withdrawn and a prior range widened from 0.21-0.49 to 0.20-0.80 on back-of-envelope reasoning.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured error and detection rates from a sponsor's review process.
 
 **Supporting research:**
 
@@ -1070,26 +1240,36 @@
 
 **Expected findings and arguments:**
 
-- No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
-- The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+- No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
+- The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Evidence strength:** medium (6 high, 7 medium-high, 27 medium, 9 low-medium, 21 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
 
-**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+**Evidence base:** 73 trace rows; 6 independent supporting documents (5 Echelon-commercial); strength ceiling medium.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (disclosed).
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-AP.07.02.01"></a>
 
-#### DAF-AP.07.02.01 — No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+#### DAF-AP.07.02.01 — No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+- What evidence supports, qualifies or contradicts the claim: No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
 
-**Claim class:** observation. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
+**Claim class:** observation. **Evidence strength:** low-medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
+
+**Evidence base:** 69 trace rows; 2 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ What changed relative to Phase II, L34–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L34-L43) (R-CAC-093-F08, estimate, medium) — Model comparison: the rebuilt zero-based figures are lower than the earlier package's for administration fixed cost ($0.94m against $2.5m+) and variable cost per account ($64 against $147). Unreconciled (CON-027).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation of the three models.
 
 **Supporting research:**
 
@@ -1120,7 +1300,7 @@
 - Reconstruction of Phase II results.md s2b
 - Code trace of Phase II Enterprise.fs / Registry.fs
 
-**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed).
 
 - R-CAC-004-F02 (qualifies): Phase II's G1 $1.0-1.5M cumulative figure has no line-item derivation and is not reproducible; the full evidence budget's low end is ~$95k short of its stated $0.35M; PR #87 Gate 1/2 stated ranges do not match component sums ($45-240k vs stated $0.12-0.15M; $…
 - R-CAC-107-F01 (qualifies): Volume parameters contradict across the corpus's own models: grants per account-year are 7.1 (synthetic year), 8 (work inventory), 9 (event model; observed 5.6-18.5) or 10 (servicing economics); assets per account are $250k in model inputs against an industry…
@@ -1129,15 +1309,23 @@
 
 <a id="DAF-AP.07.02.02"></a>
 
-#### DAF-AP.07.02.02 — The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+#### DAF-AP.07.02.02 — The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+- What evidence supports, qualifies or contradicts the claim: The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 1 low-medium, 2 low).
+
+**Evidence base:** 4 trace rows; 4 independent supporting documents (3 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 9. Volume parameters (contradictions), L89–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L89-L94) (R-CAC-107-F01, direct-observation, medium-high) — Grants per account-year are 7.1, 8, 9 or 10 across the corpus's own models; 183 and 260 minutes and the 6% share are in R-CAC-011-F01, R-COM-050-F01 and R-CDP-011-F04. '50.7' and 'about half' are untraced.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study at one sponsor giving handling minutes and grants per account.
 
 **Supporting research:**
 
@@ -1155,7 +1343,7 @@
 
 **Research limitations:** Read from the models' own documents; none of the inputs is measured (GAP-002).
 
-**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-AP.07.03"></a>
 
@@ -1173,7 +1361,9 @@
 
 **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+**Evidence base:** 46 trace rows; 3 independent supporting documents (3 Echelon-commercial); strength ceiling low-medium.
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-AP.07.03.01"></a>
 
@@ -1186,6 +1376,14 @@
 - What evidence supports, qualifies or contradicts the claim: The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
 **Claim class:** observation. **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low).
+
+**Evidence base:** 46 trace rows; 3 independent supporting documents (3 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ Financial and staffing models, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L14) (R-AIN-045-F01, direct-observation, high) — Of the enterprise model's 30 parameters, 7 are sourced from repository evidence and 23 are assumptions; no measured time-and-motion, break-cost or contact-volume data exists.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured operating data from one or more sponsors to replace the assumed parameters.
 
 **Supporting research:**
 
@@ -1217,6 +1415,1620 @@
 - agent-catalog.csv
 
 **Research limitations:** Detection-probability estimates use average-filer examination coverage and are not a bound for a large sponsor.
+
+*Relocated from Part 6 (DAF-06 — Technology, data and artificial intelligence) (identifier unchanged). The chapter is model documentation: its figures are outputs of models built for the commissioning party and no product was tested. Part 6 keeps one bounded summary with a pointer.*
+
+<a id="DAF-06.06"></a>
+
+## DAF-06.06 — AI economics and limits
+
+**Editorial purpose:** Present the modelled value of AI as a labelled model, with its sensitivity and self-criticism.
+
+**Questions answered:**
+
+- How much could AI save in grant operations?
+- Which operating designs does the model favour?
+- Which decisions must a person own?
+
+**Expected findings and arguments:**
+
+- The value at stake
+- Where AI wins and where it does not
+- Decisions that need an accountable human
+
+**Estimated length:** 1,700 words.
+
+**Contradictory and qualifying evidence:** A correlated-realisation result contradicts the expectation stated earlier in the same chain.
+
+**Research limitations:** Model output; no measured handling time, exception rate or error cost. Outputs of the research programme's own AI-value model; key inputs (the cost of an escaped error, residual human time on AI-closed cases, the auto-close share) have no public source. About half the supporting rows come from research packages built for the commissioning party. No handling time, exception rate or error cost was measured (GAP-002).
+
+**Depends on:** [DAF-06.05](../../../report/outline/parts/DAF-06.md#DAF-06.05)
+
+**Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
+
+<a id="DAF-06.06.01"></a>
+
+### DAF-06.06.01 — The value at stake
+
+**Editorial purpose:** Present the modelled value pool and what it rests on.
+
+**Questions answered:**
+
+- How much could AI save in grant operations?
+
+**Expected findings and arguments:**
+
+- A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
+- Every dollar pool rests on uncalibrated priors for handling time and error cost
+
+**Evidence strength:** low (2 high, 4 medium-high, 20 medium, 14 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
+
+**Evidence base:** 59 trace rows; 24 independent supporting documents (8 Echelon-commercial); strength ceiling medium-high.
+
+**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed).
+
+**Research limitations:** Model output; no measured handling time, exception rate or error cost.
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-06.06.01.01"></a>
+
+#### DAF-06.06.01.01 — A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'The value at stake', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
+
+**Claim class:** estimate. **Evidence strength:** low (7 medium, 6 low-medium, 4 low).
+
+**Evidence base:** 17 trace rows; 7 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Bottom line, L28–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L28-L37) (R-MIS-148-F04, estimate, low-medium) — Model output: median AI gross value $445k a year at a large national (p25-p75 $145k-$1.06m); routing $1.06m-$1.36m (R-MIS-134-F01); $44k at an escaped-error cost of 20 units (R-MIS-134-F02).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured review minutes, auto-close share and error cost at a large sponsor.
+
+**Supporting research:**
+
+- R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L39–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L39-L43) (R-MIS-272-F03, supports, medium); [§ Headline, L71–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L71-L74) (R-MIS-272-F04, qualifies, medium)
+- R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 8. Economics, L204–214](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L204-L214) (R-AIN-060-F05, supports, medium)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Grant approval (E2, 200,000 grants per year, 1,359 seeded d…, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L47) (R-AIN-097-F02, supports, medium)
+- R-COM-029 [assumption-tests.md](../../../research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md): [§ A2. "AI is primarily valuable for grant vetting", L44–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md#L44-L60) (R-COM-029-F02, supports, medium)
+- R-COM-061 [process-economics-summary.md](../../../research/commercial-opportunity/technology-economics/process-economics-summary.md): [§ 1. Observed anchors, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/technology-economics/process-economics-summary.md#L19) (R-COM-061-F01, supports, medium)
+- R-MIS-003 [ai-economics-replacement-analysis.md](../../../research/mission-2026-11-14/ai-economics-replacement-analysis.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L14) (R-MIS-003-F01, context, medium)
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 5.4 The constraint on S3's value pool, L116–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L116-L121) (R-MIS-006-F06, qualifies, low-medium)
+- R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (B) B and D held to C's standard (P-G0401-03), L89–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L89-L106) (R-MIS-133-F09, supports, low)
+- R-MIS-134 [g0401-g0502-ai-routing-and-per-grant.md](../../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md): [§ (A) Does C's weakness come from the assist-every-case formu…, L30–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L30-L53) (R-MIS-134-F01, qualifies, low-medium)
+- R-MIS-135 [g0403-01-manual-improvement-calibration.md](../../../research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md): [§ Ranking, L68–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md#L68-L73) (R-MIS-135-F08, supports, low)
+- R-MIS-148 [gap19-ai-calibration.md](../../../research/mission-2026-11-14/gap19-ai-calibration.md): [§ 1. Bottom line, L28–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L28-L37) (R-MIS-148-F04, supports, low-medium)
+- R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L48–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L48-L52) (R-MIS-245-F06, supports, low-medium)
+- R-MIS-285 [validation-wave36b-report.md](../../../research/mission-2026-11-14/validation-wave36b-report.md): [§ Study 2: AI routing and per-grant exceptions, L101–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36b-report.md#L101-L106) (R-MIS-285-F07, qualifies, low-medium)
+- R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 7. AI in DAF operations, L216–233](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L216-L233) (R-ROOT-001-F14, supports, low-medium)
+- …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.01.01`.
+
+**Original external evidence:**
+
+- V2 results; EV-106, EV-107
+- EV-136; model
+- repository calibrated model (scenario); Fidelity Charitable disclosures
+- repo AI-economics v2 scenario model
+- Anthropic pricing page; BLS May 2025 medians x ECEC wage share
+- sourced grant counts x hypothetical exception parameters
+- internal-model value-pool and break-even rows
+- internal-model ai-routing-variant-2026-11-19.csv, CAL_CENTRAL
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-006-F06 (qualifies): The value pool for grant-review automation alone is thin: under the repo's hypothetical exception model (3% exceptions, 25 minutes, $65/h, 40% saved) gross saving is about $15.8k/yr at 48,744 grants (Charityvest 2025) and about $975k/yr at Fidelity Charitable…
+- R-MIS-134-F01 (qualifies): Replacing assist-every-case with confidence-gated routing multiplies the modelled large-national AI value pool from $445k to $1.36m (m=1) or $1.06m (m=5) per year but does not change the most likely winner in any of 15 processes at any archetype; AI's rank-fi…
+- R-MIS-272-F04 (qualifies): The calibrated $445k assumes re-review is charged only on AI-handled cases, a modelling choice that also scales v2's unsourced QA range by ~0.37; on v2's all-touched basis the pool is $110k and the field-framing pool is $0.
+- R-MIS-285-F07 (qualifies): In the AI routing variant, sending high-confidence cases (h = 0.21-0.49, from one radiology-based study) to AI alone multiplies the modelled large-national value pool by 2.7-3.4x at one handling-time per escaped error and 2.1-2.6x at five ($1.06-1.36m vs $445…
+
+**Research limitations:** Model: the research's AI-routing value model (g0401-g0502). The $44,000 case costs an escaped error at twenty times a reviewed case. Inputs without a public source: the escaped-error multiplier (swept, 1 to 5 central), zero residual human time on AI-closed cases ($0.94m at 25%), and an auto-close share borrowed from one study in another field. Alternative framings give $0.2m to $0.8m for assistance. No modelled dollar figure from this item appears in Part 1.
+
+<a id="DAF-06.06.01.02"></a>
+
+#### DAF-06.06.01.02 — Every dollar pool rests on uncalibrated priors for handling time and error cost
+
+**Editorial purpose:** Establish, qualify or reject this assumption within 'The value at stake', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Every dollar pool rests on uncalibrated priors for handling time and error cost
+
+**Claim class:** assumption. **Evidence strength:** low (2 high, 4 medium-high, 13 medium, 8 low-medium, 15 low).
+
+**Evidence base:** 42 trace rows; 20 independent supporting documents (7 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, estimate, low) — The routing pool turns on two unmeasured numbers: escaped-error cost ($44k at 20 handling units, $0 at 50) and auto-close share ($328k at 10%). Re-check: R-MIS-246-F02.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study and an error-cost record at one sponsor.
+
+**Supporting research:**
+
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 4.4 Cost per grant (self-reported counts matched to the nea…, L127–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139) (R-MIS-243-F03, context, medium); [§ 7. How this updates the AI-economics cost assumptions, L239–251](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L239-L251) (R-MIS-243-F07, qualifies, medium)
+- R-MIS-289 [validation-wave37c-report.md](../../../research/mission-2026-11-14/validation-wave37c-report.md): [§ Evidence for each parameter, L40–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L40-L48) (R-MIS-289-F02, supports, medium-high); [§ Use of evidence (V37C-15, V37C-16), L71–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L71-L77) (R-MIS-289-F08, supports, medium)
+- R-MIS-291 [validation-wave38b-report.md](../../../research/mission-2026-11-14/validation-wave38b-report.md): [§ FinCEN orders (V38B-03 to -06): confirmed, L44–64](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L44-L64) (R-MIS-291-F07, supports, medium-high); [§ Central m = 2.4 (V38B-12, -13): arithmetic confirmed; frami…, L78–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L78-L96) (R-MIS-291-F09, supports, low-medium)
+- R-ZBE-026 [25-evidence-gaps-and-validation-plan.md](../../../research/zero-based-operational-economics/25-evidence-gaps-and-validation-plan.md): [§ 1. Evidence status, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/25-evidence-gaps-and-validation-plan.md#L5-L14) (R-ZBE-026-F01, supports, high); [§ 2. Gaps ranked by economic leverage, L18–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/25-evidence-gaps-and-validation-plan.md#L18-L29) (R-ZBE-026-F02, supports, medium)
+- R-AIN-008 [D-grantmaking.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/D-grantmaking.md): [§ 15 Estimated staffing implications, L256–265](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/D-grantmaking.md#L256-L265) (R-AIN-008-F05, supports, low)
+- R-AIN-023 [wf-contributions.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md): [§ WF-01 Routine cash contribution → routine domestic grant (r…, L64–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md#L64-L90) (R-AIN-023-F03, supports, medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Financial and staffing models, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L14) (R-AIN-045-F01, supports, high)
+- R-CAC-020 [19-sensitivity-and-stress-analysis.md](../../../research/competitive-advantage-creation/19-sensitivity-and-stress-analysis.md): [§ 1. One-at-a-time sensitivity (tornado), L60–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/19-sensitivity-and-stress-analysis.md#L60-L70) (R-CAC-020-F03, supports, low)
+- R-CAC-036 [REV2-ai-productivity-economist.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md): [§ 3. The minutes are assumed, and automation is credited at 1…, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md#L39) (R-CAC-036-F02, supports, medium)
+- R-CAC-105 [12-evidence-gaps.md](../../../research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md): [L3–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md#L3-L14) (R-CAC-105-F01, supports, medium-high)
+- R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 5. Human work (work inventory, U/requirements/discovery/202…, L60–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L60-L67) (R-CAC-107-F03, supports, low-medium)
+- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 5. Successful versus failed events, L75–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L75-L77) (R-CDP-010-F04, supports, low)
+- R-COM-061 [process-economics-summary.md](../../../research/commercial-opportunity/technology-economics/process-economics-summary.md): [§ 1. Observed anchors, L20–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/technology-economics/process-economics-summary.md#L20) (R-COM-061-F03, context, medium)
+- R-DOC-006 [05-adversarial-review-and-roadmap-v0.1.md](../../../docs/administration/05-adversarial-review-and-roadmap-v0.1.md): [§ AI-native organizational redesign experiments, L38–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/administration/05-adversarial-review-and-roadmap-v0.1.md#L38-L46) (R-DOC-006-F03, context, medium)
+- …and 24 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.01.02`.
+
+**Original external evidence:**
+
+- [A] labels; scenario figures from strategic synthesis A5
+- IRC 4966(c)(1); Rev. Proc. 2018-32; Schedule I proxy
+- parameter-register.csv
+- Phase III event model tornado
+- Report 10 sections 10-11
+- Gap list
+- Phase II events.csv; synthetic year
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-148-F03 (qualifies): The earlier model implied AI saves a median 17% of process labour, above every field measurement retrieved; the calibrated central median is 7.9% (p5-p95 2-17%).
+- R-MIS-213-F03 (qualifies): No vendor discloses an AI platform price or cost; in the scenario table, AI fees supportable at mid-size sponsors ($26-82k) would be a 13-40% uplift on the median core-platform contract, which the document reads as favouring an incumbent-vendor add-on over a …
+- R-MIS-232-F07 (qualifies): For the large national archetypes that decide AI break-even, the model's $55.45/hour compliance rate is a floor, not a ceiling; labour pools at large nationals are understated by roughly 8-55%.
+- R-MIS-243-F07 (qualifies): The AI-economics model's base sponsor-side labour pool of $4.32 per grant is 3–8% of observed operating cost per grant at the 1m+-grant sponsors, and its $150k–$750k fixed AI project cost is 1.3–45x the median annual IT line of the 742 community foundations u…
+
+<a id="DAF-06.06.02"></a>
+
+### DAF-06.06.02 — Where AI wins and where it does not
+
+**Editorial purpose:** Report the model's routing result.
+
+**Questions answered:**
+
+- Which operating designs does the model favour?
+
+**Expected findings and arguments:**
+
+- Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
+- The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
+
+**Evidence strength:** low (1 high, 4 medium-high, 16 medium, 17 low-medium, 15 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
+
+**Evidence base:** 53 trace rows; 10 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
+**Contradictory and qualifying evidence:** A correlated-realisation result contradicts the expectation stated earlier in the same chain.
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-06.06.02.01"></a>
+
+#### DAF-06.06.02.01 — Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
+
+**Claim class:** estimate. **Evidence strength:** low (2 medium-high, 4 medium, 12 low-medium, 8 low).
+
+**Evidence base:** 26 trace rows; 7 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L30–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L30-L53) (R-MIS-134-F01, estimate, low-medium) — Model output: routing raises the large-national AI pool from $445k to $1.06m-$1.36m a year but changes the most likely winner in none of 15 processes at any archetype.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured savings from redesign, automation and AI in the same process.
+
+**Supporting research:**
+
+- R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 2. What vetting actually consists of, L49–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L49-L62) (R-AIN-060-F06, supports, medium-high); [§ 1. Bottom line, L38–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L38-L47) (R-AIN-060-F07, qualifies, medium)
+- R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (B) B and D held to C's standard (P-G0401-03), L61–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L61-L72) (R-MIS-133-F06, supports, low-medium); [§ (B) B and D held to C's standard (P-G0401-03), L73–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L73-L76) (R-MIS-133-F07, qualifies, low-medium)
+- R-MIS-289 [validation-wave37c-report.md](../../../research/mission-2026-11-14/validation-wave37c-report.md): [§ Results (V37C-17 to V37C-20), L80–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L80-L90) (R-MIS-289-F05, qualifies, low-medium); [§ Results (V37C-17 to V37C-20), L86–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L86-L87) (R-MIS-289-F07, qualifies, low-medium)
+- R-MIS-302 [validation-wave41c-report.md](../../../research/mission-2026-11-14/validation-wave41c-report.md): [§ Confirmed, L47–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave41c-report.md#L47-L53) (R-MIS-302-F02, supports, low); [§ Interpretation challenges (r_A and framing), L66–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave41c-report.md#L66-L69) (R-MIS-302-F04, qualifies, low)
+- R-MIS-305 [validation-wave42c-report.md](../../../research/mission-2026-11-14/validation-wave42c-report.md): [§ Findings, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave42c-report.md#L21) (R-MIS-305-F01, qualifies, low); [§ Findings, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave42c-report.md#L26) (R-MIS-305-F03, supports, low)
+- R-ZBE-006 [05-activity-elimination-and-automation.md](../../../research/zero-based-operational-economics/05-activity-elimination-and-automation.md): [§ 1. Result of the challenge, L7–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/05-activity-elimination-and-automation.md#L7-L17) (R-ZBE-006-F01, context, medium); [§ 2. Where automation saves, and where it does not, L25–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/05-activity-elimination-and-automation.md#L25-L29) (R-ZBE-006-F03, supports, low)
+- R-AIN-095 [experiments.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md): [§ E10: AI exception triage, flag-only versus auto-close (DD-0…, L230–241](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L230-L241) (R-AIN-095-F05, supports, low-medium)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Grant approval (E2, 200,000 grants per year, 1,359 seeded d…, L29–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L29-L45) (R-AIN-097-F01, qualifies, low)
+- R-AIN-102 [executive-synthesis.md](../../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md): [§ What the models show (L3 in a model; parameter-dependent pe…, L32–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L32-L39) (R-AIN-102-F04, supports, low-medium)
+- R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ Process table, L262–266](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L262-L266) (R-COM-037-F06, qualifies, medium)
+- R-MIS-002 [FINAL-STATUS.md](../../../research/mission-2026-11-14/FINAL-STATUS.md): [§ Counts (refresh 2026-11-19, through PR #59) (superseded by …, L520–520](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/FINAL-STATUS.md#L520) (R-MIS-002-F08, qualifies, low-medium)
+- R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 1. Bottom line, L34–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L34-L38) (R-MIS-004-F03, context, low-medium)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 3. Failure modes, L49–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L49-L70) (R-MIS-005-F02, supports, low-medium)
+- R-MIS-134 [g0401-g0502-ai-routing-and-per-grant.md](../../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md): [§ (A) Does C's weakness come from the assist-every-case formu…, L30–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L30-L53) (R-MIS-134-F01, supports, low-medium)
+- …and 6 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.02.01`.
+
+**Original external evidence:**
+
+- Rev. Proc. 2018-32; experiments; landscape file
+- regulatory map REG-036; experiments
+- E10 results
+- e2 results; adversarial audit re-runs
+- E2, E10
+- repo AI-economics v2 scenario model
+- Monte Carlo, 10,000 draws, seed 42
+- authors' rubric; ai-failure-mode-register.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-060-F07 (qualifies): Proposed rule refining 'flag-only': deterministic, documented rules may clear below-threshold false positives; probabilistic models may rank, explain and add flags; only named people dispose.
+- R-AIN-097-F01 (qualifies): In the approval simulation (200,000 grants, 1,359 seeded defects) AI-native flag-only review uses about half the human hours of manual review (15,389 against 31,972) with fewer escapes (404 against 704), but the result is 'not robust': under each sensitivity …
+- R-COM-037-F06 (qualifies): In the calibrated process model, operating-model redesign has the highest probability of ranking first in every cell (0.37-0.43); AI is the modal winner only for complex noncash assets and non-standard grantee due diligence, and its value beyond the best alte…
+- R-MIS-002-F08 (qualifies): AI economics after calibration: AI assistance wins no process; with manual improvement held to NAO casework evidence, A stays modal in 6 of 15 processes; confidence-gated routing roughly triples intervention C's value pool at escaped-error cost m of 1 and bea…
+- R-MIS-133-F07 (qualifies): When conventional automation and redesign are cut to audited RPA realization (triangular 0.07/0.33/1.00), manual improvement, not AI, becomes the modal gross winner in 6 of 15 processes at a large national (P01, P03, P07, P08, P13, P14); manual improvement's …
+- R-MIS-135-F05 (qualifies): With manual improvement held to NAO throughput realization (triangular 0.475/1.0/1.2) and B/D at RPA realization, manual improvement takes 94% of the rank-first probability B and D lose and stays modal in 6 of 15 processes when AI is an assistant; assistance …
+- R-MIS-137-F04 (qualifies): Redesign (D) has the highest mean rank-first probability in every cell of the main table (0.369-0.434); conventional automation is never above 0.21; AI assistance remains modal nowhere at any archetype.
+- R-MIS-240-F02 (qualifies): The claim that 'AI ranks last in all 16 processes' is true by construction, not a finding: with manual improvement fixed at a 15% saving and AI-amenability capped at 0.45, AI assistance cannot beat it in any process (that requires amenability > 0.50); the ran…
+
+<a id="DAF-06.06.02.02"></a>
+
+#### DAF-06.06.02.02 — The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
+
+**Claim class:** observation. **Evidence strength:** low (1 high, 2 medium-high, 12 medium, 5 low-medium, 7 low).
+
+**Evidence base:** 27 trace rows; 6 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, estimate, low) — Model sweep: at a 10% auto-close share the routing pool ($328k) falls below assistance. The recall-equals-human-catch result appears only in a re-check (R-AIN-094-F03).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An audit of realised against claimed auto-close share; measured AI recall against human catch.
+
+**Supporting research:**
+
+- R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (A) Confidence-band evidence (P-G0401-01), L35–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L35-L50) (R-MIS-133-F02, context, medium); [§ 2.4 Other domains, L215–218](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L215-L218) (R-MIS-133-F03, context, high); [§ (B) B and D held to C's standard (P-G0401-03), L77–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L77-L80) (R-MIS-133-F08, supports, low)
+- R-MIS-137 [g0403-0105-04-routing-realization-and-correlation.md](../../../research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md): [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L24–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L24) (R-MIS-137-F01, supports, medium); [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L26–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L26-L45) (R-MIS-137-F02, supports, low); [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L43–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L43-L44) (R-MIS-137-F03, supports, low)
+- R-AIN-095 [experiments.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md): [§ E10: AI exception triage, flag-only versus auto-close (DD-0…, L230–241](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L230-L241) (R-AIN-095-F05, supports, low-medium); [§ Summary: what the experiments changed, after audit, L260–272](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L260-L272) (R-AIN-095-F06, supports, medium)
+- R-MIS-135 [g0403-01-manual-improvement-calibration.md](../../../research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md): [§ Ranking, L57–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md#L57) (R-MIS-135-F06, supports, low); [§ 3.4 Sweep: fixed r_A under BD_FIELD (NAT_LARGE), L245–255](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md#L245-L255) (R-MIS-135-F07, qualifies, low)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ 3. Evaluation harness, L103–114](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L103-L114) (R-AIN-030-F03, context, low-medium)
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 3. The five most serious objections, L112–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L112-L117) (R-AIN-094-F03, supports, medium-high)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Grant approval (E2, 200,000 grants per year, 1,359 seeded d…, L29–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L29-L45) (R-AIN-097-F01, supports, low)
+- R-AIN-102 [executive-synthesis.md](../../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md): [§ 7. Unresolved questions, L105–112](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L105-L112) (R-AIN-102-F05, context, medium)
+- R-COM-009 [04-development-cost-reconstruction.md](../../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md): [§ Scenarios, L106–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L106-L111) (R-COM-009-F08, context, medium)
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Nine perspectives, L247–247](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L247) (R-COM-021-F11, context, medium)
+- R-COM-054 [08-adversarial-review.md](../../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md): [§ ADV-7 Perspective: sponsor board member, L177–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L177-L183) (R-COM-054-F04, context, medium)
+- R-MIS-002 [FINAL-STATUS.md](../../../research/mission-2026-11-14/FINAL-STATUS.md): [§ Counts (refresh 2026-11-19, through PR #59) (superseded by …, L520–520](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/FINAL-STATUS.md#L520) (R-MIS-002-F08, supports, low-medium)
+- R-MIS-003 [ai-economics-replacement-analysis.md](../../../research/mission-2026-11-14/ai-economics-replacement-analysis.md): [§ Red-team corrections (wave 2A, 2026-11-14) — governing, L244–248](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L244-L248) (R-MIS-003-F04, supports, medium)
+- R-MIS-134 [g0401-g0502-ai-routing-and-per-grant.md](../../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md): [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, supports, low)
+- …and 7 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.02.02`.
+
+**Original external evidence:**
+
+- design reasoning
+- reviewer re-runs of E2
+- E10 results
+- document
+- e2 results; adversarial audit re-runs
+- Unbound public-data replay
+- Unbound public-data replay; analysis
+- Gerlings & Constantiou 2023; State Dept deck 2024; FSJ Oct 2023; arXiv 2609.20110
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-135-F07 (qualifies): Manual improvement stops being the modal winner between realization 1.0 and 0.75 against A01 routing and between 0.5 and 0.33 against assistance; NAO manual-casework ratios sit at or above these switch points and RPA ratios (0.07-0.33) below, so the ranking d…
+- R-MIS-302-F03 (qualifies): The r_A mapping is not the standard applied to automation options: a planned 20% gain realised at 10% is 0.92 as a level ratio but 0.50 as a gain ratio; workforce-level PACE delivery is about 0.63 of the business case; the range probably favours A.
+
+<a id="DAF-06.06.03"></a>
+
+### DAF-06.06.03 — Decisions that need an accountable human
+
+**Editorial purpose:** Report the decision classes that cannot be delegated.
+
+**Questions answered:**
+
+- Which decisions must a person own?
+
+**Expected findings and arguments:**
+
+- A dozen decision classes need an accountable human under the regulatory map
+- AI value concentrates at the largest sponsors because fixed project cost does not scale down
+- Automation moves authority to those who write rules and set parameters
+
+**Evidence strength:** medium (1 high, 2 medium-high, 27 medium, 20 low-medium, 14 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** mixed.
+
+**Evidence base:** 64 trace rows; 29 independent supporting documents (10 Echelon-commercial); strength ceiling medium-high.
+
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party. No sponsor's practice was observed (GAP-002).
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-06.06.03.01"></a>
+
+#### DAF-06.06.03.01 — A dozen decision classes need an accountable human under the regulatory map
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: A dozen decision classes need an accountable human under the regulatory map
+
+**Claim class:** inference. **Evidence strength:** medium (1 high, 2 medium-high, 20 medium, 12 low-medium, 8 low).
+
+**Evidence base:** 43 trace rows; 19 independent supporting documents (8 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 12. Obligations that require an accountable human decision, L188–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L188-L207) (R-AIN-043-F03, inference, medium) — Desk reading: twelve decision classes need an accountable human, including grant approval or approval of the auto-approve policy, equivalency determinations, return signatures and sanctions true-match decisions.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's review of the decision list.
+
+**Supporting research:**
+
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14) (R-MIS-005-F01, supports, medium-high); [§ 3. Failure modes, L49–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L49-L70) (R-MIS-005-F02, context, low-medium); [§ 6. Does AI reduce, redistribute or create risk overall?, L154–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L154-L161) (R-MIS-005-F10, context, medium)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ 1. The five participation categories, L16–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L16-L31) (R-AIN-030-F01, context, low-medium); [§ 5. Category 5: prohibited autonomous actions, L124–141](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L124-L141) (R-AIN-030-F04, supports, low-medium)
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Part 1: Outcome register and responsibility matrix, L46–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L46-L58) (R-COM-007-F03, context, low-medium); [§ Part 1: Outcome register and responsibility matrix, L72–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L72-L85) (R-COM-007-F04, supports, medium)
+- R-COM-013 [08-ai-native-operating-architecture.md](../../../research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md): [§ Part 6: AI-native operating architecture and AI capabilities, L5–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md#L5-L32) (R-COM-013-F01, supports, low); [§ Part 6: AI-native operating architecture and AI capabilities, L34–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md#L34-L39) (R-COM-013-F02, context, low)
+- R-MIS-240 [red-team-wave2a-ai-and-entrant.md](../../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md): [§ HIGH-3. The entrant doc and the governance doc contradict e…, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L57-L61) (R-MIS-240-F05, supports, medium-high); [§ Do the headline conclusions survive?, L194–206](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L194-L206) (R-MIS-240-F07, supports, medium)
+- R-ZBE-006 [05-activity-elimination-and-automation.md](../../../research/zero-based-operational-economics/05-activity-elimination-and-automation.md): [§ 1. Result of the challenge, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/05-activity-elimination-and-automation.md#L19) (R-ZBE-006-F02, qualifies, medium); [§ 5. What cannot be automated (current evidence), L58–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/05-activity-elimination-and-automation.md#L58) (R-ZBE-006-F05, supports, medium)
+- R-ZBE-007 [06-human-control-obligations.md](../../../research/zero-based-operational-economics/06-human-control-obligations.md): [§ 5. What this changes economically, L66–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/06-human-control-obligations.md#L66) (R-ZBE-007-F05, qualifies, medium); [§ 4. Limits of each arrangement, L60–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/06-human-control-obligations.md#L60) (R-ZBE-007-F06, context, medium)
+- R-AIN-002 [activity-classification.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md): [§ Decisions (81 decision types), L34–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md#L34-L42) (R-AIN-002-F03, supports, low-medium)
+- R-AIN-003 [outcome-model.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/outcome-model.md): [§ O-06 Evaluate and execute grant recommendations, L132–150](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/outcome-model.md#L132-L150) (R-AIN-003-F05, supports, medium)
+- R-AIN-020 [README.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/README.md): [§ Cross-cutting findings, L80–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/README.md#L80-L82) (R-AIN-020-F02, supports, low-medium)
+- R-AIN-021 [enterprise-integration-journey.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/enterprise-integration-journey.md): [§ Stage table, L19–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/enterprise-integration-journey.md#L19-L34) (R-AIN-021-F01, supports, low-medium)
+- R-AIN-025 [wf-grants.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-grants.md): [§ WF-06 Foreign grant (equivalency determination or expenditu…, L80–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-grants.md#L80-L109) (R-AIN-025-F02, context, low)
+- R-AIN-041 [governance-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md): [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, qualifies, low-medium)
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 12. Obligations that require an accountable human decision, L188–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L188-L207) (R-AIN-043-F03, supports, medium)
+- …and 21 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.03.01`.
+
+**Original external evidence:**
+
+- outcome-decisions.csv
+- IRC 4966/4967; Rev. Proc. 2018-32
+- workflows.csv
+- design derivation
+- design reasoning
+- design reasoning; IRC 4966/4967 personal manager liability
+- decision census (activity classification)
+- REG rows
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-041-F01 (qualifies): Argument: automation moves operations out of human hands (33 of 81 decision types remain human, all low-volume) and thereby concentrates authority in whoever sets thresholds, match cutoffs and agent tool scopes; unless those parameters are governed, versioned…
+- R-AIN-056-F01 (qualifies): DD-004: routine grants to listed public charities under a threshold with no flags can be approved by deterministic sponsor policy with no human touch, on the basis that section 4966(c)(1) excepts grants to 170(b)(1)(A) organisations and Rev. Proc. 2018-32 per…
+- R-ZBE-006-F02 (qualifies): Of 37 activities where a human must decide, 10 are legally required, 7 contractual, 9 uncertain and 11 not legally required (policy choices retained because they protect donors or financial integrity).
+- R-ZBE-007-F05 (qualifies): Four bounded human touchpoints remain even under full automation (grant authority, sanctions disposition, payment release, monthly sign-off), all of which can be performed by sponsor personnel rather than administrator staff.
+
+**Research limitations:** Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
+<a id="DAF-06.06.03.02"></a>
+
+#### DAF-06.06.03.02 — AI value concentrates at the largest sponsors because fixed project cost does not scale down
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: AI value concentrates at the largest sponsors because fixed project cost does not scale down
+
+**Claim class:** inference. **Evidence strength:** medium (7 medium, 6 low-medium, 2 low).
+
+**Evidence base:** 15 trace rows; 8 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 7. How this updates the AI-economics cost assumptions, L239–251](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L239-L251) (R-MIS-243-F07, inference, medium) — The model's assumed fixed AI project cost ($150k-$750k) is 1.3-45 times the median annual IT line of 742 community foundations; its labour pool is 3-8% of observed cost per grant at the largest sponsors.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Actual AI project costs and vendor prices at a mid-size sponsor.
+
+**Supporting research:**
+
+- R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 1. Bottom line, L34–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L34-L38) (R-MIS-004-F03, supports, low-medium); [§ 4.4 Fixed-cost hurdle against observed IT budgets (`fixed_c…, L171–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L171-L187) (R-MIS-004-F04, supports, medium); [§ 4.5 Shared vendor AI platform (`record_type=platform`, `pla…, L188–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L188-L211) (R-MIS-004-F05, supports, low-medium)
+- R-MIS-148 [gap19-ai-calibration.md](../../../research/mission-2026-11-14/gap19-ai-calibration.md): [§ 1. Bottom line, L28–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L28-L37) (R-MIS-148-F04, supports, low-medium); [§ 1. Bottom line, L45–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L45-L48) (R-MIS-148-F05, supports, low-medium)
+- R-CAC-033 [REV1-daf-sponsor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md): [§ 1. At my scale the savings are small and the risk is large …, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md#L11) (R-CAC-033-F01, supports, medium)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 7. The economist's check on AI productivity claims, L94–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L94-L97) (R-CDP-011-F07, supports, low-medium)
+- R-COM-027 [segment-analysis.md](../../../research/commercial-opportunity/buyer-segments/segment-analysis.md): [§ Segment table, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/buyer-segments/segment-analysis.md#L22) (R-COM-027-F03, supports, medium)
+- R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ Process table, L239–260](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L239-L260) (R-COM-037-F07, supports, medium)
+- R-COM-061 [process-economics-summary.md](../../../research/commercial-opportunity/technology-economics/process-economics-summary.md): [§ 1. Observed anchors, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/technology-economics/process-economics-summary.md#L19) (R-COM-061-F01, supports, medium)
+- R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (B) B and D held to C's standard (P-G0401-03), L89–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L89-L106) (R-MIS-133-F09, supports, low)
+- R-MIS-134 [g0401-g0502-ai-routing-and-per-grant.md](../../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md): [§ A3. Results [S], L185–201](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L185-L201) (R-MIS-134-F03, supports, low)
+- R-MIS-240 [red-team-wave2a-ai-and-entrant.md](../../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md): [§ HIGH-4. The S3 recommendation targets a segment that is mos…, L63–71](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L63-L71) (R-MIS-240-F04, supports, medium)
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 7. How this updates the AI-economics cost assumptions, L239–251](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L239-L251) (R-MIS-243-F07, supports, medium)
+- R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 7. AI in DAF operations, L216–233](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L216-L233) (R-ROOT-001-F14, supports, low-medium)
+
+**Original external evidence:**
+
+- Reviewer computation on DAFRC panel; reports 07 and 18
+- field studies (CHL-101)
+- scripts/commercial_sponsor_spend_distribution.py on 990 data; repository scenario model
+- repo AI-economics v2 scenario model
+- Monte Carlo, 10,000 draws, seed 42
+- assumed fixed cost / observed Form 990 IT medians
+- Monte Carlo with assumed platform cost $1.5-6m/yr and fee share 0.2-0.5
+- internal-model value-pool and break-even rows
+
+<a id="DAF-06.06.03.03"></a>
+
+#### DAF-06.06.03.03 — Automation moves authority to those who write rules and set parameters
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Automation moves authority to those who write rules and set parameters
+
+**Claim class:** inference. **Evidence strength:** low-medium (2 low-medium, 4 low).
+
+**Evidence base:** 6 trace rows; 3 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, inference, low-medium) — Design argument in a commissioning-party requirements document: with 33 of 81 decision types left human, authority concentrates in whoever sets thresholds, match cut-offs and tool scopes. Not observed.
+
+**Evidence basis:** editorial
+
+**Would change if:** Observation of rule-change governance at an automated sponsor.
+
+**Supporting research:**
+
+- R-AIN-041 [governance-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md): [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, supports, low-medium); [§ 7. Concentration-of-authority analysis, L95–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L95-L108) (R-AIN-041-F04, supports, low)
+- R-AIN-039 [continuous-improvement-system.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md): [§ 4. Guarantees that learning cannot weaken safeguards, L62–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md#L62-L69) (R-AIN-039-F01, context, low)
+- R-AIN-081 [cap-governance-oversight.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-governance-oversight.md): [§ Capability: governance and oversight, L18–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-governance-oversight.md#L18-L26) (R-AIN-081-F01, context, low-medium)
+- R-AIN-087 [xw-governance-and-learning.md](../../../research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-governance-and-learning.md): [§ XW-24 Policy compiler change: from law change to deployed, …, L7–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-governance-and-learning.md#L7-L45) (R-AIN-087-F01, supports, low)
+- R-AIN-099 [integrated-process-architecture.md](../../../research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md): [§ 6. Organizational architecture (zero-based), L156–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md#L156-L179) (R-AIN-099-F02, supports, low)
+
+**Original external evidence:**
+
+- design
+- decision census (activity classification)
+- design reasoning
+
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
+*Relocated from Part 7 (DAF-07 — Economics of sponsorship and administration) (identifier unchanged). Scale economics rests almost wholly on models built for the commissioning party (88% of supporting rows). Part 7 keeps a bounded summary that gives break-even as a range across named models, with a pointer.*
+
+<a id="DAF-07.05"></a>
+
+## DAF-07.05 — Scale economics
+
+**Editorial purpose:** Explain why scale matters, using models only as labelled illustration.
+
+**Questions answered:**
+
+- Why does a flat basis-point price misfit both small and large accounts?
+- What sets the minimum viable scale?
+- Does automation change the economics?
+
+**Expected findings and arguments:**
+
+- The unit mismatch
+- Fixed obligations and minimum scale
+- What automation changes
+
+**Estimated length:** 2,000 words.
+
+**Contradictory and qualifying evidence:** Three model families give break-even at 20 basis points and a $250,000 mean balance of $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled and none governs (CON-014, CON-027).; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 89% for this chapter. Break-even figures are outputs of models built for the commissioning party at an owner-assumed price of 20 basis points; no input is measured (GAP-002). Two reviewers would cut the chapter to a short labelled box and move the body to DAF-11.04 and DAF-AP.07; it is kept here, labelled, under narrative rule 6.
+
+**Depends on:** [DAF-07.03](../../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../../report/outline/parts/DAF-07.md#DAF-07.04)
+
+<a id="DAF-07.05.01"></a>
+
+### DAF-07.05.01 — The unit mismatch
+
+**Editorial purpose:** Show that revenue is priced on assets while cost follows accounts and activity.
+
+**Questions answered:**
+
+- Why does a flat basis-point price misfit both small and large accounts?
+
+**Expected findings and arguments:**
+
+- Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+- Sponsors averaging under $10,000 per account hold most accounts and almost no assets
+- In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+
+**Evidence strength:** low-medium (3 high, 5 medium-high, 16 medium, 11 low-medium, 18 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+
+**Evidence base:** 53 trace rows; 24 independent supporting documents (18 Echelon-commercial); strength ceiling medium-high.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
+**Recommended exhibits:** EXH-034 Accounts against assets by average balance (bar chart)
+
+**Synthesised insights (inference):** [SYN-003](../../reviews/cross-disciplinary-synthesis.md#SYN-003)
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
+
+<a id="DAF-07.05.01.01"></a>
+
+#### DAF-07.05.01.01 — Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+
+**Claim class:** inference. **Evidence strength:** low-medium (3 medium-high, 9 medium, 6 low-medium, 6 low).
+
+**Evidence base:** 24 trace rows; 12 independent supporting documents (10 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, estimate, medium-high) — Measured part: community-foundation cost follows total assets (elasticity 0.78); DAF terms fall to 0.03. That cost follows accounts and grants is a model premise (R-COM-051-F03), not measured.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Activity-based costing at one administrator.
+
+**Supporting research:**
+
+- R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high); [§ 3.2 Levels by size band, FY2024 (medians; FY2024 corrected …, L190–193](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L190-L193) (R-MIS-083-F06, supports, medium-high); [§ 3.5 Grants processed per employee, FY2024 (stated counts) […, L255–276](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L255-L276) (R-MIS-083-F07, context, medium)
+- R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [§ Results (mixed sponsors, typical contracts, base), L27–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L27-L34) (R-CAC-098-F01, supports, medium); [§ Hiring triggers, L59–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L59) (R-CAC-098-F02, supports, medium)
+- R-COM-050 [04-activity-cost-and-capacity.md](../../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md): [§ ACT-2 What is observed vs assumed, L75–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L75-L88) (R-COM-050-F02, supports, medium-high); [§ ACT-10 Workload tails, L283–301](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L283-L301) (R-COM-050-F09, supports, low-medium)
+- R-COM-051 [05-financial-model-and-sensitivity.md](../../../research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md): [§ 4. Price sensitivity, L92–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L92-L109) (R-COM-051-F03, supports, medium); [§ 3. Break-even and target-margin assets, L65–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L65) (R-COM-051-F05, qualifies, low-medium)
+- R-COM-055 [09-requirements-transfer-candidates.md](../../../research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md): [§ Integrator candidates, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md#L14) (R-COM-055-F01, context, medium); [§ Integrator candidates, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md#L19) (R-COM-055-F05, supports, low-medium)
+- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 1. Productive human hours by scale (PG-HNW, 1 sponsor, full…, L20–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L20) (R-ZBE-011-F02, supports, low); [§ 4. Sponsor count is a first-order driver, L49–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L49) (R-ZBE-011-F05, supports, low)
+- R-CAC-043 [REV3-financial-systems-architect.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-financial-systems-architect.md): [§ Challenges, L38–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-financial-systems-architect.md#L38) (R-CAC-043-F01, qualifies, low-medium)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sensitivity to size, volume and exceptions (min / median / …, L39–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L39-L49) (R-CAC-099-F02, supports, medium)
+- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ 1. Model structure and evidence discipline, L138–141](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L138-L141) (R-CAD-021-F10, context, medium)
+- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 4. Where the cost concentrates, L64–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L64-L73) (R-CDP-010-F02, supports, low)
+- R-COM-011 [06-workload-driven-staffing.md](../../../research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md): [§ Part 4: Workload-driven staffing (replacing prior triggers), L103–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md#L103-L111) (R-COM-011-F05, qualifies, low)
+- R-COM-059 [results.md](../../../research/commercial-opportunity/servicing-economics/model/out/results.md): [§ Unit economics per account-year by archetype (ops labour at…, L11–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/model/out/results.md#L11-L30) (R-COM-059-F01, supports, low-medium)
+- R-DOC-003 [02-policy-fees-service-and-governance-v0.1.md](../../../docs/administration/02-policy-fees-service-and-governance-v0.1.md): [§ Administration operating economics, L64–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/administration/02-policy-fees-service-and-governance-v0.1.md#L64-L69) (R-DOC-003-F02, context, low)
+- R-FIS-010 [09-ECONOMIC-ANALYSIS.md](../../../research/file-ingestion-and-straight-through-processing/09-ECONOMIC-ANALYSIS.md): [§ 3. Findings, L123–131](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/09-ECONOMIC-ANALYSIS.md#L123-L131) (R-FIS-010-F01, supports, low)
+- …and 3 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.01.01`.
+
+**Original external evidence:**
+
+- Reviewer experience claim
+- Zero-based model
+- Zero-based factor grid
+- sponsor annual reports and Form 990s
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- generic assumed parameters
+- sponsor-published grant and account counts
+- activity model with assumed archetype mix
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-043-F01 (qualifies): A single internal ledger does not reduce custodian, bank and payment-rail reconciliation breaks, which are the ones that consume controller time and which increase in a multi-rail design; close effort scales with external counterparty feeds rather than accoun…
+- R-COM-011-F05 (qualifies): Real drivers replace ratios: accounting scales with sponsor books, feed sources and break rates, not accounts (break work under 0.4 FTE even at 50,000 accounts; roughly 60-75 sponsor books per controller-year); integration scales with distinct counterparties …
+- R-COM-051-F05 (qualifies): More sponsors cost more: each added sponsor brings about 324 hours a year of sponsor-level work, about $40k of step cost and about $105k of onboarding, so at equal assets 20 sponsors break even near $3B against about $1.5B for five.
+- R-MIS-083-F02 (qualifies): Community-foundation cost follows the size of the whole foundation, not its DAF book: once total assets enter the model they carry the elasticity (0.78) and the DAF terms fall to 0.03.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 13 of 16 supporting rows are from those packages. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
+<a id="DAF-07.05.01.02"></a>
+
+#### DAF-07.05.01.02 — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
+
+**Editorial purpose:** Establish, qualify or reject this fact within 'The unit mismatch', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Sponsors averaging under $10,000 per account hold most accounts and almost no assets
+
+**Claim class:** observation. **Evidence strength:** medium (3 high, 2 medium-high, 1 medium, 1 low-medium, 1 low).
+
+**Evidence base:** 8 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Distribution of accounts and balances, L96–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (R-COM-048-F02, direct-observation, medium-high) — Sponsors averaging under $10k per account hold 61% of reported DAF accounts and 0.1% of assets (Schedule D account counts and values).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Reclassification of processor accounts on later returns.
+
+**Supporting research:**
+
+- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Distribution of accounts and balances, L96–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (R-COM-048-F02, supports, medium-high)
+- R-MIS-029 [b4026-0601-01-p0503-ojc-groundswell.md](../../../research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md): [§ 4.1 What the amended TY2024 return says [F], L212–223](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md#L212-L223) (R-MIS-029-F06, supports, high)
+- R-MIS-040 [b40n13-03-g1913-03-schema-and-processor-accounts.md](../../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md): [§ 0. Answers, L37–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md#L37-L39) (R-MIS-040-F03, supports, high)
+- R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 3.4 Daffy (Daffy Charitable Fund, powered by Aside Inc.), L178–204](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L178-L204) (R-MIS-088-F08, supports, low-medium)
+- R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 1.1 Givinga: one sponsor, a technology company, many channe…, L39–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L39-L60) (R-MIS-224-F01, supports, high)
+- R-MIS-242 [regulation-market-structure-portability.md](../../../research/mission-2026-11-14/regulation-market-structure-portability.md): [§ Bounded share [C], L117–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/regulation-market-structure-portability.md#L117-L127) (R-MIS-242-F05, supports, medium)
+- R-ROOT-030 [daf-market-demand-and-evidence-gaps-2026-11-11.md](../../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md): [§ 2. Account-level longitudinal evidence makes the case for a…, L45–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-market-demand-and-evidence-gaps-2026-11-11.md#L45-L52) (R-ROOT-030-F03, context, medium-high)
+- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 2. Assets are not a sufficient predictor of workload, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L26-L35) (R-ZBE-011-F03, context, low)
+
+**Original external evidence:**
+
+- Schedule D account counts and values
+- Groundswell amended Form 990 TY2024
+- AOGF, Givinga and PayPal Giving Fund Form 990s
+- IRS e-file XML objects 202503179349301975 (amended) and 202522379349301497 (original)
+- Arithmetic on DAFRC dataset
+- DAFRC 2024 National Study [B03,B16]
+- programmes-and-mixes.csv
+
+<a id="DAF-07.05.01.03"></a>
+
+#### DAF-07.05.01.03 — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+
+**Claim class:** estimate. **Evidence strength:** low (6 medium, 4 low-medium, 11 low).
+
+**Evidence base:** 21 trace rows; 12 independent supporting documents (12 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 6. Conditions under which the numbers fail, L63–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L63-L69) (R-CDP-016-F06, estimate, low) — Model output: basis-point-priced administration fails at average balances near about $141k and at fees of 10 bps or less. The filing-derived means ($97,680; $124,808) are in no traced finding.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An operator's actual cost per account; the mean-balance finding traced to this item.
+
+**Supporting research:**
+
+- R-COM-051 [05-financial-model-and-sensitivity.md](../../../research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md): [§ 4. Price sensitivity, L107–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L107-L108) (R-COM-051-F04, supports, medium); [§ Starting assets needed to stay at break-even (or 10% margin…, L160–160](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L160) (R-COM-051-F07, supports, low-medium)
+- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 2. Assets are not a sufficient predictor of workload, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L26-L35) (R-ZBE-011-F03, supports, low); [§ 3. The same assets at different balances (full administrati…, L39–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L39-L45) (R-ZBE-011-F04, supports, low)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sensitivity to size, volume and exceptions (min / median / …, L39–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L39-L49) (R-CAC-099-F02, supports, medium)
+- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Implications for Unbound, L807–812](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L807-L812) (R-CAD-021-F06, supports, low)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 6. Sensitivity (tornado, MD-5, 20 bps), L83–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L83-L92) (R-CDP-011-F06, supports, low)
+- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 6. Conditions under which the numbers fail, L63–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L63-L69) (R-CDP-016-F06, supports, low)
+- R-CDP-033 [results.md](../../../research/competitive-displacement/data/model-outputs/results.md): [§ 3. Break-even by balance (base; 5 sponsors), L49–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/model-outputs/results.md#L49-L73) (R-CDP-033-F02, supports, low)
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ COM summary, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L39) (R-COM-015-F03, supports, low-medium)
+- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Scenario matrix (model section 13; 20 bps unless stated; 5 …, L48–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L48-L60) (R-COM-019-F05, context, low)
+- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 11. Pricing structures on F5 (50 min, 5 sponsors), L353–388](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L353-L388) (R-COM-025-F04, supports, low)
+- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Integrator conclusions, L19–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L19-L22) (R-COM-048-F05, supports, medium)
+- R-COM-054 [08-adversarial-review.md](../../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md): [§ ADV-6 Perspective: sponsor CFO, L164–171](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L164-L171) (R-COM-054-F02, supports, medium)
+- R-COM-059 [results.md](../../../research/commercial-opportunity/servicing-economics/model/out/results.md): [§ Contractual minimum fee that stops a single sponsor losing …, L1379–1400](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/model/out/results.md#L1379-L1400) (R-COM-059-F02, supports, low-medium)
+- R-MIS-102 [direction-donor-behaviour-crises.md](../../../research/mission-2026-11-14/direction-donor-behaviour-crises.md): [§ 1.1 Fidelity Charitable, the only multi-year first-party pa…, L44–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L44-L55) (R-MIS-102-F02, context, medium)
+- …and 5 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.01.03`.
+
+**Original external evidence:**
+
+- Zero-based factor grid
+- ECO model scripts/economic_model.py; data/economic-parameters.csv
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- F# model (data/model-outputs/results.md)
+- F# model
+- scripts/sponsor_value.py on 990 opex and fee schedules; assumed replaceable shares
+- integrated model
+- model
+
+**Contradictory and qualifying evidence:** 
+
+- R-ROOT-030-F04 (qualifies): NPT FY2025: median DAF balance about $79,700 versus mean about $2.7 million across about 20,561 accounts, so mean-based customer value models overstate ordinary account economics.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 16 supporting rows are model outputs. The models use $141,000, $250,000 and $300,000 as balance inputs; the filing means are $97,680 (all corrected accounts), $124,808 (ongoing-advisory basis, 2.59m accounts) and $410,174 (excluding two workplace-giving sponsors); the mismatch is registered as a contradiction.
+
+<a id="DAF-07.05.02"></a>
+
+### DAF-07.05.02 — Fixed obligations and minimum scale
+
+**Editorial purpose:** Identify the fixed costs that set minimum scale.
+
+**Questions answered:**
+
+- What sets the minimum viable scale?
+
+**Expected findings and arguments:**
+
+- In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+- Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+
+**Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 84 trace rows; 29 independent supporting documents (17 Echelon-commercial); strength ceiling medium.
+
+**Contradictory and qualifying evidence:** Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed), [CON-049](../../evidence/contradictory-evidence.md#CON-049) (resolved).
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Break-even figures are modelled for a hypothetical firm at an owner-assumed price.
+
+**Recommended exhibits:** EXH-035 Modelled break-even assets by model, mean balance and cost basis (model outputs) (grouped range chart with bridge panel)
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
+
+<a id="DAF-07.05.02.01"></a>
+
+#### DAF-07.05.02.01 — In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+
+**Claim class:** inference. **Evidence strength:** low (3 high, 27 medium, 24 low-medium, 6 low).
+
+**Evidence base:** 60 trace rows; 25 independent supporting documents (13 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, estimate, low-medium) — Model output: labour at 50.7 minutes is about $55 of $877 revenue per account-year; break-even moves only from $0.98bn to $0.92bn at zero human minutes; fixed control and engineering cost sets the floor.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An operator's audited fixed-cost base.
+
+**Supporting research:**
+
+- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ 2. Cost categories, separated (S3 → first customer, base un…, L70–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L70-L89) (R-CAC-003-F03, context, low-medium); [§ 2. Cost categories, separated (S3 → first customer, base un…, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L76) (R-CAC-003-F04, supports, medium); [§ 3. Which prior assumptions were conventional-organization a…, L108–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L108-L115) (R-CAC-003-F05, supports, medium)
+- R-CAC-095 [02-minimum-operating-configuration.md](../../../research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md): [§ Infrastructure (Echelon Foundry, entity E1), L6–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L6-L21) (R-CAC-095-F01, supports, medium); [§ Mandatory versus contractual, L39–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L39-L42) (R-CAC-095-F02, supports, medium); [§ Organisational obligations, L24–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L24-L36) (R-CAC-095-F03, supports, medium)
+- R-COM-012 [07-minimum-viable-organization.md](../../../research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md): [§ Findings, L34–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L34-L39) (R-COM-012-F01, supports, low); [§ Findings, L40–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L40-L57) (R-COM-012-F02, supports, low-medium); [§ Findings, L43–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L43-L50) (R-COM-012-F03, supports, low-medium)
+- R-COM-049 [03-organization-and-budget.md](../../../research/commercial-opportunity/servicing-economics/03-organization-and-budget.md): [§ Reconciliation against existing $1,177,750, L424–444](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L424-L444) (R-COM-049-F01, context, medium); [§ Reconciliation against existing $1,177,750, L435–436](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L435-L436) (R-COM-049-F02, supports, medium); [§ Model B budget: lean independent (5 core, existing structur…, L159–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L159-L205) (R-COM-049-F04, supports, medium)
+- R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [§ Why the Monte Carlo hires earlier, L47–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L47-L51) (R-CAC-098-F03, supports, medium); [§ What is not justified, L64–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L64-L69) (R-CAC-098-F05, qualifies, low-medium)
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, supports, low-medium); [§ Summary, L26–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L26-L27) (R-COM-007-F05, supports, low)
+- R-COM-009 [04-development-cost-reconstruction.md](../../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md): [§ Scenarios, L99–104](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L99-L104) (R-COM-009-F05, supports, medium); [§ Deferrable capabilities, L119–136](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L119-L136) (R-COM-009-F07, supports, low-medium)
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 3.1 Primary-source minimums (facts), L24–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L24-L41) (R-MIS-006-F01, supports, high); [§ 3.3 Minimum operating capabilities (whoever provides them), L49–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L49-L61) (R-MIS-006-F02, supports, medium)
+- R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F04, context, high); [§ 9. Reading [I], L324–331](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L324-L331) (R-MIS-125-F08, context, medium)
+- R-ZBE-033 [control-obligations-notes.md](../../../research/zero-based-operational-economics/data/evidence/control-obligations-notes.md): [§ (4) Minimum named roles for a TPA, and whether they can be …, L113–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L113-L129) (R-ZBE-033-F06, context, medium); [§ Minimum independent control coverage: one TPA, one sponsor, L184–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L184-L186) (R-ZBE-033-F08, qualifies, low-medium)
+- R-AIN-010 [F-finance-accounting-treasury.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/F-finance-accounting-treasury.md): [§ 4 Proposed AI-native operating model, L71–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/F-finance-accounting-treasury.md#L71-L106) (R-AIN-010-F03, supports, low-medium)
+- R-AIN-014 [J-human-resources-and-org-development.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/J-human-resources-and-org-development.md): [§ 3. Legal and risk constraints, L32–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/J-human-resources-and-org-development.md#L32-L53) (R-AIN-014-F04, supports, low)
+- R-AIN-019 [organization-model.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md): [§ 4. Minimum staffing by scale, L52–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md#L52-L69) (R-AIN-019-F01, supports, low-medium)
+- R-AIN-040 [control-framework.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md): [§ 3. Segregation-of-duties invariants, L34–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md#L34-L50) (R-AIN-040-F01, supports, low-medium)
+- …and 32 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.02.01`.
+
+**Original external evidence:**
+
+- design reasoning (DD-006)
+- design reasoning; organization-model section 4
+- design reasoning from segregation-of-duties pairs
+- organization model section 4
+- scale-results.csv
+- strategic synthesis A10; 09 model
+- 2026 vendor price guides, Azure retail API, assumption registers
+- Nacha Operating Rules Article One s1.2.2; Unbound requirement CNV-PAY-001
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-004-F05 (qualifies): Sponsor-scale assurance inputs (legal $200k, audit $120k, insurance $150k) entered the vendor floor behind Unbound's $217/fund break-even at 25k funds, overstating a licensor's cost by roughly $0.2-0.4M a year.
+- R-CAC-098-F05 (qualifies): No CPA is legally required on the vendor side because the controller sign-off is the sponsor's; a salaried executive team, dedicated security officer, CFO and separate support desk (before about 50 licensing customers) are not justified by any workload or rul…
+- R-ZBE-008-F03 (qualifies): The organisation's recurring cost is set by platform engineering and assurance, not account volume, until about 5,000 accounts.
+- R-ZBE-012-F01 (qualifies): First hires in the model are not operations staff: four engineers and a compliance owner are needed from the first account (platform workload ~3,500-4,100 h/yr, author-plus-two approval, on-call); the first dedicated operations employees (a pair) come at abou…
+- R-ZBE-017-F03 (qualifies): Recurring engineering to maintain, review, secure and operate the software (~1,700-1,900 hours a year at small scale) is the largest single block of the modelled minimum operating cost; review, not authorship, is the bottleneck for AI-generated code.
+- R-ZBE-024-F05 (qualifies): Engineering labour was the main underestimate: keep-the-lights-on engineering rose from ~1,700 hours (2 FTE) to ~4,100 hours (4 FTE) after defect correction, integration upkeep, regulatory change and patching were added.
+- R-ZBE-028-F03 (qualifies): The cost floors, not variable minutes, hold the money: platform engineering ~$0.9M (4 FTE), compliance staffed to the December peak ~$0.25M, assurance/insurance/counsel ~$0.3M, and ~870-1,190 vendor hours per small sponsor.
+- R-ZBE-033-F08 (qualifies): With sponsor personnel as grant delegate, payment releaser, controller and user-control performer, the administrator side needs no dedicated full-time control staff, only fractional compliance, security and controllership owners plus enough engineers for inde…
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 40 of 42 supporting rows are from those packages.
+
+<a id="DAF-07.05.02.02"></a>
+
+#### DAF-07.05.02.02 — Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+
+**Claim class:** estimate. **Evidence strength:** low (4 medium, 3 low-medium, 17 low).
+
+**Evidence base:** 24 trace rows; 6 independent supporting documents (6 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ Designs evaluated, L24–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30) (R-COM-012-F04, estimate, low) — One model: break-even at 20 bps, five sponsors, $250k balance, $1.05bn-$2.03bn by design. No model governs (CON-014, CON-027); the $0.33bn model is traced only as contradicting.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation of the models; an operator's actual costs.
+
+**Supporting research:**
+
+- R-CAC-100 [07-commercial-models.md](../../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md): [§ Break-even prices (what each customer must pay; mixed spons…, L41–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L41-L47) (R-CAC-100-F01, context, medium); [§ Full-service administration by fee (persistent cash break-e…, L25–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34) (R-CAC-100-F02, contradicts, medium)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L7) (R-CDP-011-F02, supports, low); [§ 2. Break-even average billable assets, L29–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L29-L42) (R-CDP-011-F05, qualifies, low)
+- R-COM-012 [07-minimum-viable-organization.md](../../../research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md): [§ Designs evaluated, L24–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30) (R-COM-012-F04, supports, low); [§ Conditions, L59–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L59-L67) (R-COM-012-F05, qualifies, low)
+- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Scenario matrix (model section 13; 20 bps unless stated; 5 …, L46–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60) (R-COM-019-F01, supports, low); [§ Findings, L67–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L67-L72) (R-COM-019-F04, qualifies, low)
+- R-ZBE-001 [00-executive-findings.md](../../../research/zero-based-operational-economics/00-executive-findings.md): [§ The answer in one paragraph, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L7) (R-ZBE-001-F01, supports, low); [§ What would have to be true for a materially smaller operati…, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L76) (R-ZBE-001-F06, supports, low)
+- R-ZBE-019 [18-break-even-analysis.md](../../../research/zero-based-operational-economics/18-break-even-analysis.md): [§ 3. Full administration at 20 bps — by sponsor size ($250k b…, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/18-break-even-analysis.md#L26-L33) (R-ZBE-019-F02, qualifies, low); [§ 6. Uncertainty (Monte Carlo, 200 draws, one sponsor, balanc…, L47–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/18-break-even-analysis.md#L47-L53) (R-ZBE-019-F04, qualifies, low)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Update (2026-11-21, governing): 31 agent families (OUTSTAND…, L207–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L207) (R-AIN-045-F04, qualifies, low-medium)
+- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F06, context, low-medium)
+- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L28) (R-CAC-093-F05, contradicts, medium)
+- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 1. Break-even assets at 5-30 bps (AI-native administration,…, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L5-L14) (R-CDP-016-F01, supports, low)
+- R-COM-008 [03-three-layer-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md): [§ Part 1: incremental answers, L121–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md#L121) (R-COM-008-F05, method, medium)
+- R-COM-016 [11-capital-minimization-strategies.md](../../../research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md): [§ Findings, L46–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md#L46) (R-COM-016-F02, qualifies, low)
+- R-COM-023 [18-executive-findings.md](../../../research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md): [§ The 20 executive questions, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L39) (R-COM-023-F03, qualifies, low)
+- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 2. Outcome-designed organizations: fixed cost and control f…, L21–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L21-L30) (R-COM-025-F02, supports, low)
+- …and 4 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.02.02`.
+
+**Original external evidence:**
+
+- break-even.csv
+- Zero-based model
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- F# model (data/model-outputs/results.md)
+- arithmetic on model contribution margin
+- integrated model section 3
+- integrated model section 11
+- integrated model
+
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed).
+
+- R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
+- R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
+- R-CAC-100-F02 (contradicts): Persistent cash break-even for full-service administration: never at 5 bps; 5 customers and $0.67B at 10 bps; 2 customers and $0.33B at 15-30 bps; with small foundations only it never breaks even even at 20 bps.
+- R-CDP-011-F05 (qualifies): Below 15 bps conventional and workflow-automated administration never or barely break even; at 10 bps AI-native needs $6.6B base ($10.2B P50) and the fee fails to cover variable cost in 20-25% of draws.
+- R-COM-012-F05 (qualifies): Under a value-based price at high balances (about 7 bps), no organisation design breaks even below about $3.8B.
+- R-COM-016-F02 (qualifies): At $1.5B under administration no AI-native path earns a 15% cost of capital (NPV negative); growth to $3.0B is needed and even then only the founder-led path is NPV-positive (+$1.44M). Capital minimisation lowers the entry ticket, not the scale required.
+- R-COM-019-F04 (qualifies): Decisive variables in order: buyer price at high balances (7 bps puts break-even above $3.8B); platform scope and engineering staffing ($0.6-1.0B swing); December capacity; build productivity multiple; handling minutes (halving them moves break-even by only a…
+- R-COM-023-F03 (qualifies): Theoretical lower bound of servicing cost: variable about 12 minutes per account-year (~$13 labour) plus $30-40 external cost; fixed about $1.5M a year plus platform ($0.7M minimum to $1.8M full scope); lower-bound break-even about $1.0B operating and about $…
+
+**Research limitations:** Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.
+
+<a id="DAF-07.05.03"></a>
+
+### DAF-07.05.03 — What automation changes
+
+**Editorial purpose:** State what redesign and AI do to cost in the models.
+
+**Questions answered:**
+
+- Does automation change the economics?
+
+**Expected findings and arguments:**
+
+- Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
+- In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
+- None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
+- Licensing a platform transfers work to the sponsor rather than removing it
+
+**Evidence strength:** low (1 medium-high, 14 medium, 28 low-medium, 41 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 84 trace rows; 30 independent supporting documents (17 Echelon-commercial); strength ceiling medium-high.
+
+**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Single model family; inputs shared across the models.
+
+**Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-07.05.03.01"></a>
+
+#### DAF-07.05.03.01 — Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
+
+**Claim class:** estimate. **Evidence strength:** low (3 medium, 16 low-medium, 22 low).
+
+**Evidence base:** 41 trace rows; 20 independent supporting documents (12 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, estimate, low) — Model output: AI on residual exceptions is about $11 of about $194 saved per account-year (about 6%); another model has AI alone cutting 260 minutes to 124 (R-COM-050-F01). Order-dependent.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured minutes under each change applied in a fixed order.
+
+**Supporting research:**
+
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L9–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L9-L22) (R-COM-007-F01, supports, low); [§ Summary, L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L28) (R-COM-007-F06, qualifies, low); [§ Part 2: Work elimination, L108–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L108-L119) (R-COM-007-F07, supports, low)
+- R-AIN-086 [README.md](../../../research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md): [§ Categories of work eliminated across the enterprise, L45–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md#L45-L68) (R-AIN-086-F01, supports, low); [§ Cross-cutting findings for other deliverables, L131–149](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md#L131-L149) (R-AIN-086-F03, qualifies, low-medium)
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L7) (R-CAC-011-F01, supports, low); [§ 10. Costs that cannot realistically be eliminated, L191–201](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L191-L201) (R-CAC-011-F12, qualifies, low-medium)
+- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 2. Events (base values; MD-1 conventional vs MD-5 AI-native), L56–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L56) (R-CDP-010-F01, supports, low); [§ 6. Can input design eliminate whole categories?, L79–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L79-L90) (R-CDP-010-F07, supports, low)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 1. Seven operating modes (base; 5 sponsors), L15–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L15-L23) (R-CDP-011-F01, supports, low); [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, supports, low)
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Hidden cost ledger, L134–166](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L134-L166) (R-COM-021-F04, qualifies, low-medium); [§ Hidden cost ledger, L168–173](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L168-L173) (R-COM-021-F05, qualifies, low-medium)
+- R-AIN-002 [activity-classification.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md): [§ Disposition, L17–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md#L17-L32) (R-AIN-002-F02, supports, low-medium)
+- R-AIN-020 [README.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/README.md): [§ The rule: change the mechanism, not the names, L5–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/README.md#L5-L20) (R-AIN-020-F01, supports, low-medium)
+- R-AIN-039 [continuous-improvement-system.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md): [§ 5. Improvement recommendation engine: eliminate before acce…, L71–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md#L71-L87) (R-AIN-039-F02, context, low-medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 4. Cost composition and sensitivity, L86–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L86-L116) (R-AIN-045-F06, supports, low-medium)
+- R-AIN-093 [agent-opportunity-catalog.md](../../../research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md): [§ 1. Where AI reasoning helps, and where it must not decide, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md#L24-L29) (R-AIN-093-F01, supports, low-medium)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Specialist capacity (E6), L66–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L66-L70) (R-AIN-097-F07, supports, low)
+- R-CAC-058 [events-by-party.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md): [L1–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md#L1-L7) (R-CAC-058-F01, context, low-medium)
+- R-CAC-059 [events-categories.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md): [L1–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md#L1-L5) (R-CAC-059-F01, method, low-medium)
+- …and 20 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.01`.
+
+**Original external evidence:**
+
+- legacy-activity-classification.csv; ActivityCensusTests
+- design reasoning over inferred legacy practice
+- industry report section 7 [I]
+- cost-lines.csv; sensitivity-100k.csv
+- design analysis
+- E6 results
+- Recomputation of Phase II event-model assumptions
+- FIE B-005, B-009
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-086-F03 (qualifies): Work moved rather than eliminated is common and must be priced (recipient enrolment effort, reliance risk on upstream identity, network governance, auditor methodology change, platform concentration); three workflows depend on counterpart adoption rather than…
+- R-CAC-011-F12 (qualifies): Adjacent financial industries keep 5-15% exceptions after decades of automation and 99% straight-through processing has no precedent; audit preparation (~7,200 minutes per sponsor-year) is held unchanged until an auditor walkthrough.
+- R-CAC-088-F01 (qualifies): Modelled system cost per account-year ($118 base) is most sensitive to exception rates and grant activity ($72-190) and to labour rate ($84-162); AI processing cost moves it by only $4.
+- R-CDP-006-F04 (qualifies): Adding automated evidence collection lowers human hours by about 30% but raises total cost at this volume, because extra connectors cost more to maintain than the labour they save.
+- R-COM-007-F06 (qualifies): Every new sponsor starts in pre-delegation: without board delegation, three-person release and 100% calibration review add about 14 minutes per account-year, so year-1 handling is about 45-75 minutes, not 30.
+- R-COM-008-F06 (qualifies): Without a platform that supports board-delegated straight-through handling, the same servicer costs +$0.94M/yr (AI-enhanced) to +$2.70M/yr (conventional) at R; this value rests on unmeasured levers and on sponsor boards and auditors accepting deterministic re…
+- R-COM-011-F01 (qualifies): The modelled floor of servicer human work is about 11.7 minutes per account-year at market mix, of which about 9 are legal, independence or control work (exception decisions, sanctions dispositions, expenditure-responsibility review, complex-gift packets, dua…
+- R-COM-014-F01 (qualifies): Coordination overhead is assumed at 12.0 hours per FTE-week for a conventional small firm (range 8-14) and 4.75 for an AI-native design, but because the previous model's 1,520 productive hours already deducted about 6 hours a week, the incremental gain is onl…
+
+**Research limitations:** Order-of-attribution problem: one model (R-COM-050) cuts conventional handling from 260 to 124 minutes with AI alone before redesign; the other (R-CDP-011) credits $11 of $194 per account-year to AI after redesign. Neither order is evidenced; the models share inputs and are not independent corroboration. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
+<a id="DAF-07.05.03.02"></a>
+
+#### DAF-07.05.03.02 — In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'What automation changes', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
+
+**Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 5 medium, 7 low-medium, 6 low).
+
+**Evidence base:** 19 trace rows; 9 independent supporting documents (5 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, estimate, low-medium) — Model output: zero human minutes lowers break-even assets only from $0.98bn to $0.92bn. That incumbents would keep the saving as margin is analyst expectation (R-COM-018-F02).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Observed incumbent price changes after automation.
+
+**Supporting research:**
+
+- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 4. Where the cost concentrates, L73–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L73) (R-CDP-010-F03, supports, low); [§ 5. Successful versus failed events, L77–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L77) (R-CDP-010-F05, context, low); [§ 3. Expertise, controls and external costs, L58–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L58-L60) (R-CDP-010-F06, supports, low-medium)
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, supports, low-medium); [§ Challenge to previous conclusions and to the new premise, L140–144](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L140-L144) (R-COM-007-F08, supports, low-medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 4. Cost composition and sensitivity, L86–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L86-L116) (R-AIN-045-F06, supports, low-medium)
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, qualifies, low)
+- R-CAC-027 [26-final-recommendations.md](../../../research/competitive-advantage-creation/26-final-recommendations.md): [§ Answers to the executive questions, L118–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/26-final-recommendations.md#L118-L125) (R-CAC-027-F05, supports, medium)
+- R-CAC-036 [REV2-ai-productivity-economist.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md): [§ 5. Baumol and the real-terms horizon (P3-CHL-REV2033, mediu…, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md#L47) (R-CAC-036-F03, supports, low)
+- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L23–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L23-L26) (R-CAC-093-F03, context, medium)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, qualifies, medium)
+- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Summary, L37–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L37-L41) (R-CAD-021-F04, context, low)
+- R-COM-018 [13-incumbent-replication-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md): [§ Part 4: incumbent replication, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md#L31) (R-COM-018-F02, supports, low-medium)
+- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Findings, L73–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L73-L75) (R-COM-019-F02, supports, low)
+- R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (g) Incumbent competitive-response options and cost to matc…, L174–192](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L174-L192) (R-COM-047-F09, supports, medium)
+- R-COM-053 [07-market-entry-strategy.md](../../../research/commercial-opportunity/servicing-economics/07-market-entry-strategy.md): [§ 3. Competitive response, L63–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/07-market-entry-strategy.md#L63-L82) (R-COM-053-F02, supports, low-medium)
+- R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 7. Implications for the entrant strategy (vendor or network…, L260–275](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L260-L275) (R-MIS-004-F07, supports, low-medium)
+- …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.02`.
+
+**Original external evidence:**
+
+- cost-lines.csv; sensitivity-100k.csv
+- Phase II MD-5/MD-6 modes
+- Report 10 event model
+- Reviewer reasoning
+- Zero-based model
+- ECO model scripts/economic_model.py; data/economic-parameters.csv
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- parameters.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-011-F10 (qualifies): Technology-only licensing moves all residual work (~53 minutes) to the sponsor at x1.4 efficiency (~74 minutes); system cost rises to $197 vs $167 per account for AI-native administration, so the vendor's low variable cost is a transfer, not a saving.
+- R-CAC-099-F03 (qualifies): Sponsor-borne cost outside the vendor's price at ten mixed customers is about $911k a year under licensing, $480k under limited operations and $390k under full service, covering reserved decisions, payment rails at about $0.50 per transaction, own audit and m…
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
+
+<a id="DAF-07.05.03.03"></a>
+
+#### DAF-07.05.03.03 — None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'What automation changes', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
+
+**Claim class:** estimate. **Evidence strength:** low (4 medium, 5 low-medium, 12 low).
+
+**Evidence base:** 21 trace rows; 10 independent supporting documents (7 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F05, estimate, low-medium) — Modelled advantage over a well-automated incumbent is about $11-71 per account-year, 2.2-14.2% of a 20 bps fee on a $250k account; unmeasured. A re-check finds no order-of-magnitude advantage (R-ZBE-021-F03; CON-016).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A measured incumbent cost per account.
+
+**Supporting research:**
+
+- R-AIN-048 [competitive-analysis.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md): [§ 4. What would be structurally hard for incumbents to replic…, L56–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md#L56-L72) (R-AIN-048-F03, supports, low-medium); [§ 2. Where the proposed enterprise would differ, L20–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md#L20-L30) (R-AIN-048-F04, supports, low)
+- R-CAC-008 [07-architectural-competitive-advantages.md](../../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md): [§ Answer, L9–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L9-L21) (R-CAC-008-F01, supports, low-medium); [§ Notes on the classifications that matter, L101–101](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L101) (R-CAC-008-F06, supports, low)
+- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 3. Model changes (revision 2), L39–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58) (R-CDP-021-F02, supports, low); [§ 1. Method, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L11) (R-CDP-021-F06, qualifies, medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 2. Results at four scales ($300k average balance), L55–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L55) (R-AIN-045-F05, supports, low)
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ Answer in brief, L15–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L15-L17) (R-CAC-011-F03, supports, low-medium)
+- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F05, supports, low-medium)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ Answer in brief, L8–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L8) (R-CDP-011-F03, supports, low)
+- R-CDP-025 [24-final-recommendations.md](../../../research/competitive-displacement/24-final-recommendations.md): [§ Part B. Final executive questions, L25–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/24-final-recommendations.md#L25-L38) (R-CDP-025-F06, supports, medium)
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Challenge to previous conclusions and to the new premise, L140–144](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L140-L144) (R-COM-007-F08, supports, low-medium)
+- R-COM-011 [06-workload-driven-staffing.md](../../../research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md): [§ Part 3: Handling-time targets, lower bound, tails and peaks, L17–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md#L17-L23) (R-COM-011-F06, supports, low)
+- R-COM-018 [13-incumbent-replication-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md): [§ Part 4: incumbent replication, L20–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md#L20-L35) (R-COM-018-F03, supports, low)
+- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Cost bridge first (ADV2-011), L28–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L28-L44) (R-COM-019-F03, supports, low)
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ ADV2 summary verdict, L70–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L70) (R-COM-021-F03, supports, medium)
+- R-COM-023 [18-executive-findings.md](../../../research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md): [§ Answer to the mission question, L20–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L20-L24) (R-COM-023-F04, qualifies, low)
+- …and 4 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.03`.
+
+**Original external evidence:**
+
+- scale-results.csv
+- repository evidence
+- analyst judgment
+- Agent assessment against public vendor evidence
+- Phase II event model (SRC-063)
+- Adversarial challenges REV1003, REV2032
+- Phase II model; sponsor fee precedents
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+
+**Contradictory and qualifying evidence:** 
+
+- R-CDP-021-F06 (qualifies): The incumbent-executive reviewer noted the AI-native comparison had been made against a manual strawman; incumbents' true operating mode is unknown.
+- R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
+- R-ZBE-001-F05 (qualifies): Against conventional administration the model claims about 2-3x lower cost per account at scale ($142 vs ~$400) from workflow design and deterministic automation (97% of events complete without a person, a model output); against the previous AI-native estimat…
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 18 supporting rows are from those packages.
+
+<a id="DAF-07.05.03.04"></a>
+
+#### DAF-07.05.03.04 — Licensing a platform transfers work to the sponsor rather than removing it
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Licensing a platform transfers work to the sponsor rather than removing it
+
+**Claim class:** estimate. **Evidence strength:** low (2 medium, 1 low).
+
+**Evidence base:** 3 trace rows; 2 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, estimate, low) — Model output: licensing moves about 53 residual minutes to the sponsor at 1.4x (about 74 minutes); system cost $197 against $167 per account under full administration.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured sponsor-side minutes under a licence.
+
+**Supporting research:**
+
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, supports, low)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, supports, medium)
+- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Clarity / EDF interpretation, L48–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L48-L49) (R-ROOT-016-F05, context, medium)
+
+**Original external evidence:**
+
+- Phase II MD-5/MD-6 modes
+- Zero-based model
+- Clarity assessment of published prices
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
+
+*Relocated from Part 11 (DAF-11 — Opportunities and market entry) (identifier unchanged). The venture case study is the commissioning party's own analysis. Reviewers asked that it leave the body; Part 11 keeps a half-page pointer and nothing in the body depends on it.*
+
+<a id="DAF-11.04"></a>
+
+## DAF-11.04 — Labelled case study: the commissioning party's venture analysis
+
+**Editorial purpose:** Present the Echelon/Unbound commercial analysis as a worked example of entry economics, clearly separated from industry findings.
+
+**Questions answered:**
+
+- What was modelled, and what exists?
+- What did the venture models find?
+- How robust are the venture's claims?
+- What does the case teach a reader with no interest in this venture?
+
+**Expected findings and arguments:**
+
+- The venture as analysed
+- What the models concluded
+- What the self-review found
+- What the case does and does not show
+
+**Estimated length:** 2,100 words.
+
+**Contradictory and qualifying evidence:** The models disagree on break-even by a factor of five or more at the same price ($0.33bn against $1.4bn to $2.9bn at $250,000 balances) and are not reconciled; the packages also disagree on whether advisory or administration is the way in.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 91% for this chapter, which is a labelled case study of the commissioning party's own analysis. Nothing here is an industry finding; no product was built or tested and every operating input is an assumption (GAP-002 and the gap on untested product).
+
+**Depends on:** [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-11.03](../../../report/outline/parts/DAF-11.md#DAF-11.03)
+
+<a id="DAF-11.04.01"></a>
+
+### DAF-11.04.01 — The venture as analysed
+
+**Editorial purpose:** Describe the hypothetical firm, its assumptions and its state of development.
+
+**Questions answered:**
+
+- What was modelled, and what exists?
+
+**Expected findings and arguments:**
+
+- The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
+- The 20 basis-point price is an owner assumption above some observed comparators
+
+**Evidence strength:** medium-high (15 high, 11 medium-high, 11 medium, 8 low-medium, 5 low). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 50 trace rows; 17 independent supporting documents (16 Echelon-commercial); strength ceiling medium-high.
+
+**Supporting research:**
+
+- R-DOC-008 [automated-charity-assurance-180-day-decision-record-v0.1.md](../../../docs/automated-charity-assurance-180-day-decision-record-v0.1.md): [§ Decision and challenge log, L7–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/automated-charity-assurance-180-day-decision-record-v0.1.md#L7-L16) (R-DOC-008-F01, context, low)
+
+**Original external evidence:**
+
+- owner decision record
+
+**Additional research required:** [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-11.04.01.01"></a>
+
+#### DAF-11.04.01.01 — The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
+
+**Editorial purpose:** Establish, qualify or reject this fact within 'The venture as analysed', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
+
+**Claim class:** observation. **Evidence strength:** medium-high (15 high, 11 medium-high, 9 medium, 5 low-medium).
+
+**Evidence base:** 40 trace rows; 16 independent supporting documents (15 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Owner decisions on DAF expenditure, organization, founde…, L143–160](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/echelon-shared-and-development-notes.md#L143-L160) (R-ZBE-034-F04, direct-observation, high) — The venture's own record: no design-partner sponsor will be available, no counsel or independent-review spending is authorised, and one person holds every accountable role.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A production deployment, a first customer or measured productivity from the venture.
+
+**Supporting research:**
+
+- R-ZBE-034 [echelon-shared-and-development-notes.md](../../../research/zero-based-operational-economics/data/evidence/echelon-shared-and-development-notes.md): [§ 3.1 Unbound git history (full history, `origin/main`), L78–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/echelon-shared-and-development-notes.md#L78-L88) (R-ZBE-034-F01, supports, high); [§ 3.3 Praxis execution telemetry (`<repo>/.ros/telemetry/exec…, L119–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/echelon-shared-and-development-notes.md#L119-L127) (R-ZBE-034-F02, supports, high); [§ 4. Owner decisions on DAF expenditure, organization, founde…, L143–160](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/echelon-shared-and-development-notes.md#L143-L160) (R-ZBE-034-F04, supports, high)
+- R-AIN-035 [echelon-component-assessment.md](../../../research/ai-native-daf-enterprise/07-technology-architecture/echelon-component-assessment.md): [§ Cross-cutting observations, L40–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/echelon-component-assessment.md#L40-L51) (R-AIN-035-F01, supports, medium-high); [§ Cross-cutting observations, L44–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/echelon-component-assessment.md#L44-L48) (R-AIN-035-F02, context, medium-high)
+- R-COM-008 [03-three-layer-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md): [§ LYR summary: three-layer economics, assumptions, requiremen…, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md#L47) (R-COM-008-F03, context, low-medium); [§ Part 1: layer cost structures at R, L75–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md#L75) (R-COM-008-F04, supports, medium-high)
+- R-COM-010 [05-echelon-productivity-evaluation.md](../../../research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md): [§ Component verification, L12–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md#L12-L15) (R-COM-010-F01, supports, medium-high); [§ Observed throughput, L82–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md#L82-L89) (R-COM-010-F02, supports, medium-high)
+- R-COM-049 [03-organization-and-budget.md](../../../research/commercial-opportunity/servicing-economics/03-organization-and-budget.md): [§ ECH-9 Findings and evidence gaps, L577–586](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L577-L586) (R-COM-049-F06, supports, medium-high); [§ ECH-4 Could Unbound develop and maintain software materiall…, L558–575](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L558-L575) (R-COM-049-F07, context, low-medium)
+- R-ZBE-009 [08-shared-echelon-resource-economics.md](../../../research/zero-based-operational-economics/08-shared-echelon-resource-economics.md): [§ 4. Transfer, not elimination, L51–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/08-shared-echelon-resource-economics.md#L51-L55) (R-ZBE-009-F01, supports, medium-high); [§ 6. Capacity constraint, L65–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/08-shared-echelon-resource-economics.md#L65) (R-ZBE-009-F03, supports, low-medium)
+- R-ZBE-017 [16-software-development-economics.md](../../../research/zero-based-operational-economics/16-software-development-economics.md): [§ 1. What has actually been recorded, L7–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/16-software-development-economics.md#L7-L14) (R-ZBE-017-F01, supports, high); [§ 1. What has actually been recorded, L12–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/16-software-development-economics.md#L12-L16) (R-ZBE-017-F02, supports, high)
+- R-AIN-021 [enterprise-integration-journey.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/enterprise-integration-journey.md): [L5–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/enterprise-integration-journey.md#L5) (R-AIN-021-F03, qualifies, medium)
+- R-AIN-032 [authority-boundaries.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/authority-boundaries.md): [§ 3. Invariants tested by the F# proof of concept, L52–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/authority-boundaries.md#L52-L65) (R-AIN-032-F02, qualifies, medium)
+- R-AIN-036 [technology-architecture.md](../../../research/ai-native-daf-enterprise/07-technology-architecture/technology-architecture.md): [§ 8. What the reference implementation demonstrates (and does…, L160–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/technology-architecture.md#L160-L183) (R-AIN-036-F03, qualifies, high)
+- R-AIN-049 [market-validation-plan.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/market-validation-plan.md): [§ 1. Interview hypotheses, L12–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/market-validation-plan.md#L12-L29) (R-AIN-049-F01, supports, high)
+- R-AIN-058 [PROGRESS-LEDGER.md](../../../research/ai-native-daf-enterprise/PROGRESS-LEDGER.md): [§ Status by deliverable (2026-11-20), L12–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/PROGRESS-LEDGER.md#L12-L34) (R-AIN-058-F01, qualifies, high)
+- R-AIN-102 [executive-synthesis.md](../../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md): [§ Workflow reinvention: executive synthesis, L3–3](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L3) (R-AIN-102-F01, supports, high)
+- R-CAC-002 [01-approved-strategic-baseline.md](../../../research/competitive-advantage-creation/01-approved-strategic-baseline.md): [§ 1. Approved decisions (owner, 2026-11-26), L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L7-L24) (R-CAC-002-F01, context, medium)
+- …and 18 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.01.01`.
+
+**Original external evidence:**
+
+- models/Daf.Enterprise/Journey.fs
+- F# tests in models/
+- repository contents at listed commits (static read)
+- LICENSE files and READMEs
+- models/ test suite
+- document
+- workstream ledger
+- Owner approval record (Phase II report 25, decision-approvals.csv)
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-021-F03 (qualifies): The journey is backed by an F# proof-of-concept run against in-memory adapters; where document and code disagree the tests govern.
+- R-AIN-032-F02 (qualifies): Eight invariants are specified and implemented as tests in the reference model, e.g. an approval, payment instruction, trade instruction, policy publication or journal posting can only have a Rule or Person actor; no payment without a prior grant approval; a …
+- R-AIN-036-F03 (qualifies): The reference implementation (59 passing tests) demonstrates the rules and invariants only; it does not demonstrate persistence, concurrency, real integrations, operating security controls, production performance, UI or AI agents themselves (agents are repres…
+- R-AIN-058-F01 (qualifies): The 14-part design package (18 outcomes, 81 decision types, 29 capabilities, 24 workflows, 36 API domains, 19 agents, 36 entities, 99 events, 65 regulatory requirements, 50 controls, 22 scenarios, 59 passing F# tests) was produced on 2026-11-20/21 by parallel…
+
+<a id="DAF-11.04.01.02"></a>
+
+#### DAF-11.04.01.02 — The 20 basis-point price is an owner assumption above some observed comparators
+
+**Editorial purpose:** Establish, qualify or reject this assumption within 'The venture as analysed', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The 20 basis-point price is an owner assumption above some observed comparators
+
+**Claim class:** assumption. **Evidence strength:** medium (2 medium, 3 low-medium, 4 low).
+
+**Evidence base:** 9 trace rows; 1 independent supporting documents (1 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [L13–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-25-capital-minimization-agent-mission.md#L13-L21) (R-COM-002-F01, assumption, low) — The owner brief fixed 20 bps as the primary working commercial assumption. Observed comparators of 18.5 and 13-14 bps for staffed outsourced administration are in R-CAD-023-F07.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** An executed administration contract or a quoted price from a buyer.
+
+**Supporting research:**
+
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ COM summary, L40–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L40) (R-COM-015-F04, qualifies, low-medium); [§ Part 1d: named top sponsors (from sponsor-model-economics.c…, L106–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L106-L115) (R-COM-015-F05, qualifies, low-medium)
+- R-COM-054 [08-adversarial-review.md](../../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md): [§ ADV-6 Perspective: sponsor CFO, L164–171](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L164-L171) (R-COM-054-F02, supports, medium); [§ ADV-16 Conclusions most likely wrong and cheapest evidence, L310–327](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L310-L327) (R-COM-054-F08, supports, medium)
+- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Summary, L42–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L42-L51) (R-CAD-021-F05, supports, low)
+- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Summary, L362–366](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L362-L366) (R-CAD-023-F07, supports, low-medium)
+- R-COM-002 [2026-11-25-capital-minimization-agent-mission.md](../../../research/commercial-opportunity/2026-11-25-capital-minimization-agent-mission.md): [L13–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-25-capital-minimization-agent-mission.md#L13-L21) (R-COM-002-F01, supports, low)
+- R-COM-003 [2026-11-25-servicing-economics-agent-mission.md](../../../research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md): [§ 1. Price and scope, L9–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md#L9-L18) (R-COM-003-F01, supports, low)
+- R-ZBE-019 [18-break-even-analysis.md](../../../research/zero-based-operational-economics/18-break-even-analysis.md): [§ 4. Fee sensitivity (full administration, $250k balance, cas…, L37–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/18-break-even-analysis.md#L37-L39) (R-ZBE-019-F03, context, low)
+
+**Original external evidence:**
+
+- ECO model scripts/economic_model.py; data/economic-parameters.csv
+- Form 990 lines; model
+- owner brief
+- sponsor value model
+- pricing-structures.csv
+- sponsor dataset; Form 990 operating cost
+- adversarial ranking
+- break-even.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-COM-015-F04 (qualifies): 20 bps is value-defensible in three places only: sponsors already outsourcing at >=20 bps (USCGT 40 bps; RCF-like 38); sponsors that will actually retire DAF staff and systems (a headcount decision); and small/mid-balance books ($100-400k). For $1M+ balance b…
+- R-COM-015-F05 (qualifies): Tariff scoreboard across 24 buyable top-30 sponsors (base value): flat 20 bps leaves 1 better off; $737 per account 13; $150 + 7.5 bps 3; tiered bps with floor 3; 50% value share 22; $350 per account + 3 bps capped at 20 bps 16. Book-weighted, the acceptable …
+
+<a id="DAF-11.04.02"></a>
+
+### DAF-11.04.02 — What the models concluded
+
+**Editorial purpose:** Report model results and their reversals.
+
+**Questions answered:**
+
+- What did the venture models find?
+
+**Expected findings and arguments:**
+
+- Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+- Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
+- The cost models in the corpus disagree on core parameters and are not reconciled line by line
+
+**Evidence strength:** low (1 medium-high, 20 medium, 20 low-medium, 38 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 80 trace rows; 14 independent supporting documents (13 Echelon-commercial); strength ceiling medium.
+
+**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed), [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+
+**Recommended exhibits:** EXH-035 Modelled break-even assets by model, mean balance and cost basis (model outputs) (grouped range chart with bridge panel)
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+
+<a id="DAF-11.04.02.01"></a>
+
+#### DAF-11.04.02.01 — Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
+
+**Claim class:** estimate. **Evidence strength:** low (4 medium, 4 low-medium, 24 low).
+
+**Evidence base:** 32 trace rows; 6 independent supporting documents (6 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ Scenario matrix (model section 13; 20 bps unless stated; 5 …, L46–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60) (R-COM-019-F01, estimate, low) — Model, all inputs assumed: break-even at 20 bps, 5 sponsors, $250k balances is $1.37bn-$1.85bn lean and $2.46bn-$2.65bn full scope. $0.33bn is in R-CAC-100-F02 (traced as contradicting); $9.8bn is untraced.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation of the models, and measured handling minutes at one sponsor.
+
+**Supporting research:**
+
+- R-COM-016 [11-capital-minimization-strategies.md](../../../research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md): [§ Sequences A-G (cash view, three $500M sponsors = $1.5B), L24–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md#L24-L45) (R-COM-016-F01, supports, low); [§ Findings, L46–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md#L46) (R-COM-016-F02, supports, low); [§ Findings, L50–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md#L50-L55) (R-COM-016-F05, context, low)
+- R-COM-020 [15-failure-and-resilience-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md): [§ Part 4: failure catalogue (cost of being wrong) and staged …, L6–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md#L6-L16) (R-COM-020-F01, qualifies, low); [§ Part 4: failure catalogue (cost of being wrong) and staged …, L50–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md#L50-L60) (R-COM-020-F02, qualifies, low)
+- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 5. Workload tails, seasonal peaks and simultaneous stresses…, L100–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L100-L130) (R-COM-025-F03, qualifies, low); [§ 14. Customer acquisition cost (illustrative), L418–427](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L418-L427) (R-COM-025-F06, context, low)
+- R-ZBE-001 [00-executive-findings.md](../../../research/zero-based-operational-economics/00-executive-findings.md): [§ The answer in one paragraph, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L7) (R-ZBE-001-F01, supports, low); [§ Answers to the required executive questions, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L26) (R-ZBE-001-F02, context, low)
+- R-ZBE-008 [07-minimum-viable-organization.md](../../../research/zero-based-operational-economics/07-minimum-viable-organization.md): [§ 2. Operating configurations (each produced by the model), L22–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/07-minimum-viable-organization.md#L22-L30) (R-ZBE-008-F01, supports, low); [§ 3. The reference organisation (full administration, $500M, …, L36–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/07-minimum-viable-organization.md#L36-L47) (R-ZBE-008-F02, context, low)
+- R-ZBE-018 [17-revenue-models.md](../../../research/zero-based-operational-economics/17-revenue-models.md): [§ 2. Revenue structures compared (full administration, $1B, 4…, L18–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/17-revenue-models.md#L18-L31) (R-ZBE-018-F02, context, low); [§ 5. Working capital and capital required (first sponsor, yea…, L64–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/17-revenue-models.md#L64-L72) (R-ZBE-018-F06, context, low)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Update (2026-11-21, governing): 31 agent families (OUTSTAND…, L207–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L207) (R-AIN-045-F04, qualifies, low-medium)
+- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L28) (R-CAC-093-F05, contradicts, medium)
+- R-CAC-100 [07-commercial-models.md](../../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md): [§ Full-service administration by fee (persistent cash break-e…, L25–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34) (R-CAC-100-F02, contradicts, medium)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L7) (R-CDP-011-F02, qualifies, low)
+- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 1. Break-even assets at 5-30 bps (AI-native administration,…, L18–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L18) (R-CDP-016-F02, qualifies, low)
+- R-CDP-025 [24-final-recommendations.md](../../../research/competitive-displacement/24-final-recommendations.md): [§ Part B. Final executive questions, L25–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/24-final-recommendations.md#L25-L38) (R-CDP-025-F06, supports, medium)
+- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Challenge to previous conclusions and to the new premise, L140–144](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L140-L144) (R-COM-007-F08, supports, low-medium)
+- R-COM-008 [03-three-layer-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md): [§ LYR summary: three-layer economics, assumptions, requiremen…, L33–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md#L33-L43) (R-COM-008-F01, context, low-medium)
+- …and 11 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.02.01`.
+
+**Original external evidence:**
+
+- break-even.csv
+- Zero-based model
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- F# model (data/model-outputs/results.md)
+- internal model reasoning
+- previous F# model re-run at R; analyst layer costs
+- bottom-up decomposition (16 capability groups, 136 person-months) by the DEV pass
+- analyst estimate
+
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
+
+- R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
+- R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
+- R-CAC-100-F02 (contradicts): Persistent cash break-even for full-service administration: never at 5 bps; 5 customers and $0.67B at 10 bps; 2 customers and $0.33B at 15-30 bps; with small foundations only it never breaks even even at 20 bps.
+- R-CDP-011-F02 (qualifies): Break-even at 20 bps is about $1.92B of assets for AI-native administration (P50 $2.48B, P90 $4.25B, correlated P90 $7.26B) against $3.86B for conventional administration on licensed software, which never breaks even in 29% of draws.
+- R-CDP-016-F02 (qualifies): The 20 bps break-even rose from $1.46B in revision 1 to $1.92B operating, $2.33B fully loaded and $2.48B at P50 once AI oversight, labour utilisation, field-evidence AI productivity and half-efficacy prevention were included; earlier lower bounds of $1.0-1.5B…
+- R-COM-020-F01 (qualifies): Single-failure capital effects (extra debt-financed capital): development twice as long +$4.3-6.6M with most sequences not profitable within 60 months; sales cycles twice as long +$1.1-3.2M; handling stuck at AI-enhanced ~101 minutes +$0.8-1.6M and no sequenc…
+- R-COM-020-F02 (qualifies): At reference scale (10,000 accounts, $1.5B, $3.0M revenue): price falling to 15 bps removes $750,000 revenue; a 30% market fall removes $900,000 and turns profit to -$817,000; measured minutes at 2x model add $814,263/yr; wages +15% add $305,608; vendor price…
+- R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
+
+**Research limitations:** Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.
+
+<a id="DAF-11.04.02.02"></a>
+
+#### DAF-11.04.02.02 — Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
+
+**Editorial purpose:** Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
+
+**Claim class:** estimate. **Evidence strength:** low (12 medium, 9 low-medium, 10 low).
+
+**Evidence base:** 31 trace rows; 4 independent supporting documents (4 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Break-even prices (what each customer must pay; mixed spons…, L41–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L41-L47) (R-CAC-100-F01, estimate, medium) — Model: licensing cost per customer falls from $202k ($672 per account) at one customer to $57k ($48) at ten. The $150-$300 variants appear only in rows traced as contradicting.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A reconciled model, or an executed licence showing price per account and build cost.
+
+**Supporting research:**
+
+- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L21) (R-CAC-093-F01, supports, medium); [L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L22) (R-CAC-093-F02, supports, medium); [L23–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L23-L26) (R-CAC-093-F03, supports, medium); [L27–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L27) (R-CAC-093-F04, supports, medium) …+1 more
+- R-CAC-103 [10-sensitivity.md](../../../research/competitive-advantage-creation/zero-based-economics/10-sensitivity.md): [§ Tornado (largest swings), L21–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/10-sensitivity.md#L21-L28) (R-CAC-103-F01, qualifies, medium); [§ Capital to self-sustaining operation, L43–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/10-sensitivity.md#L43-L56) (R-CAC-103-F02, supports, medium); [§ Capital to self-sustaining operation, L58–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/10-sensitivity.md#L58-L62) (R-CAC-103-F04, qualifies, low-medium)
+- R-CAC-110 [results.md](../../../research/competitive-advantage-creation/zero-based-economics/data/outputs/results.md): [§ 1a. Cash if the founder's hours were paid at market rate (E…, L16–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/outputs/results.md#L16-L36) (R-CAC-110-F01, qualifies, medium); [§ 3. Mandatory obligations versus contractual expectations (a…, L38–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/outputs/results.md#L38-L47) (R-CAC-110-F02, context, medium); [§ 13. Monte Carlo (2,000 draws, seed 20261127; independent dr…, L469–491](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/outputs/results.md#L469-L491) (R-CAC-110-F03, qualifies, medium)
+- R-CAC-100 [07-commercial-models.md](../../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md): [§ Break-even prices (what each customer must pay; mixed spons…, L41–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L41-L47) (R-CAC-100-F01, supports, medium); [§ Working capital and capital before revenue, L52–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L52-L65) (R-CAC-100-F05, context, low-medium)
+- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 2. Capital by entry route (120-month horizon; 8% annual chu…, L30–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L30-L38) (R-CDP-016-F04, qualifies, low); [§ 4. Outcome scale, L51–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L51-L53) (R-CDP-016-F05, context, low-medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 7. Time to scale and capital need (the decisive economics), L146–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L146-L161) (R-AIN-045-F08, contradicts, low-medium)
+- R-AIN-050 [models-A-B-C-D-comparison.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md): [§ 8. Reconciliation with the financial model (added 2026-11-2…, L128–134](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md#L128-L134) (R-AIN-050-F03, contradicts, low-medium)
+- R-AIN-053 [implementation-roadmap.md](../../../research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md): [§ 1. Timeline, L18–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md#L18-L47) (R-AIN-053-F01, qualifies, low)
+- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ 7. Cash versus fully loaded, L176–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L176-L181) (R-CAC-003-F07, qualifies, low)
+- R-CAC-021 [20-adversarial-review.md](../../../research/competitive-advantage-creation/20-adversarial-review.md): [§ 3. The most material challenges and what changed, L102–102](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L102) (R-CAC-021-F05, qualifies, low)
+- R-CAC-090 [tornado-sequence-a3.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/tornado-sequence-a3.md): [L1–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/tornado-sequence-a3.md#L1-L12) (R-CAC-090-F01, qualifies, low-medium)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Echelon Foundry annual cash (base mix, typical contracts), L24–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L24-L31) (R-CAC-099-F01, supports, medium)
+- R-CAC-102 [09-cost-to-production-qualification.md](../../../research/competitive-advantage-creation/zero-based-economics/09-cost-to-production-qualification.md): [§ Findings, L26–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/09-cost-to-production-qualification.md#L26-L29) (R-CAC-102-F02, context, low-medium)
+- R-CAC-104 [11-adversarial-review.md](../../../research/competitive-advantage-creation/zero-based-economics/11-adversarial-review.md): [§ Where the two opposed reviewers met, L34–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/11-adversarial-review.md#L34-L37) (R-CAC-104-F02, qualifies, low-medium)
+- …and 7 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.02.02`.
+
+**Original external evidence:**
+
+- ramp-5yr.csv; peak-capital.csv
+- peak-capital.csv; RCF audited statements
+- roadmap-phases.csv
+- Assumption registers (CST-R02)
+- Challenges REV3037-3039
+- Model output
+- Zero-based model; public cloud prices
+- Zero-based model
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-045-F08 (contradicts): On a path calibrated to the fastest observed challenger (about $2bn after five years, company-reported for Daffy), a new AI-native sponsor needs about $14.8m peak capital and is still cumulatively negative at year 5; an infrastructure provider works only with…
+- R-AIN-050-F03 (contradicts): The weakest link in the infrastructure-first recommendation is price per account served and first-client size: below about $200 per account C is 'a feature, not a business', and the only observed reference is one related-party contract at about $745 per accou…
+- R-AIN-053-F01 (qualifies): Phases 1-5 are assumed to take about 30 months and $5.5m-$9.5m before scale-out, staged as infrastructure first, hybrid administration second, with an own sponsor only as an unscheduled option.
+- R-CAC-003-F07 (qualifies): Fully loaded economic cost (founder time at market $190-273k/yr plus 5-15% capital charge) is about 1.5-2.2x cash, ~1.7x in the base case.
+- R-CAC-021-F05 (qualifies): First conversion from an incumbent platform was re-priced to $75-325k for each of the first three customers per incumbent cluster with a 6-12 month go-live lag, because the migration tool's first phase covers no incumbent source packages.
+- R-CAC-090-F01 (qualifies): The largest single driver of licensing economics is charities in use per account (0.5 to 5.0 moves peak cash from $3.69M to $17.57M), followed by registry mode and licence price; insurance, compliance and implementation each move peak cash by about $1M.
+- R-CAC-093-F06 (qualifies): Licensing to a 300-account foundation loses about $166k a year as the only customer and stays in deficit until about 7 mixed-size customers, whereas a 6,000-account regional sponsor as first customer is cash-positive from day one; deepest cumulative deficit i…
+- R-CAC-103-F01 (qualifies): Largest drivers of first-customer licensing cost are operating maintenance hours (+/-$84k), founder hours available (+/-$78k), keep-qualified maintenance (+/-$72k) and engineering contract rate (+/-$70k); the SOC 2 audit fee swings it by +/-$38k.
+
+<a id="DAF-11.04.02.03"></a>
+
+#### DAF-11.04.02.03 — The cost models in the corpus disagree on core parameters and are not reconciled line by line
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'What the models concluded', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The cost models in the corpus disagree on core parameters and are not reconciled line by line
+
+**Claim class:** observation. **Evidence strength:** low (1 medium-high, 4 medium, 7 low-medium, 4 low).
+
+**Evidence base:** 17 trace rows; 6 independent supporting documents (5 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 9. Volume parameters (contradictions), L89–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L89-L94) (R-CAC-107-F01, direct-observation, medium-high) — The corpus's own models use contradictory volume parameters, for example grants per account-year of 7.1, 8, 9 or 10.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation, or measured volumes from one sponsor's event log.
+
+**Supporting research:**
+
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 2. Results at four scales ($300k average balance), L42–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L42-L43) (R-AIN-045-F03, supports, low-medium)
+- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): document-level reference
+- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ 2. Cost categories, separated (S3 → first customer, base un…, L91–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L91-L93) (R-CAC-003-F08, supports, low)
+- R-CAC-016 [15-shared-infrastructure-economics.md](../../../research/competitive-advantage-creation/15-shared-infrastructure-economics.md): [§ 6. Revision 3 (round-2 review), L122–131](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/15-shared-infrastructure-economics.md#L122-L131) (R-CAC-016-F05, supports, low-medium)
+- R-CAC-017 [16-capital-efficient-market-entry.md](../../../research/competitive-advantage-creation/16-capital-efficient-market-entry.md): [§ 2. Capital by state, cash and fully loaded, L102–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/16-capital-efficient-market-entry.md#L102-L119) (R-CAC-017-F01, supports, low)
+- R-CAC-026 [25-executive-decision-register.md](../../../research/competitive-advantage-creation/25-executive-decision-register.md): [§ Answer in brief, L7–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/25-executive-decision-register.md#L7-L26) (R-CAC-026-F01, context, low-medium)
+- R-CAC-046 [REV4-round2.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md): [§ 1. CFO, L55–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md#L55) (R-CAC-046-F02, supports, low-medium)
+- R-CAC-048 [bases.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/bases.md): [L1–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/bases.md#L1-L10) (R-CAC-048-F01, supports, low-medium)
+- R-CAC-055 [capital-self-sufficiency.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/capital-self-sufficiency.md): [L1–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/capital-self-sufficiency.md#L1-L26) (R-CAC-055-F01, supports, low-medium)
+- R-CAC-077 [response-walk-away.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/response-walk-away.md): [L1–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/response-walk-away.md#L1-L5) (R-CAC-077-F01, supports, low-medium)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Who performs the 180-day deep review (open decision P3-DEC-…, L66–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L66-L75) (R-CAC-099-F04, supports, medium)
+- R-CAC-100 [07-commercial-models.md](../../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md): [§ Results (base, typical contracts), L15–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L15-L22) (R-CAC-100-F03, supports, medium)
+- R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 9. Volume parameters (contradictions), L89–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L89-L94) (R-CAC-107-F01, supports, medium-high)
+- R-CDP-002 [01-existing-research-synthesis.md](../../../research/competitive-displacement/01-existing-research-synthesis.md): [§ 3. Contradictions found between existing research packages, L36–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/01-existing-research-synthesis.md#L36-L46) (R-CDP-002-F01, supports, medium)
+- …and 3 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.02.03`.
+
+**Original external evidence:**
+
+- scale-results.csv
+- Phase III model response table
+- Unbound requirements RR-REQ-X-007-r1, CNV-GRT-003; model
+- Phase III model revision 3
+- Model revision 3
+- Model inputs (15 min x $67.69/h x 2)
+- Model output
+- Zero-based model
+
+**Contradictory and qualifying evidence:** 
+
+- R-ZBE-021-F01 (qualifies): Like-for-like annual vendor cost, original AI-native model vs zero-based full administration: $2.84M vs $2.20M at 2,000 accounts/1 sponsor; $3.85M vs $3.89M at 7,695/5; $5.65M vs $5.68M at 20,000/5; $8.59M vs $8.61M at 40,000/5; the original conventional comp…
+
+**Research limitations:** See DAF-AP.07.02 for the parameters that differ (GAP-020).
+
+<a id="DAF-11.04.03"></a>
+
+### DAF-11.04.03 — What the self-review found
+
+**Editorial purpose:** Report the adversarial reviews' verdicts.
+
+**Questions answered:**
+
+- How robust are the venture's claims?
+
+**Expected findings and arguments:**
+
+- Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
+- The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
+
+**Evidence strength:** medium-high (19 high, 10 medium-high, 29 medium, 12 low-medium, 6 low). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 79 trace rows; 11 independent supporting documents (9 Echelon-commercial); strength ceiling medium-high.
+
+**Additional research required:** none registered.
+
+<a id="DAF-11.04.03.01"></a>
+
+#### DAF-11.04.03.01 — Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
+
+**Editorial purpose:** Establish, qualify or reject this fact within 'What the self-review found', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
+
+**Claim class:** observation. **Evidence strength:** medium-high (17 high, 9 medium-high, 26 medium, 11 low-medium, 6 low).
+
+**Evidence base:** 70 trace rows; 11 independent supporting documents (9 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Experiments: specifications and results, L20–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L20-L33) (R-AIN-095-F01, direct-observation, high) — After an internal audit the experiments document accepts that most simulation results follow from chosen parameters, not the mechanism tested; one 'experiment' is a table of assumed values.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A shadow replay of a sponsor's historical grants with timed human review.
+
+**Supporting research:**
+
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Integrator disposition of the findings, L18–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L18-L49) (R-COM-021-F01, supports, medium); [§ ADV2 summary verdict, L70–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L70) (R-COM-021-F03, supports, medium); [§ Hidden cost ledger, L168–173](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L168-L173) (R-COM-021-F05, supports, low-medium); [§ Nine perspectives, L236–254](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L236-L254) (R-COM-021-F08, supports, low-medium) …+1 more
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 2. Summary verdict table, L36–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L36-L90) (R-AIN-094-F01, supports, medium-high); [§ 3. The five most serious objections, L94–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L94-L100) (R-AIN-094-F02, supports, medium-high); [§ 3. The five most serious objections, L112–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L112-L117) (R-AIN-094-F03, supports, medium-high); [§ 6. Contradictions found, L425–448](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L425-L448) (R-AIN-094-F07, supports, high)
+- R-COM-010 [05-echelon-productivity-evaluation.md](../../../research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md): [§ Observed throughput, L92–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md#L92) (R-COM-010-F03, supports, medium); [§ Observed throughput, L91–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md#L91) (R-COM-010-F04, supports, medium); [§ Productivity sensitivities, L120–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md#L120-L125) (R-COM-010-F06, supports, low-medium)
+- R-ZBE-024 [23-adversarial-review.md](../../../research/zero-based-operational-economics/23-adversarial-review.md): [§ 2. Dispositions, L20–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/23-adversarial-review.md#L20-L27) (R-ZBE-024-F01, supports, high); [§ 4. Effect of the corrections, L49–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/23-adversarial-review.md#L49-L57) (R-ZBE-024-F02, supports, high); [§ 3. Material findings and what changed, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/23-adversarial-review.md#L39) (R-ZBE-024-F04, supports, high)
+- R-AIN-095 [experiments.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md): [§ Experiments: specifications and results, L20–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L20-L33) (R-AIN-095-F01, supports, high); [§ Summary: what the experiments changed, after audit, L260–272](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L260-L272) (R-AIN-095-F06, supports, medium)
+- R-AIN-102 [executive-synthesis.md](../../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md): [§ Workflow reinvention: executive synthesis, L3–3](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L3) (R-AIN-102-F01, supports, high); [§ What does *not* survive, L41–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L41-L48) (R-AIN-102-F03, supports, medium)
+- R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ 4.11 Evidence sufficiency, L310–315](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L310-L315) (R-CAC-018-F05, supports, medium); [§ 6. The kill rule as Clarity decision architecture, L358–371](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L358-L371) (R-CAC-018-F06, context, low-medium)
+- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 3. Model changes (revision 2), L41–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L41-L55) (R-CDP-021-F03, supports, medium); [§ 1. Method, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L11) (R-CDP-021-F06, supports, medium)
+- R-COM-009 [04-development-cost-reconstruction.md](../../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md): [§ $5M origin, L49–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L49-L70) (R-COM-009-F01, supports, medium-high); [§ $60k origin, L72–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L72-L76) (R-COM-009-F02, supports, medium)
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 5.4 The constraint on S3's value pool, L116–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L116-L121) (R-MIS-006-F06, supports, low-medium); [§ Red-team corrections (wave 2A, 2026-11-14) — governing, L276–297](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L276-L297) (R-MIS-006-F07, supports, medium)
+- R-MIS-240 [red-team-wave2a-ai-and-entrant.md](../../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md): [§ HIGH-4. The S3 recommendation targets a segment that is mos…, L63–71](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L63-L71) (R-MIS-240-F04, supports, medium); [§ HIGH-3. The entrant doc and the governance doc contradict e…, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L57-L61) (R-MIS-240-F05, context, medium-high)
+- R-MIS-280 [validation-wave34s-report.md](../../../research/mission-2026-11-14/validation-wave34s-report.md): [§ 2. Waves 32A–33B: what §0 misses or understates, L41–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L41-L43) (R-MIS-280-F03, context, medium-high); [§ 3. Top-ten items that are overstated, L61–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L61-L63) (R-MIS-280-F05, context, medium)
+- R-TEV-002 [requirements-inventory.md](../../../research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md): [§ 3. Structural problems found in discovery, L37–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md#L37-L39) (R-TEV-002-F02, context, high); [§ 3. Structural problems found in discovery, L44–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md#L44-L45) (R-TEV-002-F03, supports, medium-high)
+- R-TEV-009 [compliance-and-controls.md](../../../research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md): [§ 2. Control template gaps in the baseline, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md#L26-L35) (R-TEV-009-F04, supports, high); [§ 4. Unmapped legal obligations, L180–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md#L180-L183) (R-TEV-009-F05, context, medium)
+- …and 32 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.03.01`.
+
+**Original external evidence:**
+
+- READMEs and source trees
+- document
+- GAP-001, GAP-004
+- workstream status table
+- verdicts.csv
+- source-code audit; reviewer re-runs
+- reviewer re-runs of E2
+- cross-document check
+
+<a id="DAF-11.04.03.02"></a>
+
+#### DAF-11.04.03.02 — The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
+
+**Editorial purpose:** Establish, qualify or reject this fact within 'What the self-review found', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
+
+**Claim class:** observation. **Evidence strength:** low (2 high, 1 medium-high, 3 medium, 1 low-medium).
+
+**Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, direct-observation, high) — Research protocol statement: all analytical passes were produced by one AI model family; separate passes are role-separated self-critique, and no human reviewer, auditor, counsel or sponsor reviewed the work.
+
+**Evidence basis:** editorial
+
+**Would change if:** A review by a human expert, auditor or sponsor with no role in the research.
+
+**Supporting research:**
+
+- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): document-level reference
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): document-level reference
+- R-CAC-021 [20-adversarial-review.md](../../../research/competitive-advantage-creation/20-adversarial-review.md): [§ Answer in brief, L25–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L25-L30) (R-CAC-021-F01, supports, medium-high)
+- R-CAC-092 [research-ledger.md](../../../research/competitive-advantage-creation/research-ledger.md): [L5–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/research-ledger.md#L5-L18) (R-CAC-092-F01, supports, medium)
+- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 5. Conclusions that survived, L74–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L74-L80) (R-CDP-021-F05, supports, medium)
+- R-COM-005 [00-source-baseline.md](../../../research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md): [§ Passes, L17–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md#L17-L35) (R-COM-005-F04, supports, high)
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Nine perspectives, L236–254](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L236-L254) (R-COM-021-F08, supports, low-medium)
+- R-MIS-280 [validation-wave34s-report.md](../../../research/mission-2026-11-14/validation-wave34s-report.md): [§ 5. Do the A–G items still reflect the evidence?, L72–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L72-L76) (R-MIS-280-F07, context, medium)
+- R-TEV-001 [00-program-charter.md](../../../research/theoretical-enterprise-validation/00-program-charter.md): [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, supports, high)
+
+**Original external evidence:**
+
+- adversarial-challenges register
+- Ledger entries
+- document self-description
+- analyst role-play, same model family
+- charter
+
+<a id="DAF-11.04.04"></a>
+
+### DAF-11.04.04 — What the case does and does not show
+
+**Editorial purpose:** Draw the lessons that generalise.
+
+**Questions answered:**
+
+- What does the case teach a reader with no interest in this venture?
+
+**Expected findings and arguments:**
+
+- In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
+
+**Evidence strength:** low-medium (1 high, 19 medium, 15 low-medium, 8 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** echelon-commercial (labelled).
+
+**Evidence base:** 43 trace rows; 11 independent supporting documents (9 Echelon-commercial); strength ceiling medium.
+
+**Additional research required:** none registered.
+
+<a id="DAF-11.04.04.01"></a>
+
+#### DAF-11.04.04.01 — In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Lessons for any entrant', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
+
+**Claim class:** inference. **Evidence strength:** low (1 high, 19 medium, 15 low-medium, 8 low).
+
+**Evidence base:** 43 trace rows; 11 independent supporting documents (9 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1. Executive thesis, L44–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/14-executive-conclusions/executive-report.md#L44-L49) (R-AIN-055-F04, inference, low-medium) — Inference from a commissioning-party synthesis: binding constraints are said to be non-technical (exception rate, year-end specialist capacity, liquidity, data access, distribution). No input was measured.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured exception rates, handling minutes and customer sizes from a pilot at one or more sponsors.
+
+**Supporting research:**
+
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 3.2 Inferences from the minimums, L43–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L43-L47) (R-MIS-006-F03, context, medium); [§ 8. Recommendation, L168–174](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L168-L174) (R-MIS-006-F08, supports, medium); [§ 7.3 What AI cannot remove, L152–157](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L152-L157) (R-MIS-006-F09, supports, medium)
+- R-AIN-055 [executive-report.md](../../../research/ai-native-daf-enterprise/14-executive-conclusions/executive-report.md): [§ 1. Executive thesis, L44–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/14-executive-conclusions/executive-report.md#L44-L49) (R-AIN-055-F04, supports, low-medium); [§ Answers to the final strategic questions, L364–374](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/14-executive-conclusions/executive-report.md#L364-L374) (R-AIN-055-F06, supports, medium)
+- R-CAC-024 [23-commercial-validation-roadmap.md](../../../research/competitive-advantage-creation/23-commercial-validation-roadmap.md): [§ Answer in brief, L7–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/23-commercial-validation-roadmap.md#L7-L19) (R-CAC-024-F01, supports, low-medium); [§ 4. What remains uncertain after the ladder, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/23-commercial-validation-roadmap.md#L60-L66) (R-CAC-024-F03, supports, medium)
+- R-COM-009 [04-development-cost-reconstruction.md](../../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md): [§ Scenarios, L97–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L97) (R-COM-009-F04, context, low-medium); [§ Scenarios, L99–104](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L99-L104) (R-COM-009-F05, supports, medium)
+- R-COM-020 [15-failure-and-resilience-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md): [§ Part 4: failure catalogue (cost of being wrong) and staged …, L51–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md#L51) (R-COM-020-F03, context, medium); [§ Part 4: failure catalogue (cost of being wrong) and staged …, L62–71](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md#L62-L71) (R-COM-020-F04, supports, low)
+- R-COM-022 [17-requirements-transfer-candidates.md](../../../research/commercial-opportunity/ai-native-capital-minimization/17-requirements-transfer-candidates.md): [§ Part 3: requirements review against an outcome-designed, wo…, L45–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/17-requirements-transfer-candidates.md#L45-L47) (R-COM-022-F01, context, medium); [§ Candidate summary, L8–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/17-requirements-transfer-candidates.md#L8-L35) (R-COM-022-F03, context, low)
+- R-TEV-024 [readiness-report.md](../../../research/theoretical-enterprise-validation/17-readiness/readiness-report.md): [§ 2. Domain narratives (the most consequential), L75–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/17-readiness/readiness-report.md#L75-L128) (R-TEV-024-F02, supports, low-medium); [§ 3. Readiness gates proposed before any implementation phase, L132–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/17-readiness/readiness-report.md#L132-L139) (R-TEV-024-F03, supports, low-medium)
+- R-AIN-040 [control-framework.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md): [§ 3. Segregation-of-duties invariants, L34–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md#L34-L50) (R-AIN-040-F01, supports, low-medium)
+- R-AIN-050 [models-A-B-C-D-comparison.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md): [§ 6. Falsification criteria for the staged C→D recommendation, L94–102](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md#L94-L102) (R-AIN-050-F05, context, low-medium)
+- R-AIN-053 [implementation-roadmap.md](../../../research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md): [§ 3. Decision gates, L240–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md#L240-L249) (R-AIN-053-F02, supports, low)
+- R-AIN-098 [prioritization.md](../../../research/ai-native-daf-enterprise/workflow-innovation/10-prioritization/prioritization.md): [§ Ranking 5: most important experiments (value of information…, L80–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/10-prioritization/prioritization.md#L80-L90) (R-AIN-098-F02, supports, medium)
+- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ 1. States and what each one leaves to spend, L64–64](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L64) (R-CAC-003-F06, supports, low-medium)
+- R-CAC-005 [04-low-cost-commercial-validation.md](../../../research/competitive-advantage-creation/04-low-cost-commercial-validation.md): [§ 1. The existing budget, by component, L12–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/04-low-cost-commercial-validation.md#L12) (R-CAC-005-F04, supports, low-medium)
+- R-CAC-020 [19-sensitivity-and-stress-analysis.md](../../../research/competitive-advantage-creation/19-sensitivity-and-stress-analysis.md): [§ 5. What would change the conclusions, L221–226](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/19-sensitivity-and-stress-analysis.md#L221-L226) (R-CAC-020-F05, context, low)
+- …and 21 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.04.01`.
+
+**Original external evidence:**
+
+- organization model section 4
+- document
+- 09 model; twin; EV-122
+- Model states table; Phase II CHL-013 sales-cycle range
+- Agent reasoning
+- Agent reasoning on model
+- Agent reasoning (TI-15)
+- Model revision 3; validation-experiments register
+
+**Research limitations:** An observation about the models' sensitivities, not advice; no input was measured.
 
 <a id="DAF-AP.08"></a>
 
@@ -1250,9 +3062,11 @@
 
 - The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
-**Evidence strength:** high (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+**Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 
 <a id="DAF-AP.08.01.01"></a>
 
@@ -1264,7 +3078,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
-**Claim class:** observation. **Evidence strength:** high (3 high, 3 medium, 2 low).
+**Claim class:** observation. **Evidence strength:** low (3 high, 3 medium, 2 low).
+
+**Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Structural constraint vs historical habit (the mission's in…, L54–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/clarity-edf-application-guide.md#L54-L60) (R-MIS-087-F01, direct-observation, medium) — Research plan: the structural-or-habit test classes a behaviour as structural when a legal or financial origin holds it in place. The commit identifiers and seven claim states are in no traced finding.
+
+**Evidence basis:** editorial
+
+**Would change if:** Adding the framework repositories' version records to the inventory.
 
 **Supporting research:**
 
@@ -1308,7 +3130,9 @@
 - Process documents are inventoried and dispositioned as apparatus
 - The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Evidence strength:** high (9 high, 6 medium-high, 16 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (9 high, 6 medium-high, 16 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 45 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Additional research required:** none registered.
 
@@ -1322,7 +3146,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Process documents are inventoried and dispositioned as apparatus
 
-**Claim class:** observation. **Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
+**Claim class:** observation. **Evidence strength:** low (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
+
+**Evidence base:** 36 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [L5–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/research-ledger.md#L5-L18) (R-CAC-092-F01, direct-observation, medium) — Example process document: one phase of work was done on one day (2026-11-26) by parallel AI agents, with 130 first-round challenges recorded.
+
+**Evidence basis:** editorial
+
+**Would change if:** A change to the disposition of process documents.
 
 **Supporting research:**
 
@@ -1363,7 +3195,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Claim class:** observation. **Evidence strength:** high (3 medium-high, 6 medium).
+**Claim class:** observation. **Evidence strength:** medium (3 medium-high, 6 medium).
+
+**Evidence base:** 9 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Summary, L13–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L13-L18) (R-MIS-176-F02, inference, medium) — Four of five material position changes between scoring versions came from rule changes or the handling of unknowns, not new facts; 30 of 42 providers kept their quadrant (R-MIS-176-F01).
+
+**Evidence basis:** editorial
+
+**Would change if:** A scoring rubric validated against outcomes, or scorers outside the research programme.
 
 **Supporting research:**
 
@@ -1406,7 +3246,9 @@
 
 - Terms follow the report vocabulary and the research's state glossary
 
-**Evidence strength:** medium-high (1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Additional research required:** none registered.
 
@@ -1420,7 +3262,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Terms follow the report vocabulary and the research's state glossary
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium).
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item with no traced finding: a glossary; terms follow the editorial standards' terminology table. No home item.
+
+**Evidence basis:** editorial
+
+**Would change if:** A change to the editorial standards' terminology table.
 
 **Supporting research:**
 

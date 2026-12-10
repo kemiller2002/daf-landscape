@@ -3,7 +3,6 @@
 {"ref": "R-AIN-001-F06", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Lists 32 superseded claims with governing replacements (CR3 58% to 45.5%, AI value pool $1.18m to $445k, accounts 3.59m to 3.31m)"}
 {"ref": "R-AIN-001-F07", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Names measured exception rate, reviewer minutes and QA rate as the most decision-critical gaps; blocked for want of sponsor time-and-motion access"}
 {"ref": "R-AIN-001-F07", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "No willingness-to-pay evidence of any kind exists for the commercial agenda"}
-{"ref": "R-AIN-001", "outline_id": "DAF-07.03.02.02", "relation": "qualifies", "note": "Labour rate is unreconciled inside the repository: $65/h, $55.45/h and $38.87/h appear in different models"}
 {"ref": "R-AIN-002-F01", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Design-team census of 80 activities: 14 legal obligation, 13 risk control, 14 convention, 39 legacy technology limitation; kinds of work, not hours"}
 {"ref": "R-AIN-002-F01", "outline_id": "DAF-AP.06.02.01", "relation": "context", "note": "Activity-level classification by basis (law, risk control, convention, legacy technology) complements the requirement-level map"}
 {"ref": "R-AIN-002-F02", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Redesign disposition: 29% of 80 activities eliminated or residual, 51% automated or transformed, 20% retained human; design assertion, untested"}
@@ -61,7 +60,6 @@
 {"ref": "R-AIN-035-F03", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Several component names overstate capability relative to the design brief, found by the package's own assessment"}
 {"ref": "R-AIN-036-F03", "outline_id": "DAF-11.04.01.01", "relation": "qualifies", "note": "59-test reference implementation shows rules and invariants only: no persistence, integrations, security controls, UI or AI agents"}
 {"ref": "R-AIN-037-F01", "outline_id": "DAF-06.02.01.01", "relation": "method", "note": "75 vendor rows scored from public documentation on 2026-11-21: 23 select-candidate, 28 conditional, 18 unverified, 4 reject; no hands-on testing"}
-{"ref": "R-AIN-037", "outline_id": "DAF-06.02.01.01", "relation": "qualifies", "note": "Reject verdicts encode the venture's instruction-only preference, and the assessing model scored its own maker among LLM providers"}
 {"ref": "R-AIN-037-F02", "outline_id": "DAF-06.02.01.01", "relation": "supports", "note": "Three large custodians publish no readable API reference; documentation is gated; daily files and batch are the documented path"}
 {"ref": "R-AIN-037-F03", "outline_id": "DAF-04.02.02.02", "relation": "supports", "note": "No non-cash asset processor with a public API found; absence of public evidence"}
 {"ref": "R-AIN-037-F03", "outline_id": "DAF-06.02.01.01", "relation": "supports", "note": "No API for equivalency determinations or a major grant-payment product; IRS eligibility and OFAC lists are bulk files only"}

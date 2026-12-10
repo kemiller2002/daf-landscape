@@ -73,7 +73,7 @@ Each entry is an **inference** drawn by combining research from more than one do
 
 **Competing explanations:** Cost may scale with assets through investment and custody work; asset pricing may be what donors and advisers accept.
 
-**Used in:** [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-07.05.01](../../report/outline/parts/DAF-07.md#DAF-07.05.01), [DAF-02.06.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01)
+**Used in:** [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-07.05.01](../../report/outline/parts/DAF-AP.md#DAF-07.05.01), [DAF-02.06.01](../../report/outline/parts/DAF-07.md#DAF-02.06.01)
 
 <a id="SYN-004"></a>
 
@@ -91,7 +91,7 @@ Each entry is an **inference** drawn by combining research from more than one do
 
 **Reasoning:** Contractor lines name the vendor for 9.6% of assets; documented links reach about 19%; a further 13% rests on hosting evidence at one sponsor that says its platform is its own. Absence from a return is uninformative for licences.
 
-**Limitations:** The largest link has no second source (GAP-003). R-ROOT-064-F01 removed because it is a counter-example (a disclosed relationship); R-MIS-125-F01 and R-MIS-126-F04 moved to SYN-010. Named-party statement: legal review and right of reply required before publication.
+**Limitations:** The largest link has no second source (GAP-003). R-ROOT-064-F01 removed because it is a counter-example (a disclosed relationship); R-MIS-125-F01 and R-MIS-126-F04 moved to SYN-010. Named-party statement: disposition recorded in the publication risk register.
 
 **Competing explanations:** The inferred relationships may be hosting only, with operations separate.
 
@@ -166,7 +166,7 @@ Each entry is an **inference** drawn by combining research from more than one do
 
 **Competing explanations:** A measured deployment could show a larger or smaller AI contribution.
 
-**Used in:** [DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-06.05.03](../../report/outline/parts/DAF-06.md#DAF-06.05.03), [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03)
+**Used in:** [DAF-06.06](../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-06.05.03](../../report/outline/parts/DAF-06.md#DAF-06.05.03), [DAF-07.05.03](../../report/outline/parts/DAF-AP.md#DAF-07.05.03)
 
 <a id="SYN-008"></a>
 
@@ -185,7 +185,7 @@ Each entry is an **inference** drawn by combining research from more than one do
 
 **Reasoning:** No top-twenty sponsor lets a donor appoint software; the checkout rail runs on donor credentials; wrappers hold unscoped keys; terms place loss on the donor; no assurance report covers the controls.
 
-**Limitations:** Terms read for about half the top twenty sponsors (GAP-017); 'forbid' is the research's reading of published terms, not counsel's (GAP-016). Absence of a published policy is not absence of a control. Named-party statement: legal review and right of reply required before publication.
+**Limitations:** Terms read for about half the top twenty sponsors (GAP-017); 'forbid' is the research's reading of published terms, not legal advice (GAP-016). Absence of a published policy is not absence of a control. Named-party statement: disposition recorded in the publication risk register.
 
 **Competing explanations:** Sponsors may tolerate or informally sanction such access.
 

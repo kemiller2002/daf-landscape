@@ -131,3 +131,180 @@ let uniqueFindings (m: Model) = m.Research |> List.collect (fun r -> r.Findings)
 let permalink (m: Model) (path: string) (lineStart: int) (lineEnd: int) =
     let anchor = if lineStart <= 0 then "" elif lineEnd > lineStart then sprintf "#L%d-L%d" lineStart lineEnd else sprintf "#L%d" lineStart
     sprintf "https://github.com/%s/blob/%s/%s%s" m.Baseline.Repository m.Baseline.Commit path anchor
+
+// ---------------------------------------------------------------- governing findings
+
+let governingByOutline (m: Model) = m.Governing |> List.map (fun g -> g.OutlineId, g) |> List.distinctBy fst |> Map.ofList
+
+/// A gap is attached to an item when it is registered on the item, an ancestor or a descendant.
+let gapAttached (m: Model) (id: string) = m.Gaps |> List.exists (fun g -> g.OutlineIds |> List.exists (fun x -> isUnder id x || isUnder x id))
+
+// ---------------------------------------------------------------- evidence strength
+
+/// Document types that re-work existing material; they never add an independent supporting document.
+let derivativeDocTypes = set [ "synthesis"; "validation-qa"; "process-log"; "index"; "plan-protocol" ]
+
+let private strengthOrder = [ "gap"; "low"; "low-medium"; "medium"; "medium-high"; "high" ]
+
+/// Position on the strength scale; -1 for a value outside it.
+let strengthRank (s: string) = strengthOrder |> List.tryFindIndex ((=) s) |> Option.defaultValue -1
+
+let private best (xs: string list) = xs |> List.filter (fun x -> strengthRank x >= 0) |> List.sortByDescending strengthRank |> List.tryHead
+
+/// The document behind a trace row when the row counts as independent support: relation `supports`, a finding that
+/// restates nothing, a document that is not derivative and not internal process material.
+let independentSupport (findings: Map<string, ResearchItem * Finding>) (t: TraceRow) =
+    match t.Relation, Map.tryFind t.Ref findings with
+    | "supports", Some(r, f) when f.Restates.Trim() = "" && not (derivativeDocTypes.Contains r.DocType) && r.CommercialScope <> "internal-process" -> Some r
+    | _ -> None
+
+type EvidenceStrength =
+    { OutlineId: string
+      Declared: string
+      Ceiling: string
+      Rows: int
+      Independent: ResearchItem list
+      Commercial: int }
+
+/// 0 independent documents -> low (gap when there are no rows at all and a gap is attached); 1 -> medium;
+/// 2 or more -> the best evidence quality among those documents.
+let ceilingOf (independent: ResearchItem list) (rows: int) (hasGap: bool) =
+    match independent with
+    | [] -> if rows = 0 && hasGap then "gap" else "low"
+    | [ _ ] -> "medium"
+    | docs -> docs |> List.map (fun r -> r.Quality) |> best |> Option.defaultValue "low"
+
+/// Strength figures for every outline item. Arguments are measured on their own rows; parts, chapters and sections on
+/// the rows of their subtree, with a ceiling equal to the best ceiling among their substantive arguments.
+let evidenceStrength (m: Model) : Map<string, EvidenceStrength> =
+    let findings = findingsById m
+    let byOutline = traceByOutline m
+    let measure (o: OutlineItem) (rows: TraceRow list) (ceiling: string option) =
+        let docs = rows |> List.choose (independentSupport findings) |> List.distinctBy (fun r -> r.Id) |> List.sortBy (fun r -> r.Id)
+        { OutlineId = o.Id
+          Declared = o.Strength
+          Ceiling = ceiling |> Option.defaultWith (fun () -> ceilingOf docs rows.Length (gapAttached m o.Id))
+          Rows = rows.Length
+          Independent = docs
+          Commercial = docs |> List.filter (fun r -> r.CommercialScope = "echelon-commercial") |> List.length }
+    let arguments =
+        m.Outline |> List.filter (fun o -> levelOf o.Id = "argument") |> List.map (fun o -> o.Id, measure o (traceFor byOutline o.Id) None) |> Map.ofList
+    m.Outline
+    |> List.filter (fun o -> levelOf o.Id <> "argument")
+    |> List.map (fun o ->
+        let subtree = m.Outline |> List.filter (fun x -> isUnder o.Id x.Id)
+        let ceiling = subtree |> List.filter (fun x -> x.Substantive && levelOf x.Id = "argument") |> List.map (fun x -> arguments[x.Id].Ceiling) |> best
+        o.Id, measure o (subtree |> List.collect (fun x -> traceFor byOutline x.Id)) ceiling)
+    |> List.fold (fun acc (k, v) -> Map.add k v acc) arguments
+
+/// Substantive arguments whose declared strength is above their ceiling.
+let overstated (m: Model) =
+    let table = evidenceStrength m
+    m.Outline
+    |> List.filter (fun o -> o.Substantive && levelOf o.Id = "argument" && strengthRank o.Strength > strengthRank table[o.Id].Ceiling)
+    |> List.map (fun o -> table[o.Id])
+
+// ---------------------------------------------------------------- placements and reading order
+
+/// Usable placements: the first one per chapter, where the chapter and the target part both exist.
+let effectivePlacements (m: Model) =
+    let outline = outlineById m
+    m.Placements
+    |> List.filter (fun p -> levelOf p.Id = "chapter" && outline.ContainsKey p.Id && levelOf p.PlacedIn = "part" && outline.ContainsKey p.PlacedIn)
+    |> List.distinctBy (fun p -> p.Id)
+
+/// The part in whose file an item is printed (its own part unless its chapter is relocated).
+let placedPart (m: Model) : string -> string =
+    let placed = effectivePlacements m |> List.map (fun p -> p.Id, p.PlacedIn) |> Map.ofList
+    fun id -> placed |> Map.tryFind (chapterOf id) |> Option.defaultValue (partOf id)
+
+type ReadingEntry =
+    | Native of OutlineItem
+    | Relocated of OutlineItem * Placement
+    | Pointer of OutlineItem * Placement
+
+let private entryChapter (e: ReadingEntry) =
+    match e with
+    | Native ch
+    | Relocated(ch, _) -> Some ch.Id
+    | Pointer _ -> None
+
+/// Chapters of each part in reading order. A relocated chapter is entered after its `after` chapter in the target part
+/// (resolved transitively when `after` is itself relocated there) or last; its original position keeps a pointer.
+let partLayout (m: Model) : (OutlineItem * ReadingEntry list) list =
+    let outline = outlineById m
+    let placements = effectivePlacements m
+    let byId = placements |> List.map (fun p -> p.Id, p) |> Map.ofList
+    let insertAfter (after: string) (entry: ReadingEntry) (entries: ReadingEntry list) =
+        entries |> List.collect (fun e -> if entryChapter e = Some after then [ e; entry ] else [ e ])
+    let rec place (entries: ReadingEntry list) (pending: Placement list) =
+        let present = entries |> List.choose entryChapter |> Set.ofList
+        match pending |> List.tryFind (fun p -> p.After = "" || present.Contains p.After) with
+        | Some p ->
+            let entry = if p.PlacedIn = partOf p.Id then Native outline[p.Id] else Relocated(outline[p.Id], p)
+            place (if p.After = "" then entries @ [ entry ] else insertAfter p.After entry entries) (pending |> List.filter (fun x -> x.Id <> p.Id))
+        | None -> entries @ (pending |> List.map (fun p -> Relocated(outline[p.Id], p)))
+    m.Outline
+    |> List.filter (fun o -> levelOf o.Id = "part")
+    |> List.map (fun part ->
+        let own =
+            childrenOf m part.Id
+            |> List.choose (fun ch ->
+                match Map.tryFind ch.Id byId with
+                | Some p when p.PlacedIn = part.Id -> None
+                | Some p -> Some(Pointer(ch, p))
+                | None -> Some(Native ch))
+        part, place own (placements |> List.filter (fun p -> p.PlacedIn = part.Id)))
+
+/// Chapters in reading order (pointers excluded).
+let chaptersInReadingOrder (m: Model) =
+    partLayout m |> List.collect (fun (_, entries) -> entries |> List.choose (fun e -> match e with | Native ch | Relocated(ch, _) -> Some ch | Pointer _ -> None))
+
+/// Planned words printed in each part: its placed chapters plus the pointers left behind by chapters relocated away.
+let placedPartWords (m: Model) : Map<string, int> =
+    partLayout m
+    |> List.map (fun (part, entries) ->
+        part.Id,
+        entries
+        |> List.sumBy (fun e ->
+            match e with
+            | Native ch
+            | Relocated(ch, _) -> wordsOf m ch.Id
+            | Pointer(_, p) -> p.PointerWords))
+    |> Map.ofList
+
+/// Placement chains that never reach a fixed chapter: each chapter's `after` leads back to itself.
+let placementCycles (m: Model) =
+    let byId = effectivePlacements m |> List.map (fun p -> p.Id, p) |> Map.ofList
+    let rec loops (start: string) (seen: Set<string>) (current: string) =
+        match Map.tryFind current byId with
+        | Some p when p.After = start -> true
+        | Some p when p.After <> "" && not (seen.Contains p.After) -> loops start (Set.add current seen) p.After
+        | _ -> false
+    byId |> Map.toList |> List.map fst |> List.filter (fun id -> loops id Set.empty id)
+
+// ---------------------------------------------------------------- drafts
+
+type DraftMarker = { OutlineId: string; Findings: string list }
+
+type Draft = { Path: string; Chapter: string; Words: int; Markers: DraftMarker list }
+
+let private markerPattern = System.Text.RegularExpressions.Regex(@"\[\[\s*([^|\]\s]+)\s*\|\s*([^\]]*)\]\]")
+
+/// Claim markers of the form `[[DAF-02.05.03.02 | R-MIS-090-F01, R-MIS-202-F02]]`.
+let draftMarkers (text: string) =
+    markerPattern.Matches text
+    |> Seq.map (fun x ->
+        { OutlineId = x.Groups[1].Value
+          Findings = x.Groups[2].Value.Split([| ','; ';' |]) |> Array.map (fun f -> f.Trim()) |> Array.filter ((<>) "") |> List.ofArray })
+    |> List.ofSeq
+
+let drafts (m: Model) : Draft list =
+    m.Drafts
+    |> Map.toList
+    |> List.map (fun (path, text) ->
+        let name = path.Substring(path.LastIndexOf '/' + 1)
+        { Path = path
+          Chapter = name.Substring(0, name.Length - 3)
+          Words = markerPattern.Replace(text, " ").Split([| ' '; '\n'; '\r'; '\t' |], System.StringSplitOptions.RemoveEmptyEntries).Length
+          Markers = draftMarkers text })

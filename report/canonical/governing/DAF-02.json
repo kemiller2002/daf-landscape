@@ -1,0 +1,296 @@
+[
+ {
+  "outline_id": "DAF-02.01.01.01",
+  "governing": "R-ZBE-033-F01",
+  "governing_note": "IRC 4966(d)(2): a DAF must be 'owned and controlled' by the sponsor; 170(f)(18)(B) requires acknowledgment of 'exclusive legal control'; the donor holds advisory privileges only.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Final section 4966 regulations or a court ruling redefining sponsor control or donor advisory privileges."
+ },
+ {
+  "outline_id": "DAF-02.01.01.02",
+  "governing": "R-ZBE-007-F01",
+  "governing_note": "Sponsor ownership and exclusive legal control are statutory (IRC 4966(d)(2), 170(f)(18)(B)), with a 20% sponsor tax and 5%/10% fund-manager taxes; which operating controls are non-statutory is the research's desk reading.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of which operating controls are statutory; final section 4966 regulations."
+ },
+ {
+  "outline_id": "DAF-02.01.02.01",
+  "governing": "R-MIS-203-F02",
+  "governing_note": "One processor's FYE 2026-03 return moved 751,746 accounts and $935.7m of grants to the other-funds column, leaving 695 DAFs; a second states the intent, schedule unchanged. A third's count fell from 7,268 to 3 (R-MIS-216-F06).",
+  "evidence_basis": "filed-document",
+  "would_change": "The second processor's next filed Schedule D; any further processor reclassification or IRS guidance on point-of-donation accounts."
+ },
+ {
+  "outline_id": "DAF-02.01.02.02",
+  "governing": "R-MIS-196-F04",
+  "governing_note": "Desk reading of IRC 4966(d)(2) and REG-142338-07: one platform's giving-credit balance meets all three prongs of the DAF definition; no IRS guidance on platform credits found; open question, not non-compliance.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "IRS guidance or final regulations on platform credit balances; the platform's own legal position or counsel's opinion."
+ },
+ {
+  "outline_id": "DAF-02.01.02.03",
+  "governing": "R-MIS-197-F08",
+  "governing_note": "Schedule G screen of 5,272 returns: three sponsors besides one processor book sweepstakes or auction agents' gross receipts as DAF contributions, the agent keeping 40-85%.",
+  "evidence_basis": "filed-document",
+  "would_change": "The named sponsors' audited statements or amended Schedule D/G showing how agent receipts are classified."
+ },
+ {
+  "outline_id": "DAF-02.01.02.04",
+  "governing": "R-MIS-079-F06",
+  "governing_note": "Circle funds' legal vehicle varies and is rarely stated: two sources call it a DAF, several community foundations use non-endowed, field-of-interest or affinity funds (sponsor pages, 2026). Host minimum share: 12 of 18 pages (R-MIS-078-F02).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Fund agreements for circle funds and signed institutional DAF instruments, or a census of hosts by vehicle."
+ },
+ {
+  "outline_id": "DAF-02.01.03.01",
+  "governing": "R-MIS-040-F02",
+  "governing_note": "Schedule D 'number of donor advised funds' counts three different units at the five largest processors: individual donor accounts, employer or campaign programmes and other units (latest filed returns).",
+  "evidence_basis": "filed-document",
+  "would_change": "A standard IRS definition of the Schedule D account unit, or filers' own published unit definitions."
+ },
+ {
+  "outline_id": "DAF-02.01.03.02",
+  "governing": "R-DOC-009-F01",
+  "governing_note": "Editorial convention: the nine-role classification is the research's own framework (researcher model, not an industry standard); the staged workflow is in R-ROOT-010-F05.",
+  "evidence_basis": "editorial",
+  "would_change": "An industry-standard role or workflow taxonomy adopted by sponsors or regulators."
+ },
+ {
+  "outline_id": "DAF-02.02.01.01",
+  "governing": "",
+  "governing_note": "No finding states the 2006 statutory framework: only two document-level rows (R-MIS-005, R-MIS-006 source tables citing Pub. L. 109-280) exist. Pre-2021 history was not researched (GAP-010).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Nothing short of legislative change; an extracted finding quoting Pub. L. 109-280 would firm up the trace."
+ },
+ {
+  "outline_id": "DAF-02.02.01.02",
+  "governing": "R-MIS-178-F04",
+  "governing_note": "FY2024, compiler's panel and classification: standard national sponsors hold 71.1% of DAF assets ($327.87bn published base) and community foundations 20.2%; no time series is traced.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A consistent multi-decade asset series by sponsor type; reclassification of the compiler's 'standard national' category."
+ },
+ {
+  "outline_id": "DAF-02.02.02.01",
+  "governing": "R-MIS-188-F07",
+  "governing_note": "One sponsor's crypto contributions: over $330m (2021), $38m (2022), $49m (2023), $786m (2024), $362m (2025), a pro-cyclical inflow channel; tax-law timing evidence is narrative only (R-MIS-119-F08).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Monthly or quarterly contribution series for several sponsors across market cycles and the 2025-26 tax change."
+ },
+ {
+  "outline_id": "DAF-02.02.02.02",
+  "governing": "R-MIS-123-F01",
+  "governing_note": "Of $90.04bn of Schedule I grants from top-50 sponsors in FY2023-24, $12.70bn (14.1%) is DAF-to-DAF transfer (whitelist-based).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsors reporting inter-sponsor transfers as a separate line; recipient-side itemisation of DAF inflows."
+ },
+ {
+  "outline_id": "DAF-02.02.02.03",
+  "governing": "R-MIS-119-F07",
+  "governing_note": "P.L. 119-21, from tax year 2026: a permanent $1,000 single / $2,000 joint non-itemiser deduction that excludes gifts to DAFs (IRS IR-2026-135).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Amending legislation or IRS guidance changing the section 170(p) exclusion."
+ },
+ {
+  "outline_id": "DAF-02.02.02.04",
+  "governing": "R-ROOT-038-F02",
+  "governing_note": "Against an equal qualifying direct gift in the same year a DAF generally produces no larger deduction; the deduction arises on contribution; the difference is timing, asset type, administration and fees.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "A tax adviser's or counsel's review; statutory change to section 170 limits by vehicle."
+ },
+ {
+  "outline_id": "DAF-02.03.01.01",
+  "governing": "R-MIS-238-F06",
+  "governing_note": "Large sponsors buy software separately from administration: one vendor administers two sponsors, a bank's affiliates administer its fund on that vendor's software, a third self-administers on its technology (Form 990 Part VII-B; hosting evidence).",
+  "evidence_basis": "filed-document",
+  "would_change": "Executed administration and software contracts at the named sponsors."
+ },
+ {
+  "outline_id": "DAF-02.03.01.02",
+  "governing": "R-MIS-331-F01",
+  "governing_note": "At least eleven wealth-distribution brands route clients to one legal sponsor and one technology vendor's portal (branded portals, programme guides and circulars re-read 2026-11-14).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Programme circulars naming a different sponsor of record, or a census of branded programmes by sponsor."
+ },
+ {
+  "outline_id": "DAF-02.03.02.01",
+  "governing": "R-MIS-214-F02",
+  "governing_note": "FY2024 median sponsor payout by segment (opening DAF assets of $1m or more): national 22.2%, community foundations 11.6%, single-issue 16.7%, university/hospital 5.1%, processors 157%.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D values by sponsor; a different segment classification of the panel."
+ },
+ {
+  "outline_id": "DAF-02.03.02.02",
+  "governing": "R-MIS-127-F12",
+  "governing_note": "The research's own notes group sponsors differently: two sponsors are 'independent national' in one note and affiliated-commercial in the compensation and resilience notes, so group totals are not comparable without re-mapping.",
+  "evidence_basis": "editorial",
+  "would_change": "A single segment mapping applied to every dataset in the research."
+ },
+ {
+  "outline_id": "DAF-02.03.03.01",
+  "governing": "R-MIS-230-F04",
+  "governing_note": "Inference from Form 990 Part VII-B: one large sponsor lists no line for its platform vendor while a community foundation lists the same vendor; classification as a purchase is the likeliest reason.",
+  "evidence_basis": "filed-document",
+  "would_change": "The sponsor's contract or general ledger classification; Part VII-B instructions applied to SaaS licences."
+ },
+ {
+  "outline_id": "DAF-02.03.03.02",
+  "governing": "R-MIS-125-F01",
+  "governing_note": "Ten of 12 affiliated-commercial sponsors in the top 50 report no paid top officer on their own TY2024 Form 990; staff are employees of the parent or administrator. Fifteen report zero employees (R-MIS-075-F02).",
+  "evidence_basis": "filed-document",
+  "would_change": "FY2025 Forms 990 Part VII and Schedule O; affiliates' cost allocations, which are not public."
+ },
+ {
+  "outline_id": "DAF-02.04.01.01",
+  "governing": "R-ROOT-038-F02",
+  "governing_note": "The deduction arises on contribution to the sponsor, not on later grants (IRS sources); a recommendation is not the sponsor's approval or payment (R-DOC-029-F02).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Final section 4966 regulations redefining distributions or advisory privileges."
+ },
+ {
+  "outline_id": "DAF-02.04.01.02",
+  "governing": "R-FIS-003-F01",
+  "governing_note": "Two sponsors' published instructions (2026): outside securities go to one pooled receipt account, then are posted to the donor's fund; generalisation to every sponsor is inferred.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Intake instructions or operating procedures from a wider sample of sponsors."
+ },
+ {
+  "outline_id": "DAF-02.04.02.01",
+  "governing": "R-MIS-202-F01",
+  "governing_note": "Netting removes $5.52bn, $6.40bn, $4.05bn and $8.03bn (central tier, FY2021-24) from grants and contributions; FY2024 bounds $6.95bn to $9.42bn; computed from Schedule I lines.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsors' own disclosure of inter-sponsor transfers; itemisation by non-itemising sponsors; FY2025 Schedule I."
+ },
+ {
+  "outline_id": "DAF-02.04.02.02",
+  "governing": "R-MIS-236-F03",
+  "governing_note": "Sponsor-to-sponsor flows are lumpy single-year events: one Schedule I line of $1,591.3m (CY2024, 50.4% of that sponsor's itemised grants), others of $619.8m, $506.8m, $480.1m and $308.3m.",
+  "evidence_basis": "filed-document",
+  "would_change": "Transfer-level data from sponsors; Schedule I reports one aggregated line per recipient per year."
+ },
+ {
+  "outline_id": "DAF-02.04.02.03",
+  "governing": "R-MIS-071-F01",
+  "governing_note": "Private foundations paid $2.55bn, $2.96bn and $3.91bn to core national DAF sponsors in tax years 2022-24 ($9.43bn from 2,801 foundations), 2.2-3.0% of all foundation grants paid; name-matched floor.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "EIN-matched rather than name-matched 990-PF grant data; tax-year 2025 returns."
+ },
+ {
+  "outline_id": "DAF-02.04.03.01",
+  "governing": "R-MIS-123-F03",
+  "governing_note": "Net of DAF-to-DAF, top-50 sponsors' FY2023-24 grants: top 10 recipients take 10.0% and top 100 take 24.3% of dollars (HHI 21); education is largest at 25.8% (R-MIS-123-F02).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Grant-level data including grants of $5,000 or less; better sector coding than BMF NTEE."
+ },
+ {
+  "outline_id": "DAF-02.04.03.02",
+  "governing": "R-MIS-106-F01",
+  "governing_note": "Top-50 sponsors (excluding two university/hospital sponsors) reported $1.891bn of foreign grants out of $98.27bn of total grants, FY2023-24 pooled: 1.92%; Part IX line 3 covers all sponsor grants, not only DAF grants.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "DAF-only foreign grant data; tracing of grants routed abroad through US intermediaries."
+ },
+ {
+  "outline_id": "DAF-02.05.01.01",
+  "governing": "R-MIS-132-F09",
+  "governing_note": "About half the 'Yes' answers to Form 990 Part IV line 6 among non-panel filers are not DAF evidence: 116-141 a year fill only the other-funds column; 417-592 leave Schedule D Part I blank.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A full-population read of Schedule D Part I including paper filers; IRS clarification of line 6."
+ },
+ {
+  "outline_id": "DAF-02.05.01.02",
+  "governing": "R-MIS-332-F06",
+  "governing_note": "632 of 713 imputed FY2024 rows now have a filed return ($90.98bn filed against $95.86bn imputed); substituting filed values lowers the compiler's FY2024 total by $4.88bn (-1.5%) and accounts by 286,799.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The compiler's next dataset revision; a re-test of the filing-lag attribution against the compiler's stated cut-off of 1 October 2025 (CON-053); amended returns."
+ },
+ {
+  "outline_id": "DAF-02.05.01.03",
+  "governing": "R-ROOT-052-F02",
+  "governing_note": "Two sponsors appear as financial supporters of the compiler's 2025 annual report (acknowledgement read first-hand); the adviser study was funded by one sponsor (R-MIS-007-F02). Funding shares unpublished.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The compiler's funding disclosure by source and amount; a replication of its totals from filings alone."
+ },
+ {
+  "outline_id": "DAF-02.05.02.01",
+  "governing": "R-MIS-242-F03",
+  "governing_note": "Compiler's revised FY2024 data: 22 donation-processor sponsors hold 2,852,908 of 3,590,067 accounts (79.5%) but $2.93bn of $327.87bn of assets (0.9%).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Processors' reclassification of accounts on later returns; FY2025 Schedule D counts."
+ },
+ {
+  "outline_id": "DAF-02.05.02.02",
+  "governing": "R-MIS-206-F02",
+  "governing_note": "Three micro-account processors hold 76.2% of corrected FY2024 accounts (3.31m total, by derivation); without them 787,283 accounts remain; 2.59m on the ongoing-advisory basis (R-MIS-209-F01). No single count governs (CON-002).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A filed definition of 'account' at the three processors; FY2025 Schedule D counts."
+ },
+ {
+  "outline_id": "DAF-02.05.03.01",
+  "governing": "R-MIS-132-F01",
+  "governing_note": "Replacing imputed values with filed Form 990 values lowers FY2024 DAF assets from $327.87bn (published) to $323.27bn (-1.40%).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Form 990 Schedule D totals; amended FY2024 returns; the compiler's next revision."
+ },
+ {
+  "outline_id": "DAF-02.05.03.02",
+  "governing": "R-MIS-202-F02",
+  "governing_note": "FY2024 DAF grants are $58.41bn netted of sponsor-to-sponsor transfers (central tier) against $66.44bn corrected gross; the published gross is $64.60bn (R-MIS-178-F01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor-disclosed inter-sponsor transfers; a different netting tier; FY2025 Schedule I."
+ },
+ {
+  "outline_id": "DAF-02.05.03.03",
+  "governing": "R-MIS-243-F10",
+  "governing_note": "One filer reported $10.10bn of DAF assets for FY2021-22 as a single unaudited non-cash line against $18.8m of grants over 2019-22; the compiler's panel excludes it; including it would add 4.3-4.4%.",
+  "evidence_basis": "filed-document",
+  "would_change": "An independent audit or valuation of the filer's assets; the state order and complaint, which were not read."
+ },
+ {
+  "outline_id": "DAF-02.05.04.01",
+  "governing": "R-MIS-214-F01",
+  "governing_note": "FY2024: aggregate payout (corrected grants / prior-year assets) 25.9%; excluding DAF-to-DAF 22.8% (range 22.2-23.2%); median sponsor with $1m or more of opening DAF assets (n=1,071) 12.7%.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D totals; account-level payout data, which public filings do not contain."
+ },
+ {
+  "outline_id": "DAF-02.05.04.02",
+  "governing": "R-MIS-161-F03",
+  "governing_note": "Compiler's voluntary sample (111 sponsor programmes): median account-level three-year payout 9% (15% for active accounts); about 22% of accounts made no grant. Sample of 50,000+ accounts and unstated denominator are in R-MIS-287-F04.",
+  "evidence_basis": "secondary-report",
+  "would_change": "Account-level data from a representative or mandatory sample with a stated denominator."
+ },
+ {
+  "outline_id": "DAF-02.05.04.03",
+  "governing": "R-MIS-263-F07",
+  "governing_note": "Editorial convention. Basis: published payout rates differ mostly by definition (a 9.7% median on year-end assets plus grants against a 23.9% aggregate on beginning-of-year assets).",
+  "evidence_basis": "editorial",
+  "would_change": "A statutory or industry-standard payout definition."
+ },
+ {
+  "outline_id": "DAF-02.06.01.01",
+  "governing": "R-MIS-161-F01",
+  "governing_note": "Large national sponsors charge administrative fees as tiered basis points on balances (60/30/20/15 bps at three; 65/35/25/20 bps adviser-managed at one), per published schedules and FY2024-25 audits.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Fee schedules at a representative sample of sponsors; executed fee agreements showing non-asset pricing."
+ },
+ {
+  "outline_id": "DAF-02.06.01.02",
+  "governing": "R-MIS-161-F02",
+  "governing_note": "Asset-based fees create an incentive tilt towards accumulation, rated suggestive only: medium confidence the incentive exists, low that it causes any measured delay; no evidence fee structure slows grants.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor-level test of payout against fee basis with controls; account-level payout data by fee type."
+ },
+ {
+  "outline_id": "DAF-02.06.02.01",
+  "governing": "R-MIS-228-F01",
+  "governing_note": "Sponsors and their payout rails charge nonprofits nothing to receive a grant; intermediaries do: 2.99% capped at $500 at one processor, 2.9% default at one checkout vendor (published list terms, 2026).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Executed platform agreements showing realised rather than list fees."
+ },
+ {
+  "outline_id": "DAF-02.06.02.02",
+  "governing": "R-MIS-181-F08",
+  "governing_note": "On four platforms the DAF checkout fee costs nonprofits more than card processing although money moves on the sponsor's own rail; that the fee buys intent capture and attribution is the author's inference.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Charities' actual fee invoices or platform agreements; the vendor's own description of what the fee covers."
+ }
+]

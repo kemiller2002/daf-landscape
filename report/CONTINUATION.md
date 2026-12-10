@@ -19,13 +19,28 @@ This file lets the work resume without conversation history. Update it at the en
 | 7 | Nine review perspectives filed as written; 146 findings reconciled in `reviews/review-reconciliation.md` | done |
 | 8 | Production queue, publication strategy, validation reports, pull request | done |
 
+## Second round (2026-12-10): owner decisions and remediation
+
+| Item | Where | Status |
+|---|---|---|
+| Owner decisions recorded: counsel review not required; independent human review desirable, subject to owner confirmation; no outreach without authorisation | `planning/assurance-decision.md`, `planning/publication-readiness.md`, gaps GAP-004, GAP-016, GAP-031 | done |
+| Research-based assurance process over nine risk areas; Clarity and EDF applied to each assurance activity | `planning/publication-assurance.md`, `planning/assurance-decision.md` | done |
+| Per-claim publication risk register (164 entries) | `canonical/publication-risks.json` | done; 3 entries still seek evidence, 6 need owner-authorised contact or use the fallback wording |
+| Contradictions re-read at source | `canonical/contradictions.json` (`reread`) | done; none open, 32 disclosed |
+| Cost models reconciled as far as documents allow; EXH-035 rebuilt; 38 calculations re-computed | `planning/cost-model-reconciliation.md`, `canonical/calculations.json`, `validation/reproduction/*.fsx` | done |
+| Chapter relocations with stable identifiers | `canonical/placements.json` | done (5 chapters) |
+| Governing finding per argument; strength ceilings | `canonical/governing/*.json`; rules GOV, STR | done; 97 declared strengths lowered, none raised |
+| Evidence methodology; compensating evidence and "what would change this" per gap | `editorial/evidence-methodology.md`, `canonical/gaps.json` | done |
+| Part 2 first draft, chapters 2.1 to 2.5, and its review | `draft/part-02/`, `reviews/part-02-draft-review.md` | done as first draft |
+
 ## State at hand-over
 
-- `check` passes with 0 errors. Seventeen warnings remain and are intended: items that cite superseded documents alongside current ones, and two `restates` targets written as relative paths.
-- The outline was first authored through a scratch script; the JSON files in `canonical/outline/` are now the only source. Edit them directly.
-- Work the review round asked for that is not done: a "governing finding" field per argument; evidence-strength tallies that exclude restatements and internal-process documents; EXH-035 rebuilt from the three break-even models; the twelve open contradictions re-read at source. See `planning/production-roadmap.md`.
-- Decisions that belong to the repository owner: lifting the outreach bar for right of reply; access clearance (GAP-005); the personal-data inventory (GAP-006); counsel review; independent human review. No public edition before these.
-- Next editorial step: Stage 1 of the roadmap (Part 2), in parallel with the research that closes the critical gaps.
+- `check` passes with 0 errors. Thirty warnings remain: items that cite superseded documents alongside current ones (15); arguments whose governing finding is a restatement because no original finding states the claim as fully (13, each with a reason recorded in the round's notes); two `restates` targets written as relative paths.
+- The JSON files in `canonical/outline/` are the only outline source. Edit them directly.
+- The Part 2 draft review found that about one marked claim in four overstated its source before correction. Expect the same of later drafts and review every marker.
+- Owner decisions of 2026-12-10: counsel review is not required for publication; independent human review is desirable, subject to owner confirmation; no outreach without explicit authorisation. Items still needing the owner: authorisation of any contact (right of reply for PRR-001, PRR-002, PRR-014, PRR-019, PRR-038, PRR-040; operator permission; security notice); a corrections contact; facts about how the report will be used; the release decision. See `planning/assurance-decision.md` and `planning/publication-readiness.md`.
+- Not done: personal-data removal from published surfaces (GAP-006); the host register and substitution of flagged findings (GAP-005); chapter summary boxes for Part 2; drafting of Parts 3 to 12; any review by a person.
+- Next editorial step: review Part 2 against the seven perspectives and freeze its figure sheet, then Stage 2 of the roadmap.
 
 ## How to resume
 

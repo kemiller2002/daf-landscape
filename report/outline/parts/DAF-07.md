@@ -2,6 +2,8 @@
 
 [Master outline](../master-outline.md)
 
+*Evidence base lines count independent supporting documents: research documents with a `supports` row whose finding restates nothing, excluding syntheses, validation re-checks, indexes, plans, process logs and internal-process documents. The strength ceiling is derived from that count; re-checks of the same evidence never raise it.*
+
 <a id="DAF-07"></a>
 
 # DAF-07 — Economics of sponsorship and administration
@@ -24,7 +26,7 @@
 - The price of administration and software
 - Scale economics
 
-**Estimated length:** 9,400 words.
+**Estimated length:** 9,000 words.
 
 <a id="DAF-07.01"></a>
 
@@ -48,7 +50,7 @@
 
 **Contradictory and qualifying evidence:** Average adviser-fee layers differ between two sponsors and both are inferred; a withdrawn fee label for one sponsor persists in older text.
 
-**Depends on:** [DAF-02.06](../../../report/outline/parts/DAF-02.md#DAF-02.06)
+**Depends on:** [DAF-02.06](../../../report/outline/parts/DAF-07.md#DAF-02.06)
 
 <a id="DAF-07.01.01"></a>
 
@@ -65,7 +67,9 @@
 - Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance
 - Community-foundation fee medians did not change over the tracking period
 
-**Evidence strength:** high (9 high, 15 medium-high, 14 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (9 high, 15 medium-high, 14 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+
+**Evidence base:** 40 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -107,7 +111,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance
 
-**Claim class:** fact. **Evidence strength:** high (8 high, 11 medium-high, 9 medium, 1 low-medium).
+**Claim class:** fact. **Evidence strength:** medium-high (8 high, 11 medium-high, 9 medium, 1 low-medium).
+
+**Evidence base:** 29 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, direct-observation, high) — 34 of the top-100 community foundations publish a 2021+ schedule (43.0% of top-100 CF DAF assets): median effective admin fee 100 bps at $100k, 100 at $1m, 67 at $10m; 1.7x nationals at $100k (R-MIS-098-F02).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Schedules or realised fees for the 66 non-publishers.
 
 **Supporting research:**
 
@@ -159,7 +171,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Community-foundation fee medians did not change over the tracking period
 
-**Claim class:** observation. **Evidence strength:** high (3 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (3 medium-high).
+
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1.1 The five pre-2021 CF schedules, L53–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L53-L66) (R-MIS-154-F01, direct-observation, medium-high) — After three refreshed schedules (n=37, 46.1% of top-100 CF DAF assets) medians remain 100/100/67.2 bps at $100k/$1m/$10m.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Archived 2021 schedules for the same foundations.
 
 **Supporting research:**
 
@@ -193,6 +213,8 @@
 
 **Evidence strength:** medium (14 high, 13 medium-high, 19 medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
+**Evidence base:** 47 trace rows; 9 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
 **Supporting research:**
 
 - R-ROOT-018 [charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md](../../../research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md): [§ 2. Fee waterfall for Charityvest for Advisors and TIAA, L42–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md#L42-L55) (R-ROOT-018-F06, context, medium)
@@ -222,6 +244,14 @@
 - What evidence supports, qualifies or contradicts the claim: At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's
 
 **Claim class:** estimate. **Evidence strength:** medium (2 high, 6 medium-high, 9 medium, 1 low).
+
+**Evidence base:** 18 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1.2 Results (annual cost as % of balance; full dollar value…, L52–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L52-L74) (R-MIS-182-F01, estimate, medium) — At a $250k balance, self-directed all-in annual cost with each sponsor's typical pool runs 0.26% to 2.13% across seven sponsors (published fee schedules and pool expense ratios, 2024-26).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Asset-weighted actual pool allocations by sponsor.
 
 **Supporting research:**
 
@@ -258,7 +288,7 @@
 - R-MIS-248-F02 (qualifies): Morgan Stanley GIFT's 1.00% maximum advisory fee (effective on or about 2021-07-21) excludes MS GIFT Legacy Pools (0.60%–1.24%), and under Select UMA third-party SMA manager fees are added on top, so '1.37% with adviser' is a floor for Select UMA accounts, no…
 - R-ROOT-054-F04 (qualifies): One-component fee arithmetic: 55bp is $55 a year on $10,000, $550 on $100,000 and $2,750 on $500,000; Charityvest's standard retail 60bp sponsor rate must not be added to produce a confirmed OneGive all-in price because the program schedule is unverified.
 
-**Research limitations:** Show index-pool options as a separate range; the adviser-managed column is a separate basis and is not part of the 0.26%–2.13% range. The typical pool for each sponsor is the researcher's choice. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Show index-pool options as a separate range; the adviser-managed column is a separate basis and is not part of the 0.26%–2.13% range. The typical pool for each sponsor is the researcher's choice. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-07.01.02.02"></a>
 
@@ -271,6 +301,14 @@
 - What evidence supports, qualifies or contradicts the claim: Few sponsors publish a numeric cap on adviser fees; where one is published it is 1%
 
 **Claim class:** fact. **Evidence strength:** medium (2 high, 5 medium-high, 5 medium).
+
+**Evidence base:** 12 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1.1 What each sponsor's rules allow, L40–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-adviser-fees-pools-npact.md#L40-L54) (R-MIS-179-F01, established-fact, medium-high) — None of four sponsors in scope publishes a numeric cap on adviser fees for adviser-managed accounts; one comparison sponsor publishes a 1% cap (programme documents 2023-2026).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Adviser fees actually charged inside DAF accounts.
 
 **Supporting research:**
 
@@ -321,6 +359,14 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (9 high, 2 medium-high, 3 medium).
 
+**Evidence base:** 14 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1.3 Is 0.46% fair?, L64–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-fees-costs.md#L64-L89) (R-MIS-192-F02, estimate, medium) — One sponsor's returns: investment-management fees are 0.40-0.46% of average assets (TY2022-24); if fee-charging accounts pay 1.00% they hold about 46% of assets, at 0.75% about 62%.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Account-level adviser fee data; fees charged outside the return.
+
 **Supporting research:**
 
 - R-MIS-254 [validation-wave16-report.md](../../../research/mission-2026-11-14/validation-wave16-report.md): [§ Verdicts, L21–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L21-L22) (R-MIS-254-F02, supports, high); [§ Verdicts, L23–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L23-L33) (R-MIS-254-F03, supports, high); [§ Verdicts, L30–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L30) (R-MIS-254-F04, supports, medium-high)
@@ -361,6 +407,8 @@
 
 **Evidence strength:** medium-high (3 high, 1 medium-high, 6 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 12 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
 **Additional research required:** none registered.
 
 <a id="DAF-07.01.03.01"></a>
@@ -374,6 +422,14 @@
 - What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis
 
 **Claim class:** fact. **Evidence strength:** medium-high (3 high, 1 medium-high, 6 medium, 2 low-medium).
+
+**Evidence base:** 12 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Headlines, L67–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4014-b4427-sponsor-economics.md#L67-L75) (R-MIS-026-F05, estimate, medium-high) — Audited fee revenue over average Schedule D DAF assets, FY2023-24: 22.9-23.4 bps (against a 0.60% first tier), 38.7-43.7 bps and 42.2-42.7 bps at the three comparable sponsors.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Audited fee disclosure by more sponsors; fee revenue by balance tier.
 
 **Supporting research:**
 
@@ -450,6 +506,8 @@
 
 **Evidence strength:** medium-high (18 high, 12 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
+**Evidence base:** 36 trace rows; 12 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
 **Supporting research:**
 
 - R-ROOT-074 [sponsor-governance-and-fee-transparency-2026-11-11.md](../../../research/sponsor-governance-and-fee-transparency-2026-11-11.md): [§ 2. Form 990 fee categories do not reveal the technology ven…, L46–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/sponsor-governance-and-fee-transparency-2026-11-11.md#L46-L53) (R-ROOT-074-F03, supports, medium-high)
@@ -473,6 +531,14 @@
 - What evidence supports, qualifies or contradicts the claim: DAF fee income is not separately visible on the return
 
 **Claim class:** fact. **Evidence strength:** medium-high (9 high, 4 medium-high, 3 medium, 1 low-medium).
+
+**Evidence base:** 17 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 6. Revenue mix and fee reliance (pooled Part VIII shares, `…, L324–339](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L324-L339) (R-MIS-126-F04, direct-observation, high) — Programme-service revenue is $0 at all 15 affiliated-commercial sponsors; labelled fee lines cover 2.7-13.5% of operating cost by group (Form 990 Part VIII).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A return line or audited note separating DAF fee income.
 
 **Supporting research:**
 
@@ -517,6 +583,14 @@
 
 **Claim class:** fact. **Evidence strength:** medium-high (6 high, 1 medium-high).
 
+**Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, direct-observation, high) — Cross-reference to DAF-02.03.03.02, same governing finding: 10 of 12 affiliated-commercial top-50 sponsors report no paid top officer on their own return, TY2024.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Parent-firm pay disclosure for sponsor officers.
+
 **Supporting research:**
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, supports, high); [§ 6. Related-organisation pay (Part VII column E), L285–293](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L285-L293) (R-MIS-125-F02, supports, high); [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F12, supports, high)
@@ -545,6 +619,14 @@
 - What evidence supports, qualifies or contradicts the claim: Cost benchmarks that compare affiliated nationals with community foundations are biased
 
 **Claim class:** inference. **Evidence strength:** medium-high (3 high, 6 medium-high, 2 medium).
+
+**Evidence base:** 11 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ Vanguard, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md#L5-L14) (R-ROOT-009-F01, established-fact, high) — One national's 0.60% base fee is embedded in investment income (audited statements FY2025, Note 7), so comparing return expense totals across business models understates fee layers.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Audited fee and affiliate-cost disclosure on a common basis.
 
 **Supporting research:**
 
@@ -586,9 +668,11 @@
 - Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points
 - At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
-**Evidence strength:** medium-high (21 high, 5 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (22 high, 6 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+**Evidence base:** 30 trace rows; 16 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
 <a id="DAF-07.02.02.01"></a>
 
@@ -601,6 +685,14 @@
 - What evidence supports, qualifies or contradicts the claim: Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points
 
 **Claim class:** fact. **Evidence strength:** medium-high (19 high, 3 medium-high, 2 medium).
+
+**Evidence base:** 24 trace rows; 13 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F07, estimate, medium) — Adding back service and trustee fees that replace payroll, affiliated-commercial sponsors' cost ranges 2-51 bps of DAF assets; the labour share inside the fees is unknown.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Affiliates' cost of serving the sponsor; executed services agreements.
 
 **Supporting research:**
 
@@ -646,27 +738,35 @@
 
 - What evidence supports, qualifies or contradicts the claim: At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 2 medium-high).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high).
+
+**Evidence base:** 6 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, established-fact, high) — Form 990 Part VII-B, CY2024: $14,930,249 paid to the administrator. The $4.24m paid to the wealth firm as investment adviser is in R-CDP-012-F02 ($4,237,948 in re-check R-CAD-023-F03).
+
+**Evidence basis:** filed-document
+
+**Would change if:** The wealth firm's disclosure of fees collected from donors outside the return.
 
 **Supporting research:**
 
-- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Claims verified (10 checked), L410–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L410-L423) (R-CAD-023-F03, contradicts, high)
+- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Claims verified (10 checked), L410–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L410-L423) (R-CAD-023-F03, supports, high)
+- R-CDP-012 [11-institutional-distribution.md](../../../research/competitive-displacement/11-institutional-distribution.md): [§ Answer, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/11-institutional-distribution.md#L9) (R-CDP-012-F02, supports, medium-high)
 - R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1b: is $737/account a market-wide ceiling? (challenge), L65–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L65-L66) (R-COM-015-F02, supports, medium-high)
 - R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (a) What each provider actually earns and from whom, L51–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L51-L53) (R-COM-047-F07, supports, high)
+- R-MIS-332 [vendor-footprint-990-harvest.md](../../../research/mission-2026-11-14/vendor-footprint-990-harvest.md): [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, supports, high)
 - R-ROOT-014 [bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md](../../../research/bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md): [§ Executive findings, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md#L9) (R-ROOT-014-F02, supports, medium-high)
 
 **Original external evidence:**
 
 - MS GIFT FY2024 Form 990 (ADVX-009)
+- RCF audit; TIFIN disclosures; MS GIFT 990
 - MS GIFT Form 990 and MSSB fee disclosure
 - Form 990 FY2024-25
+- Form 990 Part VII-B lines for RCF, MS GIFT, USCGT, NCF
 - BofA CGF Form 990 FY2024 (ProPublica)
 
-**Contradictory and qualifying evidence:** 
-
-- R-CAD-023-F03 (contradicts): Morgan Stanley GIFT's FY2024 Form 990 shows $14,930,249 paid to RenPSG and $4,237,948 to Morgan Stanley as investment adviser, on 21,800 DAFs and $9.11B of year-end assets.
-
-**Research limitations:** Return contractor and adviser lines only: the same research records a 7 basis-point platform fee paid by donors to the wealth firm and advisory fees of up to 1.00% on the same assets, neither on the return, so no statement about which party is paid more overall is supported. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Return contractor and adviser lines only: the same research records a 7 basis-point platform fee paid by donors to the wealth firm and advisory fees of up to 1.00% on the same assets, neither on the return, so no statement about which party is paid more overall is supported. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-07.02.03"></a>
 
@@ -684,6 +784,8 @@
 - Months of cover vary from years to negative
 
 **Evidence strength:** medium (9 high, 11 medium-high, 3 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+
+**Evidence base:** 23 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -712,6 +814,14 @@
 - What evidence supports, qualifies or contradicts the claim: Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress
 
 **Claim class:** observation. **Evidence strength:** medium (7 high, 6 medium-high).
+
+**Evidence base:** 13 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F01, direct-observation, medium-high) — At national sponsors DAF assets are 99-100% of net assets; several show zero or negative non-DAF net assets (one -$93m). 78 of 96 stripped 'deficits' are mechanical (R-MIS-126-F11).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Audited statements showing unrestricted operating reserves.
 
 **Supporting research:**
 
@@ -754,6 +864,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 3 medium).
 
+**Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F09, estimate, medium) — TY2024 non-DAF net assets in months of operating cost among nationals: from 63.2 months to -86.8 months.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Reserves and parent support agreements that are not on the return.
+
 **Supporting research:**
 
 - R-MIS-126 [direction-sponsor-financial-resilience.md](../../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md): [§ 3. Group results, TY2024 (`group_year` rows), L215–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L215-L228) (R-MIS-126-F02, supports, medium); [§ 5. Community foundations (55): TY2024 detail, L298–322](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L298-L322) (R-MIS-126-F03, qualifies, medium); [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F09, supports, medium); [§ 5. Community foundations (55): TY2024 detail, L298–322](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L298-L322) (R-MIS-126-F14, supports, medium-high)
@@ -785,6 +903,8 @@
 
 **Evidence strength:** medium (6 high, 7 medium-high, 6 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 21 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
 **Supporting research:**
 
 - R-MIS-127 [direction-sponsor-marketing-spend.md](../../../research/mission-2026-11-14/direction-sponsor-marketing-spend.md): [§ 3.1 By group, TY2021 and TY2024, and pooled TY2021–24 [C], L133–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L133-L164) (R-MIS-127-F03, supports, medium); [§ 3.3 Community foundations [F/C], L191–224](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L191-L224) (R-MIS-127-F10, context, medium-high)
@@ -804,6 +924,14 @@
 - What evidence supports, qualifies or contradicts the claim: Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it
 
 **Claim class:** observation. **Evidence strength:** medium (6 high, 5 medium-high, 3 medium, 1 low-medium).
+
+**Evidence base:** 15 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F02, direct-observation, high) — One sponsor accounts for $20.3m of the affiliated group's $21.7m of reported advertising (TY2021-24); the largest sponsor reports $0 on line 12 every year.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Affiliate marketing spend attributable to the DAF programme.
 
 **Supporting research:**
 
@@ -839,6 +967,14 @@
 - What evidence supports, qualifies or contradicts the claim: Digital-first sponsors route acquisition cost through other lines
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 2 medium, 1 low-medium).
+
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F09, direct-observation, medium) — Returns: one digital sponsor books a 'platform fee' of $507k-$653k with no payee named; another's membership fees go to the platform company; a third reports $5.2m-$18.6m a year of professional fundraising.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The platform companies' acquisition spend.
 
 **Supporting research:**
 
@@ -889,12 +1025,14 @@
 
 **Expected findings and arguments:**
 
-- On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+- On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 - Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
 - Nationals that run in-house show operating cost in the low tens of basis points
 - Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced
 
 **Evidence strength:** medium (7 high, 21 medium-high, 24 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+
+**Evidence base:** 54 trace rows; 9 independent supporting documents (1 Echelon-commercial); strength ceiling high.
 
 **Supporting research:**
 
@@ -920,15 +1058,23 @@
 
 <a id="DAF-07.03.01.01"></a>
 
-#### DAF-07.03.01.01 — On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+#### DAF-07.03.01.01 — On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+- What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 8 medium-high, 9 medium, 1 low-medium, 1 low).
+
+**Evidence base:** 20 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F03, direct-observation, high) — Staff cost (Part IX lines 5-10): 78.7 bps of DAF assets pooled at community foundations, 5.6-8.6 at three self-staffed nationals, 2.9 at affiliated-commercial (78.7/2.9 = 27x). The 15.0 figure is a re-check (R-MIS-268-F08).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** DAF-only staff cost at community foundations; affiliate staff cost.
 
 **Supporting research:**
 
@@ -968,7 +1114,7 @@
 - R-MIS-197-F03 (qualifies): Other nationals publish expense ratios but not pool assets, giving only bounds: Vanguard all-in 19-77 bps, DAFgiving360 37-100 bps, NPT 40-94 bps, MS GIFT up to about 135 bps plus fund fees; even the upper bounds stay below the 196 bps community-foundation me…
 - R-MIS-324-F08 (qualifies): Community-foundation list fees (100/100/67 bps) are 1.7-4.5x national sponsors' reported cost, but the national 23 bps is a floor, so 'CFs are not pricing above cost relative to nationals' is weakly supported.
 
-**Research limitations:** Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository.
+**Research limitations:** Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository. The 78.7 in the source used a separate compensation extraction; from the cost-structure file the figure recomputes to 75.9 to 77.6 (CALC-023). Across all 796 community foundations in that file the pooled figure is about 179 basis points. The 5.6 sponsor has no TY2024 row in the file and was not recomputed.
 
 <a id="DAF-07.03.01.02"></a>
 
@@ -981,6 +1127,14 @@
 - What evidence supports, qualifies or contradicts the claim: Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 4 medium-high, 4 medium).
+
+**Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L139–172](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L139-L172) (R-MIS-083-F01, estimate, medium-high) — A 1% larger community foundation has 0.64% more operating cost (SE 0.05; 113 foundations); with total assets in the model the elasticity is 0.78 and DAF terms 0.03 (R-MIS-083-F02); re-computed 0.636 (CON-038).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A panel regression on DAF-only cost; FY2025 returns.
 
 **Supporting research:**
 
@@ -1017,6 +1171,14 @@
 - What evidence supports, qualifies or contradicts the claim: Nationals that run in-house show operating cost in the low tens of basis points
 
 **Claim class:** fact. **Evidence strength:** medium (4 high, 5 medium-high, 8 medium).
+
+**Evidence base:** 17 trace rows; 9 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ PRC: Market pricing for DAF administration - summary, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L31) (R-COM-047-F05, estimate, medium) — Large nationals that run operations in-house spend about 14-27 bps of assets excluding investment fees (lowest 13.6 bps); return operating cost over DAF assets.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Cost borne by affiliates; in-fund expenses.
 
 **Supporting research:**
 
@@ -1063,6 +1225,14 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (2 medium-high, 2 medium).
 
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4.5 Market-level DAF cost pool, FY2024, L141–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L141-L153) (R-MIS-243-F01, estimate, medium-high) — FY2024 sponsor operating cost allocated to DAFs: $2.14bn or 67 bps of DAF assets by asset share; $2.83bn or 89 bps by grant share (5,272 returns re-read).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Measured DAF cost at sponsors; affiliate-borne cost; audited grant counts.
+
 **Supporting research:**
 
 - R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 4.5 Market-level DAF cost pool, FY2024, L141–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L141-L153) (R-MIS-243-F01, supports, medium-high); [§ 4.5 Market-level DAF cost pool, FY2024, L144–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L144-L151) (R-MIS-243-F02, qualifies, medium-high); [§ 4.4 Cost per grant (self-reported counts matched to the nea…, L127–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139) (R-MIS-243-F03, supports, medium)
@@ -1099,6 +1269,8 @@
 
 **Evidence strength:** medium (6 high, 6 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 16 trace rows; 8 independent supporting documents (2 Echelon-commercial); strength ceiling high.
+
 **Supporting research:**
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 8. Trends TY2021→TY2024 (matched sponsors; `segment_trend` …, L307–322](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L307-L322) (R-MIS-125-F06, context, high); [§ 7. The five highest-paid after the top officer (role level,…, L295–305](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L295-L305) (R-MIS-125-F14, context, medium-high)
@@ -1118,6 +1290,14 @@
 - What evidence supports, qualifies or contradicts the claim: Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees
 
 **Claim class:** fact. **Evidence strength:** medium (4 high, 2 medium-high).
+
+**Evidence base:** 6 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.4 Affiliate-staffed sponsors: why their efficiency must n…, L226–253](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L226-L253) (R-MIS-083-F04, direct-observation, medium-high) — Fourteen of the top 50 sponsors report zero employees with documented affiliate staffing (Form 990 Part I line 5). Home statement: DAF-02.03.03.02.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** TY2025 returns; staffing documents for the fifteenth sponsor.
 
 **Supporting research:**
 
@@ -1155,10 +1335,17 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 3 medium-high, 4 medium).
 
+**Evidence base:** 8 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ P-COST-02: labour rates, L72–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L72-L91) (R-MIS-232-F06, direct-observation, medium-high) — Median loaded labour cost $38.87 an hour across 898 staffed sponsors (IQR $26.84-$52.91); $57.35 at $250m-$1bn, $73.28 at $1-10bn and $60.05 above $10bn of DAF assets.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Payroll by role for grant-processing staff.
+
 **Supporting research:**
 
 - R-COM-049 [03-organization-and-budget.md](../../../research/commercial-opportunity/servicing-economics/03-organization-and-budget.md): [§ Labour market evidence, L80–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L80-L88) (R-COM-049-F03, supports, medium); [§ Employer burden (ECEC-derived), L90–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L90-L106) (R-COM-049-F05, method, medium-high)
-- R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): document-level reference
 - R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [L5–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L5-L12) (R-CAC-098-F04, supports, medium-high)
 - R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ 3. Process economics, L205–237](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L205-L237) (R-COM-037-F08, supports, medium)
 - R-MIS-214 [queue-batch38-data-followups.md](../../../research/mission-2026-11-14/queue-batch38-data-followups.md): [§ 7. P-LND-04: per-head vs per-FTE pay, L225–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-data-followups.md#L225-L252) (R-MIS-214-F07, qualifies, medium)
@@ -1195,7 +1382,9 @@
 
 - No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
-**Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** independent-industry.
+
+**Evidence base:** 39 trace rows; 19 independent supporting documents (6 Echelon-commercial); strength ceiling medium-high.
 
 **Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates
 
@@ -1209,7 +1398,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
-**Claim class:** observation. **Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
+**Claim class:** observation. **Evidence strength:** medium-high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
+
+**Evidence base:** 39 trace rows; 19 independent supporting documents (6 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Finding, L5–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-grant-exception-unit-economics-evidence-and-sensitivity-2026-11-12.md#L5) (R-ROOT-028-F01, direct-observation, medium) — Negative search as of 2026-11-12: no published per-grant exception frequencies, reviewer minutes, labour cost, appeal rates or error costs for DAF grant review.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A time study at one sponsor.
 
 **Supporting research:**
 
@@ -1240,7 +1437,7 @@
 - workstream status table
 - EV rows; structural reasoning
 
-**Contradictory and qualifying evidence:**  Registered: [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-040](../../evidence/contradictory-evidence.md#CON-040) (disclosed).
 
 **Research limitations:** Absence finding bounded by the documents read; most supporting rows are commissioning-party model documents stating their own assumptions.
 
@@ -1282,13 +1479,15 @@
 
 **Expected findings and arguments:**
 
-- Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
-- On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+- Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
+- On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 - Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
 
-**Evidence strength:** medium (13 high, 11 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium (13 high, 12 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
-**Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.
+**Evidence base:** 33 trace rows; 10 independent supporting documents (3 Echelon-commercial); strength ceiling high.
+
+**Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages. Registered: [CON-050](../../evidence/contradictory-evidence.md#CON-050) (resolved).
 
 **Research limitations:** Derived from filings; no price list or executed contract.
 
@@ -1298,15 +1497,23 @@
 
 <a id="DAF-07.04.01.01"></a>
 
-#### DAF-07.04.01.01 — Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
+#### DAF-07.04.01.01 — Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
+- What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
 
 **Claim class:** estimate. **Evidence strength:** medium (4 high, 6 medium-high, 4 medium, 1 low-medium).
+
+**Evidence base:** 15 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, estimate, medium-high) — Fully staffed outsourced administration is observed at about 15-40 bps of average assets, or about $390-$815 per account-year (return contractor lines over Schedule D averages; four contracts).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** An executed administration contract with scope and price.
 
 **Supporting research:**
 
@@ -1348,29 +1555,39 @@
 
 <a id="DAF-07.04.01.02"></a>
 
-#### DAF-07.04.01.02 — On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+#### DAF-07.04.01.02 — On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+- What evidence supports, qualifies or contradicts the claim: On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 
-**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium-high).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 3 medium-high).
+
+**Evidence base:** 4 trace rows; 3 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, estimate, medium-high) — Four contracts: $390-$815 per account-year and 15-40 bps. The 1.9x and 2.2x ratios are derived from R-COM-015-F01 ($429-$815; 18.5-40 bps); the finding's 'more stable' wording is not adopted.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** More contract observations with account counts.
 
 **Supporting research:**
 
 - R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Summary, L56–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L56-L62) (R-CAD-021-F01, context, medium-high)
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1b: is $737/account a market-wide ceiling? (challenge), L64–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L64-L67) (R-COM-015-F01, supports, medium-high)
 - R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, supports, medium-high)
 - R-ROOT-005 [audited-revenue-and-client-cohorts-2026-11-11.md](../../../research/audited-revenue-and-client-cohorts-2026-11-11.md): [§ 1. Audited Ren service fee evidence: 2020–2024, L14–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L14-L29) (R-ROOT-005-F04, supports, high)
 
 **Original external evidence:**
 
 - Form 990 contractor lines; repo price-observations.csv
+- Form 990 contractor lines and audited statements divided by account counts (EV-COM-001..005)
 - IRS Form 990 contractor lines over Schedule D averages
 - RCF Form 990 Schedule D; IRS-derived series (furp.org)
 
-**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted.
+**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed. Ratios re-computed over the same four observations that define the band (CALC-028); earlier ratios of 1.9, 2.2 and 4.6 times were not from one consistent set (CON-050). Two of the four observations are consecutive years of one contract.
 
 <a id="DAF-07.04.01.03"></a>
 
@@ -1383,6 +1600,14 @@
 - What evidence supports, qualifies or contradicts the claim: Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
 
 **Claim class:** fact. **Evidence strength:** medium-high (8 high, 3 medium-high, 3 medium).
+
+**Evidence base:** 14 trace rows; 6 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, established-fact, high) — Form 990 Part VII-B, CY2024: a related sponsor paid the administrator $19,225,546 and a wealth-firm programme paid it $14,930,249.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The contracts behind the lines; FY2025 returns.
 
 **Supporting research:**
 
@@ -1439,6 +1664,8 @@
 
 **Evidence strength:** medium (6 high, 8 medium-high, 8 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 24 trace rows; 9 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
 **Supporting research:**
 
 - R-ROOT-072 [revenue-retention-and-switching-2026-11-11.md](../../../research/revenue-retention-and-switching-2026-11-11.md): [§ Executive conclusions, L7–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/revenue-retention-and-switching-2026-11-11.md#L7-L8) (R-ROOT-072-F01, supports, medium-high)
@@ -1464,6 +1691,14 @@
 - What evidence supports, qualifies or contradicts the claim: Software-only licences are observed at single-digit basis points; the apparent price floor rests on few observations
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 3 medium-high, 8 medium, 2 low-medium).
+
+**Evidence base:** 14 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ PRC: Market pricing for DAF administration - summary, L30–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L30) (R-COM-047-F04, estimate, medium) — Software-only licences observed at about 0.5-9 bps of assets ($34-$611 per account); small clients pay an apparent flat floor of about $120k-$175k a year (return software lines).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Price lists or contracts below the $100,000 reporting floor.
 
 **Supporting research:**
 
@@ -1510,6 +1745,14 @@
 
 **Claim class:** fact. **Evidence strength:** medium (5 high, 4 medium-high).
 
+**Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Segment patterns, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L24-L29) (R-COM-041-F01, established-fact, medium-high) — Mid-size community foundations ($200m-$5bn of DAF assets) report paying platform vendors $151k-$416k a year (TY2023-24 contractor lines); outside IT firms $120k-$410k (R-COM-041-F02).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Contracts showing scope; payments below the reporting floor.
+
 **Supporting research:**
 
 - R-COM-041 [sponsors-notes.md](../../../research/commercial-opportunity/prospect-profiles/sponsors-notes.md): [§ Segment patterns, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L24-L29) (R-COM-041-F01, supports, medium-high); [§ Segment patterns, L30–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L30-L37) (R-COM-041-F02, supports, medium-high)
@@ -1549,6 +1792,8 @@
 
 **Evidence strength:** medium-high (11 high, 6 medium-high, 7 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 24 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
 **Supporting research:**
 
 - R-MIS-114 [direction-noncash-gift-infrastructure.md](../../../research/mission-2026-11-14/direction-noncash-gift-infrastructure.md): [§ 2.4 GivingIQ (formerly DonateStock) — NCG-04, L76–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-noncash-gift-infrastructure.md#L76-L97) (R-MIS-114-F05, supports, medium-high)
@@ -1571,6 +1816,14 @@
 - What evidence supports, qualifies or contradicts the claim: One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before
 
 **Claim class:** fact. **Evidence strength:** medium-high (7 high, 1 medium).
+
+**Evidence base:** 8 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 1. Bottom line, L16–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md#L16-L19) (R-MIS-233-F01, established-fact, high) — The pass-through charity's Form 990 Part VII-B: $45.97m (year to March 2024) and $54.45m (year to March 2025) paid to the platform, 2.56% of grants paid in the latest year.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The following year's return; the services agreement.
 
 **Supporting research:**
 
@@ -1611,6 +1864,14 @@
 
 **Claim class:** estimate. **Evidence strength:** medium-high (4 high, 4 medium-high, 6 medium).
 
+**Evidence base:** 14 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3.2 Processors whose processing cost sits in Part IX with n…, L92–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md#L92-L111) (R-MIS-233-F02, direct-observation, medium-high) — Processor non-grant cost: about 0.6-1.7% of grants where a payments or software parent owns it; 2.3-10% at independent foundations renting a platform (latest returns).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Like-for-like sponsor grant-processing cost; realised processor fees.
+
 **Supporting research:**
 
 - R-MIS-042 [b40n14-b38c-dechomai-dafpay.md](../../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md): [§ 1. Headlines, L37–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md#L37-L47) (R-MIS-042-F04, qualifies, medium); [§ 3.4 Effective take vs the published fee [C], L247–257](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md#L247-L257) (R-MIS-042-F12, qualifies, medium)
@@ -1641,521 +1902,260 @@
 - R-MIS-042-F04 (qualifies): Dechomai's visible expense outflows are 1.50% of Schedule M intake for 2021-24 (payments to Charitable Solutions LLC 0.39%), against a published 1-3% fee; the fee take itself is not measured because at least half of fees go to reserves and never appear as exp…
 - R-MIS-042-F12 (qualifies): None of the filing-based take measures is the fee charged: Dechomai's FAQ says at least half of collected fees go to operating reserves or unrestricted purposes, a transfer that never appears in Part IX, so Charitable Solutions payments of 0.39% of intake imp…
 
-<a id="DAF-07.05"></a>
+*Relocated from Part 2 (DAF-02 — The DAF system: roles, flows and what the numbers count) (identifier unchanged). The chapter states who is paid on what base. Reviewers found that in Part 2 it introduced the report's inferences before the evidence; as the closing chapter of the economics part it follows the fee, cost and price evidence it draws on. Part 2 keeps a short pointer.*
 
-## DAF-07.05 — Scale economics
+<a id="DAF-02.06"></a>
 
-**Editorial purpose:** Explain why scale matters, using models only as labelled illustration.
+## DAF-02.06 — Incentives: who is paid for what
 
-**Questions answered:**
-
-- Why does a flat basis-point price misfit both small and large accounts?
-- What sets the minimum viable scale?
-- Does automation change the economics?
-
-**Expected findings and arguments:**
-
-- The unit mismatch
-- Fixed obligations and minimum scale
-- What automation changes
-
-**Estimated length:** 2,000 words.
-
-**Contradictory and qualifying evidence:** Three model families give break-even at 20 basis points and a $250,000 mean balance of $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled and none governs (CON-014, CON-027).; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.
-
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 89% for this chapter. Break-even figures are outputs of models built for the commissioning party at an owner-assumed price of 20 basis points; no input is measured (GAP-002). Two reviewers would cut the chapter to a short labelled box and move the body to DAF-11.04 and DAF-AP.07; it is kept here, labelled, under narrative rule 6.
-
-**Depends on:** [DAF-07.03](../../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../../report/outline/parts/DAF-07.md#DAF-07.04)
-
-<a id="DAF-07.05.01"></a>
-
-### DAF-07.05.01 — The unit mismatch
-
-**Editorial purpose:** Show that revenue is priced on assets while cost follows accounts and activity.
+**Editorial purpose:** Map how each participant is paid, since later diagnosis depends on incentives rather than intent.
 
 **Questions answered:**
 
-- Why does a flat basis-point price misfit both small and large accounts?
+- On what base is each participant paid?
+- Who bears the cost of getting a grant to a charity?
 
 **Expected findings and arguments:**
 
-- Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
-- Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-- In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+- Asset-based fees: the base on which sponsors, advisers and vendors are paid
+- Who pays on the grant side
 
-**Evidence strength:** low-medium (3 high, 5 medium-high, 16 medium, 11 low-medium, 18 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+**Estimated length:** 1,300 words.
 
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+**Research limitations:** Incentive effects are inferred from fee structures; no behavioural evidence is available. This chapter states who is paid and on what base. Inferences about what a fee base rewards are labelled as inference here and argued only in Part 10, where the pricing diagnosis is a candidate that does not meet the observed-outcome test.
 
-**Recommended exhibits:** EXH-034 Accounts against assets by average balance (bar chart)
+**Depends on:** [DAF-02.03](../../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-02.04](../../../report/outline/parts/DAF-02.md#DAF-02.04)
+
+<a id="DAF-02.06.01"></a>
+
+### DAF-02.06.01 — Asset-based fees: the base on which sponsors, advisers and vendors are paid
+
+**Editorial purpose:** Show that sponsors, administrators and advisers are mostly paid on assets held.
+
+**Questions answered:**
+
+- On what base is each participant paid?
+
+**Expected findings and arguments:**
+
+- Administrative and advisory fees are charged mainly on assets
+- Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
+
+**Evidence strength:** medium (3 high, 8 medium-high, 7 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+
+**Evidence base:** 20 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Research limitations:** Incentive effects are inferred from fee structures; no behavioural evidence is available.
 
 **Synthesised insights (inference):** [SYN-003](../../reviews/cross-disciplinary-synthesis.md#SYN-003)
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** none registered.
 
-<a id="DAF-07.05.01.01"></a>
+<a id="DAF-02.06.01.01"></a>
 
-#### DAF-07.05.01.01 — Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+#### DAF-02.06.01.01 — Administrative and advisory fees are charged mainly on assets
 
-**Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this observation within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+- What evidence supports, qualifies or contradicts the claim: Administrative and advisory fees are charged mainly on assets
 
-**Claim class:** inference. **Evidence strength:** low-medium (3 medium-high, 9 medium, 6 low-medium, 6 low).
+**Claim class:** observation. **Evidence strength:** medium (3 high, 6 medium-high, 3 medium).
+
+**Evidence base:** 12 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.1 Fee incentives: asset-based administration and affiliat…, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L60-L66) (R-MIS-161-F01, established-fact, high) — Large national sponsors charge administrative fees as tiered basis points on balances (60/30/20/15 bps at three; 65/35/25/20 bps adviser-managed at one), per published schedules and FY2024-25 audits.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Fee schedules at a representative sample of sponsors; executed fee agreements showing non-asset pricing.
 
 **Supporting research:**
 
-- R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high); [§ 3.2 Levels by size band, FY2024 (medians; FY2024 corrected …, L190–193](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L190-L193) (R-MIS-083-F06, supports, medium-high); [§ 3.5 Grants processed per employee, FY2024 (stated counts) […, L255–276](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L255-L276) (R-MIS-083-F07, context, medium)
-- R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [§ Results (mixed sponsors, typical contracts, base), L27–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L27-L34) (R-CAC-098-F01, supports, medium); [§ Hiring triggers, L59–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L59) (R-CAC-098-F02, supports, medium)
-- R-COM-050 [04-activity-cost-and-capacity.md](../../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md): [§ ACT-2 What is observed vs assumed, L75–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L75-L88) (R-COM-050-F02, supports, medium-high); [§ ACT-10 Workload tails, L283–301](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L283-L301) (R-COM-050-F09, supports, low-medium)
-- R-COM-051 [05-financial-model-and-sensitivity.md](../../../research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md): [§ 4. Price sensitivity, L92–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L92-L109) (R-COM-051-F03, supports, medium); [§ 3. Break-even and target-margin assets, L65–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L65) (R-COM-051-F05, qualifies, low-medium)
-- R-COM-055 [09-requirements-transfer-candidates.md](../../../research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md): [§ Integrator candidates, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md#L14) (R-COM-055-F01, context, medium); [§ Integrator candidates, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/09-requirements-transfer-candidates.md#L19) (R-COM-055-F05, supports, low-medium)
-- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 1. Productive human hours by scale (PG-HNW, 1 sponsor, full…, L20–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L20) (R-ZBE-011-F02, supports, low); [§ 4. Sponsor count is a first-order driver, L49–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L49) (R-ZBE-011-F05, supports, low)
-- R-CAC-043 [REV3-financial-systems-architect.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-financial-systems-architect.md): [§ Challenges, L38–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-financial-systems-architect.md#L38) (R-CAC-043-F01, qualifies, low-medium)
-- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sensitivity to size, volume and exceptions (min / median / …, L39–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L39-L49) (R-CAC-099-F02, supports, medium)
-- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ 1. Model structure and evidence discipline, L138–141](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L138-L141) (R-CAD-021-F10, context, medium)
-- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 4. Where the cost concentrates, L64–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L64-L73) (R-CDP-010-F02, supports, low)
-- R-COM-011 [06-workload-driven-staffing.md](../../../research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md): [§ Part 4: Workload-driven staffing (replacing prior triggers), L103–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md#L103-L111) (R-COM-011-F05, qualifies, low)
-- R-COM-059 [results.md](../../../research/commercial-opportunity/servicing-economics/model/out/results.md): [§ Unit economics per account-year by archetype (ops labour at…, L11–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/model/out/results.md#L11-L30) (R-COM-059-F01, supports, low-medium)
-- R-DOC-003 [02-policy-fees-service-and-governance-v0.1.md](../../../docs/administration/02-policy-fees-service-and-governance-v0.1.md): [§ Administration operating economics, L64–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/administration/02-policy-fees-service-and-governance-v0.1.md#L64-L69) (R-DOC-003-F02, context, low)
-- R-FIS-010 [09-ECONOMIC-ANALYSIS.md](../../../research/file-ingestion-and-straight-through-processing/09-ECONOMIC-ANALYSIS.md): [§ 3. Findings, L123–131](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/09-ECONOMIC-ANALYSIS.md#L123-L131) (R-FIS-010-F01, supports, low)
-- …and 3 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.01.01`.
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1a: pricing logics distinguished, L49–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L49-L58) (R-COM-015-F09, qualifies, medium)
+- R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (d) Tiers, minimums, implementation and exceptional-service…, L109–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L109-L121) (R-COM-047-F08, supports, medium-high)
+- R-MIS-026 [b4014-b4427-sponsor-economics.md](../../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md): [§ 3.1 Method, L205–208](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4014-b4427-sponsor-economics.md#L205-L208) (R-MIS-026-F14, qualifies, medium)
+- R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L155–171](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L155-L171) (R-MIS-083-F03, supports, medium-high)
+- R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ 3.4 Comparison with the national sponsors, L192–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L192-L203) (R-MIS-098-F07, qualifies, medium-high)
+- R-MIS-109 [direction-international-comparison.md](../../../research/mission-2026-11-14/direction-international-comparison.md): [§ 1. Executive summary, L57–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-international-comparison.md#L57-L60) (R-MIS-109-F06, qualifies, medium-high)
+- R-MIS-126 [direction-sponsor-financial-resilience.md](../../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md): [§ 6. Revenue mix and fee reliance (pooled Part VIII shares, `…, L324–339](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L324-L339) (R-MIS-126-F13, supports, medium)
+- R-MIS-131 [firms-interested-in-daf-organizations.md](../../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md): [§ 4.1 Already in the space (revealed), L100–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/firms-interested-in-daf-organizations.md#L100-L121) (R-MIS-131-F02, supports, medium-high)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 3.1 Fee incentives: asset-based administration and affiliat…, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L60-L66) (R-MIS-161-F01, supports, high)
+- R-ROOT-005 [audited-revenue-and-client-cohorts-2026-11-11.md](../../../research/audited-revenue-and-client-cohorts-2026-11-11.md): [§ Verified descriptive changes, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L26-L33) (R-ROOT-005-F02, supports, high)
+- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Daffy, L8–13](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L8-L13) (R-ROOT-016-F01, qualifies, medium-high)
+- R-ROOT-018 [charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md](../../../research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md): [§ 3. Explicit TIAA conflict disclosures, L57–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md#L57-L63) (R-ROOT-018-F02, supports, high)
 
 **Original external evidence:**
 
-- Reviewer experience claim
-- Zero-based model
-- Zero-based factor grid
-- sponsor annual reports and Form 990s
-- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
-- generic assumed parameters
-- sponsor-published grant and account counts
-- activity model with assumed archetype mix
+- sponsor fee schedules, Form 990s, USBFS filing
+- donor circulars and fee schedules
+- Validation wave 38B
+- Regression on 11 affiliated-commercial sponsors; Part IX fee lines
+- CF fee schedules
+- Provider fee pages fetched (CAF, CHIMP, Canada Gives, APS, ACF)
+- Fidelity Charitable FY2025 audit Note 7; published fee schedules; RCF FY2024 audit
+- RCF 2023/2022 and 2024/2023 audits, Note 9
 
 **Contradictory and qualifying evidence:** 
 
-- R-CAC-043-F01 (qualifies): A single internal ledger does not reduce custodian, bank and payment-rail reconciliation breaks, which are the ones that consume controller time and which increase in a multi-rail design; close effort scales with external counterparty feeds rather than accoun…
-- R-COM-011-F05 (qualifies): Real drivers replace ratios: accounting scales with sponsor books, feed sources and break rates, not accounts (break work under 0.4 FTE even at 50,000 accounts; roughly 60-75 sponsor books per controller-year); integration scales with distinct counterparties …
-- R-COM-051-F05 (qualifies): More sponsors cost more: each added sponsor brings about 324 hours a year of sponsor-level work, about $40k of step cost and about $105k of onboarding, so at equal assets 20 sponsors break even near $3B against about $1.5B for five.
-- R-MIS-083-F02 (qualifies): Community-foundation cost follows the size of the whole foundation, not its DAF book: once total assets enter the model they carry the elasticity (0.78) and the DAF terms fall to 0.03.
+- R-COM-015-F09 (qualifies): Pricing logics observed in DAF servicing include asset-based bps, per-account, activity fees (MS GIFT 2019 $2,000-3,500 per 'other grantee'; NCF $25 per wire) and hybrids (USBFS bps tiers + $60k minimum + CPI escalator); no DAF precedent for value-share prici…
+- R-MIS-026-F14 (qualifies): Effective fee rates in basis points are comparable only across Fidelity (23), RCF (39-44) and JCF (42-43): NCF's 89 bps is a 'ministry support fee' typically based on a percentage of assets donated, not an asset-based rate, and CJP's 9 bps is an interfund cha…
+- R-MIS-098-F07 (qualifies): The CF-national fee gap widens with balance because national tiers break at $500k and $1m while CF tiers commonly hold 1% to $1-2m; some CFs also charge contribution fees (Hawaii 3%, Utah 1%, Philadelphia 1%) or grant-based legs (NYCT greater of 0.5% or 2.5% …
+- R-MIS-109-F06 (qualifies): Fee models differ by country: UK's CAF charges on contributions (from 2026-05-01 a £1,000 gift costs 4% plus VAT = £48), while Australia and Canada use asset-based fees (APS 1% + GST; ACF 2.5% falling to 2.0%; Canada Gives 0.50-1.25% with C$1,500 minimum) and…
+- R-ROOT-016-F01 (qualifies): Daffy pricing (as of 2026-08-06): free under-$100 account, then $3, $5, $20 and $40 per month tiers tied to annualised contributions and features, no separate asset-based fee (fund expense ratios apply), 2.9% surcharge on card contributions; FY2024 Form 990 s…
 
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 13 of 16 supporting rows are from those packages. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+<a id="DAF-02.06.01.02"></a>
 
-<a id="DAF-07.05.01.02"></a>
+#### DAF-02.06.01.02 — Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
 
-#### DAF-07.05.01.02 — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-
-**Editorial purpose:** Establish, qualify or reject this fact within 'The unit mismatch', citing the mapped findings and stating its limits.
-
-**Questions answered:**
-
-- What evidence supports, qualifies or contradicts the claim: Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-
-**Claim class:** observation. **Evidence strength:** medium (3 high, 2 medium-high, 1 medium, 1 low-medium, 1 low).
-
-**Supporting research:**
-
-- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Distribution of accounts and balances, L96–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (R-COM-048-F02, supports, medium-high)
-- R-MIS-029 [b4026-0601-01-p0503-ojc-groundswell.md](../../../research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md): [§ 4.1 What the amended TY2024 return says [F], L212–223](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md#L212-L223) (R-MIS-029-F06, supports, high)
-- R-MIS-040 [b40n13-03-g1913-03-schema-and-processor-accounts.md](../../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md): [§ 0. Answers, L37–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md#L37-L39) (R-MIS-040-F03, supports, high)
-- R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 3.4 Daffy (Daffy Charitable Fund, powered by Aside Inc.), L178–204](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L178-L204) (R-MIS-088-F08, supports, low-medium)
-- R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 1.1 Givinga: one sponsor, a technology company, many channe…, L39–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L39-L60) (R-MIS-224-F01, supports, high)
-- R-MIS-242 [regulation-market-structure-portability.md](../../../research/mission-2026-11-14/regulation-market-structure-portability.md): [§ Bounded share [C], L117–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/regulation-market-structure-portability.md#L117-L127) (R-MIS-242-F05, supports, medium)
-- R-ROOT-030 [daf-market-demand-and-evidence-gaps-2026-11-11.md](../../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md): [§ 2. Account-level longitudinal evidence makes the case for a…, L45–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-market-demand-and-evidence-gaps-2026-11-11.md#L45-L52) (R-ROOT-030-F03, context, medium-high)
-- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 2. Assets are not a sufficient predictor of workload, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L26-L35) (R-ZBE-011-F03, context, low)
-
-**Original external evidence:**
-
-- Schedule D account counts and values
-- Groundswell amended Form 990 TY2024
-- AOGF, Givinga and PayPal Giving Fund Form 990s
-- IRS e-file XML objects 202503179349301975 (amended) and 202522379349301497 (original)
-- Arithmetic on DAFRC dataset
-- DAFRC 2024 National Study [B03,B16]
-- programmes-and-mixes.csv
-
-<a id="DAF-07.05.01.03"></a>
-
-#### DAF-07.05.01.03 — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
-
-**Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+- What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
 
-**Claim class:** estimate. **Evidence strength:** low (6 medium, 4 low-medium, 11 low).
+**Claim class:** inference. **Evidence strength:** low (2 medium-high, 4 medium, 2 low-medium).
+
+**Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Red-team corrections (wave 2B, 2026-11-14) — governing, L487–497](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L487-L497) (R-MIS-161-F02, inference, low-medium) — Asset-based fees create an incentive tilt towards accumulation, rated suggestive only: medium confidence the incentive exists, low that it causes any measured delay; no evidence fee structure slows grants.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor-level test of payout against fee basis with controls; account-level payout data by fee type.
 
 **Supporting research:**
 
-- R-COM-051 [05-financial-model-and-sensitivity.md](../../../research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md): [§ 4. Price sensitivity, L107–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L107-L108) (R-COM-051-F04, supports, medium); [§ Starting assets needed to stay at break-even (or 10% margin…, L160–160](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L160) (R-COM-051-F07, supports, low-medium)
-- R-ZBE-011 [10-workload-and-capacity-model.md](../../../research/zero-based-operational-economics/10-workload-and-capacity-model.md): [§ 2. Assets are not a sufficient predictor of workload, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L26-L35) (R-ZBE-011-F03, supports, low); [§ 3. The same assets at different balances (full administrati…, L39–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/10-workload-and-capacity-model.md#L39-L45) (R-ZBE-011-F04, supports, low)
-- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sensitivity to size, volume and exceptions (min / median / …, L39–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L39-L49) (R-CAC-099-F02, supports, medium)
-- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Implications for Unbound, L807–812](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L807-L812) (R-CAD-021-F06, supports, low)
-- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 6. Sensitivity (tornado, MD-5, 20 bps), L83–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L83-L92) (R-CDP-011-F06, supports, low)
-- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 6. Conditions under which the numbers fail, L63–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L63-L69) (R-CDP-016-F06, supports, low)
-- R-CDP-033 [results.md](../../../research/competitive-displacement/data/model-outputs/results.md): [§ 3. Break-even by balance (base; 5 sponsors), L49–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/model-outputs/results.md#L49-L73) (R-CDP-033-F02, supports, low)
-- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ COM summary, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L39) (R-COM-015-F03, supports, low-medium)
-- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Scenario matrix (model section 13; 20 bps unless stated; 5 …, L48–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L48-L60) (R-COM-019-F05, context, low)
-- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 11. Pricing structures on F5 (50 min, 5 sponsors), L353–388](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L353-L388) (R-COM-025-F04, supports, low)
-- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Integrator conclusions, L19–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L19-L22) (R-COM-048-F05, supports, medium)
-- R-COM-054 [08-adversarial-review.md](../../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md): [§ ADV-6 Perspective: sponsor CFO, L164–171](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L164-L171) (R-COM-054-F02, supports, medium)
-- R-COM-059 [results.md](../../../research/commercial-opportunity/servicing-economics/model/out/results.md): [§ Contractual minimum fee that stops a single sponsor losing …, L1379–1400](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/model/out/results.md#L1379-L1400) (R-COM-059-F02, supports, low-medium)
-- R-MIS-102 [direction-donor-behaviour-crises.md](../../../research/mission-2026-11-14/direction-donor-behaviour-crises.md): [§ 1.1 Fidelity Charitable, the only multi-year first-party pa…, L44–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L44-L55) (R-MIS-102-F02, context, medium)
-- …and 5 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.01.03`.
+- R-AIN-078 [W9-dormant-capital.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W9-dormant-capital.md): [§ W9: dormant capital and inactivity, L5–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W9-dormant-capital.md#L5-L11) (R-AIN-078-F01, qualifies, medium-high)
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1e: conclusions on 20 bps, passing efficiency, and com…, L127–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L127) (R-COM-015-F10, context, low-medium)
+- R-COM-054 [08-adversarial-review.md](../../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md): [§ ADV-14 Incentives and charitable outcomes: safeguards and p…, L270–295](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/08-adversarial-review.md#L270-L295) (R-COM-054-F05, supports, medium)
+- R-MIS-096 [direction-academic-literature.md](../../../research/mission-2026-11-14/direction-academic-literature.md): [§ Validation corrections (wave 24B, 2026-11-15) — governing, L310–312](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-academic-literature.md#L310-L312) (R-MIS-096-F04, qualifies, medium)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ Red-team corrections (wave 2B, 2026-11-14) — governing, L487–497](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L487-L497) (R-MIS-161-F02, qualifies, low-medium)
+- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ High, L53–64](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L53-L64) (R-MIS-241-F04, contradicts, medium-high)
+- R-MIS-263 [validation-wave24b-report.md](../../../research/mission-2026-11-14/validation-wave24b-report.md): [§ Headline, L82–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave24b-report.md#L82) (R-MIS-263-F08, qualifies, medium)
+- R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 3. Economics and incentives, L126–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L126-L139) (R-ROOT-001-F07, qualifies, medium)
 
 **Original external evidence:**
 
-- Zero-based factor grid
-- ECO model scripts/economic_model.py; data/economic-parameters.csv
-- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
-- F# model (data/model-outputs/results.md)
-- F# model
-- scripts/sponsor_value.py on 990 opex and fee schedules; assumed replaceable shares
-- integrated model
-- model
+- EV-014, EV-015, EV-093
+- analyst recommendation
+- analyst inference from cost model
+- Flannery & Mittendorf 2025 NVSQ (Crossref abstract); validation wave 24B
+- Inference from fee schedules and audited related-party notes; correction from red-team-wave2b
+- DAFRC sponsor panel recomputed by red-team
+- Flannery & Mittendorf 2025, NVSQ (doi:10.1177/08997640251331853)
 
 **Contradictory and qualifying evidence:** 
 
-- R-ROOT-030-F04 (qualifies): NPT FY2025: median DAF balance about $79,700 versus mean about $2.7 million across about 20,561 accounts, so mean-based customer value models overstate ordinary account economics.
+- R-AIN-078-F01 (qualifies): Restated payout evidence: 22% of accounts made no grants in 2020-22 and the median three-year account payout is 9%; the median sponsor's FY2024 payout is 12.7% against 25.9% aggregate; no federal or state payout mandate exists; the asset-fee incentive is docu…
+- R-MIS-096-F04 (qualifies): Among national sponsors, websites stressing donor benefits predict larger DAF assets mostly via lower payout rather than higher contributions (Flannery & Mittendorf 2025); the wave-24B validator kept the repo's fee-alignment incentive row 'Mixed (Low on effec…
+- R-MIS-161-F02 (qualifies): Asset-based fees create an incentive tilt toward accumulation over grant-out for every party paid on assets, but the document rates this suggestive only: Medium confidence the incentive exists, Low that it causes any measured delay; red-team correction reclas…
+- R-MIS-241-F04 (contradicts): Median sponsor payout by segment (FY2023, filed values, sponsors with at least $1m prior assets): national standard 20.0% (n=64), community foundations 11.0% (n=609), university/healthcare 5.4% (n=73; 49% of these pay out under 5%). The sponsors with the tigh…
+- R-MIS-263-F08 (qualifies): Flannery & Mittendorf (2025) find, among national sponsors, that donor-benefit website language predicts larger assets 'largely attributable … to lower payout rates'; the measure is marketing language, not fee structure, and is correlational, so it does not e…
+- R-ROOT-001-F07 (qualifies): Incentive classification of industry practices: no payout requirement is structural (statute); weak nonprofit leverage is structural; manual review of listed public charities is 'mixed'; paper checks are 'mixed, leaning habit'; history loss in platform migrat…
 
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 16 supporting rows are model outputs. The models use $141,000, $250,000 and $300,000 as balance inputs; the filing means are $97,680 (all corrected accounts), $124,808 (ongoing-advisory basis, 2.59m accounts) and $410,174 (excluding two workplace-giving sponsors); the mismatch is registered as a contradiction.
+<a id="DAF-02.06.02"></a>
 
-<a id="DAF-07.05.02"></a>
+### DAF-02.06.02 — Who pays on the grant side
 
-### DAF-07.05.02 — Fixed obligations and minimum scale
-
-**Editorial purpose:** Identify the fixed costs that set minimum scale.
+**Editorial purpose:** Show that sponsors charge recipients nothing while intermediaries do.
 
 **Questions answered:**
 
-- What sets the minimum viable scale?
+- Who bears the cost of getting a grant to a charity?
 
 **Expected findings and arguments:**
 
-- In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
-- Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+- Sponsors do not charge recipients; processors and checkout intermediaries do
+- Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open
 
-**Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** medium-high (4 high, 2 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Contradictory and qualifying evidence:** Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (open), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
+**Evidence base:** 14 trace rows; 9 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Break-even figures are modelled for a hypothetical firm at an owner-assumed price.
+**Recommended exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (bar chart)
 
-**Recommended exhibits:** EXH-035 Modelled break-even by price (labelled model) (heat map)
+**Additional research required:** none registered.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+<a id="DAF-02.06.02.01"></a>
 
-<a id="DAF-07.05.02.01"></a>
+#### DAF-02.06.02.01 — Sponsors do not charge recipients; processors and checkout intermediaries do
 
-#### DAF-07.05.02.01 — In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
-
-**Editorial purpose:** Establish, qualify or reject this inference within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this fact within 'Who pays on the grant side', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+- What evidence supports, qualifies or contradicts the claim: Sponsors do not charge recipients; processors and checkout intermediaries do
 
-**Claim class:** inference. **Evidence strength:** low (3 high, 27 medium, 24 low-medium, 6 low).
+**Claim class:** fact. **Evidence strength:** medium-high (4 high, 2 medium-high, 6 medium).
+
+**Evidence base:** 12 trace rows; 9 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3.1 Fee per gift, L73–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-nonprofit-side-panel.md#L73-L88) (R-MIS-228-F01, established-fact, high) — Sponsors and their payout rails charge nonprofits nothing to receive a grant; intermediaries do: 2.99% capped at $500 at one processor, 2.9% default at one checkout vendor (published list terms, 2026).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed platform agreements showing realised rather than list fees.
 
 **Supporting research:**
 
-- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ 2. Cost categories, separated (S3 → first customer, base un…, L70–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L70-L89) (R-CAC-003-F03, context, low-medium); [§ 2. Cost categories, separated (S3 → first customer, base un…, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L76) (R-CAC-003-F04, supports, medium); [§ 3. Which prior assumptions were conventional-organization a…, L108–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L108-L115) (R-CAC-003-F05, supports, medium)
-- R-CAC-095 [02-minimum-operating-configuration.md](../../../research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md): [§ Infrastructure (Echelon Foundry, entity E1), L6–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L6-L21) (R-CAC-095-F01, supports, medium); [§ Mandatory versus contractual, L39–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L39-L42) (R-CAC-095-F02, supports, medium); [§ Organisational obligations, L24–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md#L24-L36) (R-CAC-095-F03, supports, medium)
-- R-COM-012 [07-minimum-viable-organization.md](../../../research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md): [§ Findings, L34–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L34-L39) (R-COM-012-F01, supports, low); [§ Findings, L40–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L40-L57) (R-COM-012-F02, supports, low-medium); [§ Findings, L43–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L43-L50) (R-COM-012-F03, supports, low-medium)
-- R-COM-049 [03-organization-and-budget.md](../../../research/commercial-opportunity/servicing-economics/03-organization-and-budget.md): [§ Reconciliation against existing $1,177,750, L424–444](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L424-L444) (R-COM-049-F01, context, medium); [§ Reconciliation against existing $1,177,750, L435–436](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L435-L436) (R-COM-049-F02, supports, medium); [§ Model B budget: lean independent (5 core, existing structur…, L159–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L159-L205) (R-COM-049-F04, supports, medium)
-- R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [§ Why the Monte Carlo hires earlier, L47–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L47-L51) (R-CAC-098-F03, supports, medium); [§ What is not justified, L64–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L64-L69) (R-CAC-098-F05, qualifies, low-medium)
-- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, supports, low-medium); [§ Summary, L26–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L26-L27) (R-COM-007-F05, supports, low)
-- R-COM-009 [04-development-cost-reconstruction.md](../../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md): [§ Scenarios, L99–104](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L99-L104) (R-COM-009-F05, supports, medium); [§ Deferrable capabilities, L119–136](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md#L119-L136) (R-COM-009-F07, supports, low-medium)
-- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 3.1 Primary-source minimums (facts), L24–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L24-L41) (R-MIS-006-F01, supports, high); [§ 3.3 Minimum operating capabilities (whoever provides them), L49–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L49-L61) (R-MIS-006-F02, supports, medium)
-- R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F04, context, high); [§ 9. Reading [I], L324–331](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L324-L331) (R-MIS-125-F08, context, medium)
-- R-ZBE-033 [control-obligations-notes.md](../../../research/zero-based-operational-economics/data/evidence/control-obligations-notes.md): [§ (4) Minimum named roles for a TPA, and whether they can be …, L113–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L113-L129) (R-ZBE-033-F06, context, medium); [§ Minimum independent control coverage: one TPA, one sponsor, L184–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L184-L186) (R-ZBE-033-F08, qualifies, low-medium)
-- R-AIN-010 [F-finance-accounting-treasury.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/F-finance-accounting-treasury.md): [§ 4 Proposed AI-native operating model, L71–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/F-finance-accounting-treasury.md#L71-L106) (R-AIN-010-F03, supports, low-medium)
-- R-AIN-014 [J-human-resources-and-org-development.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/J-human-resources-and-org-development.md): [§ 3. Legal and risk constraints, L32–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/J-human-resources-and-org-development.md#L32-L53) (R-AIN-014-F04, supports, low)
-- R-AIN-019 [organization-model.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md): [§ 4. Minimum staffing by scale, L52–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md#L52-L69) (R-AIN-019-F01, supports, low-medium)
-- R-AIN-040 [control-framework.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md): [§ 3. Segregation-of-duties invariants, L34–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md#L34-L50) (R-AIN-040-F01, supports, low-medium)
-- …and 32 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.02.01`.
+- R-CAD-004 [03-competitor-capability-matrix.md](../../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md): [§ 5. Payment networks: who is open to a new sponsor, L80–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md#L80-L85) (R-CAD-004-F08, supports, medium)
+- R-MIS-114 [direction-noncash-gift-infrastructure.md](../../../research/mission-2026-11-14/direction-noncash-gift-infrastructure.md): [§ 2.4 GivingIQ (formerly DonateStock) — NCG-04, L76–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-noncash-gift-infrastructure.md#L76-L97) (R-MIS-114-F05, supports, medium-high)
+- R-MIS-117 [direction-nonprofit-side-experience.md](../../../research/mission-2026-11-14/direction-nonprofit-side-experience.md): [§ 2.4 Fees (4 complaint rows; 3 policy rows), L127–131](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-side-experience.md#L127-L131) (R-MIS-117-F06, supports, medium)
+- R-MIS-145 [g1913-processor-disbursement-rules.md](../../../research/mission-2026-11-14/g1913-processor-disbursement-rules.md): [§ 1. Summary, L36–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-processor-disbursement-rules.md#L36-L43) (R-MIS-145-F04, supports, high)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 3.10 Nonprofit bargaining power, L230–238](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L230-L238) (R-MIS-161-F10, supports, medium)
+- R-MIS-181 [queue-agentic-products-dafpay-fees.md](../../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md): [§ 3.1 The contract, L84–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L84-L92) (R-MIS-181-F04, supports, medium-high)
+- R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 2.1 Published fees by rail (all [F]), L130–147](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L130-L147) (R-MIS-224-F05, supports, high)
+- R-MIS-228 [queue-nonprofit-side-panel.md](../../../research/mission-2026-11-14/queue-nonprofit-side-panel.md): [§ 3.1 Fee per gift, L73–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-nonprofit-side-panel.md#L73-L88) (R-MIS-228-F01, supports, high)
+- R-MIS-329 [validation-wave8-report.md](../../../research/mission-2026-11-14/validation-wave8-report.md): [§ Verdicts, L19–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave8-report.md#L19-L20) (R-MIS-329-F06, supports, high)
+- R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 11.3 Payments and nonprofit-side economics, L493–531](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L493-L531) (R-ROOT-001-F12, supports, medium)
+- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Chariot, L19–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L19-L25) (R-ROOT-016-F02, supports, medium)
+- R-ROOT-026 [daf-economics-and-distribution-2026-11-11.md](../../../research/daf-economics-and-distribution-2026-11-11.md): [§ Executive synthesis, L18–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-economics-and-distribution-2026-11-11.md#L18) (R-ROOT-026-F06, supports, medium)
 
 **Original external evidence:**
 
-- design reasoning (DD-006)
-- design reasoning; organization-model section 4
-- design reasoning from segregation-of-duties pairs
-- organization model section 4
-- scale-results.csv
-- strategic synthesis A10; 09 model
-- 2026 vendor price guides, Azure retail API, assumption registers
-- Nacha Operating Rules Article One s1.2.2; Unbound requirement CNV-PAY-001
+- repo prior research; vendor pages
+- Processor fee schedules and decks
+- Fidelity nonprofit FAQ; Chariot nonprofit terms (2.9% DAFpay default); Chronicle 2015 on DAF Direct
+- Chariot Nonprofit Terms §4.4
+- Fidelity nonprofit FAQ; PayPal help; Chariot Nonprofit ToS s4.4 (2026-10-14); Stripe pricing
+- Fidelity FAQ; PayPal help; DAF Direct; Benevity Fees Schedule 2026-10-01; Chariot ToS
+- Chariot Nonprofit Terms; Bloomerang, Donorbox, dafdirect.org, PayPal pages
+- sponsor/vendor public pages and terms; Fidelity 2026 Giving Report; derivative: research/mission-2026-11-14/queue-nonprofit-side-panel.md, queue-payment-rails-cluster.md
 
-**Contradictory and qualifying evidence:** 
+<a id="DAF-02.06.02.02"></a>
 
-- R-CAC-004-F05 (qualifies): Sponsor-scale assurance inputs (legal $200k, audit $120k, insurance $150k) entered the vendor floor behind Unbound's $217/fund break-even at 25k funds, overstating a licensor's cost by roughly $0.2-0.4M a year.
-- R-CAC-098-F05 (qualifies): No CPA is legally required on the vendor side because the controller sign-off is the sponsor's; a salaried executive team, dedicated security officer, CFO and separate support desk (before about 50 licensing customers) are not justified by any workload or rul…
-- R-ZBE-008-F03 (qualifies): The organisation's recurring cost is set by platform engineering and assurance, not account volume, until about 5,000 accounts.
-- R-ZBE-012-F01 (qualifies): First hires in the model are not operations staff: four engineers and a compliance owner are needed from the first account (platform workload ~3,500-4,100 h/yr, author-plus-two approval, on-call); the first dedicated operations employees (a pair) come at abou…
-- R-ZBE-017-F03 (qualifies): Recurring engineering to maintain, review, secure and operate the software (~1,700-1,900 hours a year at small scale) is the largest single block of the modelled minimum operating cost; review, not authorship, is the bottleneck for AI-generated code.
-- R-ZBE-024-F05 (qualifies): Engineering labour was the main underestimate: keep-the-lights-on engineering rose from ~1,700 hours (2 FTE) to ~4,100 hours (4 FTE) after defect correction, integration upkeep, regulatory change and patching were added.
-- R-ZBE-028-F03 (qualifies): The cost floors, not variable minutes, hold the money: platform engineering ~$0.9M (4 FTE), compliance staffed to the December peak ~$0.25M, assurance/insurance/counsel ~$0.3M, and ~870-1,190 vendor hours per small sponsor.
-- R-ZBE-033-F08 (qualifies): With sponsor personnel as grant delegate, payment releaser, controller and user-control performer, the administrator side needs no dedicated full-time control staff, only fractional compliance, security and controllership owners plus enough engineers for inde…
+#### DAF-02.06.02.02 — Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open
 
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 40 of 42 supporting rows are from those packages.
-
-<a id="DAF-07.05.02.02"></a>
-
-#### DAF-07.05.02.02 — Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
-
-**Editorial purpose:** Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this inference within 'Who pays on the grant side', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+- What evidence supports, qualifies or contradicts the claim: Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open
 
-**Claim class:** estimate. **Evidence strength:** low (4 medium, 3 low-medium, 17 low).
+**Claim class:** inference. **Evidence strength:** low-medium (2 medium).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.5 What can be said about realised fees, L138–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L138-L139) (R-MIS-181-F08, inference, medium) — On four platforms the DAF checkout fee costs nonprofits more than card processing although money moves on the sponsor's own rail; that the fee buys intent capture and attribution is the author's inference.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Charities' actual fee invoices or platform agreements; the vendor's own description of what the fee covers.
 
 **Supporting research:**
 
-- R-CAC-100 [07-commercial-models.md](../../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md): [§ Break-even prices (what each customer must pay; mixed spons…, L41–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L41-L47) (R-CAC-100-F01, context, medium); [§ Full-service administration by fee (persistent cash break-e…, L25–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34) (R-CAC-100-F02, contradicts, medium)
-- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L7) (R-CDP-011-F02, supports, low); [§ 2. Break-even average billable assets, L29–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L29-L42) (R-CDP-011-F05, qualifies, low)
-- R-COM-012 [07-minimum-viable-organization.md](../../../research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md): [§ Designs evaluated, L24–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30) (R-COM-012-F04, supports, low); [§ Conditions, L59–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L59-L67) (R-COM-012-F05, qualifies, low)
-- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Scenario matrix (model section 13; 20 bps unless stated; 5 …, L46–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60) (R-COM-019-F01, supports, low); [§ Findings, L67–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L67-L72) (R-COM-019-F04, qualifies, low)
-- R-ZBE-001 [00-executive-findings.md](../../../research/zero-based-operational-economics/00-executive-findings.md): [§ The answer in one paragraph, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L7) (R-ZBE-001-F01, supports, low); [§ What would have to be true for a materially smaller operati…, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L76) (R-ZBE-001-F06, supports, low)
-- R-ZBE-019 [18-break-even-analysis.md](../../../research/zero-based-operational-economics/18-break-even-analysis.md): [§ 3. Full administration at 20 bps — by sponsor size ($250k b…, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/18-break-even-analysis.md#L26-L33) (R-ZBE-019-F02, qualifies, low); [§ 6. Uncertainty (Monte Carlo, 200 draws, one sponsor, balanc…, L47–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/18-break-even-analysis.md#L47-L53) (R-ZBE-019-F04, qualifies, low)
-- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Update (2026-11-21, governing): 31 agent families (OUTSTAND…, L207–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L207) (R-AIN-045-F04, qualifies, low-medium)
-- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F06, context, low-medium)
-- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L28) (R-CAC-093-F05, contradicts, medium)
-- R-CDP-016 [15-capital-and-break-even-reassessment.md](../../../research/competitive-displacement/15-capital-and-break-even-reassessment.md): [§ 1. Break-even assets at 5-30 bps (AI-native administration,…, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L5-L14) (R-CDP-016-F01, supports, low)
-- R-COM-008 [03-three-layer-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md): [§ Part 1: incremental answers, L121–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md#L121) (R-COM-008-F05, method, medium)
-- R-COM-016 [11-capital-minimization-strategies.md](../../../research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md): [§ Findings, L46–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md#L46) (R-COM-016-F02, qualifies, low)
-- R-COM-023 [18-executive-findings.md](../../../research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md): [§ The 20 executive questions, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L39) (R-COM-023-F03, qualifies, low)
-- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 2. Outcome-designed organizations: fixed cost and control f…, L21–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L21-L30) (R-COM-025-F02, supports, low)
-- …and 4 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.02.02`.
+- R-MIS-181 [queue-agentic-products-dafpay-fees.md](../../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md): [§ 3.5 What can be said about realised fees, L138–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L138-L139) (R-MIS-181-F08, supports, medium)
+- R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 2.3 Cost per $1,000 grant (base case; full low/base/high in…, L197–198](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L197-L198) (R-MIS-224-F07, supports, medium)
 
 **Original external evidence:**
 
-- break-even.csv
-- Zero-based model
-- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
-- F# model (data/model-outputs/results.md)
-- arithmetic on model contribution margin
-- integrated model section 3
-- integrated model section 11
-- integrated model
+- The Giving Block FAQ; platform fee pages
+- Reasoning from Chariot ToS and rail fee table
 
-**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Research limitations:** Each source marks 'the fee buys attribution' as the author's inference; the payment-method effect (cheque cost three to five times an electronic grant) also applies, so identity is not the only recipient-side cost.
 
-- R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
-- R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
-- R-CAC-100-F02 (contradicts): Persistent cash break-even for full-service administration: never at 5 bps; 5 customers and $0.67B at 10 bps; 2 customers and $0.33B at 15-30 bps; with small foundations only it never breaks even even at 20 bps.
-- R-CDP-011-F05 (qualifies): Below 15 bps conventional and workflow-automated administration never or barely break even; at 10 bps AI-native needs $6.6B base ($10.2B P50) and the fee fails to cover variable cost in 20-25% of draws.
-- R-COM-012-F05 (qualifies): Under a value-based price at high balances (about 7 bps), no organisation design breaks even below about $3.8B.
-- R-COM-016-F02 (qualifies): At $1.5B under administration no AI-native path earns a 15% cost of capital (NPV negative); growth to $3.0B is needed and even then only the founder-led path is NPV-positive (+$1.44M). Capital minimisation lowers the entry ticket, not the scale required.
-- R-COM-019-F04 (qualifies): Decisive variables in order: buyer price at high balances (7 bps puts break-even above $3.8B); platform scope and engineering staffing ($0.6-1.0B swing); December capacity; build productivity multiple; handling minutes (halving them moves break-even by only a…
-- R-COM-023-F03 (qualifies): Theoretical lower bound of servicing cost: variable about 12 minutes per account-year (~$13 labour) plus $30-40 external cost; fixed about $1.5M a year plus platform ($0.7M minimum to $1.8M full scope); lower-bound break-even about $1.0B operating and about $…
+**Depends on:** [DAF-05.04.01](../../../report/outline/parts/DAF-05.md#DAF-05.04.01)
 
-**Research limitations:** Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020).
-
-<a id="DAF-07.05.03"></a>
-
-### DAF-07.05.03 — What automation changes
-
-**Editorial purpose:** State what redesign and AI do to cost in the models.
-
-**Questions answered:**
-
-- Does automation change the economics?
-
-**Expected findings and arguments:**
-
-- Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
-- In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
-- None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
-- Licensing a platform transfers work to the sponsor rather than removing it
-
-**Evidence strength:** low (1 medium-high, 14 medium, 28 low-medium, 41 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** echelon-commercial (labelled).
-
-**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
-
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Single model family; inputs shared across the models.
-
-**Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
-
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
-
-<a id="DAF-07.05.03.01"></a>
-
-#### DAF-07.05.03.01 — Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
-
-**Editorial purpose:** Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.
-
-**Questions answered:**
-
-- What evidence supports, qualifies or contradicts the claim: Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
-
-**Claim class:** estimate. **Evidence strength:** low (3 medium, 16 low-medium, 22 low).
-
-**Supporting research:**
-
-- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L9–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L9-L22) (R-COM-007-F01, supports, low); [§ Summary, L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L28) (R-COM-007-F06, qualifies, low); [§ Part 2: Work elimination, L108–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L108-L119) (R-COM-007-F07, supports, low)
-- R-AIN-086 [README.md](../../../research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md): [§ Categories of work eliminated across the enterprise, L45–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md#L45-L68) (R-AIN-086-F01, supports, low); [§ Cross-cutting findings for other deliverables, L131–149](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/README.md#L131-L149) (R-AIN-086-F03, qualifies, low-medium)
-- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L7) (R-CAC-011-F01, supports, low); [§ 10. Costs that cannot realistically be eliminated, L191–201](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L191-L201) (R-CAC-011-F12, qualifies, low-medium)
-- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 2. Events (base values; MD-1 conventional vs MD-5 AI-native), L56–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L56) (R-CDP-010-F01, supports, low); [§ 6. Can input design eliminate whole categories?, L79–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L79-L90) (R-CDP-010-F07, supports, low)
-- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 1. Seven operating modes (base; 5 sponsors), L15–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L15-L23) (R-CDP-011-F01, supports, low); [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, supports, low)
-- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Hidden cost ledger, L134–166](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L134-L166) (R-COM-021-F04, qualifies, low-medium); [§ Hidden cost ledger, L168–173](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L168-L173) (R-COM-021-F05, qualifies, low-medium)
-- R-AIN-002 [activity-classification.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md): [§ Disposition, L17–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md#L17-L32) (R-AIN-002-F02, supports, low-medium)
-- R-AIN-020 [README.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/README.md): [§ The rule: change the mechanism, not the names, L5–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/README.md#L5-L20) (R-AIN-020-F01, supports, low-medium)
-- R-AIN-039 [continuous-improvement-system.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md): [§ 5. Improvement recommendation engine: eliminate before acce…, L71–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md#L71-L87) (R-AIN-039-F02, context, low-medium)
-- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 4. Cost composition and sensitivity, L86–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L86-L116) (R-AIN-045-F06, supports, low-medium)
-- R-AIN-093 [agent-opportunity-catalog.md](../../../research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md): [§ 1. Where AI reasoning helps, and where it must not decide, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md#L24-L29) (R-AIN-093-F01, supports, low-medium)
-- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Specialist capacity (E6), L66–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L66-L70) (R-AIN-097-F07, supports, low)
-- R-CAC-058 [events-by-party.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md): [L1–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md#L1-L7) (R-CAC-058-F01, context, low-medium)
-- R-CAC-059 [events-categories.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md): [L1–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md#L1-L5) (R-CAC-059-F01, method, low-medium)
-- …and 20 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.01`.
-
-**Original external evidence:**
-
-- legacy-activity-classification.csv; ActivityCensusTests
-- design reasoning over inferred legacy practice
-- industry report section 7 [I]
-- cost-lines.csv; sensitivity-100k.csv
-- design analysis
-- E6 results
-- Recomputation of Phase II event-model assumptions
-- FIE B-005, B-009
-
-**Contradictory and qualifying evidence:** 
-
-- R-AIN-086-F03 (qualifies): Work moved rather than eliminated is common and must be priced (recipient enrolment effort, reliance risk on upstream identity, network governance, auditor methodology change, platform concentration); three workflows depend on counterpart adoption rather than…
-- R-CAC-011-F12 (qualifies): Adjacent financial industries keep 5-15% exceptions after decades of automation and 99% straight-through processing has no precedent; audit preparation (~7,200 minutes per sponsor-year) is held unchanged until an auditor walkthrough.
-- R-CAC-088-F01 (qualifies): Modelled system cost per account-year ($118 base) is most sensitive to exception rates and grant activity ($72-190) and to labour rate ($84-162); AI processing cost moves it by only $4.
-- R-CDP-006-F04 (qualifies): Adding automated evidence collection lowers human hours by about 30% but raises total cost at this volume, because extra connectors cost more to maintain than the labour they save.
-- R-COM-007-F06 (qualifies): Every new sponsor starts in pre-delegation: without board delegation, three-person release and 100% calibration review add about 14 minutes per account-year, so year-1 handling is about 45-75 minutes, not 30.
-- R-COM-008-F06 (qualifies): Without a platform that supports board-delegated straight-through handling, the same servicer costs +$0.94M/yr (AI-enhanced) to +$2.70M/yr (conventional) at R; this value rests on unmeasured levers and on sponsor boards and auditors accepting deterministic re…
-- R-COM-011-F01 (qualifies): The modelled floor of servicer human work is about 11.7 minutes per account-year at market mix, of which about 9 are legal, independence or control work (exception decisions, sanctions dispositions, expenditure-responsibility review, complex-gift packets, dua…
-- R-COM-014-F01 (qualifies): Coordination overhead is assumed at 12.0 hours per FTE-week for a conventional small firm (range 8-14) and 4.75 for an AI-native design, but because the previous model's 1,520 productive hours already deducted about 6 hours a week, the incremental gain is onl…
-
-**Research limitations:** Order-of-attribution problem: one model (R-COM-050) cuts conventional handling from 260 to 124 minutes with AI alone before redesign; the other (R-CDP-011) credits $11 of $194 per account-year to AI after redesign. Neither order is evidenced; the models share inputs and are not independent corroboration. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
-
-<a id="DAF-07.05.03.02"></a>
-
-#### DAF-07.05.03.02 — In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
-
-**Editorial purpose:** Establish, qualify or reject this inference within 'What automation changes', citing the mapped findings and stating its limits.
-
-**Questions answered:**
-
-- What evidence supports, qualifies or contradicts the claim: In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
-
-**Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 5 medium, 7 low-medium, 6 low).
-
-**Supporting research:**
-
-- R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 4. Where the cost concentrates, L73–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L73) (R-CDP-010-F03, supports, low); [§ 5. Successful versus failed events, L77–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L77) (R-CDP-010-F05, context, low); [§ 3. Expertise, controls and external costs, L58–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L58-L60) (R-CDP-010-F06, supports, low-medium)
-- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, supports, low-medium); [§ Challenge to previous conclusions and to the new premise, L140–144](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L140-L144) (R-COM-007-F08, supports, low-medium)
-- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 4. Cost composition and sensitivity, L86–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L86-L116) (R-AIN-045-F06, supports, low-medium)
-- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, qualifies, low)
-- R-CAC-027 [26-final-recommendations.md](../../../research/competitive-advantage-creation/26-final-recommendations.md): [§ Answers to the executive questions, L118–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/26-final-recommendations.md#L118-L125) (R-CAC-027-F05, supports, medium)
-- R-CAC-036 [REV2-ai-productivity-economist.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md): [§ 5. Baumol and the real-terms horizon (P3-CHL-REV2033, mediu…, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV2-ai-productivity-economist.md#L47) (R-CAC-036-F03, supports, low)
-- R-CAC-093 [00-answers.md](../../../research/competitive-advantage-creation/zero-based-economics/00-answers.md): [L23–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L23-L26) (R-CAC-093-F03, context, medium)
-- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, qualifies, medium)
-- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Summary, L37–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L37-L41) (R-CAD-021-F04, context, low)
-- R-COM-018 [13-incumbent-replication-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md): [§ Part 4: incumbent replication, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md#L31) (R-COM-018-F02, supports, low-medium)
-- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Findings, L73–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L73-L75) (R-COM-019-F02, supports, low)
-- R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (g) Incumbent competitive-response options and cost to matc…, L174–192](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L174-L192) (R-COM-047-F09, supports, medium)
-- R-COM-053 [07-market-entry-strategy.md](../../../research/commercial-opportunity/servicing-economics/07-market-entry-strategy.md): [§ 3. Competitive response, L63–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/07-market-entry-strategy.md#L63-L82) (R-COM-053-F02, supports, low-medium)
-- R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 7. Implications for the entrant strategy (vendor or network…, L260–275](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L260-L275) (R-MIS-004-F07, supports, low-medium)
-- …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.02`.
-
-**Original external evidence:**
-
-- cost-lines.csv; sensitivity-100k.csv
-- Phase II MD-5/MD-6 modes
-- Report 10 event model
-- Reviewer reasoning
-- Zero-based model
-- ECO model scripts/economic_model.py; data/economic-parameters.csv
-- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
-- parameters.csv
-
-**Contradictory and qualifying evidence:** 
-
-- R-CAC-011-F10 (qualifies): Technology-only licensing moves all residual work (~53 minutes) to the sponsor at x1.4 efficiency (~74 minutes); system cost rises to $197 vs $167 per account for AI-native administration, so the vendor's low variable cost is a transfer, not a saving.
-- R-CAC-099-F03 (qualifies): Sponsor-borne cost outside the vendor's price at ten mixed customers is about $911k a year under licensing, $480k under limited operations and $390k under full service, covering reserved decisions, payment rails at about $0.50 per transaction, own audit and m…
-
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
-
-<a id="DAF-07.05.03.03"></a>
-
-#### DAF-07.05.03.03 — None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
-
-**Editorial purpose:** Establish, qualify or reject this observation within 'What automation changes', citing the mapped findings and stating its limits.
-
-**Questions answered:**
-
-- What evidence supports, qualifies or contradicts the claim: None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
-
-**Claim class:** estimate. **Evidence strength:** low (4 medium, 5 low-medium, 12 low).
-
-**Supporting research:**
-
-- R-AIN-048 [competitive-analysis.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md): [§ 4. What would be structurally hard for incumbents to replic…, L56–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md#L56-L72) (R-AIN-048-F03, supports, low-medium); [§ 2. Where the proposed enterprise would differ, L20–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/competitive-analysis.md#L20-L30) (R-AIN-048-F04, supports, low)
-- R-CAC-008 [07-architectural-competitive-advantages.md](../../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md): [§ Answer, L9–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L9-L21) (R-CAC-008-F01, supports, low-medium); [§ Notes on the classifications that matter, L101–101](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L101) (R-CAC-008-F06, supports, low)
-- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 3. Model changes (revision 2), L39–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58) (R-CDP-021-F02, supports, low); [§ 1. Method, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L11) (R-CDP-021-F06, qualifies, medium)
-- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 2. Results at four scales ($300k average balance), L55–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L55) (R-AIN-045-F05, supports, low)
-- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ Answer in brief, L15–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L15-L17) (R-CAC-011-F03, supports, low-medium)
-- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F05, supports, low-medium)
-- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ Answer in brief, L8–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L8) (R-CDP-011-F03, supports, low)
-- R-CDP-025 [24-final-recommendations.md](../../../research/competitive-displacement/24-final-recommendations.md): [§ Part B. Final executive questions, L25–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/24-final-recommendations.md#L25-L38) (R-CDP-025-F06, supports, medium)
-- R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Challenge to previous conclusions and to the new premise, L140–144](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L140-L144) (R-COM-007-F08, supports, low-medium)
-- R-COM-011 [06-workload-driven-staffing.md](../../../research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md): [§ Part 3: Handling-time targets, lower bound, tails and peaks, L17–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md#L17-L23) (R-COM-011-F06, supports, low)
-- R-COM-018 [13-incumbent-replication-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md): [§ Part 4: incumbent replication, L20–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md#L20-L35) (R-COM-018-F03, supports, low)
-- R-COM-019 [14-revised-economic-model.md](../../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md): [§ Cost bridge first (ADV2-011), L28–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L28-L44) (R-COM-019-F03, supports, low)
-- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ ADV2 summary verdict, L70–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L70) (R-COM-021-F03, supports, medium)
-- R-COM-023 [18-executive-findings.md](../../../research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md): [§ Answer to the mission question, L20–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L20-L24) (R-COM-023-F04, qualifies, low)
-- …and 4 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.03`.
-
-**Original external evidence:**
-
-- scale-results.csv
-- repository evidence
-- analyst judgment
-- Agent assessment against public vendor evidence
-- Phase II event model (SRC-063)
-- Adversarial challenges REV1003, REV2032
-- Phase II model; sponsor fee precedents
-- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
-
-**Contradictory and qualifying evidence:** 
-
-- R-CDP-021-F06 (qualifies): The incumbent-executive reviewer noted the AI-native comparison had been made against a manual strawman; incumbents' true operating mode is unknown.
-- R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
-- R-ZBE-001-F05 (qualifies): Against conventional administration the model claims about 2-3x lower cost per account at scale ($142 vs ~$400) from workflow design and deterministic automation (97% of events complete without a person, a model output); against the previous AI-native estimat…
-
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 18 supporting rows are from those packages.
-
-<a id="DAF-07.05.03.04"></a>
-
-#### DAF-07.05.03.04 — Licensing a platform transfers work to the sponsor rather than removing it
-
-**Editorial purpose:** Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.
-
-**Questions answered:**
-
-- What evidence supports, qualifies or contradicts the claim: Licensing a platform transfers work to the sponsor rather than removing it
-
-**Claim class:** estimate. **Evidence strength:** low (2 medium, 1 low).
-
-**Supporting research:**
-
-- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, supports, low)
-- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, supports, medium)
-- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Clarity / EDF interpretation, L48–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L48-L49) (R-ROOT-016-F05, context, medium)
-
-**Original external evidence:**
-
-- Phase II MD-5/MD-6 modes
-- Zero-based model
-- Clarity assessment of published prices
-
-**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
+**DAF-07.05 — Scale economics:** relocated to the appendices (DAF-AP — Appendices); see [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05). Scale economics rests almost wholly on models built for the commissioning party (88% of supporting rows). Part 7 keeps a bounded summary that gives break-even as a range across named models, with a pointer. **Pointer length:** 300 words.
