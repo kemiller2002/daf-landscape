@@ -119,7 +119,7 @@
 {"ref": "R-CAD-011-F11", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Data ownership decides what migration means: self-administered sponsors can export, white-label programmes cannot move as a book"}
 {"ref": "R-CAD-011-F12", "outline_id": "DAF-11.05.01.01", "relation": "supports", "note": "No vendor publishes history-depth commitments, reconciliation proofs, freeze targets or credential carry-over outcomes"}
 {"ref": "R-CAD-012-F01", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "ACATS: validate in 1 business day, complete in 3; UK CASS: 7 working days, 99.7% of 1,190,676 switches on time in 2024"}
-{"ref": "R-CAD-012-F01", "outline_id": "DAF-10.04.03.01", "relation": "supports", "note": "Comparator regimes that made switching routine each had a standard, a guarantee and a clock"}
+{"ref": "R-CAD-012-F01", "outline_id": "DAF-10.04.03.01", "relation": "qualifies", "note": "Comparator regimes that made switching routine each had a standard, a guarantee and a clock"}
 {"ref": "R-CAD-012-F02", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "No rule obliges a DAF vendor or sponsor to export on any clock; no utility or standard format"}
 {"ref": "R-CAD-012-F02", "outline_id": "DAF-06.03.02.01", "relation": "supports", "note": "Sponsor-to-sponsor transfers are discretionary grants; Fidelity Charitable states donors have 'no legally enforceable right'"}
 {"ref": "R-CAD-012-F02", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Absence of obligation, utility and format is governance, not data difficulty"}
@@ -152,7 +152,7 @@
 {"ref": "R-CAD-021-F04", "outline_id": "DAF-07.05.03.02", "relation": "context", "note": "Modelled rail savings accrue to the sponsor, not the servicer"}
 {"ref": "R-CAD-021-F05", "outline_id": "DAF-11.04.01.02", "relation": "supports", "note": "20 bps is a price increase against the 18.5 bps incumbent comparator; first sponsor nets about $63k against $3.04M fixed cost"}
 {"ref": "R-CAD-021-F06", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "Modelled: books with average balances under about $20k cannot be served at 10-30 bps; a 1k-account sponsor needs about $220k minimum fee"}
-{"ref": "R-CAD-021-F06", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "Small and low-balance programmes are unserviceable on asset-based fees in the model"}
+{"ref": "R-CAD-021-F06", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Small and low-balance programmes are unserviceable on asset-based fees in the model"}
 {"ref": "R-CAD-021-F07", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Buyer's own switching cost modelled at $170k (1k accounts) to $846k (1M); one observed incumbent tail payment of $417,742"}
 {"ref": "R-CAD-021-F09", "outline_id": "DAF-05.06.01.02", "relation": "context", "note": "Rail unit costs: ACH $0.26-0.50, cheque issuance $2.01-4.00 (AFP 2022, B2B payers), stamp $0.82"}
 {"ref": "R-CAD-021-F10", "outline_id": "DAF-07.05.01.01", "relation": "context", "note": "Grants per account per year: 5.6 (MS GIFT), 7.0 (median of ten sponsors), 12.3 (Fidelity); NPT FY2025 7.76"}
@@ -197,14 +197,14 @@
 {"ref": "R-CDP-004-F02", "outline_id": "DAF-05.02.02.01", "relation": "qualifies", "note": "Aggregators cannot be embedded without licence: ProPublica CC BY-NC-ND, OpenSanctions CC BY-NC, GivingTuesday share-alike"}
 {"ref": "R-CDP-004-F04", "outline_id": "DAF-05.02.02.02", "relation": "context", "note": "Free data suffices for the status layer only; curated content is licence-restricted optional enrichment"}
 {"ref": "R-CDP-005-F01", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "No IRS rule requires 180-day re-review; reliance under Rev. Proc. 2018-32 turns on status at each grant (research reading)"}
-{"ref": "R-CDP-005-F01", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "180-day cycle is a sponsor or platform policy; removing it saves a self-imposed cost"}
+{"ref": "R-CDP-005-F01", "outline_id": "DAF-10.08.01.01", "relation": "context", "note": "180-day cycle is a sponsor or platform policy; removing it saves a self-imposed cost"}
 {"ref": "R-CDP-005-F04", "outline_id": "DAF-06.06.03.01", "relation": "context", "note": "Design rule: AI output is advisory and cannot drive an eligibility outcome"}
 {"ref": "R-CDP-005-F05", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Sanctions match results should stay sponsor-scoped; sharing derived flags creates defamation and privacy exposure"}
 {"ref": "R-CDP-006-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "$316k registry estimate reconstructs from ten components; 39% is one unsupported FTE ($122k)"}
 {"ref": "R-CDP-006-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Workload-sized registry cost: about $90k (5k charities) to $160-170k (20k); use the range, not $75k or $316k"}
 {"ref": "R-CDP-006-F03", "outline_id": "DAF-04.04.04.02", "relation": "supports", "note": "Modelled shared-evidence cost falls to $18-42k per sponsor at ten sponsors; depends on untested overlap exponent"}
 {"ref": "R-CDP-006-F04", "outline_id": "DAF-07.05.03.01", "relation": "qualifies", "note": "Automated evidence collection cuts hours about 30% but raises total cost at this volume"}
-{"ref": "R-CDP-006-F05", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Modelled: full 180-day re-review costs about three times change-driven monitoring at 20k charities ($483k vs $162k)"}
+{"ref": "R-CDP-006-F05", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Modelled: full 180-day re-review costs about three times change-driven monitoring at 20k charities ($483k vs $162k)"}
 {"ref": "R-CDP-006-F05", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Cost case for change-driven verification, model output only"}
 {"ref": "R-CDP-006-F06", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Registry costs cents to a few dollars per grant; not a meaningful barrier"}
 {"ref": "R-CDP-006-F06", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Eligibility data is a commodity at realistic scale"}

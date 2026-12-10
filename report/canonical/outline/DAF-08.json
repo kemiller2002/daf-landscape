@@ -52,7 +52,7 @@
   ],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "The 2026 docket letters could not be read.",
+  "limitations": "The 2026 docket letters could not be read; the proposed-regulation content is from secondary summaries. No counsel review (GAP-016, GAP-004).",
   "depends_on": [
    "DAF-02.01"
   ],
@@ -76,8 +76,9 @@
    "What does federal law require of sponsors and donors?"
   ],
   "arguments": [
-   "Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement",
-   "Reliance procedures for charity status were revised, with a transition ending in January 2027"
+   "Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement",
+   "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+   "Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face"
   ],
   "contradictory": "",
   "strength": "high",
@@ -94,15 +95,15 @@
  },
  {
   "id": "DAF-08.01.01.01",
-  "title": "Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement",
+  "title": "Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement",
   "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement"
+   "What evidence supports, qualifies or contradicts the claim: Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Cite the statutory table in DAF-AP.06.01, taken from the statute text, not individual research notes: one note gives the section 4967 manager tax without its $10,000 cap. On whom the 125% tax can fall and how sections 4967 and 4958 interact are reviewer points not evidenced in the repository and are questions for counsel (GAP-016).",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
@@ -115,20 +116,41 @@
  },
  {
   "id": "DAF-08.01.01.02",
-  "title": "Reliance procedures for charity status were revised, with a transition ending in January 2027",
+  "title": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
   "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Reliance procedures for charity status were revised, with a transition ending in January 2027"
+   "What evidence supports, qualifies or contradicts the claim: Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "",
+  "strength": "medium-high",
+  "limitations": "Both supporting rows are a commissioning-party package's reading of the revenue procedure, cited by section; not reviewed by counsel (GAP-016).",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.01.03",
+  "title": "Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face",
+  "purpose": "Establish, qualify or reject this observation within 'Statute and guidance', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Desk reading of the reliance procedure and of one licence; whether the conflict matters in practice is a question for counsel (GAP-016). Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -143,11 +165,11 @@
   ],
   "arguments": [
    "The 2023 proposed regulations are neither final nor withdrawn",
-   "Their treatment of advisers' fees and of the definition of a DAF would affect current practice"
+   "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
   ],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "The 2026 docket letters could not be read.",
+  "limitations": "The proposed rule text and preamble, and the 2026 docket letters, were not read; content is from secondary summaries.",
   "depends_on": [],
   "words": 600,
   "readiness": "ready-with-caveats",
@@ -181,20 +203,20 @@
  },
  {
   "id": "DAF-08.01.02.02",
-  "title": "Their treatment of advisers' fees and of the definition of a DAF would affect current practice",
+  "title": "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read",
   "purpose": "Establish, qualify or reject this observation within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Their treatment of advisers' fees and of the definition of a DAF would affect current practice"
+   "What evidence supports, qualifies or contradicts the claim: As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016).",
   "depends_on": [],
   "words": 300,
-  "readiness": "ready-with-caveats",
+  "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "industry-claim",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -208,7 +230,7 @@
    "What changed in 2026?"
   ],
   "arguments": [
-   "The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction"
+   "The 2026 deduction parameters are stated in the primary text read, including exclusion of DAF gifts from the non-itemiser deduction"
   ],
   "contradictory": "",
   "strength": "high",
@@ -225,10 +247,10 @@
  },
  {
   "id": "DAF-08.01.03.01",
-  "title": "The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction",
+  "title": "The 2026 deduction parameters are stated in the primary text read, including exclusion of DAF gifts from the non-itemiser deduction",
   "purpose": "Establish, qualify or reject this fact within '2026 tax-law changes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction"
+   "What evidence supports, qualifies or contradicts the claim: The 2026 deduction parameters are stated in the primary text read, including exclusion of DAF gifts from the non-itemiser deduction"
   ],
   "arguments": [],
   "contradictory": "",
@@ -325,7 +347,7 @@
   "arguments": [
    "Examination coverage of exempt returns is a fraction of 1% a year",
    "A handful of returns a year report sponsor-level excise tax, in small amounts",
-   "No donor-level penalty count is published"
+   "No donor-level penalty count was found in the IRS data read"
   ],
   "contradictory": "",
   "strength": "high",
@@ -384,10 +406,10 @@
  },
  {
   "id": "DAF-08.02.01.03",
-  "title": "No donor-level penalty count is published",
+  "title": "No donor-level penalty count was found in the IRS data read",
   "purpose": "Establish, qualify or reject this fact within 'Examination and excise tax', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No donor-level penalty count is published"
+   "What evidence supports, qualifies or contradicts the claim: No donor-level penalty count was found in the IRS data read"
   ],
   "arguments": [],
   "contradictory": "",
@@ -397,7 +419,7 @@
   "words": 200,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -411,8 +433,9 @@
    "Has sanctions enforcement reached charities or donor platforms?"
   ],
   "arguments": [
-   "No sanctions penalty in the period names a charity or donor platform",
-   "The exposure is a low-probability, high-severity tail"
+   "No OFAC civil penalty or finding of violation from 2021 to 2026 to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read)",
+   "The exposure is a low-probability, high-severity tail",
+   "Donor-side sanctions duties apply to sponsors: blocking and rejection reports are due within ten business days; no sponsor procedure for screening contributions was read"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -429,20 +452,22 @@
  },
  {
   "id": "DAF-08.02.02.01",
-  "title": "No sanctions penalty in the period names a charity or donor platform",
+  "title": "No OFAC civil penalty or finding of violation from 2021 to 2026 to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read)",
   "purpose": "Establish, qualify or reject this fact within 'Sanctions enforcement', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No sanctions penalty in the period names a charity or donor platform"
+   "What evidence supports, qualifies or contradicts the claim: No OFAC civil penalty or finding of violation from 2021 to 2026 to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read)"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "Stated in full at DAF-05.05.03.02; here as the enforcement record. Not a base rate: the search covers civil penalties in one window; sanctions liability is strict and criminal exposure was not searched (reviewer point, not evidenced in the repository).",
+  "depends_on": [
+   "DAF-05.05.03.02"
+  ],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -458,12 +483,33 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "The civil-penalty record for 2021–2026 is not a base rate; liability is strict; criminal exposure and donor-side screening were not researched.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.02.03",
+  "title": "Donor-side sanctions duties apply to sponsors: blocking and rejection reports are due within ten business days; no sponsor procedure for screening contributions was read",
+  "purpose": "Establish, qualify or reject this observation within 'Sanctions enforcement', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Donor-side sanctions duties apply to sponsors: blocking and rejection reports are due within ten business days; no sponsor procedure for screening contributions was read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The regulatory deadline is from the regulation text as cited by a commissioning-party package; application to DAF contributions is a desk reading (GAP-016). Sponsor practice is unmeasured (GAP-002).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -508,8 +554,8 @@
    "Does any state regulate DAF payout or reporting?"
   ],
   "arguments": [
-   "No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists",
-   "A reported state DAF reporting law and form do not exist",
+   "No general state payout, reporting or donor-intent mandate on DAF sponsors was found in 50 of 51 jurisdictions for 2021–2026 (one unchecked); a few narrow instruments in four states touch DAFs",
+   "A reported state DAF reporting law and form were not found in the sources checked",
    "States touch DAFs through tax credits and disclosure rather than mandates"
   ],
   "contradictory": "",
@@ -519,7 +565,7 @@
   "words": 500,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -527,20 +573,20 @@
  },
  {
   "id": "DAF-08.03.01.01",
-  "title": "No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists",
+  "title": "No general state payout, reporting or donor-intent mandate on DAF sponsors was found in 50 of 51 jurisdictions for 2021–2026 (one unchecked); a few narrow instruments in four states touch DAFs",
   "purpose": "Establish, qualify or reject this fact within 'No general mandate', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists"
+   "What evidence supports, qualifies or contradicts the claim: No general state payout, reporting or donor-intent mandate on DAF sponsors was found in 50 of 51 jurisdictions for 2021–2026 (one unchecked); a few narrow instruments in four states touch DAFs"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Most 'none' rows rest on one aggregator screen; one jurisdiction unchecked (GAP-025).",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -548,10 +594,10 @@
  },
  {
   "id": "DAF-08.03.01.02",
-  "title": "A reported state DAF reporting law and form do not exist",
+  "title": "A reported state DAF reporting law and form were not found in the sources checked",
   "purpose": "Establish, qualify or reject this fact within 'No general mandate', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A reported state DAF reporting law and form do not exist"
+   "What evidence supports, qualifies or contradicts the claim: A reported state DAF reporting law and form were not found in the sources checked"
   ],
   "arguments": [],
   "contradictory": "",
@@ -561,7 +607,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -596,9 +642,9 @@
    "When does a sponsor become a regulated 'platform'?"
   ],
   "arguments": [
-   "Two states regulate a sponsor as a platform if it lists charities to non-account-holders",
+   "California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance",
    "State platform and disclosure law is the nearer regulatory exposure for new products",
-   "State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others"
+   "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -615,20 +661,20 @@
  },
  {
   "id": "DAF-08.03.02.01",
-  "title": "Two states regulate a sponsor as a platform if it lists charities to non-account-holders",
+  "title": "California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance",
   "purpose": "Establish, qualify or reject this fact within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two states regulate a sponsor as a platform if it lists charities to non-account-holders"
+   "What evidence supports, qualifies or contradicts the claim: California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "The statutory text is the source for the exclusion and its conjunctive conditions; that listing to non-account-holders is the operative test is the research's inference (GAP-016).",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -657,18 +703,18 @@
  },
  {
   "id": "DAF-08.03.02.03",
-  "title": "State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others",
+  "title": "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read",
   "purpose": "Establish, qualify or reject this observation within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others"
+   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Sourced from press reports and an attorney-general release; the penalty figure is carried elsewhere as a secondary source, unverified. Read and cite the primary order and complaint before publication. No individual is named (GAP-006). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 150,
-  "readiness": "ready-with-caveats",
+  "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
   "substantive": true,
@@ -715,7 +761,7 @@
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -750,7 +796,7 @@
    "Could shared infrastructure be a money transmitter?"
   ],
   "arguments": [
-   "Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists"
+   "Whether a provider that takes custody of several sponsors' grant funds is a money transmitter is untested; the source finds instruction-only and licensed-partner designs outside the question; no counsel opinion exists"
   ],
   "contradictory": "",
   "strength": "low",
@@ -767,15 +813,15 @@
  },
  {
   "id": "DAF-08.03.04.01",
-  "title": "Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists",
+  "title": "Whether a provider that takes custody of several sponsors' grant funds is a money transmitter is untested; the source finds instruction-only and licensed-partner designs outside the question; no counsel opinion exists",
   "purpose": "Establish, qualify or reject this hypothesis within 'Money transmission', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists"
+   "What evidence supports, qualifies or contradicts the claim: Whether a provider that takes custody of several sponsors' grant funds is a money transmitter is untested; the source finds instruction-only and licensed-partner designs outside the question; no counsel opinion exists"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "A design consideration for an entrant drawn from the commissioning party's applicability map (all five supporting rows); not an industry finding. One reviewer would move it to DAF-11.02; kept here because ids are not moved (GAP-016).",
   "depends_on": [],
   "words": 300,
   "readiness": "needs-research",
@@ -821,7 +867,7 @@
    "What rights does a donor have against a sponsor?"
   ],
   "arguments": [
-   "No donor has won a post-2021 suit against a sponsor",
+   "No donor win was found in seven matters decided or pending since 2021; the search was not an exhaustive docket search and did not cover state trial courts",
    "The leading fee case is limited to disclosed, agreed fees",
    "One donor-standing case was pending at the research date"
   ],
@@ -840,10 +886,10 @@
  },
  {
   "id": "DAF-08.04.01.01",
-  "title": "No donor has won a post-2021 suit against a sponsor",
+  "title": "No donor win was found in seven matters decided or pending since 2021; the search was not an exhaustive docket search and did not cover state trial courts",
   "purpose": "Establish, qualify or reject this fact within 'Donor suits', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No donor has won a post-2021 suit against a sponsor"
+   "What evidence supports, qualifies or contradicts the claim: No donor win was found in seven matters decided or pending since 2021; the search was not an exhaustive docket search and did not cover state trial courts"
   ],
   "arguments": [],
   "contradictory": "",
@@ -853,7 +899,7 @@
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -912,7 +958,7 @@
    "Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export",
    "Loss from unauthorised access is placed on the donor",
    "Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead",
-   "Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response"
+   "After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -958,9 +1004,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 100,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-05.04.02.02; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-05.04.02.02"
+  ],
+  "words": 60,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -992,15 +1040,15 @@
  },
  {
   "id": "DAF-08.04.02.04",
-  "title": "Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response",
+  "title": "After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read",
   "purpose": "Establish, qualify or reject this observation within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response"
+   "What evidence supports, qualifies or contradicts the claim: After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "No motive is attributed: 'reputational' was the research's inference, rated suggestive. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 100,
   "readiness": "ready-with-caveats",
@@ -1075,9 +1123,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 200,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-02.03.03.02; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-02.03.03.02"
+  ],
+  "words": 120,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1138,7 +1188,7 @@
   "arguments": [
    "A sponsor owns a platform that serves competing sponsors",
    "Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships",
-   "A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found"
+   "Whether a charity's prepayment above fair value for vendor-owned technology would raise a private-benefit question is a legal question for any entrant; the only source is a risk note in the commissioning party's own list of possible deal structures; no instance was observed and no case or ruling was found"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1163,9 +1213,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
-  "depends_on": [],
-  "words": 150,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-03.06.01.01; this item states only what this chapter adds and repeats no figure on a different basis. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [
+   "DAF-03.06.01.01"
+  ],
+  "words": 80,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1197,20 +1249,20 @@
  },
  {
   "id": "DAF-08.05.02.03",
-  "title": "A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found",
+  "title": "Whether a charity's prepayment above fair value for vendor-owned technology would raise a private-benefit question is a legal question for any entrant; the only source is a risk note in the commissioning party's own list of possible deal structures; no instance was observed and no case or ruling was found",
   "purpose": "Establish, qualify or reject this inference within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found"
+   "What evidence supports, qualifies or contradicts the claim: Whether a charity's prepayment above fair value for vendor-owned technology would raise a private-benefit question is a legal question for any entrant; the only source is a risk note in the commissioning party's own list of possible deal structures; no instance was observed and no case or ruling was found"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "low",
+  "limitations": "Not an observation about any existing vendor and sponsor; no comparison to named firms is to be drawn. Two reviewers would remove it from Part 8; it is kept as a stated open question for counsel (GAP-016).",
   "depends_on": [],
   "words": 150,
-  "readiness": "ready-with-caveats",
-  "scope": "independent-industry",
-  "claim_class": "inference",
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "hypothesis",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1224,7 +1276,7 @@
    "Can a sponsor lose public-charity status?"
   ],
   "arguments": [
-   "A sponsor failed the public-support test and moved over a billion dollars to other sponsors",
+   "A sponsor with seven accounts transferred $1.32bn to other sponsors during 2022; its public-support ratio for that year was 13%, it qualified only on the prior-year test, adopted a plan of dissolution that December and filed a final private-foundation return for 2023; it gave no public reason",
    "A screen finds few other candidates"
   ],
   "contradictory": "",
@@ -1234,7 +1286,7 @@
   "words": 400,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1242,20 +1294,22 @@
  },
  {
   "id": "DAF-08.05.03.01",
-  "title": "A sponsor failed the public-support test and moved over a billion dollars to other sponsors",
+  "title": "A sponsor with seven accounts transferred $1.32bn to other sponsors during 2022; its public-support ratio for that year was 13%, it qualified only on the prior-year test, adopted a plan of dissolution that December and filed a final private-foundation return for 2023; it gave no public reason",
   "purpose": "Establish, qualify or reject this fact within 'The public-support cliff', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A sponsor failed the public-support test and moved over a billion dollars to other sponsors"
+   "What evidence supports, qualifies or contradicts the claim: A sponsor with seven accounts transferred $1.32bn to other sponsors during 2022; its public-support ratio for that year was 13%, it qualified only on the prior-year test, adopted a plan of dissolution that December and filed a final private-foundation return for 2023; it gave no public reason"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "The filings do not show a failed test in the transfer year and the transfers began before the year's ratio could be known; any causal reading is inference. Stated once at DAF-03.07.02.02; here for the governance point only. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [
+   "DAF-03.07.02.02"
+  ],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1320,7 +1374,7 @@
    "What reforms are proposed, and what do other countries do?"
   ],
   "arguments": [
-   "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none",
+   "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none on donor-advised funds",
    "Organised opposition dominates the comment record",
    "In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level"
   ],
@@ -1339,10 +1393,10 @@
  },
  {
   "id": "DAF-08.06.01.01",
-  "title": "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none",
+  "title": "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none on donor-advised funds",
   "purpose": "Establish, qualify or reject this fact within 'Payout and transparency proposals', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none"
+   "What evidence supports, qualifies or contradicts the claim: Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none on donor-advised funds"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1394,7 +1448,7 @@
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1409,7 +1463,7 @@
   ],
   "arguments": [
    "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
-   "No causal evidence on crowd-out exists, and there is no academic work on the vendor layer"
+   "No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read"
   ],
   "contradictory": "Poll results conflict by sponsor of the poll.",
   "strength": "medium",
@@ -1447,10 +1501,10 @@
  },
  {
   "id": "DAF-08.06.02.02",
-  "title": "No causal evidence on crowd-out exists, and there is no academic work on the vendor layer",
+  "title": "No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read",
   "purpose": "Establish, qualify or reject this fact within 'Public opinion and academic evidence', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No causal evidence on crowd-out exists, and there is no academic work on the vendor layer"
+   "What evidence supports, qualifies or contradicts the claim: No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1460,7 +1514,7 @@
   "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1474,7 +1528,7 @@
    "Who funds the debate?"
   ],
   "arguments": [
-   "Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented",
+   "Sponsors and their trade bodies fund lobbying; two sponsors are acknowledged as financial supporters of the main industry dataset's 2025 annual report, their share of its funding unknown; sponsors supply faculty and sponsorship around the sector's credential, with no direct funding of it documented",
    "Reform risk is latent and event-driven"
   ],
   "contradictory": "",
@@ -1492,15 +1546,15 @@
  },
  {
   "id": "DAF-08.06.03.01",
-  "title": "Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented",
+  "title": "Sponsors and their trade bodies fund lobbying; two sponsors are acknowledged as financial supporters of the main industry dataset's 2025 annual report, their share of its funding unknown; sponsors supply faculty and sponsorship around the sector's credential, with no direct funding of it documented",
   "purpose": "Establish, qualify or reject this observation within 'Lobbying and influence', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented"
+   "What evidence supports, qualifies or contradicts the claim: Sponsors and their trade bodies fund lobbying; two sponsors are acknowledged as financial supporters of the main industry dataset's 2025 annual report, their share of its funding unknown; sponsors supply faculty and sponsorship around the sector's credential, with no direct funding of it documented"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "No inference of bias is drawn from sponsorship acknowledgements; the report relies on the same dataset. Personal names in lobbying material must be removed (GAP-006). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1548,7 +1602,7 @@
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Rebuilt as a register with one argument per risk class, each citing where the evidence sits; privacy, breach and continuity evidence is thin (new gap).",
   "depends_on": [
    "DAF-08.02",
    "DAF-05.07",
@@ -1571,7 +1625,9 @@
    "Which operational risks have materialised?"
   ],
   "arguments": [
-   "Materialised losses are payee-detail fraud and intermediary failure, not eligibility error"
+   "Losses found in the record are two press-reported payee-detail frauds at a private foundation and a non-DAF nonprofit, the failure of a fundraising platform outside the DAF chain, and one self-described sponsor under a state order; none is an eligibility error and none was found at an established DAF sponsor",
+   "State breach registers name parent firms and vendors, never a DAF sponsor; whether DAF donor records were inside a breached system cannot be seen from them",
+   "One self-described sponsor reported DAF value rising from $238m to $10.1bn in a year on $9.86bn of contributions before a 2026 state order; valuation and custody of contributed assets are otherwise unevidenced"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1588,17 +1644,59 @@
  },
  {
   "id": "DAF-08.07.01.01",
-  "title": "Materialised losses are payee-detail fraud and intermediary failure, not eligibility error",
+  "title": "Losses found in the record are two press-reported payee-detail frauds at a private foundation and a non-DAF nonprofit, the failure of a fundraising platform outside the DAF chain, and one self-described sponsor under a state order; none is an eligibility error and none was found at an established DAF sponsor",
   "purpose": "Establish, qualify or reject this observation within 'Operational and fraud risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Materialised losses are payee-detail fraud and intermediary failure, not eligibility error"
+   "What evidence supports, qualifies or contradicts the claim: Losses found in the record are two press-reported payee-detail frauds at a private foundation and a non-DAF nonprofit, the failure of a fundraising platform outside the DAF chain, and one self-described sponsor under a state order; none is an eligibility error and none was found at an established DAF sponsor"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Adjacent grantmaking and fundraising cases; press-sourced amounts; allegations in the state matter are not adjudicated. No individual is named (GAP-006). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.01.02",
+  "title": "State breach registers name parent firms and vendors, never a DAF sponsor; whether DAF donor records were inside a breached system cannot be seen from them",
+  "purpose": "Establish, qualify or reject this observation within 'Operational and fraud risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: State breach registers name parent firms and vendors, never a DAF sponsor; whether DAF donor records were inside a breached system cannot be seen from them"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Two state registers read (Massachusetts and Vermont, 2021–2026); absence of a sponsor's name is not absence of exposure. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.01.03",
+  "title": "One self-described sponsor reported DAF value rising from $238m to $10.1bn in a year on $9.86bn of contributions before a 2026 state order; valuation and custody of contributed assets are otherwise unevidenced",
+  "purpose": "Establish, qualify or reject this observation within 'Operational and fraud risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One self-described sponsor reported DAF value rising from $238m to $10.1bn in a year on $9.86bn of contributions before a 2026 state order; valuation and custody of contributed assets are otherwise unevidenced"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Filed figures; the state matter is press-sourced and unadjudicated; no individual is named (GAP-006). Custody and valuation practice at other sponsors was not researched. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1615,8 +1713,8 @@
    "What happens if a major administrator or platform fails?"
   ],
   "arguments": [
-   "Concentration risk is under-measured because the largest dependencies are invisible in filings",
-   "Exit terms and migration evidence imply weeks of frozen operations"
+   "Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone",
+   "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1633,16 +1731,19 @@
  },
  {
   "id": "DAF-08.07.02.01",
-  "title": "Concentration risk is under-measured because the largest dependencies are invisible in filings",
+  "title": "Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone",
   "purpose": "Establish, qualify or reject this inference within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Concentration risk is under-measured because the largest dependencies are invisible in filings"
+   "What evidence supports, qualifies or contradicts the claim: Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "Forward reference to DAF-10.06, not a separate diagnosis. Shared infrastructure across programmes is not evidenced; the hosting-only link must not be described as administration (GAP-003). Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [
+   "DAF-03.05.02",
+   "DAF-10.06"
+  ],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
@@ -1654,17 +1755,19 @@
  },
  {
   "id": "DAF-08.07.02.02",
-  "title": "Exit terms and migration evidence imply weeks of frozen operations",
+  "title": "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed",
   "purpose": "Establish, qualify or reject this observation within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Exit terms and migration evidence imply weeks of frozen operations"
+   "What evidence supports, qualifies or contradicts the claim: All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 250,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-04.08.01.01; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-04.08.01.01"
+  ],
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1682,7 +1785,8 @@
   ],
   "arguments": [
    "Finalisation of the proposed regulations and state platform law are the main regulatory exposures",
-   "Review effort is not proportional to enforced risk"
+   "Enforcement is rare: examination coverage is 0.12% to 0.29% of returns a year and state attorneys general are the active channel; whether sponsors' review effort is proportionate is unknown because review effort is unmeasured",
+   "Sanctions, data-protection and continuity exposures are evidenced only at DAF-08.02.02, DAF-06.04 and DAF-04.08; no sponsor continuity plan or privacy-law analysis by counsel was read"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1720,20 +1824,43 @@
  },
  {
   "id": "DAF-08.07.03.02",
-  "title": "Review effort is not proportional to enforced risk",
+  "title": "Enforcement is rare: examination coverage is 0.12% to 0.29% of returns a year and state attorneys general are the active channel; whether sponsors' review effort is proportionate is unknown because review effort is unmeasured",
   "purpose": "Establish, qualify or reject this inference within 'Regulatory and reputational risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Review effort is not proportional to enforced risk"
+   "What evidence supports, qualifies or contradicts the claim: Enforcement is rare: examination coverage is 0.12% to 0.29% of returns a year and state attorneys general are the active channel; whether sponsors' review effort is proportionate is unknown because review effort is unmeasured"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "No detection-probability estimate appears in Part 8: the 0.1%–1% bound uses average-filer coverage, examinations are not random, and press, attorney-general and whistleblower channels are excluded; if retained it sits in DAF-AP.07 with those caveats. Low reported excise is equally consistent with effective review. The proportionality question is a candidate diagnosis in DAF-10.05, not a finding (GAP-002).",
+  "depends_on": [
+   "DAF-08.02.01"
+  ],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "inference",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.03.03",
+  "title": "Sanctions, data-protection and continuity exposures are evidenced only at DAF-08.02.02, DAF-06.04 and DAF-04.08; no sponsor continuity plan or privacy-law analysis by counsel was read",
+  "purpose": "Establish, qualify or reject this observation within 'Regulatory and reputational risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sanctions, data-protection and continuity exposures are evidenced only at DAF-08.02.02, DAF-06.04 and DAF-04.08; no sponsor continuity plan or privacy-law analysis by counsel was read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Register entry pointing to where the evidence sits; which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading pending counsel (GAP-016).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

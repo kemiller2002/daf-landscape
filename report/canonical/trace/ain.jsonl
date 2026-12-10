@@ -230,7 +230,7 @@
 {"ref": "R-AIN-094-F04", "outline_id": "DAF-10.05.02.02", "relation": "supports", "note": "Model result: sampling-only review lets 1,069 seeded defects escape against 704 for manual review of all; assumed defect and catch rates"}
 {"ref": "R-AIN-094-F04", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "'Acceptance sampling can replace per-item review' was falsified by the authors' own model"}
 {"ref": "R-AIN-094-F05", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "51.3% pair recurrence is measured on the wrong unit: reuse concentrates in cheap-to-verify large charities; costly evidence is not in Schedule I"}
-{"ref": "R-AIN-094-F05", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Claimed verification network effect weakens once join order and cost per verification are considered"}
+{"ref": "R-AIN-094-F05", "outline_id": "DAF-05.02.02.02", "relation": "context", "note": "Claimed verification network effect weakens once join order and cost per verification are considered"}
 {"ref": "R-AIN-094-F06", "outline_id": "DAF-11.01.02.01", "relation": "qualifies", "note": "Shared infrastructure moves control outside the sponsor without assigning liability and creates multi-sponsor single points of failure; not modelled"}
 {"ref": "R-AIN-094-F06", "outline_id": "DAF-08.07.02.01", "relation": "context", "note": "Shared registries or pooled deciders would add dependencies whose failure hits many sponsors"}
 {"ref": "R-AIN-094-F07", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Experiments cited across design documents do not exist or are mislabelled; one is cited by about ten items with no code or results"}

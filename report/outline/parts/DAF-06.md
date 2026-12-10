@@ -28,7 +28,9 @@
 - AI economics and limits
 - Agents and delegated giving
 
-**Estimated length:** 11,000 words.
+**Estimated length:** 11,400 words.
+
+**Research limitations:** State at the head of the part: no sponsor's handling times, exception rates, review routing or error rates were measured (GAP-002); no sponsor or vendor product was tested or accessed with credentials, so statements about what systems do are read from public documents, and a capability described as absent was not found in the documents read. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).
 
 <a id="DAF-06.01"></a>
 
@@ -67,7 +69,7 @@
 **Expected findings and arguments:**
 
 - Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals
-- One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified
+- One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified
 
 **Evidence strength:** medium (8 high, 10 medium-high, 11 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
@@ -114,13 +116,13 @@
 
 <a id="DAF-06.01.01.02"></a>
 
-#### DAF-06.01.01.02 — One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified
+#### DAF-06.01.01.02 — One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Layers and build-or-buy', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified
+- What evidence supports, qualifies or contradicts the claim: One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified
 
 **Claim class:** observation. **Evidence strength:** medium (5 high, 8 medium-high, 7 medium).
 
@@ -139,7 +141,7 @@
 - R-MIS-230 [queue-npt-givingpoint-fidelity-stack.md](../../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md): [§ 1. Findings, L30–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md#L30-L31) (R-MIS-230-F01, supports, high)
 - R-MIS-249 [validation-wave11-report.md](../../../research/mission-2026-11-14/validation-wave11-report.md): [§ V11-02: NPT-family hosts, L64–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L64-L77) (R-MIS-249-F03, supports, high)
 - R-MIS-250 [validation-wave12-report.md](../../../research/mission-2026-11-14/validation-wave12-report.md): [§ Verdicts, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave12-report.md#L11) (R-MIS-250-F01, supports, high)
-- R-MIS-282 [validation-wave35b-report.md](../../../research/mission-2026-11-14/validation-wave35b-report.md): [§ Findings: Ren private-label defaults, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35b-report.md#L57-L61) (R-MIS-282-F05, supports, medium-high)
+- R-MIS-282 [validation-wave35b-report.md](../../../research/mission-2026-11-14/validation-wave35b-report.md): [§ Findings: Ren private-label defaults, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35b-report.md#L57-L61) (R-MIS-282-F05, context, medium-high)
 - …and 4 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.01.01.02`.
 
 **Original external evidence:**
@@ -161,6 +163,8 @@
 - R-ROOT-066-F03 (qualifies): Whether DFX uses iPhi CoreEnterprise, a separate ledger or a shared payment service is not revealed; cross-product consolidation after the 2023 acquisition is unverified.
 - R-ROOT-067-F05 (qualifies): Ren runs a verified multi-product portfolio (iPhi CoreEnterprise with PrivateViews; DonorFirstX/administration services) under separate MSAs; a unified architecture, shared data model or shared charity decision engine is unverified, as is the opposite claim o…
 
+**Research limitations:** Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-06.01.02"></a>
 
 ### DAF-06.01.02 — What sponsors spend
@@ -173,8 +177,8 @@
 
 **Expected findings and arguments:**
 
-- Observed core-platform payments run from low six figures per sponsor
-- Community-foundation IT spend rises steeply with DAF assets
+- Core-platform payments visible in returns ran from $118,000 to $498,000 a year at 18 sponsors (median $218,000); contracts under $100,000 are not reportable, so the lower bound is not a price floor
+- Community-foundation IT spend rises steeply with DAF assets; two published median series differ, most in the smallest band ($81 with blank returns counted as zero, $17,000 on positive values only), so the treatment of blank returns is stated with each figure
 
 **Evidence strength:** medium-high (17 high, 8 medium-high, 7 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
@@ -203,15 +207,15 @@
 
 <a id="DAF-06.01.02.01"></a>
 
-#### DAF-06.01.02.01 — Observed core-platform payments run from low six figures per sponsor
+#### DAF-06.01.02.01 — Core-platform payments visible in returns ran from $118,000 to $498,000 a year at 18 sponsors (median $218,000); contracts under $100,000 are not reportable, so the lower bound is not a price floor
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'What sponsors spend', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Observed core-platform payments run from low six figures per sponsor
+- What evidence supports, qualifies or contradicts the claim: Core-platform payments visible in returns ran from $118,000 to $498,000 a year at 18 sponsors (median $218,000); contracts under $100,000 are not reportable, so the lower bound is not a price floor
 
-**Claim class:** fact. **Evidence strength:** medium-high (11 high, 4 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (11 high, 4 medium-high, 1 medium).
 
 **Supporting research:**
 
@@ -225,7 +229,7 @@
 - R-MIS-187 [queue-batch29-fit-ledgers.md](../../../research/mission-2026-11-14/queue-batch29-fit-ledgers.md): [§ 1.2 990 Part VII-B payments to NPact (full harvest, 5,074 l…, L78–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch29-fit-ledgers.md#L78-L87) (R-MIS-187-F02, supports, high)
 - R-MIS-213 [queue-batch38-closeout-checks.md](../../../research/mission-2026-11-14/queue-batch38-closeout-checks.md): [§ 5.1 Observed prices sponsors pay platform vendors (TY2024 F…, L170–197](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-closeout-checks.md#L170-L197) (R-MIS-213-F01, supports, medium-high)
 - R-MIS-226 [queue-ledgers-behind-portals.md](../../../research/mission-2026-11-14/queue-ledgers-behind-portals.md): [§ Key findings, L20–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledgers-behind-portals.md#L20-L26) (R-MIS-226-F03, supports, high)
-- R-MIS-252 [validation-wave14-report.md](../../../research/mission-2026-11-14/validation-wave14-report.md): [§ Verdicts, L25–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave14-report.md#L25-L27) (R-MIS-252-F12, supports, high)
+- R-MIS-252 [validation-wave14-report.md](../../../research/mission-2026-11-14/validation-wave14-report.md): [§ Verdicts, L25–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave14-report.md#L25-L27) (R-MIS-252-F12, context, high)
 - R-MIS-256 [validation-wave18-report.md](../../../research/mission-2026-11-14/validation-wave18-report.md): [§ Verdicts, L72–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave18-report.md#L72-L80) (R-MIS-256-F13, supports, medium-high)
 - R-MIS-261 [validation-wave23-report.md](../../../research/mission-2026-11-14/validation-wave23-report.md): [§ Headline, L47–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave23-report.md#L47-L48) (R-MIS-261-F07, supports, medium-high)
 - R-MIS-332 [vendor-footprint-990-harvest.md](../../../research/mission-2026-11-14/vendor-footprint-990-harvest.md): [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, supports, high)
@@ -244,15 +248,15 @@
 
 <a id="DAF-06.01.02.02"></a>
 
-#### DAF-06.01.02.02 — Community-foundation IT spend rises steeply with DAF assets
+#### DAF-06.01.02.02 — Community-foundation IT spend rises steeply with DAF assets; two published median series differ, most in the smallest band ($81 with blank returns counted as zero, $17,000 on positive values only), so the treatment of blank returns is stated with each figure
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'What sponsors spend', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Community-foundation IT spend rises steeply with DAF assets
+- What evidence supports, qualifies or contradicts the claim: Community-foundation IT spend rises steeply with DAF assets; two published median series differ, most in the smallest band ($81 with blank returns counted as zero, $17,000 on positive values only), so the treatment of blank returns is stated with each figure
 
-**Claim class:** fact. **Evidence strength:** medium-high (5 high, 2 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (5 high, 2 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -283,6 +287,8 @@
 - R-COM-035-F03 (qualifies): Label caveats on the spend medians: the IT median counts blank lines as zero ($467,616 if blanks excluded); 'outside services' covers 990 lines 11a-c, 11e and 11g and so includes audit, legal and management fees - it is not a consulting budget.
 - R-COM-041-F03 (qualifies): For community foundations with $200m-$1bn of DAF assets (n=51, FY2024) the median 990 IT line is about $406k against about $10.0m of operating cost excluding investment fees - IT is about 4% of operating cost.
 
+**Research limitations:** Other bands: $42,000 against $55,000; $102,000 against $116,000; $455,000 against $468,000 (CON-028). Use one series throughout. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-06.01.03"></a>
 
 ### DAF-06.01.03 — How technology is bought
@@ -312,7 +318,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates
 
-**Claim class:** fact. **Evidence strength:** medium (1 high, 11 medium-high, 12 medium, 3 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 11 medium-high, 12 medium, 3 low-medium).
 
 **Supporting research:**
 
@@ -347,6 +353,8 @@
 
 - R-AIN-047-F02 (qualifies): Public price anchors: Endaoment partner tiers (Growth $0-25k setup plus $2k-5k a month; Strategic $25k-100k plus $5k-15k a month) and RCF paying about 98% of individual-fundholder fees ($19.23m FY2024) to Ren for administration.
 - R-ROOT-026-F02 (qualifies): TIFIN Give's Form ADV Part 2A (2025-03-31) discloses service fees of generally 30 bps/yr on DAF assets up to $1m (10-20 bps above), investment management of 10 bps (3.34 bps above $1m), optional sub-advisory fees of 0-100 bps paid to the DAF adviser, SaaS imp…
+
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
 
 <a id="DAF-06.01.03.02"></a>
 
@@ -412,8 +420,8 @@
 
 **Expected findings and arguments:**
 
-- The large custodians publish no readable API reference
-- No sponsor is named as live on the checkout vendor's provider API
+- The three large custodians publish no open API reference: documentation is gated to approved integrators, one custodian states that files and APIs exist behind agreements, and daily files are the documented path
+- No sponsor was found named as live on the checkout vendor's provider API in the documents read
 - One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none
 
 **Evidence strength:** medium (3 high, 12 medium-high, 20 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -445,15 +453,15 @@
 
 <a id="DAF-06.02.01.01"></a>
 
-#### DAF-06.02.01.01 — The large custodians publish no readable API reference
+#### DAF-06.02.01.01 — The three large custodians publish no open API reference: documentation is gated to approved integrators, one custodian states that files and APIs exist behind agreements, and daily files are the documented path
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Published interfaces', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The large custodians publish no readable API reference
+- What evidence supports, qualifies or contradicts the claim: The three large custodians publish no open API reference: documentation is gated to approved integrators, one custodian states that files and APIs exist behind agreements, and daily files are the documented path
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 2 medium-high, 10 medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium-high, 10 medium).
 
 **Supporting research:**
 
@@ -486,17 +494,19 @@
 - R-CAC-008-F04 (qualifies): Newer DAF/payment vendors publish developer and AI interfaces: Chariot has a versioned public API with mandatory idempotency keys, signed webhooks, an MCP server, llms.txt and a SOC 2 Type II claim; Daffy has a public API, MCP server and CLI; no public develo…
 - R-MIS-208-F04 (qualifies): Schwab's custodial data feed carries DAF-specific registration codes ('Charity Account (Donor Advised Account)', 'Charity Account (Schwab Private Label)') while Fidelity's clearing arm and Pershing show none; which sponsor programs use the codes is not stated.
 
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-06.02.01.02"></a>
 
-#### DAF-06.02.01.02 — No sponsor is named as live on the checkout vendor's provider API
+#### DAF-06.02.01.02 — No sponsor was found named as live on the checkout vendor's provider API in the documents read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Published interfaces', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No sponsor is named as live on the checkout vendor's provider API
+- What evidence supports, qualifies or contradicts the claim: No sponsor was found named as live on the checkout vendor's provider API in the documents read
 
-**Claim class:** fact. **Evidence strength:** medium (3 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium (3 medium-high, 4 medium).
 
 **Supporting research:**
 
@@ -520,6 +530,8 @@
 
 - R-MIS-182-F07 (qualifies): Chariot names only DAFgiving360 (emailed code/passkey, 2026-05-31) and Foundant CommunitySuite community foundations (API, 2026-09) as using credential-free tokenised access; its OAuth and Donor Accounts APIs list no live sponsors.
 - R-MIS-248-F04 (qualifies): Chariot's help centre says 'A donor's login credentials are passed through to each DAF provider' and that the token method is 'in use by DAFgiving360 and community foundations using the Foundant platform'; Chariot's developer docs offer the OAuth route to any…
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.
 
 <a id="DAF-06.02.01.03"></a>
 
@@ -564,10 +576,10 @@
 **Expected findings and arguments:**
 
 - At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
-- No top-twenty document lets a donor appoint a software service
+- No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
 - Contract bans can be overridden by order form
 
-**Evidence strength:** medium (10 high, 9 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (10 high, 9 medium-high, 8 medium). **Publication readiness:** blocked. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -578,11 +590,11 @@
 - Candid developer-portal TOS (2026-09-07) and Dec-2023 licence fetched; 2026 licence via repo record and later re-read
 - Benevity MSA, SSIs, End User Terms
 
-**Research limitations:** Half of the top twenty sponsors' terms were not read.
+**Research limitations:** Half of the top twenty sponsors' terms were not read. Not to be drafted until GAP-005 is resolved for the sponsor agreement clauses cited here.
 
 **Recommended exhibits:** EXH-025 Sponsor terms on credentials, automation and export (matrix)
 
-**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-06.02.02.01"></a>
 
@@ -594,7 +606,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
 
-**Claim class:** fact. **Evidence strength:** medium (4 high, 4 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 4 medium-high, 2 medium).
 
 **Supporting research:**
 
@@ -624,17 +636,19 @@
 - R-MIS-235-F01 (qualifies): Four top-10 sponsors now have written limits on automated or third-party access: NCF's Program Agreement (2025-09-17) prohibits credential sharing, scraping and any third-party service acting for users; Vanguard Charitable's User Agreement (May 2025) bars any…
 - R-MIS-246-F01 (qualifies): Headline structural claims lean on inference or vendor statements: Ren's technology footprint (about half of it NPT, on hosting evidence only — iPhi login redirect, shared Ren load balancer, Ren-hosted status page; no NPT contract or 990 payee line), Give Int…
 
+**Research limitations:** Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-06.02.02.02"></a>
 
-#### DAF-06.02.02.02 — No top-twenty document lets a donor appoint a software service
+#### DAF-06.02.02.02 — No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No top-twenty document lets a donor appoint a software service
+- What evidence supports, qualifies or contradicts the claim: No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
 
-**Claim class:** fact. **Evidence strength:** medium (5 high, 1 medium-high, 5 medium).
+**Claim class:** observation. **Evidence strength:** medium (5 high, 1 medium-high, 5 medium).
 
 **Supporting research:**
 
@@ -665,6 +679,8 @@
 - R-MIS-204-F02 (qualifies): The only automated path a top-20 text expressly permits is read-only: Vanguard Charitable lets a separately credentialed Authorized Person use 'aggregators' while still barring bots; Goldman's fund (agent 'or another third party'), SVCF (third-party access by…
 - R-MIS-235-F06 (qualifies): Vanguard Charitable draws a product-relevant line: an authorized person may use aggregators to aggregate information, but a third party or 'electronic agent' using the holder's credentials may not.
 - R-MIS-330-F02 (qualifies): Vanguard Charitable's User Agreement bars any 'electronic agent, bot' but permits an Authorized Person to use 'aggregators or similar web crawler devices for the purpose of aggregating information'; a hosted aggregator using the donor's credentials is an 'Una…
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.
 
 <a id="DAF-06.02.02.03"></a>
 
@@ -703,7 +719,7 @@
 
 **Expected findings and arguments:**
 
-- Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor
+- At one digital sponsor, eight third-party wrappers expose its money-moving API and store the donor's key; its documentation describes no key scopes, expiry or spend limit; this is capability read from public documents, not observed use, and the sponsor built or endorses two of the routes
 - One platform requires registered clients, showing scoped access is a design choice
 
 **Evidence strength:** medium (3 high, 9 medium-high, 3 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
@@ -712,19 +728,19 @@
 
 **Synthesised insights (inference):** [SYN-008](../../reviews/cross-disciplinary-synthesis.md#SYN-008)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-06.02.03.01"></a>
 
-#### DAF-06.02.03.01 — Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor
+#### DAF-06.02.03.01 — At one digital sponsor, eight third-party wrappers expose its money-moving API and store the donor's key; its documentation describes no key scopes, expiry or spend limit; this is capability read from public documents, not observed use, and the sponsor built or endorses two of the routes
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Unsanctioned access in practice', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor
+- What evidence supports, qualifies or contradicts the claim: At one digital sponsor, eight third-party wrappers expose its money-moving API and store the donor's key; its documentation describes no key scopes, expiry or spend limit; this is capability read from public documents, not observed use, and the sponsor built or endorses two of the routes
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 6 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 6 medium-high, 1 medium).
 
 **Supporting research:**
 
@@ -747,6 +763,10 @@
 - Daffy Member Agreement 2025-11-11; Daffy help and API docs
 - Daffy developer docs read 2026-11-14
 - Pipedream, Zapier, Composio, npm registry entries; docs.daffy.org
+
+**Research limitations:** 'Unscoped' means no scoping is documented; controls were not tested and the sponsor was not asked. Security observation: give the sponsor notice before publication. Named-party statement: legal review and right of reply required before publication.
+
+**Depends on:** [DAF-05.04.02.02](../../../report/outline/parts/DAF-05.md#DAF-05.04.02.02)
 
 <a id="DAF-06.02.03.02"></a>
 
@@ -818,8 +838,8 @@
 
 **Expected findings and arguments:**
 
-- One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one
-- No public export schema exists for the main platforms
+- One national sponsor's tutorial (March 2026) and one bank programme's portal document a donor spreadsheet export; no machine-readable export was found in the documents of the other top-ten sponsors read; export code elsewhere on the first platform is not confirmed as enabled
+- No public export schema was found for the main platforms
 
 **Evidence strength:** medium (2 high, 9 medium-high, 18 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
@@ -840,15 +860,15 @@
 
 <a id="DAF-06.03.01.01"></a>
 
-#### DAF-06.03.01.01 — One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one
+#### DAF-06.03.01.01 — One national sponsor's tutorial (March 2026) and one bank programme's portal document a donor spreadsheet export; no machine-readable export was found in the documents of the other top-ten sponsors read; export code elsewhere on the first platform is not confirmed as enabled
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Export and history', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one
+- What evidence supports, qualifies or contradicts the claim: One national sponsor's tutorial (March 2026) and one bank programme's portal document a donor spreadsheet export; no machine-readable export was found in the documents of the other top-ten sponsors read; export code elsewhere on the first platform is not confirmed as enabled
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 8 medium-high, 11 medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 8 medium-high, 11 medium).
 
 **Supporting research:**
 
@@ -889,17 +909,19 @@
 - R-MIS-293-F04 (qualifies): Grant-history export is documented on 2025-2026 documents by GiftingNetwork, Foundant CommunitySuite and NPact Foundation Cloud; iPhi DonorView rests only on a 2022 Minneapolis FAQ; NCF documents a donate button letting others give to a fund; Fidelity public-…
 - R-MIS-330-F03 (qualifies): Fidelity Charitable License Agreement s.8 provides for third-party export only permissively ('may provide'), undated, with no live export feature found; AEF's DonorCentral 'Export' button exports a grants-paid list in the legacy system on the Ren-migration su…
 
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Earlier research found the first sponsor's export only in published front-end code; a later read found it in a dated tutorial. Six of the top-40 community foundations document a grant-history export.
+
 <a id="DAF-06.03.01.02"></a>
 
-#### DAF-06.03.01.02 — No public export schema exists for the main platforms
+#### DAF-06.03.01.02 — No public export schema was found for the main platforms
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Export and history', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No public export schema exists for the main platforms
+- What evidence supports, qualifies or contradicts the claim: No public export schema was found for the main platforms
 
-**Claim class:** fact. **Evidence strength:** medium (1 medium-high, 5 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 5 medium).
 
 **Supporting research:**
 
@@ -919,6 +941,8 @@
 - Ren product descriptions (Aug 2025)
 - Ren RAC MSA template sections 4.5, 5.1
 
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-06.03.02"></a>
 
 ### DAF-06.03.02 — Moving an account
@@ -931,7 +955,7 @@
 
 **Expected findings and arguments:**
 
-- No sponsor examined publishes an outbound transfer procedure
+- None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right
 - Cash-only transfer is convention; in-kind transfers occur
 
 **Evidence strength:** medium-high (6 high, 9 medium-high, 5 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
@@ -956,15 +980,15 @@
 
 <a id="DAF-06.03.02.01"></a>
 
-#### DAF-06.03.02.01 — No sponsor examined publishes an outbound transfer procedure
+#### DAF-06.03.02.01 — None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Moving an account', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No sponsor examined publishes an outbound transfer procedure
+- What evidence supports, qualifies or contradicts the claim: None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right
 
-**Claim class:** fact. **Evidence strength:** medium-high (3 high, 6 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 6 medium-high, 1 medium).
 
 **Supporting research:**
 
@@ -993,6 +1017,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-177-F03 (qualifies): BofA CGF runs a check-only grant rail and its outbound-transfer clause applies only when the fund terminates advisory rights, not at the donor's election.
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. A second review of twelve sponsors in a commissioning-party package found the same; two programmes' circulars are not public.
 
 <a id="DAF-06.03.02.02"></a>
 
@@ -1041,23 +1067,25 @@
 
 **Expected findings and arguments:**
 
-- Where switching became routine there was a standard, a guarantee and a clock; DAFs have none
+- Where switching became routine in other industries there was a standard, a guarantee and a clock, and a rule-maker compelled the releasing party; no DAF rule obliges a sponsor or vendor to release on any clock
 - Switching cost is set by governance and contract rather than by difficulty of copying data
 - Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists
 
 **Evidence strength:** medium (9 high, 2 medium-high, 15 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 **Additional research required:** none registered.
 
 <a id="DAF-06.03.03.01"></a>
 
-#### DAF-06.03.03.01 — Where switching became routine there was a standard, a guarantee and a clock; DAFs have none
+#### DAF-06.03.03.01 — Where switching became routine in other industries there was a standard, a guarantee and a clock, and a rule-maker compelled the releasing party; no DAF rule obliges a sponsor or vendor to release on any clock
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'What other industries did', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Where switching became routine there was a standard, a guarantee and a clock; DAFs have none
+- What evidence supports, qualifies or contradicts the claim: Where switching became routine in other industries there was a standard, a guarantee and a clock, and a rule-maker compelled the releasing party; no DAF rule obliges a sponsor or vendor to release on any clock
 
 **Claim class:** observation. **Evidence strength:** medium (5 high, 2 medium-high, 3 medium).
 
@@ -1081,6 +1109,8 @@
 - OCC 2023-17 / FIL-29-2023 / SR 23-4
 - Stripe documentation
 - CAQH Index 2024 PDF tables (FIE-B-001-007)
+
+**Research limitations:** The source makes no claim that the cross-industry schemes are equivalent in authority; an outbound DAF transfer is a discretionary grant. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
 
 <a id="DAF-06.03.03.02"></a>
 
@@ -1118,6 +1148,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-CDP-009-F08 (qualifies): What remains unavoidable in any migration: data cleansing, sponsor policy decisions, history gaps the incumbent cannot supply and the incumbent's export behaviour; onboarding can be made predictable but not free.
+
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
 
 <a id="DAF-06.03.03.03"></a>
 
@@ -1164,11 +1196,11 @@
 - Assurance reports
 - Third-party risk expectations
 
-**Estimated length:** 900 words.
+**Estimated length:** 1,300 words.
 
 **Contradictory and qualifying evidence:** One vendor's assurance report type is stated three ways.
 
-**Research limitations:** Applicability to sponsors is indirect, through bank and broker affiliates.
+**Research limitations:** Applicability to sponsors is indirect, through bank and broker affiliates. Privacy, breach history and continuity are covered only by the three arguments added to DAF-06.04.02; no sponsor's or vendor's controls were tested.
 
 **Depends on:** [DAF-06.02](../../../report/outline/parts/DAF-06.md#DAF-06.02)
 
@@ -1184,7 +1216,7 @@
 
 **Expected findings and arguments:**
 
-- No vendor publishes a scoped assurance report, and stated report types are inconsistent
+- None of 13 vendors read publishes a scoped assurance report: five state a SOC 2 Type 2 without public period or scope, three rest on marketing claims and five show no claim; such reports are usually released on request, so non-publication is not evidence that none exists
 - Assurance statements at a sponsor are its administrator's boilerplate
 
 **Evidence strength:** medium (2 high, 11 medium-high, 22 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
@@ -1207,19 +1239,19 @@
 - R-DOC-007-F02 (qualifies): SOC 2 alone cannot substitute for financial-reporting assurance: where fund accounting is material a SOC 1 Type II is the relevant report, and a diligence-grade review must establish legal entity and system in scope, report period, auditor opinion, subservice…
 - R-ROOT-073-F04 (qualifies): Parent or affiliate financial-services SOC reports should not be imputed to affiliated charitable sponsors (e.g. Fidelity Charitable, Schwab Charitable); SOC 1 is additionally relevant where fund accounting affects financial statements.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-032](../../planning/research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
 
 <a id="DAF-06.04.01.01"></a>
 
-#### DAF-06.04.01.01 — No vendor publishes a scoped assurance report, and stated report types are inconsistent
+#### DAF-06.04.01.01 — None of 13 vendors read publishes a scoped assurance report: five state a SOC 2 Type 2 without public period or scope, three rest on marketing claims and five show no claim; such reports are usually released on request, so non-publication is not evidence that none exists
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Assurance reports', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No vendor publishes a scoped assurance report, and stated report types are inconsistent
+- What evidence supports, qualifies or contradicts the claim: None of 13 vendors read publishes a scoped assurance report: five state a SOC 2 Type 2 without public period or scope, three rest on marketing claims and five show no claim; such reports are usually released on request, so non-publication is not evidence that none exists
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 6 medium-high, 18 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 6 medium-high, 18 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1254,6 +1286,8 @@
 
 - R-CAC-008-F03 (qualifies): Foundant CommunitySuite holds a SOC 2 Type II report (Linford & Co.) covering security, availability, processing integrity, confidentiality and privacy; runs on AWS with daily backups, RPO 24h, RTO 8h; claims 700+ community foundations and a donor portal tied…
 - R-MIS-169-F05 (qualifies): The largest A1 unknowns are which platform runs each of the largest sponsors, the absence of any signed contract in evidence, SOC report scope (only Give Interactive states one), and the mapping of community-foundation customers to vendors.
+
+**Research limitations:** Do not restate this as 'no assurance report covers the controls'. What was found is that stated report types are inconsistent.
 
 <a id="DAF-06.04.01.02"></a>
 
@@ -1293,31 +1327,36 @@
 
 **Expected findings and arguments:**
 
-- Bank model-risk guidance was replaced in 2026 and excludes generative AI
+- A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
 - Interagency third-party-risk guidance was proposed in 2026
-- No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
+- No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
+- Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits
+- State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors
+- Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives
 
-**Evidence strength:** medium (2 high, 5 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (4 high, 8 medium-high, 3 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
 - R-MIS-118 [direction-patents-security.md](../../../research/mission-2026-11-14/direction-patents-security.md): [§ 3.2 Blackbaud: the reference enforcement case [F], L154–167](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-patents-security.md#L154-L167) (R-MIS-118-F05, context, high)
 
-**Research limitations:** Applicability to sponsors is indirect, through bank and broker affiliates.
+**Contradictory and qualifying evidence:**  Registered: [CON-047](../../evidence/contradictory-evidence.md#CON-047) (open).
 
-**Additional research required:** none registered.
+**Research limitations:** Applicability to sponsors is indirect, through bank and broker affiliates. Provenance: more than half the supporting rows come from research packages built for the commissioning party. Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016).
+
+**Additional research required:** [GAP-012](../../planning/research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced; [GAP-016](../../planning/research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-032](../../planning/research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
 
 <a id="DAF-06.04.02.01"></a>
 
-#### DAF-06.04.02.01 — Bank model-risk guidance was replaced in 2026 and excludes generative AI
+#### DAF-06.04.02.01 — A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Bank model-risk guidance was replaced in 2026 and excludes generative AI
+- What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
 
-**Claim class:** fact. **Evidence strength:** medium (1 medium-high).
+**Claim class:** observation. **Evidence strength:** low-medium (1 medium-high).
 
 **Supporting research:**
 
@@ -1326,6 +1365,8 @@
 **Original external evidence:**
 
 - OCC Bulletin 2026-13; FinCEN NPRM RIN 1506-AB72
+
+**Research limitations:** 'Out of scope' is not an exemption. One sentence in the report is enough.
 
 <a id="DAF-06.04.02.02"></a>
 
@@ -1359,15 +1400,15 @@
 
 <a id="DAF-06.04.02.03"></a>
 
-#### DAF-06.04.02.03 — No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
+#### DAF-06.04.02.03 — No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
+- What evidence supports, qualifies or contradicts the claim: No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
 
-**Claim class:** fact. **Evidence strength:** medium (2 medium-high).
+**Claim class:** inference. **Evidence strength:** low-medium (2 medium-high).
 
 **Supporting research:**
 
@@ -1378,6 +1419,84 @@
 
 - Federal Register API; Colorado SB 26-189
 - Federal Register; PGP via EY summary; FINRA RN 24-09; law-firm summaries
+
+**Research limitations:** Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016).
+
+<a id="DAF-06.04.02.04"></a>
+
+#### DAF-06.04.02.04 — Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Third-party risk expectations', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits
+
+**Claim class:** inference. **Evidence strength:** low (1 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, context, medium-high)
+- R-CAD-014 [13-pre-contract-migration-assessment.md](../../../research/competitive-advantage/charity-network-and-onboarding/13-pre-contract-migration-assessment.md): [§ 3. Legal basis and confirmations, L83–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/13-pre-contract-migration-assessment.md#L83-L92) (R-CAD-014-F03, supports, medium)
+
+**Original external evidence:**
+
+- statutes and guidance per REG rows
+- NIST drafts; state-law summary MIG-020; FTC Safeguards Rule MIG-021
+
+**Research limitations:** Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). One supporting row, from a commissioning-party package.
+
+**Additional research required:** [GAP-016](../../planning/research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion
+
+<a id="DAF-06.04.02.05"></a>
+
+#### DAF-06.04.02.05 — State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Third-party risk expectations', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors
+
+**Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium-high).
+
+**Supporting research:**
+
+- R-MIS-015 [b39n1-03-b39n2-02-lobbying-and-breaches.md](../../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md): [§ B.2 Results [P/C], L226–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md#L226-L228) (R-MIS-015-F06, supports, medium-high); [§ B.2 Results [P/C], L222–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md#L222-L228) (R-MIS-015-F13, supports, medium-high)
+- R-MIS-118 [direction-patents-security.md](../../../research/mission-2026-11-14/direction-patents-security.md): [§ 3.2 Blackbaud: the reference enforcement case [F], L154–167](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-patents-security.md#L154-L167) (R-MIS-118-F05, supports, high)
+- R-MIS-308 [validation-wave43c-report.md](../../../research/mission-2026-11-14/validation-wave43c-report.md): [§ Findings, L62–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave43c-report.md#L62-L73) (R-MIS-308-F06, supports, high)
+
+**Original external evidence:**
+
+- MA and VT registers searched with entity patterns
+- MA OCABR annual reports 2021-26; Vermont AGO register and archive
+- Vermont AGO page (live); Massachusetts annual-report PDFs (cached)
+
+**Research limitations:** Two states' registers only, state-resident counts; absence from a register is not evidence that DAF data were unaffected. Named-party statement: legal review and right of reply required before publication.
+
+<a id="DAF-06.04.02.06"></a>
+
+#### DAF-06.04.02.06 — Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Third-party risk expectations', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives
+
+**Claim class:** observation. **Evidence strength:** gap (1 medium).
+
+**Supporting research:**
+
+- R-CAC-008 [07-architectural-competitive-advantages.md](../../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md): [§ 3. What incumbents already provide (public evidence), L56–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L56) (R-CAC-008-F03, supports, medium)
+
+**Original external evidence:**
+
+- Foundant trust page
+
+**Research limitations:** A stated gap; the single data point is a vendor's own claim.
+
+**Additional research required:** [GAP-012](../../planning/research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced
 
 <a id="DAF-06.05"></a>
 
@@ -1415,8 +1534,8 @@
 
 **Expected findings and arguments:**
 
-- Of thirty products, two move DAF money, both with sponsor approval downstream
-- No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
+- Of thirty AI products described in vendor documents (none tested), two are described as initiating DAF grant recommendations, and both leave approval with the sponsor; one giving product outside the DAF chain exposes payment initiation to an agent without a sponsor step
+- No large platform's public documents describe generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
 - No readable sponsor document describes AI in approval or money movement
 
 **Evidence strength:** medium (5 medium-high, 43 medium, 10 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -1442,15 +1561,15 @@
 
 <a id="DAF-06.05.01.01"></a>
 
-#### DAF-06.05.01.01 — Of thirty products, two move DAF money, both with sponsor approval downstream
+#### DAF-06.05.01.01 — Of thirty AI products described in vendor documents (none tested), two are described as initiating DAF grant recommendations, and both leave approval with the sponsor; one giving product outside the DAF chain exposes payment initiation to an agent without a sponsor step
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Of thirty products, two move DAF money, both with sponsor approval downstream
+- What evidence supports, qualifies or contradicts the claim: Of thirty AI products described in vendor documents (none tested), two are described as initiating DAF grant recommendations, and both leave approval with the sponsor; one giving product outside the DAF chain exposes payment initiation to an agent without a sponsor step
 
-**Claim class:** fact. **Evidence strength:** medium (2 medium-high, 15 medium, 2 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high, 15 medium, 2 low-medium).
 
 **Supporting research:**
 
@@ -1488,24 +1607,26 @@
 - R-MIS-181-F02 (qualifies): No agentic product found touches DAF sponsor approval or eligibility; two touch DAF grant recommendation (Daffy's MCP server, demonstrated and write-capable; TIFIN's Louise, announced) and Circle Foundation's agents produce recommendations for a Fidelity Char…
 - R-MIS-240-F06 (qualifies): Sponsor-side AI is not entirely absent: Daffy, which operates its own sponsor (Daffy Charitable Fund), announced in April 2025 back-end AI that unifies charity data and flags issues for review (announced only); Bonterra Que (2025-10-01), an agentic platform f…
 
+**Research limitations:** Vendor documents only, read in November 2026; one of the two is announced rather than shown, and the other's sponsor approval is a sole-discretion clause at a firm that is its own sponsor. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-06.05.01.02"></a>
 
-#### DAF-06.05.01.02 — No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
+#### DAF-06.05.01.02 — No large platform's public documents describe generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
+- What evidence supports, qualifies or contradicts the claim: No large platform's public documents describe generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
 
-**Claim class:** fact. **Evidence strength:** medium (2 medium-high, 16 medium, 3 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high, 16 medium, 3 low-medium).
 
 **Supporting research:**
 
 - R-MIS-051 [b4301-05-methodology-s7-clarification.md](../../../research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md): [§ 7. Other findings from the test (not caused by the rules), L243–246](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md#L243-L246) (R-MIS-051-F05, qualifies, medium); [§ 8. Limits, L250–258](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md#L250-L258) (R-MIS-051-F06, qualifies, low-medium)
 - R-MIS-052 [b43n25-01-green-overlay-validation.md](../../../research/mission-2026-11-14/b43n25-01-green-overlay-validation.md): [§ 3.3 AIP16 YourCause / Blackbaud Grantmaking: GREEN (provisi…, L98–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n25-01-green-overlay-validation.md#L98-L110) (R-MIS-052-F05, qualifies, medium); [§ 5. Does SmartSimple's GREEN change the Foundant-family over…, L147–157](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n25-01-green-overlay-validation.md#L147-L157) (R-MIS-052-F06, qualifies, medium)
 - R-MIS-113 [direction-news-hiring-signals.md](../../../research/mission-2026-11-14/direction-news-hiring-signals.md): [§ 3.2 Results, L193–216](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-news-hiring-signals.md#L193-L216) (R-MIS-113-F05, supports, medium); [§ 1. Summary, L11–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-news-hiring-signals.md#L11-L34) (R-MIS-113-F06, supports, medium)
-- R-MIS-268 [validation-wave28-report.md](../../../research/mission-2026-11-14/validation-wave28-report.md): [§ Headline, L37–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave28-report.md#L37-L57) (R-MIS-268-F09, supports, medium); [§ Headline, L46–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave28-report.md#L46) (R-MIS-268-F10, contradicts, medium-high)
+- R-MIS-268 [validation-wave28-report.md](../../../research/mission-2026-11-14/validation-wave28-report.md): [§ Headline, L37–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave28-report.md#L37-L57) (R-MIS-268-F09, supports, medium); [§ Headline, L46–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave28-report.md#L46) (R-MIS-268-F10, qualifies, medium-high)
 - R-CAD-004 [03-competitor-capability-matrix.md](../../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md): [§ Summary, L15–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md#L15) (R-CAD-004-F07, qualifies, medium)
 - R-COM-029 [assumption-tests.md](../../../research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md): [§ A1. "DAF administration must remain highly manual", L31–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md#L31-L42) (R-COM-029-F01, supports, medium)
 - R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ 1b. Hiring, L63–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L63-L77) (R-COM-037-F05, supports, medium)
@@ -1538,7 +1659,9 @@
 - R-MIS-052-F06 (qualifies): SmartSimple's FAQ says the Application Analysis service takes data 'from within the Foundant application (GLM/SLM, CommunitySuite, GivingData, SmartSimple)', a first-party tie to Foundant's community-foundation product; Foundant's overlay nevertheless stays A…
 - R-MIS-240-F06 (qualifies): Sponsor-side AI is not entirely absent: Daffy, which operates its own sponsor (Daffy Charitable Fund), announced in April 2025 back-end AI that unifies charity data and flags issues for review (announced only); Bonterra Que (2025-10-01), an agentic platform f…
 - R-MIS-263-F02 (qualifies): Hiring snapshot: 168 open roles at 12 DAF-ecosystem employers; 46 of 166 mention AI (27.7%) — vendors 29.1% versus sponsors 13.3%; Chariot is hiring an 'Applied AI Engineer' and 'Software Engineer, Agentic Infrastructure'; none of Fidelity Charitable's 11 rol…
-- R-MIS-268-F10 (contradicts): 'Blackbaud Copilot' did exist as Blackbaud's generative-AI assistant name (Impact Edge 2024-07-29; RE NXT/FE NXT preview 2024-10-07; 2025-05-06), contradicting the census statement that no such product existed.
+- R-MIS-268-F10 (qualifies): 'Blackbaud Copilot' did exist as Blackbaud's generative-AI assistant name (Impact Edge 2024-07-29; RE NXT/FE NXT preview 2024-10-07; 2025-05-06), contradicting the census statement that no such product existed.
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.
 
 <a id="DAF-06.05.01.03"></a>
 
@@ -1550,7 +1673,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No readable sponsor document describes AI in approval or money movement
 
-**Claim class:** fact. **Evidence strength:** medium (10 medium, 4 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (10 medium, 4 low-medium).
 
 **Supporting research:**
 
@@ -1581,6 +1704,8 @@
 
 - R-AIN-054-F04 (qualifies): Diagnosis of why no sponsor documents AI in grant approval: personal manager liability and pending guidance, approval sitting in compliance teams with little AI hiring, a thin value pool ($445k calibrated at a large national), no measured exception or QA data…
 
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.
+
 <a id="DAF-06.05.02"></a>
 
 ### DAF-06.05.02 — Evidence from outside the sector
@@ -1594,7 +1719,7 @@
 **Expected findings and arguments:**
 
 - Field studies show single-digit to low-teens time savings
-- Audited public-sector automation realised a fraction of planned savings
+- Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured
 - Outside evidence for AI in vetting is confined to sanctions matching on other data
 
 **Evidence strength:** medium-high (7 high, 3 medium-high, 9 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -1638,13 +1763,13 @@
 
 <a id="DAF-06.05.02.02"></a>
 
-#### DAF-06.05.02.02 — Audited public-sector automation realised a fraction of planned savings
+#### DAF-06.05.02.02 — Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Evidence from outside the sector', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Audited public-sector automation realised a fraction of planned savings
+- What evidence supports, qualifies or contradicts the claim: Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured
 
 **Claim class:** fact. **Evidence strength:** medium-high (5 high, 1 medium).
 
@@ -1677,7 +1802,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Outside evidence for AI in vetting is confined to sanctions matching on other data
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 high, 2 medium-high, 6 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 6 medium).
 
 **Supporting research:**
 
@@ -1713,26 +1838,28 @@
 
 **Expected findings and arguments:**
 
-- Deterministic name resolution covers about three-quarters of labelled lines at very high precision
-- Most of the saving attributed to AI comes from workflow redesign and exception prevention
+- Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample
+- In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration
 
 **Evidence strength:** medium-high (2 medium-high, 7 medium, 2 low-medium, 11 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Research limitations:** No sponsor's handling time or saving was measured (GAP-002).
+
 **Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-06.05.03.01"></a>
 
-#### DAF-06.05.03.01 — Deterministic name resolution covers about three-quarters of labelled lines at very high precision
+#### DAF-06.05.03.01 — Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'What deterministic methods already achieve', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Deterministic name resolution covers about three-quarters of labelled lines at very high precision
+- What evidence supports, qualifies or contradicts the claim: Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample
 
-**Claim class:** fact. **Evidence strength:** medium-high (2 medium-high, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 medium-high, 1 low-medium).
 
 **Supporting research:**
 
@@ -1750,15 +1877,15 @@
 
 <a id="DAF-06.05.03.02"></a>
 
-#### DAF-06.05.03.02 — Most of the saving attributed to AI comes from workflow redesign and exception prevention
+#### DAF-06.05.03.02 — In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'What deterministic methods already achieve', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Most of the saving attributed to AI comes from workflow redesign and exception prevention
+- What evidence supports, qualifies or contradicts the claim: In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration
 
-**Claim class:** inference. **Evidence strength:** medium-high (7 medium, 1 low-medium, 11 low).
+**Claim class:** estimate. **Evidence strength:** low (7 medium, 1 low-medium, 11 low).
 
 **Supporting research:**
 
@@ -1795,6 +1922,8 @@
 - R-ROOT-028-F05 (qualifies): Prevention (better intake), evidence packets and AI extraction scenario effects are not additive without measuring overlap, error rates and new workflow costs.
 - R-ROOT-070-F08 (qualifies): Five untested theses are stated, including H4 (complete grant instructions, automated eligibility checks and deterministic exception handling will cut more cost than autonomous AI approval) and H5 (sponsors may depend on a small set of shared technology provi…
 
+**Research limitations:** Model output. Two of the models disagree on AI's own share by a factor of about eight depending on the order in which redesign and AI are applied (about 6% against about 52%). Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-06.06"></a>
 
 ## DAF-06.06 — AI economics and limits
@@ -1817,7 +1946,7 @@
 
 **Contradictory and qualifying evidence:** A correlated-realisation result contradicts the expectation stated earlier in the same chain.
 
-**Research limitations:** Model output; no measured handling time, exception rate or error cost.
+**Research limitations:** Model output; no measured handling time, exception rate or error cost. Outputs of the research programme's own AI-value model; key inputs (the cost of an escaped error, residual human time on AI-closed cases, the auto-close share) have no public source. About half the supporting rows come from research packages built for the commissioning party. No handling time, exception rate or error cost was measured (GAP-002).
 
 **Depends on:** [DAF-06.05](../../../report/outline/parts/DAF-06.md#DAF-06.05)
 
@@ -1835,24 +1964,26 @@
 
 **Expected findings and arguments:**
 
-- For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross
+- A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
 - Every dollar pool rests on uncalibrated priors for handling time and error cost
 
 **Evidence strength:** low (2 high, 4 medium-high, 20 medium, 14 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
 
+**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed).
+
 **Research limitations:** Model output; no measured handling time, exception rate or error cost.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-06.06.01.01"></a>
 
-#### DAF-06.06.01.01 — For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross
+#### DAF-06.06.01.01 — A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'The value at stake', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross
+- What evidence supports, qualifies or contradicts the claim: A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
 
 **Claim class:** estimate. **Evidence strength:** low (7 medium, 6 low-medium, 4 low).
 
@@ -1891,6 +2022,8 @@
 - R-MIS-134-F01 (qualifies): Replacing assist-every-case with confidence-gated routing multiplies the modelled large-national AI value pool from $445k to $1.36m (m=1) or $1.06m (m=5) per year but does not change the most likely winner in any of 15 processes at any archetype; AI's rank-fi…
 - R-MIS-272-F04 (qualifies): The calibrated $445k assumes re-review is charged only on AI-handled cases, a modelling choice that also scales v2's unsourced QA range by ~0.37; on v2's all-touched basis the pool is $110k and the field-framing pool is $0.
 - R-MIS-285-F07 (qualifies): In the AI routing variant, sending high-confidence cases (h = 0.21-0.49, from one radiology-based study) to AI alone multiplies the modelled large-national value pool by 2.7-3.4x at one handling-time per escaped error and 2.1-2.6x at five ($1.06-1.36m vs $445…
+
+**Research limitations:** Model: the research's AI-routing value model (g0401-g0502). The $44,000 case costs an escaped error at twenty times a reviewed case. Inputs without a public source: the escaped-error multiplier (swept, 1 to 5 central), zero residual human time on AI-closed cases ($0.94m at 25%), and an auto-close share borrowed from one study in another field. Alternative framings give $0.2m to $0.8m for assistance. No modelled dollar figure from this item appears in Part 1.
 
 <a id="DAF-06.06.01.02"></a>
 
@@ -1952,24 +2085,24 @@
 
 **Expected findings and arguments:**
 
-- Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process
+- Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
 - The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
 
 **Evidence strength:** low (1 high, 4 medium-high, 16 medium, 17 low-medium, 15 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
 
 **Contradictory and qualifying evidence:** A correlated-realisation result contradicts the expectation stated earlier in the same chain.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-06.06.02.01"></a>
 
-#### DAF-06.06.02.01 — Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process
+#### DAF-06.06.02.01 — Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process
+- What evidence supports, qualifies or contradicts the claim: Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
 
 **Claim class:** estimate. **Evidence strength:** low (2 medium-high, 4 medium, 12 low-medium, 8 low).
 
@@ -2077,7 +2210,9 @@
 
 **Evidence strength:** medium (1 high, 2 medium-high, 27 medium, 20 low-medium, 14 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** mixed.
 
-**Additional research required:** none registered.
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party. No sponsor's practice was observed (GAP-002).
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-06.06.03.01"></a>
 
@@ -2089,7 +2224,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A dozen decision classes need an accountable human under the regulatory map
 
-**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 20 medium, 12 low-medium, 8 low).
+**Claim class:** inference. **Evidence strength:** medium (1 high, 2 medium-high, 20 medium, 12 low-medium, 8 low).
 
 **Supporting research:**
 
@@ -2126,6 +2261,8 @@
 - R-AIN-056-F01 (qualifies): DD-004: routine grants to listed public charities under a threshold with no flags can be approved by deterministic sponsor policy with no human touch, on the basis that section 4966(c)(1) excepts grants to 170(b)(1)(A) organisations and Rev. Proc. 2018-32 per…
 - R-ZBE-006-F02 (qualifies): Of 37 activities where a human must decide, 10 are legally required, 7 contractual, 9 uncertain and 11 not legally required (policy choices retained because they protect donors or financial integrity).
 - R-ZBE-007-F05 (qualifies): Four bounded human touchpoints remain even under full automation (grant authority, sanctions disposition, payment release, monthly sign-off), all of which can be performed by sponsor personnel rather than administrator staff.
+
+**Research limitations:** Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party.
 
 <a id="DAF-06.06.03.02"></a>
 
@@ -2191,6 +2328,8 @@
 - decision census (activity classification)
 - design reasoning
 
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-06.07"></a>
 
 ## DAF-06.07 — Agents and delegated giving
@@ -2246,7 +2385,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No contract examined defines an AI agent as a role
 
-**Claim class:** fact. **Evidence strength:** medium (4 high, 6 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 6 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -2318,8 +2457,8 @@
 
 **Expected findings and arguments:**
 
-- No agentic giving product has independent outcome evidence and none touches sponsor approval
-- One product has no documented control
+- No independent outcome evidence was found for any agentic giving product read, and none is documented as touching sponsor approval
+- For one agentic giving product, no limit, confirmation or audit control was found in its public documentation; controls were not tested and the vendor was not asked
 
 **Evidence strength:** low-medium (2 high, 5 medium-high, 19 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
@@ -2339,15 +2478,15 @@
 
 <a id="DAF-06.07.02.01"></a>
 
-#### DAF-06.07.02.01 — No agentic giving product has independent outcome evidence and none touches sponsor approval
+#### DAF-06.07.02.01 — No independent outcome evidence was found for any agentic giving product read, and none is documented as touching sponsor approval
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Products and their evidence', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No agentic giving product has independent outcome evidence and none touches sponsor approval
+- What evidence supports, qualifies or contradicts the claim: No independent outcome evidence was found for any agentic giving product read, and none is documented as touching sponsor approval
 
-**Claim class:** fact. **Evidence strength:** low-medium (1 high, 2 medium-high, 9 medium, 2 low-medium).
+**Claim class:** observation. **Evidence strength:** low-medium (1 high, 2 medium-high, 9 medium, 2 low-medium).
 
 **Supporting research:**
 
@@ -2375,15 +2514,17 @@
 - Vendor pages, releases, press; data/mission-2026-11-14/agentic-philanthropy-products-2026.csv
 - Vendor docs and press
 
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.
+
 <a id="DAF-06.07.02.02"></a>
 
-#### DAF-06.07.02.02 — One product has no documented control
+#### DAF-06.07.02.02 — For one agentic giving product, no limit, confirmation or audit control was found in its public documentation; controls were not tested and the vendor was not asked
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Products and their evidence', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One product has no documented control
+- What evidence supports, qualifies or contradicts the claim: For one agentic giving product, no limit, confirmation or audit control was found in its public documentation; controls were not tested and the vendor was not asked
 
 **Claim class:** observation. **Evidence strength:** low-medium (1 high, 3 medium-high, 9 medium, 1 low-medium).
 
@@ -2413,6 +2554,8 @@
 - TIFIN Terms AI Assistant Addendum; GiveClear Program Guidelines 2025-08-12; PR Newswire
 - PR Newswire 2025-10-27; TIFIN Terms; help articles
 - Louise release 2025-10-27; TIFIN Give help centre (36 articles)
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-06.07.03"></a>
 
@@ -2468,6 +2611,8 @@
 - Audited financial statements (PwC, Blue & Co., Capin Crouse, Smith & Howard)
 - Daffy Member Agreement; Endaoment T&C; DAFpay Donor Terms
 - Daffy developer docs read 2026-11-14
+
+**Depends on:** [DAF-05.04.02.02](../../../report/outline/parts/DAF-05.md#DAF-05.04.02.02)
 
 <a id="DAF-06.07.03.02"></a>
 

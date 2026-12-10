@@ -21,9 +21,9 @@
   ],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).",
   "depends_on": [],
-  "words": 11600,
+  "words": 10960,
   "readiness": "needs-research",
   "scope": "",
   "claim_class": "",
@@ -69,16 +69,16 @@
   ],
   "arguments": [
    "A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only",
-   "Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy"
+   "Exclusive legal control and fund-manager liability are statutory; on the research's desk reading, not reviewed by counsel, many operating controls rest on auditor expectation or sponsor policy rather than statute"
   ],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "Legal readings are researcher readings of primary text, not counsel's opinion.",
+  "strength": "medium-high",
+  "limitations": "Legal readings are researcher readings of primary text, not counsel's opinion. Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016).",
   "depends_on": [],
   "words": 700,
-  "readiness": "ready",
+  "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -94,7 +94,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Where a sponsor's refusal of a recommended grant is used to illustrate legal control, state what was done and by whom only; the sponsors' reasons are not in the public record read.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
@@ -107,20 +107,20 @@
  },
  {
   "id": "DAF-02.01.01.02",
-  "title": "Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy",
+  "title": "Exclusive legal control and fund-manager liability are statutory; on the research's desk reading, not reviewed by counsel, many operating controls rest on auditor expectation or sponsor policy rather than statute",
   "purpose": "Establish, qualify or reject this fact within 'Statutory definition and legal control', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy"
+   "What evidence supports, qualifies or contradicts the claim: Exclusive legal control and fund-manager liability are statutory; on the research's desk reading, not reviewed by counsel, many operating controls rest on auditor expectation or sponsor policy rather than statute"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "",
+  "strength": "medium-high",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 350,
-  "readiness": "ready",
-  "scope": "independent-industry",
-  "claim_class": "fact",
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -135,7 +135,7 @@
   ],
   "arguments": [
    "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
-   "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance",
+   "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
    "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
    "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
   ],
@@ -175,20 +175,20 @@
  },
  {
   "id": "DAF-02.01.02.02",
-  "title": "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance",
+  "title": "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance"
+   "What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Do not state tax consequences for donors (for example for IRA distributions) as fact; the platform's terms page was not read. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -245,7 +245,7 @@
   ],
   "arguments": [
    "Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings",
-   "The report adopts a nine-role classification and a staged workflow vocabulary from the research"
+   "This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -254,7 +254,7 @@
   "words": 500,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -283,20 +283,20 @@
  },
  {
   "id": "DAF-02.01.03.02",
-  "title": "The report adopts a nine-role classification and a staged workflow vocabulary from the research",
+  "title": "This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard",
   "purpose": "Establish, qualify or reject this recommendation within 'Vocabulary used in this report', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The report adopts a nine-role classification and a staged workflow vocabulary from the research"
+   "What evidence supports, qualifies or contradicts the claim: This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "recommendation",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -318,7 +318,7 @@
   "strength": "low",
   "limitations": "The repository's research scope begins in 2021; pre-2021 history is thin and must be re-sourced before drafting. No causal identification of growth drivers exists in the research.",
   "depends_on": [],
-  "words": 1300,
+  "words": 1060,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "",
@@ -336,13 +336,13 @@
   ],
   "arguments": [
    "The modern statutory framework dates from the Pension Protection Act of 2006",
-   "Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets"
+   "In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research"
   ],
   "contradictory": "",
   "strength": "low",
   "limitations": "The repository's research scope begins in 2021; pre-2021 history is thin and must be re-sourced before drafting.",
   "depends_on": [],
-  "words": 600,
+  "words": 360,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -363,7 +363,7 @@
   "strength": "low",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 180,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -374,17 +374,17 @@
  },
  {
   "id": "DAF-02.02.01.02",
-  "title": "Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets",
+  "title": "In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research",
   "purpose": "Establish, qualify or reject this observation within 'A short history to 2020', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets"
+   "What evidence supports, qualifies or contradicts the claim: In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "One finding giving current shares only; no time series is mapped; the source category is 'standard national sponsors', which includes independents (GAP-010).",
   "depends_on": [],
-  "words": 300,
+  "words": 180,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -521,7 +521,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 2100,
+  "words": 1950,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -677,7 +677,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 600,
+  "words": 450,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -710,16 +710,16 @@
  {
   "id": "DAF-02.03.03.02",
   "title": "Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost",
-  "purpose": "Establish, qualify or reject this observation within 'Roles that filings do not show', citing the mapped findings and stating its limits.",
+  "purpose": "State the principle in one paragraph and refer to DAF-03.03.01.01, where the counts are given once.",
   "questions": [
    "What evidence supports, qualifies or contradicts the claim: Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "See also DAF-03.03.01.01.",
   "depends_on": [],
-  "words": 300,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -748,7 +748,7 @@
   "depends_on": [
    "DAF-02.03"
   ],
-  "words": 2100,
+  "words": 1850,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -772,10 +772,10 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 700,
+  "words": 450,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -805,16 +805,16 @@
  {
   "id": "DAF-02.04.01.02",
   "title": "Intake is pooled receipt followed by attribution to a fund",
-  "purpose": "Establish, qualify or reject this observation within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.",
+  "purpose": "Cross-reference: pooled intake and attribution are described once in DAF-04.02.01.01; one sentence and a pointer here.",
   "questions": [
    "What evidence supports, qualifies or contradicts the claim: Intake is pooled receipt followed by attribution to a fund"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "See also DAF-04.02.01.01.",
   "depends_on": [],
-  "words": 350,
+  "words": 100,
   "readiness": "ready",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -831,7 +831,7 @@
    "How much of reported granting is a transfer to another DAF sponsor?"
   ],
   "arguments": [
-   "Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier",
+   "Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions",
    "Transfers are large and lumpy, and a single filing line can conceal many transfers",
    "Private foundations pay material sums into DAF sponsors"
   ],
@@ -850,15 +850,15 @@
  },
  {
   "id": "DAF-02.04.02.01",
-  "title": "Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier",
+  "title": "Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions",
   "purpose": "Establish, qualify or reject this estimate within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier"
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Most of the $4bn to $9bn spread is year, not tier: central estimates are $5.52bn, $6.40bn, $4.05bn and $8.03bn for FY2021 to FY2024; overall bounds $3.32bn to $9.42bn (queue-batch34-netting-filings.md).",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1018,7 +1018,7 @@
   "arguments": [
    "Sponsor counts depend on which Form 990 field is used",
    "The DAFRC dataset contains imputations and coding choices that have been corrected in the research",
-   "The industry dataset is funded in part by sponsors and vendors"
+   "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
   ],
   "contradictory": "",
   "strength": "high",
@@ -1027,7 +1027,7 @@
   "words": 800,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1077,15 +1077,15 @@
  },
  {
   "id": "DAF-02.05.01.03",
-  "title": "The industry dataset is funded in part by sponsors and vendors",
+  "title": "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced",
   "purpose": "Establish, qualify or reject this observation within 'Sources and their coverage', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The industry dataset is funded in part by sponsors and vendors"
+   "What evidence supports, qualifies or contradicts the claim: Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
@@ -1114,7 +1114,7 @@
   "words": 700,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1151,7 +1151,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Growth rates must be paired with their account basis: 20.6% a year on all corrected accounts (3.31m), 32.1% on the ongoing-advisory basis (2.59m) and 9.7% once the two workplace-giving sponsors are excluded (0.79m) (queue-batch36-metrics-rails.md:29). The trace note on R-MIS-090-F02 pairs 9.7% with the 2.59m basis and must not be copied.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
@@ -1181,7 +1181,7 @@
   "words": 700,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1197,7 +1197,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Concentration and vendor-share figures in Part 3 are computed on the published-panel total ($327.87bn), not this corrected total; each such figure names its denominator.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
@@ -1239,7 +1239,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "State action against this filer is known from press reports and an attorney-general release; the order and complaint were not read and the allegations are not adjudicated. Do not name any individual (GAP-006). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
@@ -1259,8 +1259,8 @@
   ],
   "arguments": [
    "The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely",
-   "The median account pays out far less than the aggregate rate implies",
-   "Every payout figure in the report carries its definition"
+   "In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate",
+   "Every payout figure in this report is stated with its definition, numerator, denominator and year"
   ],
   "contradictory": "",
   "strength": "high",
@@ -1269,7 +1269,7 @@
   "words": 700,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1298,20 +1298,20 @@
  },
  {
   "id": "DAF-02.05.04.02",
-  "title": "The median account pays out far less than the aggregate rate implies",
+  "title": "In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate",
   "purpose": "Establish, qualify or reject this observation within 'Payout', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The median account pays out far less than the aggregate rate implies"
+   "What evidence supports, qualifies or contradicts the claim: In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "One voluntary sample, 83 of 111 programmes community foundations, denominator unstated; fund-level data do not exist in public filings. Stated once here; later parts refer to this item.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "industry-claim",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1319,20 +1319,20 @@
  },
  {
   "id": "DAF-02.05.04.03",
-  "title": "Every payout figure in the report carries its definition",
+  "title": "Every payout figure in this report is stated with its definition, numerator, denominator and year",
   "purpose": "Establish, qualify or reject this recommendation within 'Payout', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Every payout figure in the report carries its definition"
+   "What evidence supports, qualifies or contradicts the claim: Every payout figure in this report is stated with its definition, numerator, denominator and year"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "recommendation",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1347,12 +1347,12 @@
    "Who bears the cost of getting a grant to a charity?"
   ],
   "arguments": [
-   "Asset-based fees and what they reward",
+   "Asset-based fees: the base on which sponsors, advisers and vendors are paid",
    "Who pays on the grant side"
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Incentive effects are inferred from fee structures; no behavioural evidence is available.",
+  "limitations": "Incentive effects are inferred from fee structures; no behavioural evidence is available. This chapter states who is paid and on what base. Inferences about what a fee base rewards are labelled as inference here and argued only in Part 10, where the pricing diagnosis is a candidate that does not meet the observed-outcome test.",
   "depends_on": [
    "DAF-02.03",
    "DAF-02.04"
@@ -1368,7 +1368,7 @@
  },
  {
   "id": "DAF-02.06.01",
-  "title": "Asset-based fees and what they reward",
+  "title": "Asset-based fees: the base on which sponsors, advisers and vendors are paid",
   "purpose": "Show that sponsors, administrators and advisers are mostly paid on assets held.",
   "questions": [
    "On what base is each participant paid?"
@@ -1384,7 +1384,7 @@
   "words": 700,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "inference",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1441,7 +1441,7 @@
   ],
   "arguments": [
    "Sponsors do not charge recipients; processors and checkout intermediaries do",
-   "Recipients pay intermediaries for donor identity rather than for payment"
+   "Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1479,16 +1479,18 @@
  },
  {
   "id": "DAF-02.06.02.02",
-  "title": "Recipients pay intermediaries for donor identity rather than for payment",
+  "title": "Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open",
   "purpose": "Establish, qualify or reject this inference within 'Who pays on the grant side', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Recipients pay intermediaries for donor identity rather than for payment"
+   "What evidence supports, qualifies or contradicts the claim: Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
-  "depends_on": [],
+  "strength": "low-medium",
+  "limitations": "Each source marks 'the fee buys attribution' as the author's inference; the payment-method effect (cheque cost three to five times an electronic grant) also applies, so identity is not the only recipient-side cost.",
+  "depends_on": [
+   "DAF-05.04.01"
+  ],
   "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",

@@ -11,15 +11,23 @@ This file lets the work resume without conversation history. Update it at the en
 | Phase | Deliverable | Status |
 |---|---|---|
 | 1 | Repository discovery, baseline, generator and validator (F#) | done |
-| 2 | Research inventory: 892 Markdown documents read by 17 reviewers into `canonical/inventory/*.jsonl` with batch briefs | in progress |
-| 3 | Editorial objectives, audience analysis, alternative structures, architecture decision | pending |
-| 4 | Canonical outline (`canonical/outline/*.json`) | pending |
-| 5 | Finding-to-outline traceability (`canonical/trace/*.jsonl`) | pending |
-| 6 | Exhibits, gaps, contradictions, syntheses | pending |
-| 7 | Clarity, EDF and seven-perspective reviews; reconciliation | pending |
-| 8 | Production queue, publication strategy, validation reports, PR and merge | pending |
+| 2 | Research inventory: 892 Markdown documents read by 17 reviewers into `canonical/inventory/*.jsonl` with batch briefs | done |
+| 3 | Editorial objectives, audience analysis, alternative structures, architecture decision | done |
+| 4 | Canonical outline (`canonical/outline/*.json`): 13 / 84 / 229 / 545 | done |
+| 5 | Finding-to-outline traceability (`canonical/trace/*.jsonl`): 17 batch files, `zz-additions.jsonl` (gap closure) and `zz-review.jsonl` (review round) | done |
+| 6 | Exhibits, gaps, contradictions, syntheses | done |
+| 7 | Nine review perspectives filed as written; 146 findings reconciled in `reviews/review-reconciliation.md` | done |
+| 8 | Production queue, publication strategy, validation reports, pull request | done |
+
+## State at hand-over
+
+- `check` passes with 0 errors. Seventeen warnings remain and are intended: items that cite superseded documents alongside current ones, and two `restates` targets written as relative paths.
+- The outline was first authored through a scratch script; the JSON files in `canonical/outline/` are now the only source. Edit them directly.
+- Work the review round asked for that is not done: a "governing finding" field per argument; evidence-strength tallies that exclude restatements and internal-process documents; EXH-035 rebuilt from the three break-even models; the twelve open contradictions re-read at source. See `planning/production-roadmap.md`.
+- Decisions that belong to the repository owner: lifting the outreach bar for right of reply; access clearance (GAP-005); the personal-data inventory (GAP-006); counsel review; independent human review. No public edition before these.
+- Next editorial step: Stage 1 of the roadmap (Part 2), in parallel with the research that closes the critical gaps.
 
 ## How to resume
 
-1. `python3`-free: run `dotnet run --project report/validation/ReportArchitecture/src/ReportArchitecture -- build .` and read `report/validation/coverage-report.md` for what is missing.
+1. Run `dotnet run --project report/validation/ReportArchitecture/src/ReportArchitecture -- build .` and read `report/validation/coverage-report.md` for what is missing.
 2. Any inventory batch with fewer records than its share of the 892 documents is incomplete; the batch-to-document assignment is reproducible from the research ids (`R-<CLUSTER>-<NNN>` numbered by sorted path within cluster at the baseline).

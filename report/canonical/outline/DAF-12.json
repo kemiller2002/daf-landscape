@@ -40,7 +40,7 @@
   "arguments": [
    "Regulatory scenarios",
    "Market-structure scenarios",
-   "Technology scenarios"
+   "Technology and demand scenarios"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -67,7 +67,7 @@
    "What could regulation do next, and what would signal it?"
   ],
   "arguments": [
-   "Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes"
+   "Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -84,15 +84,15 @@
  },
  {
   "id": "DAF-12.01.01.01",
-  "title": "Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes",
+  "title": "Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule",
   "purpose": "Establish, qualify or reject this hypothesis within 'Regulatory scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes"
+   "What evidence supports, qualifies or contradicts the claim: Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Proposed text read through secondary summaries. No probability is assigned.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -111,8 +111,8 @@
    "How could structure change?"
   ],
   "arguments": [
-   "Continued asset concentration through the adviser channel is the base case",
-   "A vendor ownership change or failure is the main discontinuity"
+   "Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns",
+   "A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -129,15 +129,15 @@
  },
  {
   "id": "DAF-12.01.02.01",
-  "title": "Continued asset concentration through the adviser channel is the base case",
+  "title": "Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns",
   "purpose": "Establish, qualify or reject this hypothesis within 'Market-structure scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Continued asset concentration through the adviser channel is the base case"
+   "What evidence supports, qualifies or contradicts the claim: Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "One sponsor's adviser-managed share rose from 40.4% to 46.9% between 2022 and 2025; extrapolation is a hypothesis.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -150,15 +150,15 @@
  },
  {
   "id": "DAF-12.01.02.02",
-  "title": "A vendor ownership change or failure is the main discontinuity",
+  "title": "A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report",
   "purpose": "Establish, qualify or reject this hypothesis within 'Market-structure scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A vendor ownership change or failure is the main discontinuity"
+   "What evidence supports, qualifies or contradicts the claim: A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Vendor financial condition is partly unknown (GAP-023). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -171,14 +171,14 @@
  },
  {
   "id": "DAF-12.01.03",
-  "title": "Technology scenarios",
+  "title": "Technology and demand scenarios",
   "purpose": "Describe agent access and standards scenarios.",
   "questions": [
    "How could technology change the system?"
   ],
   "arguments": [
-   "Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor",
-   "A post-2025 contribution hangover would test growth assumptions"
+   "Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either",
+   "Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it"
   ],
   "contradictory": "",
   "strength": "low",
@@ -195,15 +195,15 @@
  },
  {
   "id": "DAF-12.01.03.01",
-  "title": "Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor",
+  "title": "Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either",
   "purpose": "Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor"
+   "What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "The draft is the research repository's own and has no outside reviewer.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -216,15 +216,15 @@
  },
  {
   "id": "DAF-12.01.03.02",
-  "title": "A post-2025 contribution hangover would test growth assumptions",
+  "title": "Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it",
   "purpose": "Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A post-2025 contribution hangover would test growth assumptions"
+   "What evidence supports, qualifies or contradicts the claim: Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Narrative and one estimate only; FY2025 and FY2026 filings are incomplete (GAP-007).",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -238,23 +238,32 @@
  {
   "id": "DAF-12.02",
   "title": "Conclusions by confidence",
-  "purpose": "State conclusions in three tiers.",
+  "purpose": "State the ten findings of the report in three bands by how they are evidenced; each entry is a summary whose strength is the weakest of the items it summarises. Part 1 is derived from this list.",
   "questions": [
    "What can be stated with high confidence?",
    "What is probably true?",
    "What remains unsettled?"
   ],
   "arguments": [
-   "Established",
-   "Probable",
+   "Well evidenced in public filings and published documents",
+   "Estimated or inferred from public evidence",
    "Open"
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Summaries only. All checking was re-checking within the research programme by one model family; no independent human review occurred (GAP-004). The bands describe the kind of evidence, not a probability.",
   "depends_on": [
    "DAF-10.09",
-   "DAF-11.01"
+   "DAF-11.01",
+   "DAF-02.05",
+   "DAF-03.02",
+   "DAF-07.01",
+   "DAF-04.08",
+   "DAF-06.03",
+   "DAF-06.04",
+   "DAF-05.03",
+   "DAF-03.05",
+   "DAF-04.04"
   ],
   "words": 1400,
   "readiness": "ready-with-caveats",
@@ -267,22 +276,26 @@
  },
  {
   "id": "DAF-12.02.01",
-  "title": "Established",
+  "title": "Well evidenced in public filings and published documents",
   "purpose": "State conclusions resting on filings and primary documents.",
   "questions": [
    "What can be stated with high confidence?"
   ],
   "arguments": [
-   "Measurement, concentration, fee and enforcement findings rest on primary filings"
+   "On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m",
+   "Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m",
+   "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+   "None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)",
+   "None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only"
   ],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": false,
   "exclusions": "",
   "acceptance": [],
@@ -290,20 +303,107 @@
  },
  {
   "id": "DAF-12.02.01.01",
-  "title": "Measurement, concentration, fee and enforcement findings rest on primary filings",
+  "title": "On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m",
   "purpose": "Establish, qualify or reject this fact within 'Established', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Measurement, concentration, fee and enforcement findings rest on primary filings"
+   "What evidence supports, qualifies or contradicts the claim: On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
-  "limitations": "",
-  "depends_on": [],
+  "strength": "medium-high",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.02.01 and DAF-03.04.01. The published-panel denominator differs from the corrected total; say which is used.",
+  "depends_on": [
+   "DAF-03.02.01",
+   "DAF-03.04.01"
+  ],
   "words": 500,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01.02",
+  "title": "Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m",
+  "purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-07.01.01.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01.03",
+  "title": "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+  "purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-04.08.01. Cases with public notices only.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01.04",
+  "title": "None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)",
+  "purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-06.03.02, DAF-04.08.02 and DAF-10.04. Bounded by the sponsors read.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01.05",
+  "title": "None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only",
+  "purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-06.04.01.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": false,
   "exclusions": "",
   "acceptance": [],
@@ -311,16 +411,19 @@
  },
  {
   "id": "DAF-12.02.02",
-  "title": "Probable",
+  "title": "Estimated or inferred from public evidence",
   "purpose": "State inferences with competing explanations noted.",
   "questions": [
    "What is probably true?"
   ],
   "arguments": [
-   "Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence"
+   "Published headline figures exceed their netted equivalents: FY2024 grants are about $58bn after removing sponsor-to-sponsor transfers against about $66bn gross, and corrected accounts are 3.3m, or under 1m without micro-account processors",
+   "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets",
+   "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
+   "About 7% to 8% of recipient lines and 11% to 12% of dollars at top-fifty sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, not a measured exception rate"
   ],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
   "words": 500,
@@ -334,20 +437,87 @@
  },
  {
   "id": "DAF-12.02.02.01",
-  "title": "Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence",
+  "title": "Published headline figures exceed their netted equivalents: FY2024 grants are about $58bn after removing sponsor-to-sponsor transfers against about $66bn gross, and corrected accounts are 3.3m, or under 1m without micro-account processors",
   "purpose": "Establish, qualify or reject this inference within 'Probable', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence"
+   "What evidence supports, qualifies or contradicts the claim: Published headline figures exceed their netted equivalents: FY2024 grants are about $58bn after removing sponsor-to-sponsor transfers against about $66bn gross, and corrected accounts are 3.3m, or under 1m without micro-account processors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-02.05.02, DAF-02.05.03 and DAF-10.02. Netting rests on an inference about transfer lines.",
+  "depends_on": [
+   "DAF-02.05.02",
+   "DAF-02.05.03",
+   "DAF-10.02"
+  ],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.02.02",
+  "title": "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets",
+  "purpose": "Establish, qualify or reject this inference within 'Probable', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-05.03.01 and DAF-10.03.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.02.03",
+  "title": "Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns",
+  "purpose": "Establish, qualify or reject this estimate within 'Probable', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and about 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; affiliate-borne costs are not in returns"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.05.02, DAF-02.03.03 and DAF-10.06. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.02.04",
+  "title": "About 7% to 8% of recipient lines and 11% to 12% of dollars at top-fifty sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, not a measured exception rate",
+  "purpose": "Establish, qualify or reject this estimate within 'Probable', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: About 7% to 8% of recipient lines and 11% to 12% of dollars at top-fifty sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, not a measured exception rate"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-04.04.03. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
   "depends_on": [],
-  "words": 500,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "inference",
+  "claim_class": "estimate",
   "substantive": false,
   "exclusions": "",
   "acceptance": [],
@@ -361,7 +531,7 @@
    "What remains unsettled?"
   ],
   "arguments": [
-   "Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses"
+   "Open: whether review effort is out of proportion to risk, whether cost follows accounts while price follows assets, why incumbents are stable, whether there is demand for new services, and what AI saves; each rests on models or on no evidence"
   ],
   "contradictory": "",
   "strength": "low",
@@ -378,16 +548,21 @@
  },
  {
   "id": "DAF-12.02.03.01",
-  "title": "Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses",
+  "title": "Open: whether review effort is out of proportion to risk, whether cost follows accounts while price follows assets, why incumbents are stable, whether there is demand for new services, and what AI saves; each rests on models or on no evidence",
   "purpose": "Establish, qualify or reject this hypothesis within 'Open', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses"
+   "What evidence supports, qualifies or contradicts the claim: Open: whether review effort is out of proportion to risk, whether cost follows accounts while price follows assets, why incumbents are stable, whether there is demand for new services, and what AI saves; each rests on models or on no evidence"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-10.05, DAF-10.07, DAF-11.03.02 and DAF-06.06. Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.",
+  "depends_on": [
+   "DAF-10.05",
+   "DAF-10.07",
+   "DAF-11.03.02",
+   "DAF-06.06"
+  ],
   "words": 400,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
@@ -432,7 +607,7 @@
    "Which new facts would overturn a conclusion?"
   ],
   "arguments": [
-   "FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers"
+   "The conclusions should be revisited if netted grant growth departs from gross growth for two consecutive filing years, a top-ten sponsor publishes an outbound transfer procedure, an executed administrator contract or measured exception data is obtained, or final regulations change what counts as a distribution"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -449,15 +624,15 @@
  },
  {
   "id": "DAF-12.03.01.01",
-  "title": "FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers",
+  "title": "The conclusions should be revisited if netted grant growth departs from gross growth for two consecutive filing years, a top-ten sponsor publishes an outbound transfer procedure, an executed administrator contract or measured exception data is obtained, or final regulations change what counts as a distribution",
   "purpose": "Establish, qualify or reject this recommendation within 'What would change the conclusions', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers"
+   "What evidence supports, qualifies or contradicts the claim: The conclusions should be revisited if netted grant growth departs from gross growth for two consecutive filing years, a top-ten sponsor publishes an outbound transfer procedure, an executed administrator contract or measured exception data is obtained, or final regulations change what counts as a distribution"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Signal: each condition named in the title, observed in annual returns, sponsor documents or the Federal Register; Trade-off: monitoring takes analyst time each filing season; cost not evidenced; Posture: proceed; who monitors and how often is not evidenced and must be assigned before publication; Reconsider if: not applicable: this item is the reconsideration rule. The research recorded one of its own triggers (donor-contact defaults) as partly met. Buyer interviews would change the demand conclusions (GAP-001, GAP-015).",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -501,7 +676,7 @@
    "What should be researched next?"
   ],
   "arguments": [
-   "Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda"
+   "The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -518,15 +693,15 @@
  },
  {
   "id": "DAF-12.04.01.01",
-  "title": "Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda",
+  "title": "The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points",
   "purpose": "Establish, qualify or reject this recommendation within 'Priority research', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda"
+   "What evidence supports, qualifies or contradicts the claim: The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Signal: the critical gaps in the register (GAP-001, GAP-002, GAP-004, GAP-016); Trade-off: interviews require lifting the research rule against outreach and cost time and money not evidenced; operating data needs a sponsor's cooperation; Posture: proceed with interviews and independent review before publication (high impact, and the report cannot be corrected after reliance); Reconsider if: the gaps are closed or shown not to affect a conclusion.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",

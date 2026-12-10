@@ -26,6 +26,8 @@
 
 **Estimated length:** 6,800 words.
 
+**Research limitations:** Options are inferences from the diagnoses and from analyses built for the commissioning party; none was tested with a sponsor, vendor, recipient or regulator (GAP-001). The party's own strategy overlaps several options, which is stated where it applies.
+
 <a id="DAF-11.01"></a>
 
 ## DAF-11.01 — Options for existing participants
@@ -48,6 +50,8 @@
 
 **Estimated length:** 2,000 words.
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 52% for this chapter. Each option carries its signal, trade-off, posture and reconsideration criterion; where the research gives none the entry says 'not evidenced'. No option was costed or piloted.
+
 **Depends on:** [DAF-10.09](../../../report/outline/parts/DAF-10.md#DAF-10.09)
 
 <a id="DAF-11.01.01"></a>
@@ -62,10 +66,12 @@
 
 **Expected findings and arguments:**
 
-- Change-driven verification, payee-verification controls and default donor disclosure are available without new law
-- Reversible changes can be trialled; changes touching legal control need a guarded posture
+- A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted
+- The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
+- For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like
+- Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind
 
-**Evidence strength:** medium (2 high, 3 medium-high, 13 medium, 8 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 4 medium-high, 15 medium, 10 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -75,17 +81,17 @@
 
 - FIE-A-135 (proposed)
 
-**Additional research required:** [GAP-027](../../planning/research-gaps.md#GAP-027) (desirable) Auditor acceptance of change-driven verification untested
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-016](../../planning/research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-019](../../planning/research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules; [GAP-027](../../planning/research-gaps.md#GAP-027) (significant) Auditor acceptance of change-driven verification untested
 
 <a id="DAF-11.01.01.01"></a>
 
-#### DAF-11.01.01.01 — Change-driven verification, payee-verification controls and default donor disclosure are available without new law
+#### DAF-11.01.01.01 — A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Change-driven verification, payee-verification controls and default donor disclosure are available without new law
+- What evidence supports, qualifies or contradicts the claim: A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted
 
 **Claim class:** recommendation. **Evidence strength:** medium (1 high, 3 medium-high, 10 medium, 7 low-medium, 3 low).
 
@@ -124,20 +130,23 @@
 - R-COM-007-F07 (qualifies): The largest single elimination lever is grant-approval exception reduction through determination reuse and structured entry (-3.1 minutes on the typical account); it rests on replay exception rates (11.2% -> 4.0% -> 3.1%), not on a time study. Continuous char…
 - R-COM-054-F06 (qualifies): Recipient charities gain from faster standard grants only if there is a grant-latency commitment and parity for charities without electronic payment; December deferral, EFT-default exclusion and false exceptions for unlisted charities work against them.
 
+**Research limitations:** Signal: for callback, any request to change payee bank details; for disclosure, a recipient asking who gave (frequency not evidenced); for status checking, not evidenced because current practice is unmeasured; Trade-off: callback adds a step and no verification method proves both ownership and authority; disclosure by default conflicts with donors who want privacy; two-person review and slower payment may incidentally catch fraud, so removing them has an unmeasured risk; cost not evidenced; Posture: callback and consent-based disclosure: guarded pilot (moderate impact, reversible); status checking on change: do not adopt without counsel and auditor agreement (high impact if wrong, since the excise tax falls on the sponsor and its managers); Reconsider if: final regulations change what a distribution is; the tax authority acts against reliance on its list; an auditor states what it accepts; measured review data shows what sponsors do now. The desk legal reading is not counsel's opinion (GAP-016, GAP-027). No comparison is made against a periodic 180-day baseline, which is the commissioning party's design rule and not an observed practice. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
 <a id="DAF-11.01.01.02"></a>
 
-#### DAF-11.01.01.02 — Reversible changes can be trialled; changes touching legal control need a guarded posture
+#### DAF-11.01.01.02 — The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Reversible changes can be trialled; changes touching legal control need a guarded posture
+- What evidence supports, qualifies or contradicts the claim: The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
 
-**Claim class:** recommendation. **Evidence strength:** medium (1 high, 2 medium, 1 low-medium).
+**Claim class:** recommendation. **Evidence strength:** medium (1 high, 3 medium, 2 low-medium).
 
 **Supporting research:**
 
+- R-MIS-150 [gap19-clarity-edf-new-findings.md](../../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md): [§ 1. Results in brief, L49–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L49) (R-MIS-150-F02, supports, medium); [§ 1. Results in brief, L50–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L50-L58) (R-MIS-150-F03, supports, low-medium)
 - R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): [§ 1.1 Notes on the hardest cases, L65–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md#L65-L78) (R-AIN-054-F02, supports, medium)
 - R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ 4.12 Reversibility, L319–328](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L319-L328) (R-CAC-018-F07, context, medium)
 - R-TEV-007 [state-models.md](../../../research/theoretical-enterprise-validation/06-state-models/state-models.md): [§ 0. Cross-cutting rules, L15–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/06-state-models/state-models.md#L15-L17) (R-TEV-007-F04, context, low-medium)
@@ -149,6 +158,52 @@
 - IRS release practice (P3-DEC-HI004)
 - author analysis
 - IRC 4966, 170(f)(18)
+
+**Research limitations:** Signal: not evidenced for any option; the research names none beyond the diagnoses; Trade-off: experiments cost staff time and may confuse recipients; a system-of-record change froze grant processing in every noticed case; costs not evidenced; Posture: as stated per option; assigned by the research from impact and correctability, with low to medium confidence; Reconsider if: a pilot result is published; a sponsor reports a failed or reversed change. Postures are the research programme's desk assignments, not tested.
+
+<a id="DAF-11.01.01.03"></a>
+
+#### DAF-11.01.01.03 — For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like
+
+**Editorial purpose:** Establish, qualify or reject this inference within 'Sponsors and community foundations', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like
+
+**Claim class:** inference. **Evidence strength:** low-medium (1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-150 [gap19-clarity-edf-new-findings.md](../../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md): [§ 1. Results in brief, L48–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L48) (R-MIS-150-F01, supports, low-medium)
+
+**Research limitations:** Signal: not evidenced; Trade-off: loss of local control and a migration freeze, cost not evidenced; Posture: experimental for a shared back office, strategic for a system-of-record change; Reconsider if: a DAF-allocated cost comparison is produced.
+
+**Additional research required:** [GAP-019](../../planning/research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
+
+<a id="DAF-11.01.01.04"></a>
+
+#### DAF-11.01.01.04 — Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind
+
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-CAC-002 [01-approved-strategic-baseline.md](../../../research/competitive-advantage-creation/01-approved-strategic-baseline.md): [§ 1. Approved decisions (owner, 2026-11-26), L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L7-L24) (R-CAC-002-F01, supports, medium)
+- R-CAC-027 [26-final-recommendations.md](../../../research/competitive-advantage-creation/26-final-recommendations.md): [§ Post-ratification update (2026-11-27), L13–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/26-final-recommendations.md#L13-L26) (R-CAC-027-F01, supports, medium-high)
+
+**Original external evidence:**
+
+- Owner approval record (Phase II report 25, decision-approvals.csv)
+- Owner ratification (daf-landscape #93; unbound #22)
+
+**Research limitations:** Disclosure of interest from the party's own decision record.
 
 <a id="DAF-11.01.02"></a>
 
@@ -162,22 +217,23 @@
 
 **Expected findings and arguments:**
 
-- An open remittance and grant-request standard and a transfer protocol are the collective options
+- A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor
 - Only an adopted standard would create a network effect
+- The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant
 
-**Evidence strength:** low-medium (2 high, 1 medium-high, 6 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (2 high, 1 medium-high, 7 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
 <a id="DAF-11.01.02.01"></a>
 
-#### DAF-11.01.02.01 — An open remittance and grant-request standard and a transfer protocol are the collective options
+#### DAF-11.01.02.01 — A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Vendors and standards bodies', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: An open remittance and grant-request standard and a transfer protocol are the collective options
+- What evidence supports, qualifies or contradicts the claim: A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor
 
 **Claim class:** recommendation. **Evidence strength:** low-medium (2 high, 1 medium-high, 5 medium, 2 low-medium, 1 low).
 
@@ -209,6 +265,8 @@
 - R-MIS-024-F04 (qualifies): No sponsor, intermediary, standards body or regulator has reviewed, endorsed or adopted the draft schema.
 - R-ROOT-032-F05 (qualifies): Claims judged unsupported: millions of grants imply a billion-dollar software market; nonprofits will pay because they benefit; every grant requires manual reconciliation; sponsors capture all savings. 'One industry-wide ID fixes the problem' is refuted as su…
 
+**Research limitations:** Signal: not evidenced; no body has asked for a standard; Trade-off: a standard costs each adopter integration work for a benefit that accrues mainly to recipients and entrants; cost not evidenced; a standard alone may not suffice because identifiers already exist and adoption is the constraint; Posture: experimental for publishing a draft and piloting between two willing sponsors (low impact, reversible); no posture is supported for a mandated standard; Reconsider if: a sponsor, vendor or standards body adopts or rejects the draft; a regulator proposes a format. No outside party has reviewed the draft schema. The commissioning party would benefit from adoption (see next item).
+
 <a id="DAF-11.01.02.02"></a>
 
 #### DAF-11.01.02.02 — Only an adopted standard would create a network effect
@@ -229,6 +287,32 @@
 
 - adversarial finding CHL-011
 
+**Research limitations:** Cross-reference: the finding is stated in full once, at DAF-05.02.02.02; this item states only what this chapter adds and repeats no figure on a different basis.
+
+**Depends on:** [DAF-05.02.02.02](../../../report/outline/parts/DAF-05.md#DAF-05.02.02.02)
+
+<a id="DAF-11.01.02.03"></a>
+
+#### DAF-11.01.02.03 — The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Vendors and standards bodies', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant
+
+**Claim class:** observation. **Evidence strength:** medium (1 medium).
+
+**Supporting research:**
+
+- R-CDP-014 [13-compounding-competitive-advantages.md](../../../research/competitive-displacement/13-compounding-competitive-advantages.md): [§ 4. What would make an advantage compound for real, L46–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L46-L48) (R-CDP-014-F07, supports, medium)
+
+**Original external evidence:**
+
+- adversarial finding CHL-011
+
+**Research limitations:** Disclosure of interest; the statement is the research's own hypothesis for the party's commercial plan.
+
 <a id="DAF-11.01.03"></a>
 
 ### DAF-11.01.03 — Recipients
@@ -241,32 +325,39 @@
 
 **Expected findings and arguments:**
 
-- Publishing an EIN and electronic-payment enrolment details addresses the most common routing defects
+- Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured
 
-**Evidence strength:** medium (1 medium-high, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 medium-high, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-013](../../planning/research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished
 
 <a id="DAF-11.01.03.01"></a>
 
-#### DAF-11.01.03.01 — Publishing an EIN and electronic-payment enrolment details addresses the most common routing defects
+#### DAF-11.01.03.01 — Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Recipients', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Publishing an EIN and electronic-payment enrolment details addresses the most common routing defects
+- What evidence supports, qualifies or contradicts the claim: Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured
 
-**Claim class:** recommendation. **Evidence strength:** medium (1 medium-high, 1 low-medium).
+**Claim class:** recommendation. **Evidence strength:** medium (2 medium-high, 1 low-medium).
 
 **Supporting research:**
 
 - R-MIS-028 [b4026-06-church-daf-recipients.md](../../../research/mission-2026-11-14/b4026-06-church-daf-recipients.md): [§ 3.7 Giving pages of 50 seeded congregations (P-B41N15-01; `…, L262–277](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-06-church-daf-recipients.md#L262-L277) (R-MIS-028-F12, supports, low-medium)
 - R-MIS-116 [direction-nonprofit-donate-pages.md](../../../research/mission-2026-11-14/direction-nonprofit-donate-pages.md): [§ 3.1 Overall [C/O], L115–135](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-donate-pages.md#L115-L135) (R-MIS-116-F03, supports, medium-high)
+- R-MIS-171 [quadrant-A2-A5-rationale.md](../../../research/mission-2026-11-14/quadrant-A2-A5-rationale.md): [§ 2. Key judgment calls, L66–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-A2-A5-rationale.md#L66-L68) (R-MIS-171-F05, qualifies, medium-high)
 
 **Original external evidence:**
 
 - Headless-browser scan of 14 congregation pages, 2026-11-19; repo donate-page census
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-171-F05 (qualifies): Nonprofits must enrol for electronic payment with each sponsor separately, and reissuing a lost Fidelity grant check requires action from the recommending donor.
+
+**Research limitations:** Signal: a DAF grant arriving by cheque, late or unattributed (frequency not evidenced); Trade-off: enrolment must be repeated per sponsor and exposes bank details to another party; staff time not evidenced; Posture: proceed (low impact, fully reversible); Reconsider if: a shared enrolment route appears; sponsors stop asking for an EIN. 'Most common routing defects' is not used: defect frequency was not measured (GAP-013).
 
 <a id="DAF-11.01.04"></a>
 
@@ -280,7 +371,7 @@
 
 **Expected findings and arguments:**
 
-- Netted statistics, disclosure of administrator payments and machine-readable grant schedules would close the main measurement gaps
+- A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies
 
 **Evidence strength:** medium (2 high, 3 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
@@ -288,13 +379,13 @@
 
 <a id="DAF-11.01.04.01"></a>
 
-#### DAF-11.01.04.01 — Netted statistics, disclosure of administrator payments and machine-readable grant schedules would close the main measurement gaps
+#### DAF-11.01.04.01 — A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Regulators and data compilers', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Netted statistics, disclosure of administrator payments and machine-readable grant schedules would close the main measurement gaps
+- What evidence supports, qualifies or contradicts the claim: A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies
 
 **Claim class:** recommendation. **Evidence strength:** medium (2 high, 3 medium-high, 1 medium).
 
@@ -316,6 +407,8 @@
 - Form 990 XML from GivingTuesday data lake, computed
 - Blumberg/Pasha report on T3010 v24
 
+**Research limitations:** Signal: the gap between gross and netted FY2024 grants, about $7bn to $9bn; Trade-off: added filing burden for sponsors and rework for the compiler; cost not evidenced; no proposal to change the return was found; Posture: netted series: proceed alongside the gross series (reversible); return changes: a matter for the regulator, no posture supported; Reconsider if: a compiler publishes a netted series; the return is revised. Regulators and compilers were not consulted (GAP-001).
+
 <a id="DAF-11.02"></a>
 
 ## DAF-11.02 — Barriers to entry and displacement
@@ -334,6 +427,8 @@
 
 **Estimated length:** 1,000 words.
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 61% for this chapter. Buyer counts are screens of public data built for the commissioning party's revenue requirement; no buyer was interviewed (GAP-001, GAP-015).
+
 **Depends on:** [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05)
 
 <a id="DAF-11.02.01"></a>
@@ -349,13 +444,13 @@
 **Expected findings and arguments:**
 
 - Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate
-- About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more
+- 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
 
 **Evidence strength:** medium (3 medium-high, 24 medium, 11 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Synthesised insights (inference):** [SYN-006](../../reviews/cross-disciplinary-synthesis.md#SYN-006)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 
 <a id="DAF-11.02.01.01"></a>
 
@@ -407,15 +502,15 @@
 
 <a id="DAF-11.02.01.02"></a>
 
-#### DAF-11.02.01.02 — About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more
+#### DAF-11.02.01.02 — 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Barriers observed', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more
+- What evidence supports, qualifies or contradicts the claim: 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
 
-**Claim class:** fact. **Evidence strength:** medium (3 medium-high, 9 medium, 1 low-medium, 1 low).
+**Claim class:** estimate. **Evidence strength:** low-medium (3 medium-high, 9 medium, 1 low-medium, 1 low).
 
 **Supporting research:**
 
@@ -442,7 +537,7 @@
 - DAFRC FY2024 panel via model sponsor-sizes input
 - Zero-based model
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-041](../../evidence/contradictory-evidence.md#CON-041) (disclosed), [CON-042](../../evidence/contradictory-evidence.md#CON-042) (disclosed).
 
 - R-CAC-018-F03 (qualifies): A licensing vendor needing $150-600k net revenue per customer at ~$81 per account must sell to 3-10k-account sponsors, of which only 17 (>=2,646 accounts) or 10 (>=5,291) are plausible non-captive buyers; selling to them is displacement, while the non-displac…
 - R-CAC-032-F03 (qualifies): With roughly 20-25 sponsors at 3-10k-account scale on staggered 3-5 year contracts with fixed renewal dates and notice windows, only a handful are contestable in any year; an entrant's quote is most likely to be converted into a renewal concession from the in…
@@ -450,6 +545,8 @@
 - R-CAC-046-F04 (qualifies): Classifying national sponsors as captive is mis-specified: several bank- and brokerage-affiliated national sponsors outsource administration to third-party administrators, so sponsors should be classified by platform (own, third-party administrator, unknown) …
 - R-CAC-073-F01 (qualifies): FY2024 sponsors with at least 2,646 / 3,000 / 5,291 / 10,582 DAF accounts number 33 / 31 / 25 / 15 in total; excluding donation processors and presumed own-platform sponsors leaves 17 / 15 / 10 / 6; with third-party platform evidence only, 13 / 12 / 7 / 5.
 - R-CDP-013-F01 (qualifies): Segment counts (FY2024): 82 national DAF sponsors (38 with $100M or more), 804 community foundations with DAFs ($63.8bn; 102 with $100M+), 184 religious sponsors ($18.8bn; 24 with $100M+).
+
+**Research limitations:** Screen built for the commissioning party; 'plausible buyer' is the analyst's classification and the status of national sponsors as not in the market is presumed. Counts differ between packages (registered as a contradiction). No demand evidence (GAP-015).
 
 <a id="DAF-11.02.02"></a>
 
@@ -540,6 +637,8 @@
 - Form 990 Part IX divided by sponsor self-reported grant counts
 - Clarity assessment of published prices
 
+**Research limitations:** Hypothesis from commissioning-party analysis; no entrant's cost data was read.
+
 <a id="DAF-11.03"></a>
 
 ## DAF-11.03 — Entry models compared
@@ -559,6 +658,8 @@
 **Estimated length:** 1,100 words.
 
 **Contradictory and qualifying evidence:** The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 91% for this chapter. No buyer interview, tender or quoted price supports any model (GAP-015); the packages disagree on the preferred model.
 
 **Depends on:** [DAF-11.02](../../../report/outline/parts/DAF-11.md#DAF-11.02)
 
@@ -582,7 +683,7 @@
 
 **Contradictory and qualifying evidence:** The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other. Registered: [CON-015](../../evidence/contradictory-evidence.md#CON-015) (disclosed).
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 
 <a id="DAF-11.03.01.01"></a>
 
@@ -672,7 +773,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates would have an independence conflict
 
-**Claim class:** inference. **Evidence strength:** low-medium (2 low-medium).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (2 low-medium).
 
 **Supporting research:**
 
@@ -683,6 +784,8 @@
 
 - analyst inference
 - analyst judgement
+
+**Research limitations:** Hypothetical: no such assessor exists in the research read.
 
 <a id="DAF-11.03.02"></a>
 
@@ -696,7 +799,7 @@
 
 **Expected findings and arguments:**
 
-- No buyer interview, tender or quoted price supports any model
+- No buyer interview, tender or quoted price supporting any entry model was found in the research read
 - Ability to pay was at first read as willingness; the research corrected this
 
 **Evidence strength:** low (8 high, 2 medium-high, 17 medium, 2 low-medium, 5 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** mixed.
@@ -705,15 +808,15 @@
 
 <a id="DAF-11.03.02.01"></a>
 
-#### DAF-11.03.02.01 — No buyer interview, tender or quoted price supports any model
+#### DAF-11.03.02.01 — No buyer interview, tender or quoted price supporting any entry model was found in the research read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Demand evidence', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No buyer interview, tender or quoted price supports any model
+- What evidence supports, qualifies or contradicts the claim: No buyer interview, tender or quoted price supporting any entry model was found in the research read
 
-**Claim class:** fact. **Evidence strength:** low (5 high, 2 medium-high, 16 medium, 2 low-medium, 5 low).
+**Claim class:** observation. **Evidence strength:** low (5 high, 2 medium-high, 16 medium, 2 low-medium, 5 low).
 
 **Supporting research:**
 
@@ -791,11 +894,13 @@
 - The venture as analysed
 - What the models concluded
 - What the self-review found
-- Lessons for any entrant
+- What the case does and does not show
 
 **Estimated length:** 2,100 words.
 
-**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Contradictory and qualifying evidence:** The models disagree on break-even by a factor of five or more at the same price ($0.33bn against $1.4bn to $2.9bn at $250,000 balances) and are not reconciled; the packages also disagree on whether advisory or administration is the way in.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 91% for this chapter, which is a labelled case study of the commissioning party's own analysis. Nothing here is an industry finding; no product was built or tested and every operating input is an assumption (GAP-002 and the gap on untested product).
 
 **Depends on:** [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-11.03](../../../report/outline/parts/DAF-11.md#DAF-11.03)
 
@@ -811,7 +916,7 @@
 
 **Expected findings and arguments:**
 
-- The venture has a reference model but no production system, customer or measured productivity; one person holds every role
+- The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
 - The 20 basis-point price is an owner assumption above some observed comparators
 
 **Evidence strength:** medium-high (15 high, 11 medium-high, 11 medium, 8 low-medium, 5 low). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** echelon-commercial (labelled).
@@ -824,19 +929,19 @@
 
 - owner decision record
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-11.04.01.01"></a>
 
-#### DAF-11.04.01.01 — The venture has a reference model but no production system, customer or measured productivity; one person holds every role
+#### DAF-11.04.01.01 — The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The venture as analysed', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The venture has a reference model but no production system, customer or measured productivity; one person holds every role
+- What evidence supports, qualifies or contradicts the claim: The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
 
-**Claim class:** fact. **Evidence strength:** medium-high (15 high, 11 medium-high, 9 medium, 5 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (15 high, 11 medium-high, 9 medium, 5 low-medium).
 
 **Supporting research:**
 
@@ -924,27 +1029,27 @@
 
 **Expected findings and arguments:**
 
-- The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company
+- Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 - Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
-- Two cost models in the corpus disagree and are not reconciled line by line
+- The cost models in the corpus disagree on core parameters and are not reconciled line by line
 
 **Evidence strength:** low (1 medium-high, 20 medium, 20 low-medium, 38 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
 
-**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed), [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (open), [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
 
 **Recommended exhibits:** EXH-035 Modelled break-even by price (labelled model) (heat map)
 
-**Additional research required:** [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-11.04.02.01"></a>
 
-#### DAF-11.04.02.01 — The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company
+#### DAF-11.04.02.01 — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company
+- What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 4 low-medium, 24 low).
 
@@ -977,7 +1082,7 @@
 - bottom-up decomposition (16 capability groups, 136 person-months) by the DEV pass
 - analyst estimate
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
 
 - R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
 - R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
@@ -987,6 +1092,8 @@
 - R-COM-020-F01 (qualifies): Single-failure capital effects (extra debt-financed capital): development twice as long +$4.3-6.6M with most sequences not profitable within 60 months; sales cycles twice as long +$1.1-3.2M; handling stuck at AI-enhanced ~101 minutes +$0.8-1.6M and no sequenc…
 - R-COM-020-F02 (qualifies): At reference scale (10,000 accounts, $1.5B, $3.0M revenue): price falling to 15 bps removes $750,000 revenue; a 30% market fall removes $900,000 and turns profit to -$817,000; measured minutes at 2x model add $814,263/yr; wages +15% add $305,608; vendor price…
 - R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
+
+**Research limitations:** Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002).
 
 <a id="DAF-11.04.02.02"></a>
 
@@ -1042,13 +1149,13 @@
 
 <a id="DAF-11.04.02.03"></a>
 
-#### DAF-11.04.02.03 — Two cost models in the corpus disagree and are not reconciled line by line
+#### DAF-11.04.02.03 — The cost models in the corpus disagree on core parameters and are not reconciled line by line
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'What the models concluded', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Two cost models in the corpus disagree and are not reconciled line by line
+- What evidence supports, qualifies or contradicts the claim: The cost models in the corpus disagree on core parameters and are not reconciled line by line
 
 **Claim class:** observation. **Evidence strength:** low (1 medium-high, 4 medium, 7 low-medium, 4 low).
 
@@ -1085,6 +1192,8 @@
 
 - R-ZBE-021-F01 (qualifies): Like-for-like annual vendor cost, original AI-native model vs zero-based full administration: $2.84M vs $2.20M at 2,000 accounts/1 sponsor; $3.85M vs $3.89M at 7,695/5; $5.65M vs $5.68M at 20,000/5; $8.59M vs $8.61M at 40,000/5; the original conventional comp…
 
+**Research limitations:** See DAF-AP.07.02 for the parameters that differ (GAP-020).
+
 <a id="DAF-11.04.03"></a>
 
 ### DAF-11.04.03 — What the self-review found
@@ -1098,7 +1207,7 @@
 **Expected findings and arguments:**
 
 - Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
-- The reviews are same-model-family self-criticism
+- The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
 
 **Evidence strength:** medium-high (19 high, 10 medium-high, 29 medium, 12 low-medium, 6 low). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** echelon-commercial (labelled).
 
@@ -1114,7 +1223,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
 
-**Claim class:** fact. **Evidence strength:** medium-high (17 high, 9 medium-high, 26 medium, 11 low-medium, 6 low).
+**Claim class:** observation. **Evidence strength:** medium-high (17 high, 9 medium-high, 26 medium, 11 low-medium, 6 low).
 
 **Supporting research:**
 
@@ -1147,15 +1256,15 @@
 
 <a id="DAF-11.04.03.02"></a>
 
-#### DAF-11.04.03.02 — The reviews are same-model-family self-criticism
+#### DAF-11.04.03.02 — The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'What the self-review found', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The reviews are same-model-family self-criticism
+- What evidence supports, qualifies or contradicts the claim: The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
 
-**Claim class:** fact. **Evidence strength:** medium-high (2 high, 1 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 1 medium-high, 3 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1179,7 +1288,7 @@
 
 <a id="DAF-11.04.04"></a>
 
-### DAF-11.04.04 — Lessons for any entrant
+### DAF-11.04.04 — What the case does and does not show
 
 **Editorial purpose:** Draw the lessons that generalise.
 
@@ -1189,7 +1298,7 @@
 
 **Expected findings and arguments:**
 
-- Entry economics turn on fixed obligations and distribution, and an entrant's design choices should be tested against measured operations before capital is committed
+- In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
 
 **Evidence strength:** low-medium (1 high, 19 medium, 15 low-medium, 8 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** echelon-commercial (labelled).
 
@@ -1197,15 +1306,15 @@
 
 <a id="DAF-11.04.04.01"></a>
 
-#### DAF-11.04.04.01 — Entry economics turn on fixed obligations and distribution, and an entrant's design choices should be tested against measured operations before capital is committed
+#### DAF-11.04.04.01 — In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Lessons for any entrant', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Entry economics turn on fixed obligations and distribution, and an entrant's design choices should be tested against measured operations before capital is committed
+- What evidence supports, qualifies or contradicts the claim: In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
 
-**Claim class:** inference. **Evidence strength:** low-medium (1 high, 19 medium, 15 low-medium, 8 low).
+**Claim class:** inference. **Evidence strength:** low (1 high, 19 medium, 15 low-medium, 8 low).
 
 **Supporting research:**
 
@@ -1236,11 +1345,13 @@
 - Agent reasoning (TI-15)
 - Model revision 3; validation-experiments register
 
+**Research limitations:** An observation about the models' sensitivities, not advice; no input was measured.
+
 <a id="DAF-11.05"></a>
 
 ## DAF-11.05 — What a buyer should ask
 
-**Editorial purpose:** Give institutional buyers a due-diligence frame grounded in the findings.
+**Editorial purpose:** Give a sponsor choosing a platform or administrator, and a financial institution choosing whether to build, white-label or refer, the questions the evidence supports, each tied to an observed fact.
 
 **Questions answered:**
 
@@ -1252,7 +1363,9 @@
 
 **Estimated length:** 600 words.
 
-**Depends on:** [DAF-06.04](../../../report/outline/parts/DAF-06.md#DAF-06.04), [DAF-04.08](../../../report/outline/parts/DAF-04.md#DAF-04.08)
+**Research limitations:** Questions are derived from published terms, notices and assurance statements, not from buyer interviews (GAP-001); no vendor was tested. One source row is a role-played procurement executive and is used as context only.
+
+**Depends on:** [DAF-06.04](../../../report/outline/parts/DAF-06.md#DAF-06.04), [DAF-04.08](../../../report/outline/parts/DAF-04.md#DAF-04.08), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03)
 
 <a id="DAF-11.05.01"></a>
 
@@ -1266,27 +1379,30 @@
 
 **Expected findings and arguments:**
 
-- Ask for scoped assurance reports, exit and export terms, cutover history, the system of record, ownership and measured exception rates
+- Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates
+- Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period
+- Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history
+- A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read
 
-**Evidence strength:** medium (1 medium-high, 6 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (4 medium-high, 9 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-033](../../planning/research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
 
 <a id="DAF-11.05.01.01"></a>
 
-#### DAF-11.05.01.01 — Ask for scoped assurance reports, exit and export terms, cutover history, the system of record, ownership and measured exception rates
+#### DAF-11.05.01.01 — Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Questions for any provider', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Ask for scoped assurance reports, exit and export terms, cutover history, the system of record, ownership and measured exception rates
+- What evidence supports, qualifies or contradicts the claim: Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates
 
 **Claim class:** recommendation. **Evidence strength:** medium (1 medium-high, 6 medium, 2 low-medium, 1 low).
 
 **Supporting research:**
 
-- R-CAC-031 [REV1-bank-procurement-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md): [§ 3. Vendor viability, key person, licence and exit (P3-CHL-R…, L19–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L19-L23) (R-CAC-031-F03, supports, low)
+- R-CAC-031 [REV1-bank-procurement-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md): [§ 3. Vendor viability, key person, licence and exit (P3-CHL-R…, L19–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L19-L23) (R-CAC-031-F03, context, low)
 - R-CAD-011 [10-institutional-onboarding-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md): [§ Adversarial review response (ADVB, 2026-11-26), L306–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L306-L323) (R-CAD-011-F12, supports, medium)
 - R-DOC-007 [assurance-methodology.md](../../../docs/assurance-methodology.md): [§ What to collect before a diligence-grade decision, L21–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/assurance-methodology.md#L21-L30) (R-DOC-007-F02, supports, medium-high)
 - R-MIS-097 [direction-ai-product-census.md](../../../research/mission-2026-11-14/direction-ai-product-census.md): [§ 4. Implications for the repo [I], L146–155](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L146-L155) (R-MIS-097-F08, supports, low-medium)
@@ -1307,3 +1423,81 @@
 - method statement
 - researcher recommendation from AEF case
 - researcher synthesis
+
+**Research limitations:** Signal: a contract renewal notice date, a planned platform change or a new programme (timing not evidenced); Trade-off: diligence takes staff time and a provider may decline to answer; cost not evidenced; Posture: proceed (low impact, reversible); treat refusal to answer as information; Reconsider if: vendors begin to publish scoped reports or exit terms, which would make the questions routine. None of thirteen vendors read publishes a scoped report; no vendor was tested and no buyer interviewed.
+
+<a id="DAF-11.05.01.02"></a>
+
+#### DAF-11.05.01.02 — Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period
+
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high).
+
+**Supporting research:**
+
+- R-DOC-007 [assurance-methodology.md](../../../docs/assurance-methodology.md): [§ What to collect before a diligence-grade decision, L21–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/assurance-methodology.md#L21-L30) (R-DOC-007-F02, supports, medium-high)
+- R-MIS-183 [queue-assurance-everyorg-givinga-monitoring.md](../../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md): [§ 1.2 Results, L60–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (R-MIS-183-F01, supports, medium-high)
+
+**Original external evidence:**
+
+- AICPA SOC framework as summarised by the researcher
+- Public trust-center/security pages read 2026-11-14; data/mission-2026-11-14/vendor-assurance-scope-2026.csv
+
+**Research limitations:** Thirteen vendors' public statements; reports themselves were not read.
+
+<a id="DAF-11.05.01.03"></a>
+
+#### DAF-11.05.01.03 — Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history
+
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-CAD-011 [10-institutional-onboarding-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md): [§ Adversarial review response (ADVB, 2026-11-26), L306–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L306-L323) (R-CAD-011-F12, supports, medium)
+- R-FIS-003 [02-INDUSTRY-EVIDENCE-CATALOG.md](../../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md): [§ 1.4 American Endowment Foundation (043–048): migration evid…, L103–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md#L103-L113) (R-FIS-003-F06, supports, medium-high)
+- R-ROOT-046 [historical-daf-sponsor-technology-lifecycle-2011-2026.md](../../../research/historical-daf-sponsor-technology-lifecycle-2011-2026.md): [§ Direct technology continuity: American Endowment Foundation, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/historical-daf-sponsor-technology-lifecycle-2011-2026.md#L44) (R-ROOT-046-F04, supports, medium)
+
+**Original external evidence:**
+
+- vendor pages ONB-020, -021, -025
+- AEF press release and notices; repo attrition file (FIE-A-043-048, 054)
+- researcher recommendation from AEF case
+
+**Research limitations:** Cutovers with public donor notices only; no vendor publishes history depth or reconciliation proof.
+
+**Additional research required:** [GAP-033](../../planning/research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
+
+<a id="DAF-11.05.01.04"></a>
+
+#### DAF-11.05.01.04 — A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read
+
+**Claim class:** observation. **Evidence strength:** low-medium (1 medium).
+
+**Supporting research:**
+
+- R-ROOT-043 [expanded-provider-diligence-2026.md](../../../research/expanded-provider-diligence-2026.md): [§ Common due diligence test matrix, L82–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-provider-diligence-2026.md#L82-L97) (R-ROOT-043-F02, context, medium)
+
+**Original external evidence:**
+
+- method statement
+
+**Research limitations:** Absence finding bounded by the terms read (GAP-017).
+
+**Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable

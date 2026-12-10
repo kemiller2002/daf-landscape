@@ -84,7 +84,7 @@
 {"ref": "R-COM-015-F02", "outline_id": "DAF-07.04.01.03", "relation": "qualifies", "note": "The $737 anchor buys narrow scope: donors separately pay the wealth firm 7 bps platform fee and advisers own onboarding"}
 {"ref": "R-COM-015-F02", "outline_id": "DAF-07.02.02.02", "relation": "supports", "note": "Wealth firm earns 7 bps platform fee plus advisory up to 1.00% on the same assets, beside the administrator's 18.5 bps"}
 {"ref": "R-COM-015-F03", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "Modelled equivalent-scope value at $1M+ balances is $560-1,830 per account but only 5-10 bps; median value-based maximum 7.3 bps"}
-{"ref": "R-COM-015-F03", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "High-balance books have little to gain from a bps servicer: value 5-10 bps against a 20 bps price; modelled"}
+{"ref": "R-COM-015-F03", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "High-balance books have little to gain from a bps servicer: value 5-10 bps against a 20 bps price; modelled"}
 {"ref": "R-COM-015-F04", "outline_id": "DAF-11.04.01.02", "relation": "qualifies", "note": "20 bps value-defensible only for sponsors already outsourcing at 20+ bps, those retiring staff, and $100-400k balance books"}
 {"ref": "R-COM-015-F05", "outline_id": "DAF-11.04.01.02", "relation": "qualifies", "note": "Across 24 buyable top-30 sponsors flat 20 bps leaves 1 better off; acceptable structures earn 6.3-7.3 bps book-weighted"}
 {"ref": "R-COM-015-F06", "outline_id": "DAF-07.03.01.03", "relation": "supports", "note": "Independent nationals median DAF opex 22.1 bps (n=5); advisor programmes' vendor cost 9.5-38.7 bps"}
@@ -343,7 +343,7 @@
 {"ref": "R-COM-048-F03", "outline_id": "DAF-03.02.01.01", "relation": "qualifies", "note": "On active assets top 50 hold 87.0% (85.5% elsewhere); top 4 58.2%; top 10 72.0%"}
 {"ref": "R-COM-048-F04", "outline_id": "DAF-03.03.03.02", "relation": "context", "note": "783 community foundations hold $65.5B with pooled average balance about $640k against a $187k median sponsor average"}
 {"ref": "R-COM-048-F05", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "At 20 bps 224 of 1,430 addressable sponsors cover incremental cost; none of 1,179 under $50M does (supersedes 432 in pass body)"}
-{"ref": "R-COM-048-F05", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "No sponsor under $50M is serviceable at 20 bps in the model; small programmes unserved"}
+{"ref": "R-COM-048-F05", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "No sponsor under $50M is serviceable at 20 bps in the model; small programmes unserved"}
 {"ref": "R-COM-048-F06", "outline_id": "DAF-11.02.01.02", "relation": "supports", "note": "Nineteen sponsors could alone cover a lean servicer's fixed cost; 5 at a $737 cap; about 2-4 realistic decision units"}
 {"ref": "R-COM-048-F07", "outline_id": "DAF-09.03.01.02", "relation": "supports", "note": "Community foundations' DAF-allocated cost (median $3.8k per account) is far above modelled servicer cost, so much work is not replaceable"}
 {"ref": "R-COM-048-F07", "outline_id": "DAF-07.03.01.01", "relation": "qualifies", "note": "Allocation of sponsor cost to DAFs by asset or grant share; the gap may also mean servicer cost is understated"}
@@ -361,9 +361,9 @@
 {"ref": "R-COM-050-F02", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "Observed grants per account-year range 5.6 to 18.5 across six sponsors, so activity varies independently of assets"}
 {"ref": "R-COM-050-F03", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Not observed publicly: handling minutes, contact rates, per-grant exception rates, ACH return and uncashed-cheque rates, hours per complex gift"}
 {"ref": "R-COM-050-F03", "outline_id": "DAF-04.04.03.02", "relation": "supports", "note": "No per-grant exception rate or handling time is published"}
-{"ref": "R-COM-050-F04", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "The 180-day re-verification interval is sponsor policy, not statute or safe harbour"}
-{"ref": "R-COM-050-F04", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Modelled as the largest conventional work item (about 82 minutes a year) ahead of approval with exceptions (42); minutes assumed"}
-{"ref": "R-COM-050-F04", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "180-day re-verification is convention"}
+{"ref": "R-COM-050-F04", "outline_id": "DAF-04.04.02.01", "relation": "context", "note": "The 180-day re-verification interval is sponsor policy, not statute or safe harbour"}
+{"ref": "R-COM-050-F04", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Modelled as the largest conventional work item (about 82 minutes a year) ahead of approval with exceptions (42); minutes assumed"}
+{"ref": "R-COM-050-F04", "outline_id": "DAF-10.08.01.01", "relation": "context", "note": "180-day re-verification is convention"}
 {"ref": "R-COM-050-F05", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Continuous monitoring with exception-only review about $1 against $69 per account-year; checks at approval and release unchanged"}
 {"ref": "R-COM-050-F05", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "Legally relevant checks are recipient eligibility at approval and at release"}
 {"ref": "R-COM-050-F05", "outline_id": "DAF-10.05.03.01", "relation": "qualifies", "note": "Change-driven verification needs sponsor counsel agreement; non-standard recipient classes keep scheduled review"}
@@ -375,7 +375,7 @@
 {"ref": "R-COM-050-F08", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "December grant surge is a service-level choice"}
 {"ref": "R-COM-050-F08", "outline_id": "DAF-AP.06.02.01", "relation": "supports", "note": "Law-versus-convention entry: year-end payment; legal reading by research pass"}
 {"ref": "R-COM-050-F09", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "After redesign 3% of accounts consume about 21% of minutes and 20% drive 60%; archetype mix assumed"}
-{"ref": "R-COM-050-F09", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "Asset pricing does not track high-frequency grantmakers with moderate balances"}
+{"ref": "R-COM-050-F09", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Asset pricing does not track high-frequency grantmakers with moderate balances"}
 {"ref": "R-COM-050-F10", "outline_id": "DAF-07.03.03.01", "relation": "context", "note": "All-staff intensity cross-check: about 413, 900 and 1,530 minutes per account-year at three nationals; all-function, not handling time"}
 {"ref": "R-COM-050-F11", "outline_id": "DAF-04.05.01.01", "relation": "supports", "note": "Largest sponsor still paid 33% of grants by cheque in 2025"}
 {"ref": "R-COM-050-F11", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Cheque about $4 and 3-4 minutes against $0.30 and 0.1 minute by ACH; unit costs assumed"}
@@ -392,7 +392,7 @@
 {"ref": "R-COM-054-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "First review: eight headline conclusions flipped or weakened; sustainers fell from 20 to 5; break-even and capital understated"}
 {"ref": "R-COM-054-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Body quotes pre-fix numbers ($1.97B, 20 sustainers); reports carry post-fix values"}
 {"ref": "R-COM-054-F02", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "At targeted balances ($0.6-2.5M) flat 20 bps is about $2,200 per account, three times the $737 anchor"}
-{"ref": "R-COM-054-F02", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "Flat 20 bps is a median 11% of a top-25 target's entire non-investment operating cost"}
+{"ref": "R-COM-054-F02", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Flat 20 bps is a median 11% of a top-25 target's entire non-investment operating cost"}
 {"ref": "R-COM-054-F02", "outline_id": "DAF-11.04.01.02", "relation": "supports", "note": "The assumed 20 bps is about three times the observed per-account comparator at target balances"}
 {"ref": "R-COM-054-F03", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Transition brings 3-5 year software contracts, parallel running and $35-325k onboarding; analyst view, not interview"}
 {"ref": "R-COM-054-F03", "outline_id": "DAF-09.03.01.02", "relation": "supports", "note": "Fee replaces processing only: reserved decisions, audit, donor relations and exceptions stay with sponsor staff"}

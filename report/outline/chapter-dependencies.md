@@ -6,85 +6,85 @@ Dependencies are declared on outline items in `report/canonical/outline/` and li
 
 | Chapter | Title | Wave | Depends on | Feeds |
 |---|---|---|---|---|
-| [DAF-01.01](../../report/outline/parts/DAF-01.md#DAF-01.01) | The report in brief | 9 | DAF-12.02 | none |
-| [DAF-01.02](../../report/outline/parts/DAF-01.md#DAF-01.02) | Reader guides | 9 | DAF-12.02 | none |
+| [DAF-01.01](../../report/outline/parts/DAF-01.md#DAF-01.01) | The report in brief | 12 | DAF-02.03, DAF-02.04, DAF-02.05, DAF-02.06, DAF-03.02, DAF-03.04, DAF-03.05, DAF-04.04, DAF-04.08, DAF-05.03, DAF-06.03, DAF-06.04, DAF-06.06, DAF-07.01, DAF-07.04, DAF-07.05, DAF-10.02, DAF-10.03, DAF-10.05, DAF-10.06, DAF-10.07, DAF-11.01, DAF-11.04, DAF-12.02, DAF-AP.03, DAF-AP.04 | none |
+| [DAF-01.02](../../report/outline/parts/DAF-01.md#DAF-01.02) | Reader guides | 12 | DAF-02.05, DAF-03.05, DAF-03.07, DAF-04.01, DAF-04.02, DAF-04.03, DAF-04.04, DAF-04.05, DAF-04.06, DAF-04.07, DAF-04.08, DAF-05.03, DAF-05.04, DAF-05.06, DAF-06.03, DAF-07.01, DAF-07.02, DAF-07.03, DAF-07.04, DAF-07.05, DAF-08.02, DAF-08.05, DAF-08.07, DAF-09.02, DAF-12.02 | none |
 | [DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01) | What a donor-advised fund is | 1 | none | DAF-04.04, DAF-08.01 |
 | [DAF-02.02](../../report/outline/parts/DAF-02.md#DAF-02.02) | Origins and growth | 1 | none | none |
-| [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03) | Participants and roles | 1 | none | DAF-02.04, DAF-02.06, DAF-03.03, DAF-03.05, DAF-04.01 |
-| [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04) | How money moves | 2 | DAF-02.03 | DAF-02.06, DAF-04.02, DAF-05.01 |
-| [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05) | What the numbers count | 1 | none | DAF-03.01, DAF-08.06, DAF-09.01 |
-| [DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06) | Incentives: who is paid for what | 3 | DAF-02.03, DAF-02.04 | DAF-07.01, DAF-10.01 |
+| [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03) | Participants and roles | 1 | none | DAF-01.01, DAF-02.04, DAF-02.06, DAF-03.03, DAF-03.05, DAF-04.01, DAF-07.02, DAF-07.03, DAF-08.05 |
+| [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04) | How money moves | 2 | DAF-02.03 | DAF-01.01, DAF-02.06, DAF-04.02, DAF-05.01 |
+| [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05) | What the numbers count | 1 | none | DAF-01.01, DAF-01.02, DAF-03.01, DAF-08.06, DAF-09.01, DAF-12.02 |
+| [DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06) | Incentives: who is paid for what | 6 | DAF-02.03, DAF-02.04, DAF-05.04 | DAF-01.01, DAF-07.01, DAF-10.01 |
 | [DAF-03.01](../../report/outline/parts/DAF-03.md#DAF-03.01) | Size and growth, corrected | 2 | DAF-02.05 | DAF-03.02 |
-| [DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02) | Concentration | 3 | DAF-03.01 | DAF-12.01 |
-| [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03) | Sponsor segments | 2 | DAF-02.03 | DAF-03.04, DAF-03.08, DAF-07.02, DAF-09.03, DAF-09.04 |
-| [DAF-03.04](../../report/outline/parts/DAF-03.md#DAF-03.04) | The long tail | 3 | DAF-03.03 | none |
-| [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05) | The vendor layer | 2 | DAF-02.03 | DAF-03.06, DAF-03.07, DAF-06.01, DAF-07.04 |
-| [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06) | Ownership, capital and continuity | 3 | DAF-03.05 | DAF-08.05, DAF-08.07 |
-| [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07) | Entry, exit and switching | 3 | DAF-03.05 | DAF-04.08, DAF-09.06, DAF-11.02 |
-| [DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08) | How sponsors compete | 3 | DAF-03.03 | none |
-| [DAF-04.01](../../report/outline/parts/DAF-04.md#DAF-04.01) | Opening and onboarding | 2 | DAF-02.03 | none |
-| [DAF-04.02](../../report/outline/parts/DAF-04.md#DAF-04.02) | Contributions and non-cash assets | 3 | DAF-02.04 | none |
-| [DAF-04.03](../../report/outline/parts/DAF-04.md#DAF-04.03) | Investment pools and custody | 1 | none | DAF-09.02 |
-| [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04) | From recommendation to approval | 2 | DAF-02.01 | DAF-04.05, DAF-05.02, DAF-06.05, DAF-10.08 |
-| [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05) | Grant payment | 3 | DAF-04.04 | DAF-04.07, DAF-05.04, DAF-05.07 |
-| [DAF-04.06](../../report/outline/parts/DAF-04.md#DAF-04.06) | Accounting, reconciliation and reporting | 1 | none | none |
-| [DAF-04.07](../../report/outline/parts/DAF-04.md#DAF-04.07) | Service, errors and complaints | 4 | DAF-04.05 | none |
-| [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08) | Migration and platform change | 4 | DAF-03.07 | DAF-06.03, DAF-11.05 |
-| [DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01) | Who receives DAF grants | 3 | DAF-02.04 | DAF-05.03 |
-| [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02) | Charity information | 3 | DAF-04.04 | DAF-05.05 |
-| [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03) | What the recipient sees | 4 | DAF-05.01 | DAF-05.04 |
-| [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04) | Intermediary rails and what they cost | 5 | DAF-04.05, DAF-05.03 | DAF-05.06, DAF-09.05 |
-| [DAF-05.05](../../report/outline/parts/DAF-05.md#DAF-05.05) | International, fiscally sponsored and unlisted recipients | 4 | DAF-05.02 | none |
-| [DAF-05.06](../../report/outline/parts/DAF-05.md#DAF-05.06) | Recipient-side operations and cost | 6 | DAF-05.04 | none |
-| [DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07) | Fraud and loss on the grant side | 4 | DAF-04.05 | DAF-08.07 |
+| [DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02) | Concentration | 3 | DAF-03.01 | DAF-01.01, DAF-12.01, DAF-12.02 |
+| [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03) | Sponsor segments | 2 | DAF-02.03 | DAF-03.04, DAF-03.08, DAF-05.01, DAF-07.02, DAF-09.03, DAF-09.04 |
+| [DAF-03.04](../../report/outline/parts/DAF-03.md#DAF-03.04) | The long tail | 3 | DAF-03.03 | DAF-01.01, DAF-12.02 |
+| [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05) | The vendor layer | 2 | DAF-02.03 | DAF-01.01, DAF-01.02, DAF-03.06, DAF-03.07, DAF-06.01, DAF-07.04, DAF-08.07, DAF-12.02 |
+| [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06) | Ownership, capital and continuity | 3 | DAF-03.05 | DAF-08.05, DAF-08.07, DAF-09.04 |
+| [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07) | Entry, exit and switching | 3 | DAF-03.05 | DAF-01.02, DAF-04.08, DAF-08.05, DAF-09.06, DAF-11.02 |
+| [DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08) | How sponsors compete | 3 | DAF-03.03, DAF-09.02 | DAF-04.05, DAF-04.07 |
+| [DAF-04.01](../../report/outline/parts/DAF-04.md#DAF-04.01) | Opening and onboarding | 2 | DAF-02.03 | DAF-01.02 |
+| [DAF-04.02](../../report/outline/parts/DAF-04.md#DAF-04.02) | Contributions and non-cash assets | 3 | DAF-02.04 | DAF-01.02 |
+| [DAF-04.03](../../report/outline/parts/DAF-04.md#DAF-04.03) | Investment pools and custody | 1 | none | DAF-01.02, DAF-09.02 |
+| [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04) | From recommendation to approval | 2 | DAF-02.01 | DAF-01.01, DAF-01.02, DAF-04.05, DAF-05.02, DAF-06.05, DAF-10.08, DAF-12.02 |
+| [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05) | Grant payment | 4 | DAF-03.08, DAF-04.04 | DAF-01.02, DAF-04.07, DAF-05.04, DAF-05.07 |
+| [DAF-04.06](../../report/outline/parts/DAF-04.md#DAF-04.06) | Accounting, reconciliation and reporting | 1 | none | DAF-01.02 |
+| [DAF-04.07](../../report/outline/parts/DAF-04.md#DAF-04.07) | Service, errors and complaints | 5 | DAF-03.08, DAF-04.05 | DAF-01.02 |
+| [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08) | Migration and platform change | 4 | DAF-03.07 | DAF-01.01, DAF-01.02, DAF-06.03, DAF-08.07, DAF-11.05, DAF-12.02 |
+| [DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01) | Who receives DAF grants | 3 | DAF-02.04, DAF-03.03 | DAF-05.03 |
+| [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02) | Charity information | 3 | DAF-04.04 | DAF-05.05, DAF-11.01 |
+| [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03) | What the recipient sees | 4 | DAF-05.01 | DAF-01.01, DAF-01.02, DAF-05.04, DAF-12.02 |
+| [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04) | Intermediary rails and what they cost | 5 | DAF-04.05, DAF-05.03 | DAF-01.02, DAF-02.06, DAF-05.06, DAF-06.02, DAF-06.07, DAF-08.04, DAF-09.05 |
+| [DAF-05.05](../../report/outline/parts/DAF-05.md#DAF-05.05) | International, fiscally sponsored and unlisted recipients | 4 | DAF-05.02 | DAF-08.02 |
+| [DAF-05.06](../../report/outline/parts/DAF-05.md#DAF-05.06) | Recipient-side operations and cost | 6 | DAF-05.04 | DAF-01.02 |
+| [DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07) | Fraud and loss on the grant side | 5 | DAF-04.05 | DAF-08.07 |
 | [DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01) | The technology stack | 3 | DAF-03.05 | DAF-06.02 |
-| [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02) | Integration and access | 4 | DAF-06.01 | DAF-06.04, DAF-06.07 |
-| [DAF-06.03](../../report/outline/parts/DAF-06.md#DAF-06.03) | Data standards and portability | 5 | DAF-04.08 | none |
-| [DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04) | Security and assurance | 5 | DAF-06.02 | DAF-11.05 |
+| [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02) | Integration and access | 6 | DAF-05.04, DAF-06.01 | DAF-06.04, DAF-06.07 |
+| [DAF-06.03](../../report/outline/parts/DAF-06.md#DAF-06.03) | Data standards and portability | 5 | DAF-04.08 | DAF-01.01, DAF-01.02, DAF-11.05, DAF-12.02 |
+| [DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04) | Security and assurance | 7 | DAF-06.02 | DAF-01.01, DAF-11.05, DAF-12.02 |
 | [DAF-06.05](../../report/outline/parts/DAF-06.md#DAF-06.05) | AI in DAF operations today | 3 | DAF-04.04 | DAF-06.06 |
-| [DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06) | AI economics and limits | 4 | DAF-06.05 | none |
-| [DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07) | Agents and delegated giving | 5 | DAF-06.02 | DAF-12.01 |
-| [DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01) | What donors pay | 4 | DAF-02.06 | none |
-| [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02) | Sponsor accounts and hidden economics | 3 | DAF-03.03 | DAF-07.03 |
-| [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03) | Cost structure and staffing | 4 | DAF-07.02 | DAF-07.05, DAF-09.03 |
-| [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04) | The price of administration and software | 3 | DAF-03.05 | DAF-07.05 |
-| [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05) | Scale economics | 5 | DAF-07.03, DAF-07.04 | DAF-11.02, DAF-11.04 |
+| [DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06) | AI economics and limits | 4 | DAF-06.05 | DAF-01.01, DAF-12.02 |
+| [DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07) | Agents and delegated giving | 7 | DAF-05.04, DAF-06.02 | DAF-12.01 |
+| [DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01) | What donors pay | 7 | DAF-02.06 | DAF-01.01, DAF-01.02, DAF-12.02 |
+| [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02) | Sponsor accounts and hidden economics | 3 | DAF-02.03, DAF-03.03 | DAF-01.02, DAF-07.03 |
+| [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03) | Cost structure and staffing | 4 | DAF-02.03, DAF-07.02 | DAF-01.02, DAF-07.05, DAF-09.03 |
+| [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04) | The price of administration and software | 3 | DAF-03.05 | DAF-01.01, DAF-01.02, DAF-07.05 |
+| [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05) | Scale economics | 5 | DAF-07.03, DAF-07.04 | DAF-01.01, DAF-01.02, DAF-11.02, DAF-11.04 |
 | [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01) | The federal framework | 2 | DAF-02.01 | DAF-08.02, DAF-08.03, DAF-08.04, DAF-08.06, DAF-10.08 |
-| [DAF-08.02](../../report/outline/parts/DAF-08.md#DAF-08.02) | Enforcement in practice | 3 | DAF-08.01 | DAF-08.07 |
+| [DAF-08.02](../../report/outline/parts/DAF-08.md#DAF-08.02) | Enforcement in practice | 5 | DAF-05.05, DAF-08.01 | DAF-01.02, DAF-08.07 |
 | [DAF-08.03](../../report/outline/parts/DAF-08.md#DAF-08.03) | State law | 3 | DAF-08.01 | none |
-| [DAF-08.04](../../report/outline/parts/DAF-08.md#DAF-08.04) | Litigation and donor rights | 3 | DAF-08.01 | none |
-| [DAF-08.05](../../report/outline/parts/DAF-08.md#DAF-08.05) | Governance and control of sponsors | 4 | DAF-03.06 | none |
+| [DAF-08.04](../../report/outline/parts/DAF-08.md#DAF-08.04) | Litigation and donor rights | 6 | DAF-05.04, DAF-08.01 | none |
+| [DAF-08.05](../../report/outline/parts/DAF-08.md#DAF-08.05) | Governance and control of sponsors | 4 | DAF-02.03, DAF-03.06, DAF-03.07 | DAF-01.02 |
 | [DAF-08.06](../../report/outline/parts/DAF-08.md#DAF-08.06) | The policy debate | 3 | DAF-02.05, DAF-08.01 | DAF-09.07, DAF-12.01 |
-| [DAF-08.07](../../report/outline/parts/DAF-08.md#DAF-08.07) | System risk register | 5 | DAF-03.06, DAF-05.07, DAF-08.02 | none |
+| [DAF-08.07](../../report/outline/parts/DAF-08.md#DAF-08.07) | System risk register | 9 | DAF-03.05, DAF-03.06, DAF-04.08, DAF-05.07, DAF-08.02, DAF-10.06 | DAF-01.02 |
 | [DAF-09.01](../../report/outline/parts/DAF-09.md#DAF-09.01) | Donors | 2 | DAF-02.05 | none |
-| [DAF-09.02](../../report/outline/parts/DAF-09.md#DAF-09.02) | Advisers and wealth firms | 2 | DAF-04.03 | none |
+| [DAF-09.02](../../report/outline/parts/DAF-09.md#DAF-09.02) | Advisers and wealth firms | 2 | DAF-04.03 | DAF-01.02, DAF-03.08 |
 | [DAF-09.03](../../report/outline/parts/DAF-09.md#DAF-09.03) | Community foundations as institutions | 5 | DAF-03.03, DAF-07.03 | none |
-| [DAF-09.04](../../report/outline/parts/DAF-09.md#DAF-09.04) | Faith-based and single-issue sponsors | 3 | DAF-03.03 | none |
+| [DAF-09.04](../../report/outline/parts/DAF-09.md#DAF-09.04) | Faith-based and single-issue sponsors | 4 | DAF-03.03, DAF-03.06 | none |
 | [DAF-09.05](../../report/outline/parts/DAF-09.md#DAF-09.05) | Workplace and corporate giving | 6 | DAF-05.04 | none |
-| [DAF-09.06](../../report/outline/parts/DAF-09.md#DAF-09.06) | Institutions as buyers | 4 | DAF-03.07 | none |
+| [DAF-09.06](../../report/outline/parts/DAF-09.md#DAF-09.06) | How institutions decide | 4 | DAF-03.07 | none |
 | [DAF-09.07](../../report/outline/parts/DAF-09.md#DAF-09.07) | Professional education and credentials | 4 | DAF-08.06 | none |
-| [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01) | How the diagnosis is built | 4 | DAF-02.06 | DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.05, DAF-10.06, DAF-10.07 |
-| [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02) | Published measures overstate activity | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03) | The recipient does not know who gave | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04) | Accounts and platforms do not move | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05) | Review effort is disconnected from enforced risk | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06) | Dependencies and costs are hidden | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07) | Price follows assets, cost follows activity | 5 | DAF-10.01 | DAF-10.09 |
-| [DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08) | Convention and necessity | 3 | DAF-04.04, DAF-08.01 | none |
-| [DAF-10.09](../../report/outline/parts/DAF-10.md#DAF-10.09) | Ranking of control points | 6 | DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.05, DAF-10.06, DAF-10.07 | DAF-11.01, DAF-12.02 |
-| [DAF-11.01](../../report/outline/parts/DAF-11.md#DAF-11.01) | Options for existing participants | 7 | DAF-10.09 | DAF-12.02 |
+| [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01) | How the diagnosis is built | 7 | DAF-02.06 | DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.05, DAF-10.06, DAF-10.07, DAF-10.08 |
+| [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02) | Published totals for grants, accounts and payout exceed their netted or corrected equivalents | 8 | DAF-10.01 | DAF-01.01, DAF-10.09, DAF-12.02 |
+| [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03) | Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets | 8 | DAF-10.01 | DAF-01.01, DAF-10.09 |
+| [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04) | Sponsors publish no outbound transfer procedure for donor accounts, and platform changes by sponsors, which do occur, froze grant processing in every case found | 8 | DAF-10.01 | DAF-10.09 |
+| [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05) | Candidate diagnosis that does not meet the observed-outcome test: whether sponsors' review effort is out of proportion to enforced risk | 8 | DAF-10.01 | DAF-01.01, DAF-12.02 |
+| [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06) | Vendor, affiliate and in-fund costs are not visible in sponsors' returns | 8 | DAF-10.01 | DAF-01.01, DAF-08.07, DAF-10.09 |
+| [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07) | Candidate diagnosis that does not meet the observed-outcome test: whether administration is priced on assets while its cost follows accounts and grants | 8 | DAF-10.01 | DAF-01.01, DAF-12.02 |
+| [DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08) | Structural constraint, historical habit or mixed: how the research classifies common practices | 8 | DAF-04.04, DAF-08.01, DAF-10.01 | none |
+| [DAF-10.09](../../report/outline/parts/DAF-10.md#DAF-10.09) | Control points of the four diagnoses compared | 9 | DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.06 | DAF-11.01, DAF-12.02 |
+| [DAF-11.01](../../report/outline/parts/DAF-11.md#DAF-11.01) | Options for existing participants | 10 | DAF-05.02, DAF-10.09 | DAF-01.01, DAF-12.02 |
 | [DAF-11.02](../../report/outline/parts/DAF-11.md#DAF-11.02) | Barriers to entry and displacement | 6 | DAF-03.07, DAF-07.05 | DAF-11.03 |
-| [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03) | Entry models compared | 7 | DAF-11.02 | DAF-11.04 |
-| [DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04) | Labelled case study: the commissioning party's venture analysis | 8 | DAF-07.05, DAF-11.03 | none |
-| [DAF-11.05](../../report/outline/parts/DAF-11.md#DAF-11.05) | What a buyer should ask | 6 | DAF-04.08, DAF-06.04 | none |
-| [DAF-12.01](../../report/outline/parts/DAF-12.md#DAF-12.01) | Scenarios | 6 | DAF-03.02, DAF-06.07, DAF-08.06 | none |
-| [DAF-12.02](../../report/outline/parts/DAF-12.md#DAF-12.02) | Conclusions by confidence | 8 | DAF-10.09, DAF-11.01 | DAF-01.01, DAF-01.02, DAF-12.03 |
-| [DAF-12.03](../../report/outline/parts/DAF-12.md#DAF-12.03) | Reconsideration criteria | 9 | DAF-12.02 | DAF-12.04 |
-| [DAF-12.04](../../report/outline/parts/DAF-12.md#DAF-12.04) | Research agenda | 10 | DAF-12.03 | none |
+| [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03) | Entry models compared | 7 | DAF-11.02 | DAF-11.04, DAF-12.02 |
+| [DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04) | Labelled case study: the commissioning party's venture analysis | 8 | DAF-07.05, DAF-11.03 | DAF-01.01 |
+| [DAF-11.05](../../report/outline/parts/DAF-11.md#DAF-11.05) | What a buyer should ask | 8 | DAF-04.08, DAF-06.03, DAF-06.04 | none |
+| [DAF-12.01](../../report/outline/parts/DAF-12.md#DAF-12.01) | Scenarios | 8 | DAF-03.02, DAF-06.07, DAF-08.06 | none |
+| [DAF-12.02](../../report/outline/parts/DAF-12.md#DAF-12.02) | Conclusions by confidence | 11 | DAF-02.05, DAF-03.02, DAF-03.04, DAF-03.05, DAF-04.04, DAF-04.08, DAF-05.03, DAF-06.03, DAF-06.04, DAF-06.06, DAF-07.01, DAF-10.02, DAF-10.05, DAF-10.07, DAF-10.09, DAF-11.01, DAF-11.03 | DAF-01.01, DAF-01.02, DAF-12.03 |
+| [DAF-12.03](../../report/outline/parts/DAF-12.md#DAF-12.03) | Reconsideration criteria | 12 | DAF-12.02 | DAF-12.04 |
+| [DAF-12.04](../../report/outline/parts/DAF-12.md#DAF-12.04) | Research agenda | 13 | DAF-12.03 | none |
 | [DAF-AP.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01) | Methodology and source hierarchy | 1 | none | none |
 | [DAF-AP.02](../../report/outline/parts/DAF-AP.md#DAF-AP.02) | Data dictionary and reproducibility | 1 | none | none |
-| [DAF-AP.03](../../report/outline/parts/DAF-AP.md#DAF-AP.03) | Validation history and corrections log | 1 | none | none |
-| [DAF-AP.04](../../report/outline/parts/DAF-AP.md#DAF-AP.04) | Compliance, access and privacy notes | 1 | none | none |
+| [DAF-AP.03](../../report/outline/parts/DAF-AP.md#DAF-AP.03) | Validation history and corrections log | 1 | none | DAF-01.01 |
+| [DAF-AP.04](../../report/outline/parts/DAF-AP.md#DAF-AP.04) | Compliance, access and privacy notes | 1 | none | DAF-01.01 |
 | [DAF-AP.05](../../report/outline/parts/DAF-AP.md#DAF-AP.05) | Sponsor and vendor reference profiles | 1 | none | none |
 | [DAF-AP.06](../../report/outline/parts/DAF-AP.md#DAF-AP.06) | Legal and regulatory reference | 1 | none | none |
 | [DAF-AP.07](../../report/outline/parts/DAF-AP.md#DAF-AP.07) | Model documentation | 1 | none | none |
@@ -94,12 +94,15 @@ Dependencies are declared on outline items in `report/canonical/outline/` and li
 ## Waves
 
 - **Wave 1** (15 chapters): DAF-02.01, DAF-02.02, DAF-02.03, DAF-02.05, DAF-04.03, DAF-04.06, DAF-AP.01, DAF-AP.02, DAF-AP.03, DAF-AP.04, DAF-AP.05, DAF-AP.06, DAF-AP.07, DAF-AP.08, DAF-AP.09
-- **Wave 10** (1 chapters): DAF-12.04
+- **Wave 10** (1 chapters): DAF-11.01
+- **Wave 11** (1 chapters): DAF-12.02
+- **Wave 12** (3 chapters): DAF-01.01, DAF-01.02, DAF-12.03
+- **Wave 13** (1 chapters): DAF-12.04
 - **Wave 2** (9 chapters): DAF-02.04, DAF-03.01, DAF-03.03, DAF-03.05, DAF-04.01, DAF-04.04, DAF-08.01, DAF-09.01, DAF-09.02
-- **Wave 3** (20 chapters): DAF-02.06, DAF-03.02, DAF-03.04, DAF-03.06, DAF-03.07, DAF-03.08, DAF-04.02, DAF-04.05, DAF-05.01, DAF-05.02, DAF-06.01, DAF-06.05, DAF-07.02, DAF-07.04, DAF-08.02, DAF-08.03, DAF-08.04, DAF-08.06, DAF-09.04, DAF-10.08
-- **Wave 4** (13 chapters): DAF-04.07, DAF-04.08, DAF-05.03, DAF-05.05, DAF-05.07, DAF-06.02, DAF-06.06, DAF-07.01, DAF-07.03, DAF-08.05, DAF-09.06, DAF-09.07, DAF-10.01
-- **Wave 5** (13 chapters): DAF-05.04, DAF-06.03, DAF-06.04, DAF-06.07, DAF-07.05, DAF-08.07, DAF-09.03, DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.05, DAF-10.06, DAF-10.07
-- **Wave 6** (6 chapters): DAF-05.06, DAF-09.05, DAF-10.09, DAF-11.02, DAF-11.05, DAF-12.01
-- **Wave 7** (2 chapters): DAF-11.01, DAF-11.03
-- **Wave 8** (2 chapters): DAF-11.04, DAF-12.02
-- **Wave 9** (3 chapters): DAF-01.01, DAF-01.02, DAF-12.03
+- **Wave 3** (14 chapters): DAF-03.02, DAF-03.04, DAF-03.06, DAF-03.07, DAF-03.08, DAF-04.02, DAF-05.01, DAF-05.02, DAF-06.01, DAF-06.05, DAF-07.02, DAF-07.04, DAF-08.03, DAF-08.06
+- **Wave 4** (10 chapters): DAF-04.05, DAF-04.08, DAF-05.03, DAF-05.05, DAF-06.06, DAF-07.03, DAF-08.05, DAF-09.04, DAF-09.06, DAF-09.07
+- **Wave 5** (7 chapters): DAF-04.07, DAF-05.04, DAF-05.07, DAF-06.03, DAF-07.05, DAF-08.02, DAF-09.03
+- **Wave 6** (6 chapters): DAF-02.06, DAF-05.06, DAF-06.02, DAF-08.04, DAF-09.05, DAF-11.02
+- **Wave 7** (5 chapters): DAF-06.04, DAF-06.07, DAF-07.01, DAF-10.01, DAF-11.03
+- **Wave 8** (10 chapters): DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.05, DAF-10.06, DAF-10.07, DAF-10.08, DAF-11.04, DAF-11.05, DAF-12.01
+- **Wave 9** (2 chapters): DAF-08.07, DAF-10.09

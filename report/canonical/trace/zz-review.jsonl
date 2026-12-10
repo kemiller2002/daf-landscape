@@ -1,0 +1,136 @@
+{"ref": "R-CAC-006-F01", "outline_id": "DAF-04.01.02.01", "relation": "supports", "note": "Statute bars banks, advisers and broker-dealers from sponsoring; routes are an affiliated public charity or a partner sponsor"}
+{"ref": "R-CAC-005-F01", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Separate replay of 151,567 grant rows over 20 sponsors gives 11.2%; the rate used in commissioning-party models"}
+{"ref": "R-COM-054-F06", "outline_id": "DAF-04.05.04.03", "relation": "qualifies", "note": "December deferral works against recipient charities unless a latency commitment exists"}
+{"ref": "R-MIS-202-F01", "outline_id": "DAF-01.01.01.01", "relation": "supports", "note": "Summarised item DAF-02.05.02: Netted FY2024 grants $58.41bn against corrected gross $66.44bn"}
+{"ref": "R-MIS-278-F07", "outline_id": "DAF-01.01.01.02", "relation": "supports", "note": "Summarised item DAF-05.03.01: Top-20 documented defaults: full contact 33.2%, name or fund name 17.2%, choice 5.0%, undocumented 44.6%"}
+{"ref": "R-MIS-083-F02", "outline_id": "DAF-01.01.01.03", "relation": "qualifies", "note": "Summarised item DAF-02.06.01: At community foundations cost follows neither DAF accounts nor DAF assets but total foundation size"}
+{"ref": "R-MIS-245-F04", "outline_id": "DAF-01.01.01.04", "relation": "supports", "note": "Summarised item DAF-03.05.02: Any-link floor 32.2% including a 12.8% hosting-only sponsor; 19 sponsors with $31.56bn name the vendor in their latest return"}
+{"ref": "R-AIN-001-F02", "outline_id": "DAF-01.01.02.01", "relation": "supports", "note": "All repository evidence is public-source: no vendor tests, sponsor interviews, executed contracts or operating data"}
+{"ref": "R-COM-034-F10", "outline_id": "DAF-01.01.02.01", "relation": "supports", "note": "No interview, survey, RFP response, quote or signed engagement exists for any segment"}
+{"ref": "R-AIN-001-F02", "outline_id": "DAF-01.01.02.02", "relation": "supports", "note": "Validation is same-model-family cross-agent checking, not cross-executor reproduction"}
+{"ref": "R-CDP-002-F04", "outline_id": "DAF-01.01.02.02", "relation": "supports", "note": "Research agents and adversarial reviewers are all the same model family; no interviews, logins or outreach"}
+{"ref": "R-COM-005-F04", "outline_id": "DAF-01.01.03.01", "relation": "supports", "note": "Commercial research passes were role-separated agents of one model family; the document states this is not independent validation"}
+{"ref": "R-AIN-001-F10", "outline_id": "DAF-01.01.03.01", "relation": "context", "note": "Commercial-opportunity buyer segments and offers are research hypotheses, not validated demand"}
+{"ref": "R-CAC-002-F01", "outline_id": "DAF-01.01.03.02", "relation": "supports", "note": "Owner-approved direction includes change-driven re-vetting within a 180-day validity policy and no proprietary charity payment network"}
+{"ref": "R-MIS-161-F10", "outline_id": "DAF-10.03.02.03", "relation": "supports", "note": "Nonprofits are price-takers: they neither choose the sponsor nor pay it, so sponsor revenue does not depend on them."}
+{"ref": "R-CAC-006-F06", "outline_id": "DAF-10.07.01.01", "relation": "contradicts", "note": "Median tail sponsor runs 24 funds, so small programmes are common; technology is not what keeps institutions out."}
+{"ref": "R-MIS-156-F05", "outline_id": "DAF-10.07.01.01", "relation": "contradicts", "note": "One vendor serves 359 sponsors holding $19.9bn, mostly small: small programmes are served by software vendors."}
+{"ref": "R-MIS-189-F02", "outline_id": "DAF-10.07.01.01", "relation": "qualifies", "note": "Portal vendor with 373 community foundations: 'unserved' applies at most to staffed outsourcing."}
+{"ref": "R-MIS-150-F02", "outline_id": "DAF-11.01.01.02", "relation": "supports", "note": "Research run assigns guardrail posture to disclosure by consent."}
+{"ref": "R-MIS-150-F03", "outline_id": "DAF-11.01.01.02", "relation": "supports", "note": "Research run assigns experimental posture to an open grant record and guardrail to agent submission."}
+{"ref": "R-MIS-171-F05", "outline_id": "DAF-11.01.03.01", "relation": "qualifies", "note": "Enrolment for electronic payment is separate for each sponsor."}
+{"ref": "R-MIS-241-F02", "outline_id": "DAF-12.02.01.01", "relation": "supports", "note": "Period-aligned FY2024: big four hold 52.2% of DAF assets."}
+{"ref": "R-MIS-227-F01", "outline_id": "DAF-12.02.02.01", "relation": "supports", "note": "Pooled gross and netted payout by tier."}
+{"ref": "R-MIS-206-F02", "outline_id": "DAF-12.02.02.01", "relation": "supports", "note": "Three micro-account processors hold 76.2% of corrected FY2024 accounts."}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-12.02.03.01", "relation": "supports", "note": "Periodic universal re-review is a hypothetical baseline, not observed practice."}
+{"ref": "R-MIS-241-F04", "outline_id": "DAF-12.02.03.01", "relation": "qualifies", "note": "No cross-sectional sign that asset-linked fees depress payout."}
+{"ref": "R-MIS-278-F09", "outline_id": "DAF-12.03.01.01", "relation": "context", "note": "Re-check records that direction on donor-contact defaults is open; trigger partly met."}
+{"ref": "R-MIS-136-F04", "outline_id": "DAF-12.04.01.01", "relation": "context", "note": "Example of a conclusion resting on desk reading that counsel should test."}
+{"ref": "R-MIS-203-F02", "outline_id": "DAF-10.02.02.03", "relation": "supports", "note": "One workplace intermediary reclassified point-of-donation accounts as not DAF without any rule change."}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.01.02.01", "relation": "supports", "note": "Periodic universal re-review is a hypothetical baseline, so the review-effort outcome is not observed."}
+{"ref": "R-MIS-161-F02", "outline_id": "DAF-10.01.02.01", "relation": "supports", "note": "Payout effect on servicer revenue is an incentive, not a measured outcome."}
+{"ref": "R-MIS-211-F03", "outline_id": "DAF-12.03.01.01", "relation": "supports", "note": "No large sponsor lines out inter-sponsor grants; a published netted series would be an observable change."}
+{"ref": "R-MIS-236-F01", "outline_id": "DAF-12.03.01.01", "relation": "supports", "note": "No sponsor of eight publishes an outbound procedure; publication by a top-ten sponsor is an observable change."}
+{"ref": "R-CDP-022-F02", "outline_id": "DAF-12.04.01.01", "relation": "supports", "note": "Auditor acceptance of change-driven checking is untested."}
+{"ref": "R-MIS-183-F01", "outline_id": "DAF-12.04.01.01", "relation": "supports", "note": "No vendor publishes a scoped assurance report; primary requests would be needed."}
+{"ref": "R-COM-015-F06", "outline_id": "DAF-03.03.04.02", "relation": "supports", "note": "Archetype medians: nine faith federations, median $647m and 1,045 accounts, opex 149 bps"}
+{"ref": "R-CAC-018-F02", "outline_id": "DAF-03.03.04.02", "relation": "supports", "note": "134 university and hospital DAF sponsors in the panel hold 2,882 accounts in total"}
+{"ref": "R-COM-050-F08", "outline_id": "DAF-04.02.01.03", "relation": "supports", "note": "No 31 December deadline for paying a grant; time-critical are completed-gift dating and accepting contributions; research reading, not counsel"}
+{"ref": "R-MIS-096-F03", "outline_id": "DAF-04.02.01.03", "relation": "supports", "note": "Compiler sample: 57% of contributions arrive in Q4 against 32% of grants"}
+{"ref": "R-ZBE-007-F03", "outline_id": "DAF-04.02.01.04", "relation": "supports", "note": "Blocking and reject reports due within 10 business days, annual report, 10-year records; sponsor-held mandates"}
+{"ref": "R-TEV-009-F06", "outline_id": "DAF-04.02.01.04", "relation": "context", "note": "Proposed control: funds involving a blocked person must be blocked or rejected and reported, not returned to the fund; needs counsel"}
+{"ref": "R-EDU-002-F01", "outline_id": "DAF-04.02.02.03", "relation": "supports", "note": "Repository lacks research on excess business holdings, closely held business gifts, real-estate terms, Forms 8283/8282 and appraisal rules"}
+{"ref": "R-EDU-001-F02", "outline_id": "DAF-04.02.02.04", "relation": "supports", "note": "Self-rated thin areas include due diligence on contributed assets, valuation and appraisal, asset liquidation and custody"}
+{"ref": "R-EDU-001-F02", "outline_id": "DAF-04.03.01.04", "relation": "supports", "note": "Self-rated thin areas include asset liquidation, valuation and custody"}
+{"ref": "R-CAC-042-F02", "outline_id": "DAF-04.04.02.04", "relation": "supports", "note": "Statute defines disqualified supporting organisations, excludes them from the safe harbour and imposes expenditure responsibility; donor certification is practice"}
+{"ref": "R-CAC-011-F06", "outline_id": "DAF-04.04.02.04", "relation": "supports", "note": "No statute requires donor certification for supporting-organisation grants; the determination is the sponsor duty"}
+{"ref": "R-MIS-106-F05", "outline_id": "DAF-04.04.02.05", "relation": "supports", "note": "41 of 70 sponsor-years describe equivalency determination or expenditure responsibility, covering 94.7% of foreign dollars"}
+{"ref": "R-MIS-085-F12", "outline_id": "DAF-04.04.02.05", "relation": "supports", "note": "Expenditure-responsibility cases rare at nationals; one community foundation reports 308 non-equivalent foreign recipients"}
+{"ref": "R-MIS-274-F06", "outline_id": "DAF-04.04.02.05", "relation": "qualifies", "note": "Private operating foundations need no expenditure responsibility"}
+{"ref": "R-MIS-044-F03", "outline_id": "DAF-04.04.02.06", "relation": "supports", "note": "Of top-15 sponsors, 2 follow the notice, 5 bar binding pledges, 8 unknown"}
+{"ref": "R-MIS-044-F01", "outline_id": "DAF-04.04.02.06", "relation": "context", "note": "2017 notice permitting a grant to satisfy a pledge under conditions not superseded as of 2026-11-19"}
+{"ref": "R-CAD-014-F03", "outline_id": "DAF-06.04.02.04", "relation": "supports", "note": "Tokenised samples remain personal data under state privacy laws covering nonprofits; GLBA probably does not bind a charity sponsor directly"}
+{"ref": "R-AIN-043-F04", "outline_id": "DAF-06.04.02.04", "relation": "context", "note": "Applicability map lists GLBA Safeguards among requirements read as not applying; not legal advice"}
+{"ref": "R-MIS-308-F06", "outline_id": "DAF-06.04.02.05", "relation": "supports", "note": "State breach registers list parent firms, not DAF sponsors"}
+{"ref": "R-MIS-015-F06", "outline_id": "DAF-06.04.02.05", "relation": "supports", "note": "No register entry in two states names a charitable or DAF entity"}
+{"ref": "R-MIS-015-F13", "outline_id": "DAF-06.04.02.05", "relation": "supports", "note": "Registers cannot show whether DAF donor records were inside breached parent or vendor systems"}
+{"ref": "R-MIS-118-F05", "outline_id": "DAF-06.04.02.05", "relation": "supports", "note": "2020 vendor ransomware: SEC $3m, 49 AGs plus DC $49.5m, FTC order, California $6.75m"}
+{"ref": "R-CAC-008-F03", "outline_id": "DAF-06.04.02.06", "relation": "supports", "note": "One ledger vendor states daily backups, a 24-hour recovery point and an 8-hour recovery time"}
+{"ref": "R-MIS-098-F01", "outline_id": "DAF-01.01.01.05", "relation": "supports", "note": "Summarised item DAF-07.01.01: median published community-foundation fee 100/100/67 basis points"}
+{"ref": "R-CAD-011-F03", "outline_id": "DAF-01.01.01.06", "relation": "supports", "note": "Summarised item DAF-04.08.01: every cutover found froze operations, 4 days to about 5.5 weeks; all six notices required credential resets"}
+{"ref": "R-CDP-030-F04", "outline_id": "DAF-01.01.01.06", "relation": "supports", "note": "Summarised item DAF-04.08.01: freezes of 3.5 to about 9 weeks at four foundations and one national"}
+{"ref": "R-MIS-236-F01", "outline_id": "DAF-01.01.01.07", "relation": "supports", "note": "Summarised item DAF-06.03.02: no sponsor of eight reviewed publishes an outbound transfer procedure or history-export right"}
+{"ref": "R-MIS-183-F01", "outline_id": "DAF-01.01.01.08", "relation": "supports", "note": "Summarised item DAF-06.04.01: none of 13 vendors publishes a scoped SOC report; five state SOC 2 Type 2 without period or scope"}
+{"ref": "R-MIS-156-F04", "outline_id": "DAF-01.01.01.09", "relation": "supports", "note": "Summarised item DAF-03.02.01: three largest sponsors hold 45.5% of FY2024 assets"}
+{"ref": "R-MIS-111-F02", "outline_id": "DAF-01.01.01.09", "relation": "supports", "note": "Summarised item DAF-03.02.01: top 50 hold 83.1-85.5% of assets"}
+{"ref": "R-MIS-140-F05", "outline_id": "DAF-01.01.01.10", "relation": "supports", "note": "Summarised item DAF-04.04.03: core exception union 7.76% of lines and 11.61% of dollars; a screen, not observed review"}
+{"ref": "R-MIS-188-F06", "outline_id": "DAF-08.01.01.03", "relation": "supports", "note": "Licence requires ceasing all use on termination with no retention carve-out, while reliance is conditioned on a retained record"}
+{"ref": "R-MIS-191-F04", "outline_id": "DAF-08.01.01.03", "relation": "supports", "note": "Public sample report meets the listing condition but shows gaps on its face"}
+{"ref": "R-CAC-012-F05", "outline_id": "DAF-08.01.01.03", "relation": "context", "note": "Source states the reliance procedure itself is unchanged by the 2026 group-exemption procedure"}
+{"ref": "R-ZBE-007-F03", "outline_id": "DAF-08.02.02.03", "relation": "supports", "note": "Blocking and reject reports due within 10 business days, annual report, 10-year records under 31 CFR 501"}
+{"ref": "R-TEV-009-F06", "outline_id": "DAF-08.02.02.03", "relation": "context", "note": "Proposed control: funds involving a blocked person must be blocked or rejected and reported, not recalled to the fund; application to DAFs unconfirmed"}
+{"ref": "R-MIS-308-F06", "outline_id": "DAF-08.07.01.02", "relation": "supports", "note": "State breach registers list parent firms, not DAF sponsors"}
+{"ref": "R-MIS-015-F06", "outline_id": "DAF-08.07.01.02", "relation": "supports", "note": "No entry in two state registers names a charitable or DAF entity"}
+{"ref": "R-MIS-015-F13", "outline_id": "DAF-08.07.01.02", "relation": "qualifies", "note": "Registers cannot show whether DAF donor records were inside breached parent or vendor systems"}
+{"ref": "R-MIS-244-F08", "outline_id": "DAF-08.07.01.03", "relation": "supports", "note": "Filed DAF value $238.0m (TY2020) to $10.10bn (TY2021) on $9.86bn of contributions"}
+{"ref": "R-MIS-130-F04", "outline_id": "DAF-08.07.01.03", "relation": "supports", "note": "Over $10bn reported against $8.5m paid out; state bar and suit in 2026; allegations not adjudicated"}
+{"ref": "R-MIS-136-F06", "outline_id": "DAF-08.07.03.03", "relation": "context", "note": "Sanctions record: no civil penalty 2021–2026 names a charity or donor platform"}
+{"ref": "R-MIS-015-F13", "outline_id": "DAF-08.07.03.03", "relation": "context", "note": "Breach registers cannot show DAF donor-data exposure"}
+{"ref": "R-MIS-161-F12", "outline_id": "DAF-10.01.02.03", "relation": "supports", "note": "Summary classification table of the first diagnostic run."}
+{"ref": "R-MIS-161-F09", "outline_id": "DAF-10.01.02.03", "relation": "supports", "note": "Donor switching run: structural at the legal layer, mixed operationally."}
+{"ref": "R-MIS-150-F01", "outline_id": "DAF-10.01.02.03", "relation": "supports", "note": "Later run: community-foundation cost gap classified mixed, leaning structural."}
+{"ref": "R-MIS-150-F03", "outline_id": "DAF-10.01.02.03", "relation": "supports", "note": "Later run: absence of an open grant-request standard classed as a coordination gap."}
+{"ref": "R-MIS-020-F04", "outline_id": "DAF-10.02.02.04", "relation": "supports", "note": "Implied average grant halves once inter-sponsor grants are removed."}
+{"ref": "R-MIS-080-F06", "outline_id": "DAF-10.02.02.04", "relation": "supports", "note": "Keeping DAF-to-DAF grants roughly doubles one sector share."}
+{"ref": "R-MIS-115-F03", "outline_id": "DAF-10.02.02.04", "relation": "supports", "note": "Gross grants overstate the share of individual giving."}
+{"ref": "R-MIS-209-F03", "outline_id": "DAF-10.02.02.04", "relation": "supports", "note": "Account total should not be used alone for per-account averages or growth."}
+{"ref": "R-MIS-211-F03", "outline_id": "DAF-10.02.03.02", "relation": "supports", "note": "No large sponsor lines out inter-sponsor grants in 57 returns read."}
+{"ref": "R-MIS-227-F01", "outline_id": "DAF-10.02.03.02", "relation": "supports", "note": "Pooled gross and netted payout by netting tier."}
+{"ref": "R-MIS-117-F01", "outline_id": "DAF-10.03.02.04", "relation": "supports", "note": "Identity and data issues are 15 of 34 coded nonprofit complaint rows."}
+{"ref": "R-MIS-269-F08", "outline_id": "DAF-10.03.02.04", "relation": "supports", "note": "Identity and data issues are 16 of 48 coded nonprofit-side rows."}
+{"ref": "R-MIS-150-F02", "outline_id": "DAF-10.03.03.02", "relation": "supports", "note": "Research run: donor-contact default classed mixed leaning habit; posture guardrail."}
+{"ref": "R-MIS-278-F07", "outline_id": "DAF-10.03.03.02", "relation": "qualifies", "note": "Re-check: neither 'most pass' nor 'most withhold' holds at the top twenty."}
+{"ref": "R-FIS-003-F06", "outline_id": "DAF-10.04.02.03", "relation": "supports", "note": "2026 migration: two-week blackout, history limited to 2024 to 2026, adviser new accounts blocked."}
+{"ref": "R-CDP-030-F04", "outline_id": "DAF-10.04.02.03", "relation": "supports", "note": "Dated freezes of about 3.5 and 9 weeks at two community foundations."}
+{"ref": "R-MIS-236-F01", "outline_id": "DAF-10.04.03.02", "relation": "supports", "note": "No sponsor of eight publishes an outbound procedure or history-export right."}
+{"ref": "R-MIS-242-F08", "outline_id": "DAF-10.04.03.02", "relation": "supports", "note": "No outbound policy at 12 of 12 sponsors read."}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.03.02", "relation": "supports", "note": "Adversarial review: universal 180-day human review is a hypothetical baseline that typical sponsors do not perform."}
+{"ref": "R-MIS-132-F08", "outline_id": "DAF-10.06.02.04", "relation": "supports", "note": "985 of 1,512 sponsors list no Part VII-B contractor in any year."}
+{"ref": "R-MIS-083-F04", "outline_id": "DAF-10.06.02.04", "relation": "supports", "note": "Affiliate- and zero-staff sponsors report 84% less operating cost than own-staff sponsors at equal scale."}
+{"ref": "R-MIS-229-F05", "outline_id": "DAF-10.06.03.02", "relation": "supports", "note": "Absence from Part VII-B is uninformative for software and hosting."}
+{"ref": "R-ROOT-061-F08", "outline_id": "DAF-10.06.03.02", "relation": "qualifies", "note": "One administrator relationship is disclosed in audit and return."}
+{"ref": "R-MIS-241-F04", "outline_id": "DAF-10.07.03.02", "relation": "qualifies", "note": "Cross-section gives no sign that asset-fee linkage depresses payout."}
+{"ref": "R-MIS-161-F02", "outline_id": "DAF-10.07.03.02", "relation": "qualifies", "note": "That payout reduces servicer revenue is an incentive, not a measured effect."}
+{"ref": "R-CDP-005-F01", "outline_id": "DAF-10.08.01.03", "relation": "supports", "note": "A fixed re-check cycle is a sponsor or platform policy choice, not a legal requirement."}
+{"ref": "R-MIS-161-F04", "outline_id": "DAF-10.08.01.03", "relation": "supports", "note": "Grants to listed public charities are excepted and grantors may rely on the published list."}
+{"ref": "R-MIS-044-F03", "outline_id": "DAF-10.08.01.04", "relation": "supports", "note": "Practice on pledge payments is split across thirty gift offices."}
+{"ref": "R-MIS-161-F12", "outline_id": "DAF-10.08.01.04", "relation": "qualifies", "note": "Classification table: year-end timing structural, handling habit; cheques mixed leaning habit."}
+{"ref": "R-MIS-150-F03", "outline_id": "DAF-10.08.02.03", "relation": "supports", "note": "No open multi-sponsor grant-request standard; classed a coordination gap no single sponsor has a financial reason to close."}
+{"ref": "R-CDP-014-F07", "outline_id": "DAF-10.09.01.03", "relation": "supports", "note": "Only an adopted standard would create a network effect; incumbents have no reason to adopt one."}
+{"ref": "R-MIS-024-F04", "outline_id": "DAF-10.09.01.03", "relation": "supports", "note": "No sponsor, intermediary, standards body or regulator has reviewed or adopted the draft schema."}
+{"ref": "R-MIS-150-F01", "outline_id": "DAF-11.01.01.03", "relation": "supports", "note": "Cost gap classed mixed leaning structural; back office experimental, system-of-record migration strategic."}
+{"ref": "R-CAC-002-F01", "outline_id": "DAF-11.01.01.04", "relation": "supports", "note": "Owner approved twelve strategic decisions including change-driven re-vetting within a 180-day validity policy."}
+{"ref": "R-CAC-027-F01", "outline_id": "DAF-11.01.01.04", "relation": "supports", "note": "Change-triggered renewal within a 180-day ceiling became the governing configuration."}
+{"ref": "R-CDP-014-F07", "outline_id": "DAF-11.01.02.03", "relation": "supports", "note": "Only an adopted standard creates a network effect; incumbents have no reason to adopt one and no body sponsors it."}
+{"ref": "R-MIS-183-F01", "outline_id": "DAF-11.05.01.02", "relation": "supports", "note": "None of 13 vendors publishes a scoped report; five state a type without period or scope."}
+{"ref": "R-DOC-007-F02", "outline_id": "DAF-11.05.01.02", "relation": "supports", "note": "Diligence must establish entity and system in scope, period and opinion."}
+{"ref": "R-CAD-011-F12", "outline_id": "DAF-11.05.01.03", "relation": "supports", "note": "No vendor publishes history-depth commitments or reconciliation proofs."}
+{"ref": "R-FIS-003-F06", "outline_id": "DAF-11.05.01.03", "relation": "supports", "note": "2026 cutover: two-week blackout, history limited to 2024 to 2026."}
+{"ref": "R-ROOT-046-F04", "outline_id": "DAF-11.05.01.03", "relation": "supports", "note": "Proposed acceptance test: reconstruct at least five years of history reconciled to the ledger."}
+{"ref": "R-ROOT-043-F02", "outline_id": "DAF-11.05.01.04", "relation": "context", "note": "Twelve diligence tests defined by the research; none executed against a provider."}
+{"ref": "R-MIS-098-F01", "outline_id": "DAF-12.02.01.02", "relation": "supports", "note": "34 schedules, 43.0% of assets; medians 100/100/67 basis points."}
+{"ref": "R-CAD-011-F03", "outline_id": "DAF-12.02.01.03", "relation": "supports", "note": "Grant holds from 4 days to several weeks at named cutovers."}
+{"ref": "R-CDP-030-F04", "outline_id": "DAF-12.02.01.03", "relation": "supports", "note": "Freezes of about 3.5 and 9 weeks."}
+{"ref": "R-MIS-236-F01", "outline_id": "DAF-12.02.01.04", "relation": "supports", "note": "None of eight sponsors publishes an outbound procedure or export right."}
+{"ref": "R-MIS-242-F08", "outline_id": "DAF-12.02.01.04", "relation": "supports", "note": "No outbound policy at 12 of 12."}
+{"ref": "R-MIS-183-F01", "outline_id": "DAF-12.02.01.05", "relation": "supports", "note": "None of 13 vendors publishes a scoped report."}
+{"ref": "R-MIS-278-F07", "outline_id": "DAF-12.02.02.02", "relation": "supports", "note": "Top-20 defaults: 33.2% full contact, 17.2% withholding, 44.6% undocumented."}
+{"ref": "R-MIS-245-F04", "outline_id": "DAF-12.02.02.03", "relation": "supports", "note": "Governing reading of the vendor's share by evidence tier."}
+{"ref": "R-MIS-153-F01", "outline_id": "DAF-12.02.02.04", "relation": "supports", "note": "Core proxy 7.41% of lines and 10.96% of dollars."}
+{"ref": "R-MIS-140-F05", "outline_id": "DAF-12.02.02.04", "relation": "supports", "note": "After refinements 7.76% of lines and 11.61% of dollars."}
+{"ref": "R-MIS-275-F10", "outline_id": "DAF-AP.04.01.02", "relation": "supports", "note": "A script's user-agent disclosed the project name to an outside service."}
+{"ref": "R-MIS-279-F10", "outline_id": "DAF-AP.04.01.02", "relation": "supports", "note": "Hosts logged as robots-blocked were refusing the user-agent with 403."}
+{"ref": "R-CAC-107-F01", "outline_id": "DAF-AP.07.02.02", "relation": "supports", "note": "Volume parameters contradict across the corpus's own models."}
+{"ref": "R-CAC-011-F01", "outline_id": "DAF-AP.07.02.02", "relation": "supports", "note": "Event model: about 183 conventional human minutes per account-year."}
+{"ref": "R-COM-050-F01", "outline_id": "DAF-AP.07.02.02", "relation": "supports", "note": "Servicing model: about 260 conventional minutes, 124 with AI added, 51 after redesign."}
+{"ref": "R-CDP-011-F04", "outline_id": "DAF-AP.07.02.02", "relation": "supports", "note": "AI on residual exceptions is a small part of the modelled saving."}

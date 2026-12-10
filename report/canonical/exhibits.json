@@ -148,7 +148,7 @@
   "method": "Waterfall by evidence tier against the claimed share",
   "format": "waterfall chart",
   "readiness": "ready-with-caveats",
-  "additional_work": "Label the hosting-only tier; reconcile the two internal estimates"
+  "additional_work": "Retitle 'Largest administrator: claim and evidence tiers'. One denominator (FY2024 corrected assets). Four separate bars: vendor's claim; named in latest returns (9.6%); documented link (about 19.4%); hosting-only, one sponsor (12.8%). No bar labelled 'evidenced' or 'confirmed' that sums tiers. Legal review and right of reply before use."
  },
  {
   "id": "EXH-010",
@@ -183,7 +183,7 @@
   "method": "Timeline by segment with destination",
   "format": "timeline",
   "readiness": "ready-with-caveats",
-  "additional_work": "Small counts: show numbers, not percentages"
+  "additional_work": "Three separate columns: change of administrator, change of ledger or system of record, change of donor portal. Show counts, not percentages. Include the national sponsor that changed platform in 2024 and 2026."
  },
  {
   "id": "EXH-012",
@@ -251,7 +251,7 @@
   "method": "Comparison matrix",
   "format": "matrix",
   "readiness": "ready-with-caveats",
-  "additional_work": ""
+  "additional_work": "For any sponsor whose current policies were not read, enter 'not determinable (2026 policies unread)' and the date of the last document read; do not carry forward a rule from a 2024 document as current (GAP-017). Legal review and right of reply before use."
  },
  {
   "id": "EXH-016",
@@ -578,12 +578,16 @@
   "purpose": "Illustrate scale economics",
   "required_data": "Model output grid",
   "sources": [
-   "research/competitive-displacement/data/model-outputs/break-even-grid.csv"
+   "research/competitive-displacement/data/model-outputs/break-even-grid.csv",
+   "R-CAC-100-F02",
+   "R-ZBE-001-F03",
+   "R-COM-019-F01",
+   "R-CDP-016-F02"
   ],
   "method": "Heat map with the label 'modelled; no input measured'",
   "format": "heat map",
-  "readiness": "ready-with-caveats",
-  "additional_work": "Regenerate from the governing zero-based model"
+  "readiness": "needs-research",
+  "additional_work": "Rebuild as a range across the named models (rebuilt zero-based $0.33bn; zero-based operational $1.85bn to $2.85bn; capital-minimisation $1.44bn to $2.65bn; displacement $1.92bn) with a second panel for $100,000 mean balances ($1.6bn to $9.8bn). Label every bar 'model output'; show price, mean balance and sponsor count as inputs. Do not regenerate from one model as 'governing' (CON-027, GAP-020)."
  },
  {
   "id": "EXH-036",
@@ -650,7 +654,7 @@
   "method": "Table: practice, basis found, who could change it",
   "format": "table",
   "readiness": "ready-with-caveats",
-  "additional_work": "Compile from mapped findings"
+  "additional_work": "Replace the two-way title with 'Structural constraint, habit or mixed'. Add columns 'who says so' (statute text, research desk reading, commissioning-party package) and 'reviewed by counsel: no' on every row. Remove the 180-day re-verification row. Carry each classification's confidence (GAP-016)."
  },
  {
   "id": "EXH-040",
@@ -663,8 +667,8 @@
   "sources": [],
   "method": "Leverage-by-tractability grid",
   "format": "quadrant chart",
-  "readiness": "ready-with-caveats",
-  "additional_work": "Derive after chapters 10.02-10.07 are drafted"
+  "readiness": "needs-research",
+  "additional_work": "Replace the quadrant chart with a table: candidate control point, owner, reversible or not, who must act with it, benefit to the commissioning party (yes/no), evidence state. Four diagnoses only. No unscored axes and no ranking numbers."
  },
  {
   "id": "EXH-041",

@@ -25,10 +25,10 @@
 - Community foundations as institutions
 - Faith-based and single-issue sponsors
 - Workplace and corporate giving
-- Institutions as buyers
+- How institutions decide
 - Professional education and credentials
 
-**Estimated length:** 6,900 words.
+**Estimated length:** 6,600 words.
 
 <a id="DAF-09.01"></a>
 
@@ -66,7 +66,7 @@
 
 **Expected findings and arguments:**
 
-- Sponsors do not publish donor demographics
+- No donor demographics published by a sponsor were found in the documents read
 - Survey evidence is from convenience samples, some sponsor-funded
 
 **Evidence strength:** low (3 high, 2 medium-high, 9 medium, 1 low-medium). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
@@ -85,15 +85,15 @@
 
 <a id="DAF-09.01.01.01"></a>
 
-#### DAF-09.01.01.01 — Sponsors do not publish donor demographics
+#### DAF-09.01.01.01 — No donor demographics published by a sponsor were found in the documents read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Who holds DAFs', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sponsors do not publish donor demographics
+- What evidence supports, qualifies or contradicts the claim: No donor demographics published by a sponsor were found in the documents read
 
-**Claim class:** fact. **Evidence strength:** low (2 medium).
+**Claim class:** observation. **Evidence strength:** low (2 medium).
 
 **Supporting research:**
 
@@ -155,7 +155,7 @@
 
 **Expected findings and arguments:**
 
-- The median account pays out about 9% over three years, far below the aggregate rate
+- The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate
 - Much of the gap between median account and aggregate payout is unexplained
 
 **Evidence strength:** medium (1 high, 6 medium-high, 12 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -175,15 +175,15 @@
 
 <a id="DAF-09.01.02.01"></a>
 
-#### DAF-09.01.02.01 — The median account pays out about 9% over three years, far below the aggregate rate
+#### DAF-09.01.02.01 — The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'How donors behave', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The median account pays out about 9% over three years, far below the aggregate rate
+- What evidence supports, qualifies or contradicts the claim: The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate
 
-**Claim class:** fact. **Evidence strength:** medium (1 high, 6 medium-high, 6 medium).
+**Claim class:** industry-claim. **Evidence strength:** medium (1 high, 6 medium-high, 6 medium).
 
 **Supporting research:**
 
@@ -217,6 +217,10 @@
 - R-MIS-102-F04 (qualifies): Fidelity reports that 42% of each contributed $100 is granted within one year and 73% within five (FIFO basis, 2025); about 64% of grants are designated 'where needed most', 95-96% carry the donor's name and 54.3% of 2025 grants by count went to the donor's h…
 - R-MIS-287-F04 (qualifies): DAFRC's account-level study (9% median account payout, 15% for accounts that made grants, 18% mean, 22% inactive in 2020-22) sampled just over 50,000 accounts at 111 programmes (83 community foundations, 15 nationals, 13 religious) against 685,120 panel accou…
 - R-ROOT-019-F03 (qualifies): DAFRC's 3.59m FY2024 accounts are a national sponsor account tally dominated by donation processors, not 3.59m independent invested DAFs or a software TAM; the aggregate FY2024 payout (25.2%) is not the median account's payout; the '22% of accounts made no gr…
+
+**Research limitations:** One voluntary sample, mostly community foundations, against several hundred thousand non-processor accounts; denominator unstated; fund-level data do not exist in public filings. Stated once at DAF-02.05.04.02 (GAP-011).
+
+**Depends on:** [DAF-02.05.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.04.02)
 
 <a id="DAF-09.01.02.02"></a>
 
@@ -278,7 +282,7 @@
 - Line-for-line ports of sponsor calculator formulas; repo 2026 tax engine
 - Sponsor pages; repo recomputation; validation wave 33B
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-035](../../evidence/contradictory-evidence.md#CON-035) (disclosed).
 
 - R-MIS-044-F12 (qualifies): Sponsor text pages do not overstate small-donor eligibility (every fully read top-10 sponsor except Morgan Stanley GIFT states DAF gifts are outside the $1,000/$2,000 deduction), but AEF's worked bunching table omits the direct-gift deduction from its baselin…
 
@@ -353,6 +357,8 @@
 
 - R-MIS-314-F04 (qualifies): Tax pages at sponsors ranked 11-25: of 58 audited statements 18 correct, 13 outdated, 1 arithmetic error, 10 ambiguous against 2026 law; one sponsor's tax calculator overstates savings by 7-69% in hand-checked cases; DonorsTrust's guide predates the 4 July 20…
 
+**Research limitations:** Two bases for the rank 11–25 tax-page audit (42 classified findings; 58 audited statements) carry the same result counts and are registered as a contradiction; state the base used. Errors were recorded, not reported to sponsors. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-09.02"></a>
 
 ## DAF-09.02 — Advisers and wealth firms
@@ -390,7 +396,7 @@
 **Expected findings and arguments:**
 
 - Policies on adviser pay from charitable assets range from nothing to 200 basis points
-- Sponsors pay wealth firms directly, in the millions of dollars
+- Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 - Advisers are becoming the investment layer of the largest sponsor while running competing programmes
 
 **Evidence strength:** medium-high (10 high, 5 medium-high, 11 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -456,13 +462,13 @@
 
 <a id="DAF-09.02.01.02"></a>
 
-#### DAF-09.02.01.02 — Sponsors pay wealth firms directly, in the millions of dollars
+#### DAF-09.02.01.02 — Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sponsors pay wealth firms directly, in the millions of dollars
+- What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 
 **Claim class:** fact. **Evidence strength:** medium-high (4 high, 1 medium).
 
@@ -487,6 +493,8 @@
 - R-MIS-056-F07 (qualifies): Adviser-related cost lines exist on charity returns without named payees: Morgan Stanley GIFT 'FA commissions and misc.' $2.81m/$1.92m/$2.03m (TY2022–24); Fidelity Charitable 'OTH CHARITABL INV ADVISOR PRGM' $8.18m/$9.98m/$20.67m/$15.62m (FY2022–25); DAFgivin…
 - R-MIS-192-F05 (qualifies): A layer of sponsor-paid intermediary compensation is invisible to donors: Hollencrest receives 5-25 bps of assets it introduces to NPT, Commonwealth receives up to 5 bps revenue share from RCF's administrator, and BMO Family Office charges a flat 0.25% on its…
 - R-MIS-299-F05 (qualifies): Adviser-related expense lines exist at several sponsors: Fidelity 'OTH CHARITABL INV ADVISOR PRGM' $8,178,569, $9,982,465, $20,670,116, $15,615,744 (FY2022-25); DAFgiving360 'COMMISSIONS' $0.47-0.60m; Morgan Stanley GIFT FA commissions $1.9-2.8m (TY2022-24). …
+
+**Research limitations:** Home statement of this finding; DAF-03.08.01.02 cross-refers. The lines are not established as adviser compensation or payment for distribution.
 
 <a id="DAF-09.02.01.03"></a>
 
@@ -533,14 +541,15 @@
 **Expected findings and arguments:**
 
 - Wealth firms offer DAFs through captive sponsors or white-label programmes
-- One large firm's private sponsor is opaque in public data
+- One large firm's private sponsor is undisclosed in the documents read
 - Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only
+- Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread
 
 **Evidence strength:** medium (7 high, 16 medium-high, 9 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** A reported asset figure for one firm's programme is unverifiable.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 
 <a id="DAF-09.02.02.01"></a>
 
@@ -589,15 +598,15 @@
 
 <a id="DAF-09.02.02.02"></a>
 
-#### DAF-09.02.02.02 — One large firm's private sponsor is opaque in public data
+#### DAF-09.02.02.02 — One large firm's private sponsor is undisclosed in the documents read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Wealth-firm programmes', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One large firm's private sponsor is opaque in public data
+- What evidence supports, qualifies or contradicts the claim: One large firm's private sponsor is undisclosed in the documents read
 
-**Claim class:** fact. **Evidence strength:** medium (1 high, 4 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 4 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -639,6 +648,22 @@
 
 - Form 990 Part VII-B e-file XML, CY2024 to FYE 2025-06; SEI row at lines 179-181
 - PNC release 2021-03-08
+
+<a id="DAF-09.02.02.04"></a>
+
+#### DAF-09.02.02.04 — Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread
+
+**Claim class:** observation. **Evidence strength:** low (no finding-level rows).
+
+**Research limitations:** A comparison table for an institution choosing a sponsor of record can be compiled from findings already mapped to DAF-07.01, DAF-09.02.01, DAF-05.03.01 and DAF-08.04.02; no term is inferred where it was not read.
+
+**Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 
 <a id="DAF-09.02.03"></a>
 
@@ -782,7 +807,7 @@
 
 **Expected findings and arguments:**
 
-- At the tail, cost of DAF administration exceeds realised DAF fees
+- Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 - DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead
 
 **Evidence strength:** medium (3 high, 3 medium-high, 13 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -793,15 +818,15 @@
 
 <a id="DAF-09.03.01.01"></a>
 
-#### DAF-09.03.01.01 — At the tail, cost of DAF administration exceeds realised DAF fees
+#### DAF-09.03.01.01 — Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Economics and operations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: At the tail, cost of DAF administration exceeds realised DAF fees
+- What evidence supports, qualifies or contradicts the claim: Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 
-**Claim class:** estimate. **Evidence strength:** medium (3 medium, 5 low-medium).
+**Claim class:** estimate. **Evidence strength:** low-medium (3 medium, 5 low-medium).
 
 **Supporting research:**
 
@@ -826,6 +851,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-064-F03 (qualifies): Applying the median published tail schedule to 603 usable tail CFs, 66.7% run DAFs below rule-A allocated cost, 73.1% below rule-G cost (n=579) and 24.9% below the admin-only floor; in aggregate the fee recovers a median 0.58 of rule-A cost, 0.36 of rule-G co…
+
+**Research limitations:** Fees cover 36% to 58% of fully allocated cost and more than the administration-only cost at the median schedule; the asset and grant rules load non-DAF activity onto DAFs, so loss shares are upper-leaning. Realised fee is $49.4m on $6.10bn with an observed floor of $3.2m (GAP-019).
 
 <a id="DAF-09.03.01.02"></a>
 
@@ -895,7 +922,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 5 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 5 medium-high).
 
 **Supporting research:**
 
@@ -965,7 +992,7 @@
 - DAFRC panel with corrections
 - OJC Fund Schedule I line caches; BMF
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists
 
 <a id="DAF-09.04.01.01"></a>
 
@@ -1013,6 +1040,10 @@
 - R-MIS-256-F11 (contradicts): Faith segment: 186 sponsors hold $20.18bn of DAF assets (FY2024) with no common platform; NCF's $5.46bn and The Signatry's $0.40bn are DAFRC-imputed values; five pass-through sponsors made about $4.378bn of FY2024 DAF grants, of which PayPal Giving Fund's (69…
 - R-MIS-258-F10 (qualifies): JCF New York reports IT expense of $478,777 / $479,026 (FY6/2024, FY6/2025) with no technology vendor in Part VII-B; of eight faith-sponsor platforms claimed resolved, wave 20 re-confirmed three (HJCF, CCF Memphis, Knights of Columbus) and four sites returned…
 
+**Research limitations:** The platform-ownership finding is stated once at DAF-03.06.01.01. Named-party statement: legal review and right of reply required before publication.
+
+**Depends on:** [DAF-03.06.01.01](../../../report/outline/parts/DAF-03.md#DAF-03.06.01.01)
+
 <a id="DAF-09.04.01.02"></a>
 
 #### DAF-09.04.01.02 — Some executives are reported by two related filers
@@ -1023,11 +1054,13 @@
 
 - What evidence supports, qualifies or contradicts the claim: Some executives are reported by two related filers
 
-**Claim class:** fact. **Evidence strength:** medium (1 high).
+**Claim class:** observation. **Evidence strength:** medium (1 high).
 
 **Supporting research:**
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 3. Top 50: latest TY2024 return (top officer), L150–220](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L150-L220) (R-MIS-125-F13, supports, high)
+
+**Research limitations:** No executive is named in the report or its linked evidence (GAP-006).
 
 <a id="DAF-09.05"></a>
 
@@ -1236,6 +1269,10 @@
 - Processor terms and help pages; sponsor policy CSV
 - Processor terms; YourCause stranded-funds page; sponsor policy CSV
 
+**Research limitations:** Cross-reference: the finding is stated in full once, at DAF-05.04.03.01; this item states only what this chapter adds and repeats no figure on a different basis.
+
+**Depends on:** [DAF-05.04.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.04.03.01)
+
 <a id="DAF-09.05.02.02"></a>
 
 #### DAF-09.05.02.02 — A widely quoted decline-rate improvement measures match requests, not charity vetting
@@ -1271,7 +1308,7 @@
 
 <a id="DAF-09.06"></a>
 
-## DAF-09.06 — Institutions as buyers
+## DAF-09.06 — How institutions decide
 
 **Editorial purpose:** Describe how institutions buy DAF services and what is unknown about demand.
 
@@ -1283,9 +1320,11 @@
 **Expected findings and arguments:**
 
 - Who decides
-- Unserved institutions
+- Institutions without a programme
 
 **Estimated length:** 900 words.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 73% for this chapter. No buyer was interviewed (GAP-001, GAP-015).
 
 **Depends on:** [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07)
 
@@ -1306,7 +1345,7 @@
 
 **Evidence strength:** low (2 high, 4 medium-high, 2 medium). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-001](../../planning/research-gaps.md#GAP-001) (critical) No primary interviews with any market participant
+**Additional research required:** [GAP-001](../../planning/research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 
 <a id="DAF-09.06.01.01"></a>
 
@@ -1341,7 +1380,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No buyer was interviewed in any of the research
 
-**Claim class:** fact. **Evidence strength:** low (2 high, 2 medium-high).
+**Claim class:** observation. **Evidence strength:** low (2 high, 2 medium-high).
 
 **Supporting research:**
 
@@ -1359,7 +1398,7 @@
 
 <a id="DAF-09.06.02"></a>
 
-### DAF-09.06.02 — Unserved institutions
+### DAF-09.06.02 — Institutions without a programme
 
 **Editorial purpose:** Report large charities without a visible DAF programme.
 
@@ -1396,7 +1435,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A small share of large education and health charities show a DAF signal
 
-**Claim class:** fact. **Evidence strength:** low-medium (4 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low-medium (4 medium-high, 3 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1460,6 +1499,8 @@
 - R-CAC-006-F03 (qualifies): Education and health institutions are greenfield by count: 3,056 public-charity education/health entities hold >=$100M total assets and only 99 (3%) show any DAF signal (7,233 at >=$10M, 159 with signal); hospitals 11 of 1,459 at >=$100M; higher-education ins…
 - R-CAC-035-F01 (qualifies): Existing education and health DAF sponsors (165-174) hold about 4,000 accounts in total, about 24 each, and their share fell from 1.38% to 1.11%; a count of 600-800 qualified institutions without a DAF is therefore a count of organizations with unmeasured dem…
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All five supporting rows are from those packages.
+
 <a id="DAF-09.06.02.03"></a>
 
 #### DAF-09.06.02.03 — Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
@@ -1470,7 +1511,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
 
-**Claim class:** fact. **Evidence strength:** low-medium (1 high, 1 medium-high).
+**Claim class:** inference. **Evidence strength:** low-medium (1 high, 1 medium-high).
 
 **Supporting research:**
 
@@ -1480,6 +1521,8 @@
 
 - IRC 4966(d)(1); IRS DAF page; public programme pages
 - FDIC BankFind 2025-12-31; NCUA Q2 2026; IAA/COMPLY 2026; OCC
+
+**Research limitations:** Desk legal reading from a commissioning-party package (both supporting rows); forming an affiliated charity is the route the largest programmes took (GAP-016).
 
 <a id="DAF-09.06.02.04"></a>
 
@@ -1523,9 +1566,9 @@
 
 - The credential
 
-**Estimated length:** 600 words.
+**Estimated length:** 300 words.
 
-**Research limitations:** Several documents linked from the education research do not exist in the repository.
+**Research limitations:** The credential was about eleven weeks old at the research date. Three-quarters of supporting rows come from an investigation commissioned by the commissioning party, which also asked whether a firm could use the mark commercially. Several linked documents do not exist in the repository. One reviewer would cut the chapter to one section under DAF-09.02.03. No instructor or author is named (GAP-006).
 
 **Depends on:** [DAF-08.06](../../../report/outline/parts/DAF-08.md#DAF-08.06)
 
@@ -1541,11 +1584,11 @@
 
 **Expected findings and arguments:**
 
-- Nearly half the credential's named experts are sponsor-side, and one wrote the required text
+- Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%
 - Sponsor influence is structurally enabled, not demonstrated
-- The credential shows no measurable commercial value
+- No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
 
-**Evidence strength:** medium (11 high, 13 medium-high, 25 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (11 high, 13 medium-high, 25 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1577,19 +1620,19 @@
 
 **Research limitations:** Several documents linked from the education research do not exist in the repository.
 
-**Additional research required:** [GAP-029](../../planning/research-gaps.md#GAP-029) (optional) Missing education research files
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-029](../../planning/research-gaps.md#GAP-029) (optional) Missing education research files
 
 <a id="DAF-09.07.01.01"></a>
 
-#### DAF-09.07.01.01 — Nearly half the credential's named experts are sponsor-side, and one wrote the required text
+#### DAF-09.07.01.01 — Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The credential', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Nearly half the credential's named experts are sponsor-side, and one wrote the required text
+- What evidence supports, qualifies or contradicts the claim: Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%
 
-**Claim class:** fact. **Evidence strength:** medium (3 high, 3 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low-medium (3 high, 3 medium-high, 3 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1620,6 +1663,8 @@
 - R-MIS-007-F08 (qualifies): Much DAF adviser education and the 2026 adviser research base are produced, funded or hosted by DAF sponsors (DAFRC adviser study funded by DAFgiving360; TPI co-sponsored by DAFgiving360 and Foundation Source; Fidelity Charitable CE curriculum); the American …
 - R-MIS-213-F09 (qualifies): College-published employers exist for only 7 of 22 DAFCP instructors (0 at a DAF sponsor, 1 running a DAF administrator - Charitable Solutions LLC, paid $4,425,428 by Dechomai Foundation in TY2024); sponsor exposure bounds are 0-68%.
 - R-ROOT-003-F03 (qualifies): DAFCP designation (American College): succeeds a 2025 certificate developed with Fidelity Charitable, NPT, Vanguard Charitable and DAFgiving360; 10 of 22 named experts work at a DAF sponsor or sponsor's administrator; the public curriculum omits fees, payout …
+
+**Research limitations:** Some titles come from search snippets; the page prints no employers. No individual is named or made identifiable by description (GAP-006). Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-09.07.01.02"></a>
 
@@ -1664,17 +1709,19 @@
 - R-DCP-005-F04 (qualifies): No DAF technology vendor (Ren, TIFIN Give, Chariot, Daffy, Foundation Source, DonorFirstX/iPhi) has an institutional role in DAFCP or the College's Forum, while such vendors do appear at an independent DAF summit; no current Fidelity Charitable or Vanguard Ch…
 - R-DCP-013-F01 (qualifies): Public sources cannot answer: paid curriculum content and pass rates, enrolment and holder data, Forum/certificate sponsorship amounts and any attached content-review rights, how the College manages conflicts for experts employed by sponsors or administrators…
 
+**Research limitations:** Structural possibility only; no influence on content is demonstrated. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-09.07.01.03"></a>
 
-#### DAF-09.07.01.03 — The credential shows no measurable commercial value
+#### DAF-09.07.01.03 — No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The credential shows no measurable commercial value
+- What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
 
-**Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high, 6 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low (1 high, 1 medium-high, 6 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1700,3 +1747,5 @@
 **Contradictory and qualifying evidence:** 
 
 - R-DCP-013-F01 (qualifies): Public sources cannot answer: paid curriculum content and pass rates, enrolment and holder data, Forum/certificate sponsorship amounts and any attached content-review rights, how the College manages conflicts for experts employed by sponsors or administrators…
+
+**Research limitations:** Absence of published figures at eleven weeks is not evidence of no value. Named-party statement: legal review and right of reply required before publication.

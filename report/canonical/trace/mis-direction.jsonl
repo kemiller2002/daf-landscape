@@ -2,7 +2,7 @@
 {"ref": "R-MIS-096-F01", "outline_id": "DAF-09.01.02.01", "relation": "supports", "note": "Source of the 9% median three-year account payout; 22% of accounts made no grants in 2020-22"}
 {"ref": "R-MIS-096-F01", "outline_id": "DAF-10.02.01.01", "relation": "supports", "note": "Aggregate payout exceeds typical account behaviour because a few large fast accounts dominate"}
 {"ref": "R-MIS-096-F02", "outline_id": "DAF-09.01.02.01", "relation": "qualifies", "note": "Separate 13,000-account CF/religious sample: median four-year payout 11%, 35% under 5%, 13% at 50% or more; nationals excluded"}
-{"ref": "R-MIS-096-F03", "outline_id": "DAF-04.05.04.02", "relation": "contradicts", "note": "Dataset evidence, not press: 57% of contributions arrive in Q4 against 32% of grants"}
+{"ref": "R-MIS-096-F03", "outline_id": "DAF-04.05.04.02", "relation": "supports", "note": "Dataset evidence, not press: 57% of contributions arrive in Q4 against 32% of grants"}
 {"ref": "R-MIS-096-F03", "outline_id": "DAF-05.03.01.03", "relation": "supports", "note": "Under 4% of grants are anonymous, so thin remittance is not explained by donor anonymity"}
 {"ref": "R-MIS-096-F04", "outline_id": "DAF-02.06.01.02", "relation": "qualifies", "note": "Donor-benefit website language predicts larger assets via lower payout; validator kept incentive effect rated low because measure is not fee structure"}
 {"ref": "R-MIS-096-F05", "outline_id": "DAF-02.04.02.01", "relation": "qualifies", "note": "California AG audit: about 11% of grants to other DAFs, CFs 18%; conflicts with filings-based 5.1% for CFs; self-reported, intra-sponsor transfers unclear"}
@@ -83,7 +83,7 @@
 {"ref": "R-MIS-102-F04", "outline_id": "DAF-05.03.01.03", "relation": "supports", "note": "95-96% of the largest sponsor's grants carry the donor's name"}
 {"ref": "R-MIS-102-F04", "outline_id": "DAF-02.05.04.03", "relation": "supports", "note": "FIFO payout basis differs from grants over beginning assets; definitions must accompany figures"}
 {"ref": "R-MIS-102-F05", "outline_id": "DAF-02.02.02.01", "relation": "supports", "note": "Grants rose in the 2022 drawdown while balances fell; 2025 grant growth partly attributed to bunching before the 2026 law"}
-{"ref": "R-MIS-102-F06", "outline_id": "DAF-04.05.04.02", "relation": "contradicts", "note": "Sponsor-reported seasonality exists: about 22% of one sponsor's 2024 grants by count in December; another's December contributions 43% of year"}
+{"ref": "R-MIS-102-F06", "outline_id": "DAF-04.05.04.02", "relation": "supports", "note": "Sponsor-reported seasonality exists: about 22% of one sponsor's 2024 grants by count in December; another's December contributions 43% of year"}
 {"ref": "R-MIS-102-F07", "outline_id": "DAF-09.01.02", "relation": "context", "note": "Crisis giving is visible but small, under 3% of half-year grants, and rank jumps reverted within a year"}
 {"ref": "R-MIS-102-F08", "outline_id": "DAF-02.01.03.01", "relation": "supports", "note": "Grant size and 'recurring' are defined differently at each large sponsor, so cross-sponsor comparison is unsafe"}
 {"ref": "R-MIS-103-F01", "outline_id": "DAF-09.01.03.01", "relation": "supports", "note": "Across 28 sponsors, most-documented features are complex assets, successor roles and adviser access; 12-18 cells unassessed per feature"}
@@ -209,7 +209,7 @@
 {"ref": "R-MIS-115-F02", "outline_id": "DAF-03.01.03.01", "relation": "supports", "note": "FY2024 netted grants of $58.41bn are 9.9% of total US giving and 14.9% of individual giving; not true shares"}
 {"ref": "R-MIS-115-F02", "outline_id": "DAF-02.05.03.02", "relation": "supports", "note": "Uses $58.41bn as FY2024 netted DAF grants"}
 {"ref": "R-MIS-115-F03", "outline_id": "DAF-03.01.03.01", "relation": "supports", "note": "Un-netted grants imply 16.5% of individual giving, about 1.6 points of it sponsor-to-sponsor transfer"}
-{"ref": "R-MIS-115-F03", "outline_id": "DAF-02.05.03.02", "relation": "contradicts", "note": "Gross comparator here is $64.6bn (DAFRC), not about $66bn"}
+{"ref": "R-MIS-115-F03", "outline_id": "DAF-02.05.03.02", "relation": "qualifies", "note": "Gross comparator here is $64.6bn (DAFRC), not about $66bn"}
 {"ref": "R-MIS-115-F03", "outline_id": "DAF-10.02.01.01", "relation": "supports", "note": "Gross grants overstate DAFs' share of individual giving by 1.6 points"}
 {"ref": "R-MIS-115-F03", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Gross reporting without netting is a convention of industry statistics"}
 {"ref": "R-MIS-115-F04", "outline_id": "DAF-05.01.03.02", "relation": "supports", "note": "Nonprofit-side DAF gifts: median about $300, mean $1,430-$3,934; 2% are major gifts supplying over 22% of major-gift revenue"}

@@ -52,7 +52,7 @@
 {"ref": "R-MIS-017-F11", "outline_id": "DAF-AP.02.01.01", "relation": "method", "note": "Canadian DAF flag applied inconsistently: 167 sponsors switched to No and 246 new appeared between 2024 and 2025"}
 {"ref": "R-MIS-017-F01", "outline_id": "DAF-AP.02.01.01", "relation": "method", "note": "CRA open data reproduce the published Canadian totals: 846 sponsors and C$16.67bn against 834 and C$16.64bn"}
 {"ref": "R-MIS-018-F01", "outline_id": "DAF-02.04.02.01", "relation": "qualifies", "note": "DAF-to-DAF grants are $14.51bn over FY2023-24 (13.4% of DAF-weighted grants) across all itemising sponsors"}
-{"ref": "R-MIS-018-F09", "outline_id": "DAF-02.04.02.01", "relation": "contradicts", "note": "DAF-weighted DAF-to-DAF grants were $5.14bn FY2023 and $9.36bn FY2024, above the stated $8bn ceiling on this basis"}
+{"ref": "R-MIS-018-F09", "outline_id": "DAF-02.04.02.01", "relation": "qualifies", "note": "DAF-weighted DAF-to-DAF grants were $5.14bn FY2023 and $9.36bn FY2024, above the stated $8bn ceiling on this basis"}
 {"ref": "R-MIS-018-F09", "outline_id": "DAF-02.02.02.02", "relation": "supports", "note": "DAF-to-DAF grants nearly doubled from $5.14bn to $9.36bn between FY2023 and FY2024"}
 {"ref": "R-MIS-018-F09", "outline_id": "DAF-05.01.01.01", "relation": "contradicts", "note": "FY2023 to FY2024 human services rose 13.9% to 15.2% and religion 13.4% to 14.6%; education 23.3% to 22.7%"}
 {"ref": "R-MIS-018-F02", "outline_id": "DAF-05.01.01.01", "relation": "supports", "note": "All itemising sponsors, end-recipient view: education 23.0%, human services 14.6%, religion 14.1%, public benefit 13.2%"}

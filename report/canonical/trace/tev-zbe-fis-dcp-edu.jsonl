@@ -69,7 +69,7 @@
 {"ref": "R-FIS-003-F03", "outline_id": "DAF-04.02.02.01", "relation": "context", "note": "Largest sponsor: about 500 complex gifts a year, $2.6bn in 2025, 65 days average acceptance to liquidity; NPT 2-8+ weeks"}
 {"ref": "R-FIS-003-F04", "outline_id": "DAF-04.05.02.01", "relation": "qualifies", "note": "Sponsors publish timing statements (a few days to 10+ business days); these are claims, not commitments or measurements"}
 {"ref": "R-FIS-003-F04", "outline_id": "DAF-03.08.03.02", "relation": "qualifies", "note": "Six sponsors state grant timing, one as 5 business days or less; none is a service commitment"}
-{"ref": "R-FIS-003-F05", "outline_id": "DAF-04.02.01.02", "relation": "qualifies", "note": "Bulk CSV intake exists in community-foundation software and one vendor family of sponsors; absent at nationals"}
+{"ref": "R-FIS-003-F05", "outline_id": "DAF-04.02.01.02", "relation": "supports", "note": "Bulk CSV intake exists in community-foundation software and one vendor family of sponsors; absent at nationals"}
 {"ref": "R-FIS-003-F06", "outline_id": "DAF-04.08.01.01", "relation": "supports", "note": "2026 national-sponsor migration: blackout 23 March to 6 April; adviser new-account submission blocked two weeks"}
 {"ref": "R-FIS-003-F06", "outline_id": "DAF-04.08.01.02", "relation": "supports", "note": "Only 2024-2026 grant history carried to the new platform; older history left in the prior portal"}
 {"ref": "R-FIS-003-F06", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "6 of 57 sponsors left one platform 2023-2026, four of them community foundations moving to Foundant; figure carried from earlier work"}
@@ -207,7 +207,7 @@
 {"ref": "R-ZBE-018-F01", "outline_id": "DAF-07.04.01.03", "relation": "supports", "note": "Anchor: $14.93M, 18.46 bps, $737 per account on $9.1B and 21,800 accounts, zero sponsor employees; restated"}
 {"ref": "R-ZBE-018-F01", "outline_id": "DAF-07.04.02.01", "relation": "supports", "note": "Software-only licences $118k-$2.50M, 0.5-9 bps, floor about $120-175k; one licence about $81 per account; restated"}
 {"ref": "R-ZBE-018-F02", "outline_id": "DAF-11.04.02.01", "relation": "context", "note": "Model: four $250M sponsors lose money at every fee structure tested at $1B; sponsor count decides"}
-{"ref": "R-ZBE-018-F03", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "Model: a $25-50M sponsor never pays back at 20 bps ($50-100k revenue against about $145k marginal cost)"}
+{"ref": "R-ZBE-018-F03", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Model: a $25-50M sponsor never pays back at 20 bps ($50-100k revenue against about $145k marginal cost)"}
 {"ref": "R-ZBE-018-F03", "outline_id": "DAF-07.05.02.02", "relation": "context", "note": "Model: minimum viable contract about $185k a year; $100M sponsor pays back in 43 months, $250M in 11"}
 {"ref": "R-ZBE-018-F04", "outline_id": "DAF-11.04.02.02", "relation": "contradicts", "note": "Per-account licensing breaks even at about 41,500 accounts at $150 and 13,200 at $250; never at $81 or below"}
 {"ref": "R-ZBE-018-F05", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "Model: a 30% market fall cuts revenue from $2.0M to $1.4M with no cost relief"}

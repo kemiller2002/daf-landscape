@@ -89,7 +89,7 @@
 - Daffy press release (2026-09-30); Daffy help page
 - Vanguard Charitable fees page
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-043](../../evidence/contradictory-evidence.md#CON-043) (resolved).
 
 - R-ROOT-004-F05 (qualifies): Published faith-sponsor fees are not comparable without a standardised case: WaterStone's Charity Advised Fund advertises 1% on the first $1m with tiers and a 3% one-time charge on some non-traditional assets; The Signatry publishes a different non-liquid-gif…
 
@@ -159,7 +159,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Community-foundation fee medians did not change over the tracking period
 
-**Claim class:** fact. **Evidence strength:** high (3 medium-high).
+**Claim class:** observation. **Evidence strength:** high (3 medium-high).
 
 **Supporting research:**
 
@@ -187,7 +187,7 @@
 
 **Expected findings and arguments:**
 
-- All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser
+- At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's
 - Few sponsors publish a numeric cap on adviser fees; where one is published it is 1%
 - Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF
 
@@ -213,13 +213,13 @@
 
 <a id="DAF-07.01.02.01"></a>
 
-#### DAF-07.01.02.01 — All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser
+#### DAF-07.01.02.01 — At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'The all-in stack', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser
+- What evidence supports, qualifies or contradicts the claim: At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's
 
 **Claim class:** estimate. **Evidence strength:** medium (2 high, 6 medium-high, 9 medium, 1 low).
 
@@ -257,6 +257,8 @@
 - R-MIS-182-F02 (qualifies): Pool choice matters as much as sponsor choice: at Fidelity Charitable the 60% equity pool costs 0.55% versus 0.015% for the total-market index pool, a gap larger than the admin-fee gap between most national sponsors; with the low-cost pool Fidelity, Vanguard …
 - R-MIS-248-F02 (qualifies): Morgan Stanley GIFT's 1.00% maximum advisory fee (effective on or about 2021-07-21) excludes MS GIFT Legacy Pools (0.60%–1.24%), and under Select UMA third-party SMA manager fees are added on top, so '1.37% with adviser' is a floor for Select UMA accounts, no…
 - R-ROOT-054-F04 (qualifies): One-component fee arithmetic: 55bp is $55 a year on $10,000, $550 on $100,000 and $2,750 on $500,000; Charityvest's standard retail 60bp sponsor rate must not be added to produce a confirmed OneGive all-in price because the program schedule is unverified.
+
+**Research limitations:** Show index-pool options as a separate range; the adviser-managed column is a separate basis and is not part of the 0.26%–2.13% range. The typical pool for each sponsor is the researcher's choice. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-07.01.02.02"></a>
 
@@ -355,7 +357,7 @@
 
 **Expected findings and arguments:**
 
-- Realised administrative yield is well below the first-tier schedule rate at the sponsors examined
+- Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis
 
 **Evidence strength:** medium-high (3 high, 1 medium-high, 6 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
@@ -363,13 +365,13 @@
 
 <a id="DAF-07.01.03.01"></a>
 
-#### DAF-07.01.03.01 — Realised administrative yield is well below the first-tier schedule rate at the sponsors examined
+#### DAF-07.01.03.01 — Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Headline against realised fees', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate at the sponsors examined
+- What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis
 
 **Claim class:** fact. **Evidence strength:** medium-high (3 high, 1 medium-high, 6 medium, 2 low-medium).
 
@@ -399,6 +401,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-026-F14 (qualifies): Effective fee rates in basis points are comparable only across Fidelity (23), RCF (39-44) and JCF (42-43): NCF's 89 bps is a 'ministry support fee' typically based on a percentage of assets donated, not an asset-based rate, and CJP's 9 bps is an interfund cha…
+
+**Research limitations:** Three sponsors only (23, 39–44 and 42–43 basis points); a fourth sponsor's figure is a support fee on donations and is not comparable.
 
 <a id="DAF-07.02"></a>
 
@@ -526,6 +530,10 @@
 - Form 990 Part I line 5 and Part VI line 15a
 - 12 fields across 449 returns, 0 mismatches
 
+**Research limitations:** Cross-reference: the finding is stated in full once, at DAF-02.03.03.02; this item states only what this chapter adds and repeats no figure on a different basis.
+
+**Depends on:** [DAF-02.03.03.02](../../../report/outline/parts/DAF-02.md#DAF-02.03.03.02)
+
 <a id="DAF-07.02.01.03"></a>
 
 #### DAF-07.02.01.03 — Cost benchmarks that compare affiliated nationals with community foundations are biased
@@ -576,11 +584,11 @@
 **Expected findings and arguments:**
 
 - Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points
-- The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more
+- At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
 **Evidence strength:** medium-high (21 high, 5 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-07.02.02.01"></a>
 
@@ -630,13 +638,13 @@
 
 <a id="DAF-07.02.02.02"></a>
 
-#### DAF-07.02.02.02 — The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more
+#### DAF-07.02.02.02 — At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Payments to affiliates and channels', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more
+- What evidence supports, qualifies or contradicts the claim: At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
 **Claim class:** observation. **Evidence strength:** medium-high (2 high, 2 medium-high).
 
@@ -657,6 +665,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-CAD-023-F03 (contradicts): Morgan Stanley GIFT's FY2024 Form 990 shows $14,930,249 paid to RenPSG and $4,237,948 to Morgan Stanley as investment adviser, on 21,800 DAFs and $9.11B of year-end assets.
+
+**Research limitations:** Return contractor and adviser lines only: the same research records a 7 basis-point platform fee paid by donors to the wealth firm and advisory fees of up to 1.00% on the same assets, neither on the return, so no statement about which party is paid more overall is supported. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-07.02.03"></a>
 
@@ -701,7 +711,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress
 
-**Claim class:** fact. **Evidence strength:** medium (7 high, 6 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (7 high, 6 medium-high).
 
 **Supporting research:**
 
@@ -793,7 +803,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it
 
-**Claim class:** fact. **Evidence strength:** medium (6 high, 5 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (6 high, 5 medium-high, 3 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -863,6 +873,8 @@
 
 **Contradictory and qualifying evidence:** Earlier text carried a 27-fold gap, since withdrawn.
 
+**Research limitations:** About 45% of supporting rows come from packages built for the commissioning party; every handling minute in them is an assumption (GAP-002).
+
 **Depends on:** [DAF-07.02](../../../report/outline/parts/DAF-07.md#DAF-07.02)
 
 <a id="DAF-07.03.01"></a>
@@ -877,10 +889,10 @@
 
 **Expected findings and arguments:**
 
-- Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times
+- On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 - Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
 - Nationals that run in-house show operating cost in the low tens of basis points
-- Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
+- Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced
 
 **Evidence strength:** medium (7 high, 21 medium-high, 24 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
@@ -896,7 +908,7 @@
 - Form 990 Part IX, 5,272 returns re-read; DAFRC panel
 - Form 990 Part IX divided by sponsor self-reported grant counts
 
-**Contradictory and qualifying evidence:** Earlier text carried a 27-fold gap, since withdrawn.
+**Contradictory and qualifying evidence:** Earlier text carried a 27-fold gap, since withdrawn. Registered: [CON-038](../../evidence/contradictory-evidence.md#CON-038) (disclosed).
 
 - R-MIS-083-F08 (qualifies): At 112 own-staff community foundations, median operating cost rose 35% from FY2021 to FY2024 while DAF assets rose 9% and accounts 6%; deflated, real cost per account rose 8.0% and real cost per employee was flat.
 
@@ -904,17 +916,17 @@
 
 **Synthesised insights (inference):** [SYN-010](../../reviews/cross-disciplinary-synthesis.md#SYN-010)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-019](../../planning/research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
 
 <a id="DAF-07.03.01.01"></a>
 
-#### DAF-07.03.01.01 — Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times
+#### DAF-07.03.01.01 — On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times
+- What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 8 medium-high, 9 medium, 1 low-medium, 1 low).
 
@@ -955,6 +967,8 @@
 - R-MIS-125-F05 (qualifies): Executive pay behaves as a fixed cost per organisation; per $bn of DAF assets, community-foundation top-officer pay (median $733,697) is roughly 10-51 times that of the self-staffed nationals (NPT $14,336).
 - R-MIS-197-F03 (qualifies): Other nationals publish expense ratios but not pool assets, giving only bounds: Vanguard all-in 19-77 bps, DAFgiving360 37-100 bps, NPT 40-94 bps, MS GIFT up to about 135 bps plus fund fees; even the upper bounds stay below the 196 bps community-foundation me…
 - R-MIS-324-F08 (qualifies): Community-foundation list fees (100/100/67 bps) are 1.7-4.5x national sponsors' reported cost, but the national 23 bps is a floor, so 'CFs are not pricing above cost relative to nationals' is weakly supported.
+
+**Research limitations:** Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository.
 
 <a id="DAF-07.03.01.02"></a>
 
@@ -1039,13 +1053,13 @@
 
 <a id="DAF-07.03.01.04"></a>
 
-#### DAF-07.03.01.04 — Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
+#### DAF-07.03.01.04 — Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
+- What evidence supports, qualifies or contradicts the claim: Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced
 
 **Claim class:** estimate. **Evidence strength:** medium (2 medium-high, 2 medium).
 
@@ -1061,10 +1075,12 @@
 - Form 990 Part IX
 - Form 990 Part IX divided by sponsor self-reported grant counts
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-031](../../evidence/contradictory-evidence.md#CON-031) (disclosed).
 
 - R-AIN-097-F02 (qualifies): Approval labour is a fraction of observed whole-organisation opex per grant ($61 at Fidelity to $2,487 at SVCF in FY2024), so 'approval is not where most cost sits'.
 - R-MIS-243-F02 (qualifies): By sponsor type (FY2024, DAF-allocated operating cost ex-11f): standard nationals 32 bps ($746m; 25 bps excluding Servant Foundation's $141m campaign 'advertising'); community foundations 127–177 bps ($0.81–1.12bn); donation processors 456–805 bps but only $8…
+
+**Research limitations:** Whole-organisation cost allocated by rule, not measured DAF cost. Two cost-per-grant ranges exist on different bases and are registered as a contradiction: about $17 to $574 at six sponsors on self-reported grant counts, and $61 to $2,487 in a commissioning-party document; neither is a process cost. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
 
 <a id="DAF-07.03.02"></a>
 
@@ -1089,7 +1105,7 @@
 
 **Contradictory and qualifying evidence:**  Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed), [CON-028](../../evidence/contradictory-evidence.md#CON-028) (resolved).
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates
 
 <a id="DAF-07.03.02.01"></a>
 
@@ -1122,6 +1138,10 @@
 
 - R-MIS-075-F02 (contradicts): Fifteen of the top-50 sponsors report zero employees, and all 11 top-50 sponsors answering 'No' to a documented process for setting the top official's pay report zero employees; the form counts only the filer's own process, so affiliate-staffed sponsors answe…
 - R-MIS-324-F06 (contradicts): Operating-cost scale elasticities: community foundations 0.636 on DAF assets (0.556 in the full CF universe); affiliated national sponsors 1.01; sponsors with zero employees or affiliate staffing report about 84% lower operating expense at given size (dummy -…
+
+**Research limitations:** Home statement of the zero-employee finding is DAF-02.03.03.02; this item adds only the count on each test (14 or 15 of the top fifty).
+
+**Depends on:** [DAF-02.03.03.02](../../../report/outline/parts/DAF-02.md#DAF-02.03.03.02)
 
 <a id="DAF-07.03.02.02"></a>
 
@@ -1173,23 +1193,23 @@
 
 **Expected findings and arguments:**
 
-- No time study of any DAF activity has been published; every model minute in the research is an assumption
+- No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
 **Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** independent-industry.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates
 
 <a id="DAF-07.03.03.01"></a>
 
-#### DAF-07.03.03.01 — No time study of any DAF activity has been published; every model minute in the research is an assumption
+#### DAF-07.03.03.01 — No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'What is not measured', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity has been published; every model minute in the research is an assumption
+- What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
-**Claim class:** fact. **Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
+**Claim class:** observation. **Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
 
 **Supporting research:**
 
@@ -1220,6 +1240,10 @@
 - workstream status table
 - EV rows; structural reasoning
 
+**Contradictory and qualifying evidence:**  Registered: [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+
+**Research limitations:** Absence finding bounded by the documents read; most supporting rows are commissioning-party model documents stating their own assumptions.
+
 <a id="DAF-07.04"></a>
 
 ## DAF-07.04 — The price of administration and software
@@ -1240,9 +1264,9 @@
 
 **Estimated length:** 1,700 words.
 
-**Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.
+**Contradictory and qualifying evidence:** Two bands for staffed administration (13 to 19 and 15 to 40 basis points) appear in different packages; the 15 to 40 read-across governs for full scope and 13 is a partial-scope line (registered as a contradiction).
 
-**Research limitations:** Derived from filings; no price list or executed contract. The per-account software comparator is a single inferred point.
+**Research limitations:** Derived from filings; no price list or executed contract (GAP-003). The per-account software comparator is a single inferred point. About 40% of supporting rows, and the read-across itself, come from a commissioning-party package working from Form 990 lines.
 
 **Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05)
 
@@ -1258,11 +1282,11 @@
 
 **Expected findings and arguments:**
 
-- Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year
-- The per-account figure is more stable than the basis-point figure
+- Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
+- On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
 - Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
 
-**Evidence strength:** medium-high (13 high, 11 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium (13 high, 11 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.
 
@@ -1274,15 +1298,15 @@
 
 <a id="DAF-07.04.01.01"></a>
 
-#### DAF-07.04.01.01 — Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year
+#### DAF-07.04.01.01 — Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year
+- What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
 
-**Claim class:** fact. **Evidence strength:** medium-high (4 high, 6 medium-high, 4 medium, 1 low-medium).
+**Claim class:** estimate. **Evidence strength:** medium (4 high, 6 medium-high, 4 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1312,7 +1336,7 @@
 - TIFIN Give Form ADV; RCF audited financial statements FY2024
 - IRS 990 XML read directly
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-044](../../evidence/contradictory-evidence.md#CON-044) (resolved).
 
 - R-CAD-021-F01 (qualifies): Observed prices for outsourced DAF administration fall in two bands: staffed outsourced administration at 13-19 bps of assets (Ren at Morgan Stanley GIFT 18.5 bps, about $737 per account) and software for self-staffed sponsors at 3-9 bps or about $34-326 per …
 - R-CAD-023-F07 (qualifies): At observed incumbent prices the proposed 20 bps is parity or above staffed outsourced administration (Ren 18.5 bps at MS GIFT, 13-14 bps at Stifel) and 2-6 times the software lines paid by self-staffed sponsors; at $81 per account payback is 20.6 months base…
@@ -1320,17 +1344,19 @@
 - R-MIS-238-F04 (qualifies): Morgan Stanley GIFT paid RenPSG $14,930,249 in CY2024 (up 25% from $11.95m) for 'admin & legal' - about 16 basis points of its roughly $9.4bn of DAF assets (ratio computed by the reviewer; the note states no basis-point figure) and the cleanest outsourced-adm…
 - R-ZBE-036-F04 (qualifies): Observed prices for staffed third-party DAF administration span 18-40 bps or $390-815 per account-year (Ren-MS GIFT $14.93M, 18.46 bps, $737/account; Ren-U.S. Charitable Gift Trust $4.43M, 39-40 bps; TIFIN Give-GiveClear $815/account); software-only licences …
 
+**Research limitations:** Estimate read across from Form 990 lines by a commissioning-party package; four contracts, mostly one vendor; scope differs. Every figure must say average or year-end: one programme is 18.46 basis points on average assets and 16.39 on year-end, $737 per average account and $685 per year-end account; one sponsor's asset denominator is quoted at four values between $8.1bn and $9.4bn. No price list or executed contract was read (GAP-003).
+
 <a id="DAF-07.04.01.02"></a>
 
-#### DAF-07.04.01.02 — The per-account figure is more stable than the basis-point figure
+#### DAF-07.04.01.02 — On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The per-account figure is more stable than the basis-point figure
+- What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium-high).
 
 **Supporting research:**
 
@@ -1343,6 +1369,8 @@
 - Form 990 contractor lines; repo price-observations.csv
 - IRS Form 990 contractor lines over Schedule D averages
 - RCF Form 990 Schedule D; IRS-derived series (furp.org)
+
+**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted.
 
 <a id="DAF-07.04.01.03"></a>
 
@@ -1391,6 +1419,8 @@
 - R-ROOT-014-F03 (qualifies): MS GIFT FY2024 (secondary extraction): about $9.11bn year-end DAF assets, 21,800 funds, about $1.65bn grants; Part IX shows roughly $16.0m other fees for services, $4.2m investment-management fees and $22.7m management expenses, none attributable to Ren from …
 - R-ROOT-061-F07 (qualifies): Morgan Stanley GIFT's official site identifies RenPSG as an unaffiliated back-office administrator with Morgan Stanley Smith Barney providing investment management; no Ren payment amount or fee percentage was obtained.
 - R-ROOT-068-F04 (qualifies): Morgan Stanley GIFT's 2024 impact report attributes donor, account and grant statistics to Renaissance Administration LLC, and its site calls RenPSG an unaffiliated back-office administrator; no named payment to Ren from MS GIFT is verified.
+
+**Research limitations:** State the basis for each ratio: $14.93m over 21,800 year-end accounts is $685 per account ($737 on average accounts). The 98% fee-share relationship is disclosed in audited statements.
 
 <a id="DAF-07.04.02"></a>
 
@@ -1514,7 +1544,7 @@
 
 **Expected findings and arguments:**
 
-- One workplace platform takes over $50m a year from its pass-through charity
+- One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before
 - Processor take is a far higher share of grants than sponsor-side administration cost
 
 **Evidence strength:** medium-high (11 high, 6 medium-high, 7 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
@@ -1528,17 +1558,17 @@
 
 - Chariot Nonprofit Terms [R13,R22]
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-003](../../planning/research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
 
 <a id="DAF-07.04.03.01"></a>
 
-#### DAF-07.04.03.01 — One workplace platform takes over $50m a year from its pass-through charity
+#### DAF-07.04.03.01 — One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Processor and intermediary take', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One workplace platform takes over $50m a year from its pass-through charity
+- What evidence supports, qualifies or contradicts the claim: One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before
 
 **Claim class:** fact. **Evidence strength:** medium-high (7 high, 1 medium).
 
@@ -1566,6 +1596,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-217-F03 (qualifies): The rise in AOGF's effective Benevity rate cannot be attributed from the 990: it requires either that the capped/discounted share of volume fell from at least 46% to 10%, or a contract/rate change; if admin-fee revenue ($22.3m to $27.5m) funds part of the pay…
+
+**Research limitations:** Form 990 Part VII-B contractor line; 'over $50m a year' holds for the latest year only.
 
 <a id="DAF-07.04.03.02"></a>
 
@@ -1629,9 +1661,9 @@
 
 **Estimated length:** 2,000 words.
 
-**Contradictory and qualifying evidence:** Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons.; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.
+**Contradictory and qualifying evidence:** Three model families give break-even at 20 basis points and a $250,000 mean balance of $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled and none governs (CON-014, CON-027).; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.
 
-**Research limitations:** Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 89% for this chapter. Break-even figures are outputs of models built for the commissioning party at an owner-assumed price of 20 basis points; no input is measured (GAP-002). Two reviewers would cut the chapter to a short labelled box and move the body to DAF-11.04 and DAF-AP.07; it is kept here, labelled, under narrative rule 6.
 
 **Depends on:** [DAF-07.03](../../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../../report/outline/parts/DAF-07.md#DAF-07.04)
 
@@ -1647,29 +1679,31 @@
 
 **Expected findings and arguments:**
 
-- The industry prices on assets and incurs cost on accounts and grants
+- Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
 - Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-- At the industry's mean balance no administration mode is comfortable on basis-point pricing
+- In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
-**Evidence strength:** medium (3 high, 5 medium-high, 16 medium, 11 low-medium, 18 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+**Evidence strength:** low-medium (3 high, 5 medium-high, 16 medium, 11 low-medium, 18 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
 
 **Recommended exhibits:** EXH-034 Accounts against assets by average balance (bar chart)
 
 **Synthesised insights (inference):** [SYN-003](../../reviews/cross-disciplinary-synthesis.md#SYN-003)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
 
 <a id="DAF-07.05.01.01"></a>
 
-#### DAF-07.05.01.01 — The industry prices on assets and incurs cost on accounts and grants
+#### DAF-07.05.01.01 — Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The industry prices on assets and incurs cost on accounts and grants
+- What evidence supports, qualifies or contradicts the claim: Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
 
-**Claim class:** inference. **Evidence strength:** medium (3 medium-high, 9 medium, 6 low-medium, 6 low).
+**Claim class:** inference. **Evidence strength:** low-medium (3 medium-high, 9 medium, 6 low-medium, 6 low).
 
 **Supporting research:**
 
@@ -1707,6 +1741,8 @@
 - R-COM-051-F05 (qualifies): More sponsors cost more: each added sponsor brings about 324 hours a year of sponsor-level work, about $40k of step cost and about $105k of onboarding, so at equal assets 20 sponsors break even near $3B against about $1.5B for five.
 - R-MIS-083-F02 (qualifies): Community-foundation cost follows the size of the whole foundation, not its DAF book: once total assets enter the model they carry the elasticity (0.78) and the DAF terms fall to 0.03.
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 13 of 16 supporting rows are from those packages. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
 <a id="DAF-07.05.01.02"></a>
 
 #### DAF-07.05.01.02 — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
@@ -1717,7 +1753,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sponsors averaging under $10,000 per account hold most accounts and almost no assets
 
-**Claim class:** fact. **Evidence strength:** medium (3 high, 2 medium-high, 1 medium, 1 low-medium, 1 low).
+**Claim class:** observation. **Evidence strength:** medium (3 high, 2 medium-high, 1 medium, 1 low-medium, 1 low).
 
 **Supporting research:**
 
@@ -1742,15 +1778,15 @@
 
 <a id="DAF-07.05.01.03"></a>
 
-#### DAF-07.05.01.03 — At the industry's mean balance no administration mode is comfortable on basis-point pricing
+#### DAF-07.05.01.03 — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: At the industry's mean balance no administration mode is comfortable on basis-point pricing
+- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
-**Claim class:** inference. **Evidence strength:** medium (6 medium, 4 low-medium, 11 low).
+**Claim class:** estimate. **Evidence strength:** low (6 medium, 4 low-medium, 11 low).
 
 **Supporting research:**
 
@@ -1785,6 +1821,8 @@
 
 - R-ROOT-030-F04 (qualifies): NPT FY2025: median DAF balance about $79,700 versus mean about $2.7 million across about 20,561 accounts, so mean-based customer value models overstate ordinary account economics.
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 16 supporting rows are model outputs. The models use $141,000, $250,000 and $300,000 as balance inputs; the filing means are $97,680 (all corrected accounts), $124,808 (ongoing-advisory basis, 2.59m accounts) and $410,174 (excluding two workplace-giving sponsors); the mismatch is registered as a contradiction.
+
 <a id="DAF-07.05.02"></a>
 
 ### DAF-07.05.02 — Fixed obligations and minimum scale
@@ -1797,28 +1835,28 @@
 
 **Expected findings and arguments:**
 
-- Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor
-- Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn
+- In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+- Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
 
-**Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+**Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
 
-**Contradictory and qualifying evidence:** Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed).
+**Contradictory and qualifying evidence:** Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (open), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
 
-**Research limitations:** Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Break-even figures are modelled for a hypothetical firm at an owner-assumed price.
 
 **Recommended exhibits:** EXH-035 Modelled break-even by price (labelled model) (heat map)
 
-**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
 
 <a id="DAF-07.05.02.01"></a>
 
-#### DAF-07.05.02.01 — Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor
+#### DAF-07.05.02.01 — In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor
+- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
 
 **Claim class:** inference. **Evidence strength:** low (3 high, 27 medium, 24 low-medium, 6 low).
 
@@ -1862,15 +1900,17 @@
 - R-ZBE-028-F03 (qualifies): The cost floors, not variable minutes, hold the money: platform engineering ~$0.9M (4 FTE), compliance staffed to the December peak ~$0.25M, assurance/insurance/counsel ~$0.3M, and ~870-1,190 vendor hours per small sponsor.
 - R-ZBE-033-F08 (qualifies): With sponsor personnel as grant delegate, payment releaser, controller and user-control performer, the administrator side needs no dedicated full-time control staff, only fractional compliance, security and controllership owners plus enough engineers for inde…
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 40 of 42 supporting rows are from those packages.
+
 <a id="DAF-07.05.02.02"></a>
 
-#### DAF-07.05.02.02 — Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn
+#### DAF-07.05.02.02 — Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn
+- What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 3 low-medium, 17 low).
 
@@ -1903,7 +1943,7 @@
 - integrated model section 11
 - integrated model
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
 
 - R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
 - R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
@@ -1913,6 +1953,8 @@
 - R-COM-016-F02 (qualifies): At $1.5B under administration no AI-native path earns a 15% cost of capital (NPV negative); growth to $3.0B is needed and even then only the founder-led path is NPV-positive (+$1.44M). Capital minimisation lowers the entry ticket, not the scale required.
 - R-COM-019-F04 (qualifies): Decisive variables in order: buyer price at high balances (7 bps puts break-even above $3.8B); platform scope and engineering staffing ($0.6-1.0B swing); December capacity; build productivity multiple; handling minutes (halving them moves break-even by only a…
 - R-COM-023-F03 (qualifies): Theoretical lower bound of servicing cost: variable about 12 minutes per account-year (~$13 labour) plus $30-40 external cost; fixed about $1.5M a year plus platform ($0.7M minimum to $1.8M full scope); lower-bound break-even about $1.0B operating and about $…
+
+**Research limitations:** Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020).
 
 <a id="DAF-07.05.03"></a>
 
@@ -1926,28 +1968,30 @@
 
 **Expected findings and arguments:**
 
-- Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving
-- Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin
-- The research finds no order-of-magnitude advantage over a well-run incumbent
+- Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
+- In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
+- None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
 - Licensing a platform transfers work to the sponsor rather than removing it
 
-**Evidence strength:** low (1 medium-high, 14 medium, 28 low-medium, 41 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
+**Evidence strength:** low (1 medium-high, 14 medium, 28 low-medium, 41 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** echelon-commercial (labelled).
 
-**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved), [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Single model family; inputs shared across the models.
 
 **Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-07.05.03.01"></a>
 
-#### DAF-07.05.03.01 — Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving
+#### DAF-07.05.03.01 — Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving
+- What evidence supports, qualifies or contradicts the claim: Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
 
 **Claim class:** estimate. **Evidence strength:** low (3 medium, 16 low-medium, 22 low).
 
@@ -1991,17 +2035,19 @@
 - R-COM-011-F01 (qualifies): The modelled floor of servicer human work is about 11.7 minutes per account-year at market mix, of which about 9 are legal, independence or control work (exception decisions, sanctions dispositions, expenditure-responsibility review, complex-gift packets, dua…
 - R-COM-014-F01 (qualifies): Coordination overhead is assumed at 12.0 hours per FTE-week for a conventional small firm (range 8-14) and 4.75 for an AI-native design, but because the previous model's 1,520 productive hours already deducted about 6 hours a week, the incremental gain is onl…
 
+**Research limitations:** Order-of-attribution problem: one model (R-COM-050) cuts conventional handling from 260 to 124 minutes with AI alone before redesign; the other (R-CDP-011) credits $11 of $194 per account-year to AI after redesign. Neither order is evidenced; the models share inputs and are not independent corroboration. No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+
 <a id="DAF-07.05.03.02"></a>
 
-#### DAF-07.05.03.02 — Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin
+#### DAF-07.05.03.02 — In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'What automation changes', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin
+- What evidence supports, qualifies or contradicts the claim: In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
 
-**Claim class:** inference. **Evidence strength:** low (1 medium-high, 5 medium, 7 low-medium, 6 low).
+**Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 5 medium, 7 low-medium, 6 low).
 
 **Supporting research:**
 
@@ -2037,17 +2083,19 @@
 - R-CAC-011-F10 (qualifies): Technology-only licensing moves all residual work (~53 minutes) to the sponsor at x1.4 efficiency (~74 minutes); system cost rises to $197 vs $167 per account for AI-native administration, so the vendor's low variable cost is a transfer, not a saving.
 - R-CAC-099-F03 (qualifies): Sponsor-borne cost outside the vendor's price at ten mixed customers is about $911k a year under licensing, $480k under limited operations and $390k under full service, covering reserved decisions, payment rails at about $0.50 per transaction, own audit and m…
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
+
 <a id="DAF-07.05.03.03"></a>
 
-#### DAF-07.05.03.03 — The research finds no order-of-magnitude advantage over a well-run incumbent
+#### DAF-07.05.03.03 — None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'What automation changes', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The research finds no order-of-magnitude advantage over a well-run incumbent
+- What evidence supports, qualifies or contradicts the claim: None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
 
-**Claim class:** observation. **Evidence strength:** low (4 medium, 5 low-medium, 12 low).
+**Claim class:** estimate. **Evidence strength:** low (4 medium, 5 low-medium, 12 low).
 
 **Supporting research:**
 
@@ -2084,6 +2132,8 @@
 - R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
 - R-ZBE-001-F05 (qualifies): Against conventional administration the model claims about 2-3x lower cost per account at scale ($142 vs ~$400) from workflow design and deterministic automation (97% of events complete without a person, a model output); against the previous AI-native estimat…
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 18 supporting rows are from those packages.
+
 <a id="DAF-07.05.03.04"></a>
 
 #### DAF-07.05.03.04 — Licensing a platform transfers work to the sponsor rather than removing it
@@ -2107,3 +2157,5 @@
 - Phase II MD-5/MD-6 modes
 - Zero-based model
 - Clarity assessment of published prices
+
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.

@@ -18,7 +18,7 @@
    "Community foundations as institutions",
    "Faith-based and single-issue sponsors",
    "Workplace and corporate giving",
-   "Institutions as buyers",
+   "How institutions decide",
    "Professional education and credentials"
   ],
   "contradictory": "",
@@ -71,7 +71,7 @@
    "Who are DAF donors?"
   ],
   "arguments": [
-   "Sponsors do not publish donor demographics",
+   "No donor demographics published by a sponsor were found in the documents read",
    "Survey evidence is from convenience samples, some sponsor-funded"
   ],
   "contradictory": "",
@@ -89,10 +89,10 @@
  },
  {
   "id": "DAF-09.01.01.01",
-  "title": "Sponsors do not publish donor demographics",
+  "title": "No donor demographics published by a sponsor were found in the documents read",
   "purpose": "Establish, qualify or reject this fact within 'Who holds DAFs', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors do not publish donor demographics"
+   "What evidence supports, qualifies or contradicts the claim: No donor demographics published by a sponsor were found in the documents read"
   ],
   "arguments": [],
   "contradictory": "",
@@ -102,7 +102,7 @@
   "words": 250,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -137,7 +137,7 @@
    "How do donors use their accounts?"
   ],
   "arguments": [
-   "The median account pays out about 9% over three years, far below the aggregate rate",
+   "The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate",
    "Much of the gap between median account and aggregate payout is unexplained"
   ],
   "contradictory": "",
@@ -155,20 +155,22 @@
  },
  {
   "id": "DAF-09.01.02.01",
-  "title": "The median account pays out about 9% over three years, far below the aggregate rate",
+  "title": "The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate",
   "purpose": "Establish, qualify or reject this fact within 'How donors behave', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The median account pays out about 9% over three years, far below the aggregate rate"
+   "What evidence supports, qualifies or contradicts the claim: The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 300,
+  "limitations": "One voluntary sample, mostly community foundations, against several hundred thousand non-processor accounts; denominator unstated; fund-level data do not exist in public filings. Stated once at DAF-02.05.04.02 (GAP-011).",
+  "depends_on": [
+   "DAF-02.05.04.02"
+  ],
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "industry-claim",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -250,7 +252,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Two bases for the rank 11–25 tax-page audit (42 classified findings; 58 audited statements) carry the same result counts and are registered as a contradiction; state the base used. Errors were recorded, not reported to sponsors. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -299,7 +301,7 @@
   ],
   "arguments": [
    "Policies on adviser pay from charitable assets range from nothing to 200 basis points",
-   "Sponsors pay wealth firms directly, in the millions of dollars",
+   "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
    "Advisers are becoming the investment layer of the largest sponsor while running competing programmes"
   ],
   "contradictory": "",
@@ -338,15 +340,15 @@
  },
  {
   "id": "DAF-09.02.01.02",
-  "title": "Sponsors pay wealth firms directly, in the millions of dollars",
+  "title": "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
   "purpose": "Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors pay wealth firms directly, in the millions of dollars"
+   "What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Home statement of this finding; DAF-03.08.01.02 cross-refers. The lines are not established as adviser compensation or payment for distribution.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -387,8 +389,9 @@
   ],
   "arguments": [
    "Wealth firms offer DAFs through captive sponsors or white-label programmes",
-   "One large firm's private sponsor is opaque in public data",
-   "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only"
+   "One large firm's private sponsor is undisclosed in the documents read",
+   "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only",
+   "Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread"
   ],
   "contradictory": "A reported asset figure for one firm's programme is unverifiable.",
   "strength": "medium",
@@ -426,10 +429,10 @@
  },
  {
   "id": "DAF-09.02.02.02",
-  "title": "One large firm's private sponsor is opaque in public data",
+  "title": "One large firm's private sponsor is undisclosed in the documents read",
   "purpose": "Establish, qualify or reject this fact within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: One large firm's private sponsor is opaque in public data"
+   "What evidence supports, qualifies or contradicts the claim: One large firm's private sponsor is undisclosed in the documents read"
   ],
   "arguments": [],
   "contradictory": "",
@@ -439,7 +442,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -456,6 +459,27 @@
   "contradictory": "",
   "strength": "medium",
   "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.02.04",
+  "title": "Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread",
+  "purpose": "Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "A comparison table for an institution choosing a sponsor of record can be compiled from findings already mapped to DAF-07.01, DAF-09.02.01, DAF-05.03.01 and DAF-08.04.02; no term is inferred where it was not read.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
@@ -590,7 +614,7 @@
    "Can community foundations sustain DAF programmes?"
   ],
   "arguments": [
-   "At the tail, cost of DAF administration exceeds realised DAF fees",
+   "Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule",
    "DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead"
   ],
   "contradictory": "Whether community foundations are attractive customers is disputed within the research.",
@@ -608,15 +632,15 @@
  },
  {
   "id": "DAF-09.03.01.01",
-  "title": "At the tail, cost of DAF administration exceeds realised DAF fees",
+  "title": "Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule",
   "purpose": "Establish, qualify or reject this estimate within 'Economics and operations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: At the tail, cost of DAF administration exceeds realised DAF fees"
+   "What evidence supports, qualifies or contradicts the claim: Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Fees cover 36% to 58% of fully allocated cost and more than the administration-only cost at the median schedule; the asset and grant rules load non-DAF activity onto DAFs, so loss shares are upper-leaning. Realised fee is $49.4m on $6.10bn with an observed floor of $3.2m (GAP-019).",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -686,7 +710,7 @@
   "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -751,8 +775,10 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "The platform-ownership finding is stated once at DAF-03.06.01.01. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [
+   "DAF-03.06.01.01"
+  ],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
@@ -772,12 +798,12 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "No executive is named in the report or its linked evidence (GAP-006).",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -932,9 +958,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 200,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-05.04.03.01; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-05.04.03.01"
+  ],
+  "words": 80,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -966,7 +994,7 @@
  },
  {
   "id": "DAF-09.06",
-  "title": "Institutions as buyers",
+  "title": "How institutions decide",
   "purpose": "Describe how institutions buy DAF services and what is unknown about demand.",
   "questions": [
    "Who decides which platform or administrator is used?",
@@ -974,11 +1002,11 @@
   ],
   "arguments": [
    "Who decides",
-   "Unserved institutions"
+   "Institutions without a programme"
   ],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 73% for this chapter. No buyer was interviewed (GAP-001, GAP-015).",
   "depends_on": [
    "DAF-03.07"
   ],
@@ -1051,7 +1079,7 @@
   "words": 250,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1059,7 +1087,7 @@
  },
  {
   "id": "DAF-09.06.02",
-  "title": "Unserved institutions",
+  "title": "Institutions without a programme",
   "purpose": "Report large charities without a visible DAF programme.",
   "questions": [
    "Are there institutions that could sponsor DAFs and do not?"
@@ -1098,7 +1126,7 @@
   "words": 100,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1114,7 +1142,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All five supporting rows are from those packages.",
   "depends_on": [],
   "words": 100,
   "readiness": "needs-research",
@@ -1135,12 +1163,12 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Desk legal reading from a commissioning-party package (both supporting rows); forming an affiliated charity is the route the largest programmes took (GAP-016).",
   "depends_on": [],
   "words": 100,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1179,11 +1207,11 @@
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Several documents linked from the education research do not exist in the repository.",
+  "limitations": "The credential was about eleven weeks old at the research date. Three-quarters of supporting rows come from an investigation commissioned by the commissioning party, which also asked whether a firm could use the mark commercially. Several linked documents do not exist in the repository. One reviewer would cut the chapter to one section under DAF-09.02.03. No instructor or author is named (GAP-006).",
   "depends_on": [
    "DAF-08.06"
   ],
-  "words": 600,
+  "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -1200,15 +1228,15 @@
    "What professional education exists for DAF practice?"
   ],
   "arguments": [
-   "Nearly half the credential's named experts are sponsor-side, and one wrote the required text",
+   "Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%",
    "Sponsor influence is structurally enabled, not demonstrated",
-   "The credential shows no measurable commercial value"
+   "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources"
   ],
   "contradictory": "",
   "strength": "medium",
   "limitations": "Several documents linked from the education research do not exist in the repository.",
   "depends_on": [],
-  "words": 600,
+  "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1219,20 +1247,20 @@
  },
  {
   "id": "DAF-09.07.01.01",
-  "title": "Nearly half the credential's named experts are sponsor-side, and one wrote the required text",
+  "title": "Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%",
   "purpose": "Establish, qualify or reject this fact within 'The credential', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Nearly half the credential's named experts are sponsor-side, and one wrote the required text"
+   "What evidence supports, qualifies or contradicts the claim: Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Some titles come from search snippets; the page prints no employers. No individual is named or made identifiable by description (GAP-006). Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
-  "words": 200,
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1248,9 +1276,9 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Structural possibility only; no influence on content is demonstrated. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
-  "words": 200,
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1261,17 +1289,17 @@
  },
  {
   "id": "DAF-09.07.01.03",
-  "title": "The credential shows no measurable commercial value",
+  "title": "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources",
   "purpose": "Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The credential shows no measurable commercial value"
+   "What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low",
+  "limitations": "Absence of published figures at eleven weeks is not evidence of no value. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
-  "words": 200,
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",

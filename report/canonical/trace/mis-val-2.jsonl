@@ -4,7 +4,7 @@
 {"ref": "R-MIS-296-F03", "outline_id": "DAF-05.07.02.01", "relation": "qualifies", "note": "Flipcause Stripe reserve: $1.45m is debtor's listed figure, processor says under $1m; 'donations belonged to platform' is debtor testimony, not a finding"}
 {"ref": "R-MIS-296-F04", "outline_id": "DAF-04.01.01.02", "relation": "qualifies", "note": "TPI 51% DAF-use figure rests on n=103 HNW respondents not screened for having an adviser"}
 {"ref": "R-MIS-296-F04", "outline_id": "DAF-09.01.01.02", "relation": "supports", "note": "Small-sample survey (n=103) behind a widely quoted DAF-use figure"}
-{"ref": "R-MIS-296-F05", "outline_id": "DAF-03.07.02.01", "relation": "supports", "note": "Exit rates reproduce: 0.191% documented, 1.201% and 1.479% wider tiers over 5,746 sponsor-years; imputation dates exits a year late"}
+{"ref": "R-MIS-296-F05", "outline_id": "DAF-03.07.02.01", "relation": "context", "note": "Exit rates reproduce: 0.191% documented, 1.201% and 1.479% wider tiers over 5,746 sponsor-years; imputation dates exits a year late"}
 {"ref": "R-MIS-296-F06", "outline_id": "DAF-03.07.02.03", "relation": "supports", "note": "Jasper Ridge's ~$1.32bn went 98% to Schwab ($750.6m) and Fidelity ($548.9m) sponsors"}
 {"ref": "R-MIS-296-F06", "outline_id": "DAF-08.05.03.01", "relation": "supports", "note": "Destination split of the $1.32bn wind-down distribution"}
 {"ref": "R-MIS-296-F07", "outline_id": "DAF-02.05.01.02", "relation": "supports", "note": "DAFRC flagged Donors Fund closed and imputed FY2022 grants at $97.6m vs $266.7m filed; amended return shows 6,290 DAFs, $315.8m"}
@@ -12,7 +12,7 @@
 {"ref": "R-MIS-296-F09", "outline_id": "DAF-03.05.04.01", "relation": "context", "note": "Shift4 paid $53.3m non-contingent ($111.1m with earnout) for The Giving Block; earnout later written down $47.1m"}
 {"ref": "R-MIS-296-F10", "outline_id": "DAF-03.08.01.01", "relation": "qualifies", "note": "Endaoment launch at Altruist predates Vanguard deal close, so it does not show the acquirer's sponsor preference"}
 {"ref": "R-MIS-296-F11", "outline_id": "DAF-AP.03.01.01", "relation": "context", "note": "Wave 4 scorecard: 13 claims, 9 confirmed, 4 partial; 18 text corrections issued"}
-{"ref": "R-MIS-321-F01", "outline_id": "DAF-02.05.03.01", "relation": "supports", "note": "Corrected FY2024 assets $323.27bn vs published $327.87bn (-$4.60bn, -1.40%), by correction rule"}
+{"ref": "R-MIS-321-F01", "outline_id": "DAF-02.05.03.01", "relation": "context", "note": "Corrected FY2024 assets $323.27bn vs published $327.87bn (-$4.60bn, -1.40%), by correction rule"}
 {"ref": "R-MIS-321-F01", "outline_id": "DAF-02.05.01.02", "relation": "method", "note": "Correction rules R1/R3/R4 and byte-identical rerun; six adjustments match filed Schedule D values"}
 {"ref": "R-MIS-321-F02", "outline_id": "DAF-03.05.02.01", "relation": "qualifies", "note": "Form 990-evidenced Ren footprint is only 14.8% cumulative and 9.2% on latest returns; the 28-32% range must rest on non-filing evidence"}
 {"ref": "R-MIS-321-F02", "outline_id": "DAF-03.05.02.02", "relation": "supports", "note": "Gap between 990-named footprint (9-15%) and wider estimate shows how much rests on hosting or other inference"}
@@ -21,8 +21,8 @@
 {"ref": "R-MIS-321-F03", "outline_id": "DAF-07.03.01.01", "relation": "supports", "note": "Community foundations 127-177 bps vs nationals about 32 bps: a multiple of roughly 4-5.5x"}
 {"ref": "R-MIS-321-F04", "outline_id": "DAF-07.03.01.03", "relation": "context", "note": "Fidelity cost per grant about $59-71 and DAFgiving360 about $66, sensitive to definition and period matching"}
 {"ref": "R-MIS-321-F05", "outline_id": "DAF-03.03.05.01", "relation": "context", "note": "Givinga Foundation's CY2022 largest fundraiser was a sweepstakes operator retaining 85.7% of $15.4m gross receipts"}
-{"ref": "R-MIS-321-F06", "outline_id": "DAF-02.05.02.01", "relation": "supports", "note": "Givinga reported 1,421,011 accounts in CY2024 (13,192 in CY2019); account unit undefined"}
-{"ref": "R-MIS-321-F06", "outline_id": "DAF-03.03.05.02", "relation": "supports", "note": "Processor account count swings by hundreds of thousands a year with no confirmed explanation"}
+{"ref": "R-MIS-321-F06", "outline_id": "DAF-02.05.02.01", "relation": "context", "note": "Givinga reported 1,421,011 accounts in CY2024 (13,192 in CY2019); account unit undefined"}
+{"ref": "R-MIS-321-F06", "outline_id": "DAF-03.03.05.02", "relation": "context", "note": "Processor account count swings by hundreds of thousands a year with no confirmed explanation"}
 {"ref": "R-MIS-321-F07", "outline_id": "DAF-04.06.02.02", "relation": "supports", "note": "GiveClear reports an identical DAF count (228) across years despite 8.7x asset growth"}
 {"ref": "R-MIS-321-F08", "outline_id": "DAF-03.05.04.01", "relation": "context", "note": "Every.org routed 73.9% of disbursements via Network for Good in 2020 and about 1% in 2024"}
 {"ref": "R-MIS-321-F09", "outline_id": "DAF-06.04.01.01", "relation": "supports", "note": "No public SOC report period found for any vendor checked; closest names auditor and criteria but no period"}
@@ -38,8 +38,8 @@
 {"ref": "R-MIS-327-F03", "outline_id": "DAF-06.02.02.02", "relation": "supports", "note": "MS GIFT circular grants 'viewing access' only"}
 {"ref": "R-MIS-327-F04", "outline_id": "DAF-06.01.02.01", "relation": "supports", "note": "GS Gives paid Stellar $139,000 (FY2024) and $172,604 (FY2025) for information technology"}
 {"ref": "R-MIS-327-F05", "outline_id": "DAF-03.05.02.01", "relation": "qualifies", "note": "NCF pays Stellar $2.50m and keys offices to iPhi IDs; a Ren/Stellar back-office customer of uncertain scope"}
-{"ref": "R-MIS-327-F05", "outline_id": "DAF-03.05.03.01", "relation": "supports", "note": "NCF's Salesforce front end sits over Stellar identifiers: visible portal differs from back office"}
-{"ref": "R-MIS-327-F06", "outline_id": "DAF-04.05.01.02", "relation": "supports", "note": "EFT thresholds: NPT $250k, Vanguard Charitable $10m; DAFgiving360 check-only rests on 2024 policies"}
+{"ref": "R-MIS-327-F05", "outline_id": "DAF-03.05.03.01", "relation": "context", "note": "NCF's Salesforce front end sits over Stellar identifiers: visible portal differs from back office"}
+{"ref": "R-MIS-327-F06", "outline_id": "DAF-04.05.01.02", "relation": "context", "note": "EFT thresholds: NPT $250k, Vanguard Charitable $10m; DAFgiving360 check-only rests on 2024 policies"}
 {"ref": "R-MIS-327-F07", "outline_id": "DAF-03.03.02.01", "relation": "supports", "note": "Commonwealth Charitable Fund circular names RCF as sponsor and RenPSG as administrator"}
 {"ref": "R-MIS-327-F07", "outline_id": "DAF-02.03.01.02", "relation": "supports", "note": "Wealth-firm branded programme whose sponsor of record is RCF"}
 {"ref": "R-MIS-327-F08", "outline_id": "DAF-07.04.02.02", "relation": "supports", "note": "FFTC paid Give Interactive $654,500 (CY2023) for a GiftingNetwork-powered portal"}
@@ -74,7 +74,7 @@
 {"ref": "R-MIS-329-F08", "outline_id": "DAF-06.03.01.01", "relation": "supports", "note": "No donor data-export capability in public documentation of top-10 sponsors (absence-based)"}
 {"ref": "R-MIS-329-F08", "outline_id": "DAF-06.02.02.01", "relation": "supports", "note": "SVCF bars automated collection for non-grantmaking purposes; third-party portal access at adviser's risk with indemnity"}
 {"ref": "R-MIS-329-F09", "outline_id": "DAF-03.05.01.01", "relation": "context", "note": "DonorSphere is FidTech's product, confirmed at three foundations"}
-{"ref": "R-MIS-329-F09", "outline_id": "DAF-02.03.03.01", "relation": "supports", "note": "A 990 payee is not necessarily a platform user: same vendor booked as accounting or investment management"}
+{"ref": "R-MIS-329-F09", "outline_id": "DAF-02.03.03.01", "relation": "context", "note": "A 990 payee is not necessarily a platform user: same vendor booked as accounting or investment management"}
 {"ref": "R-MIS-329-F10", "outline_id": "DAF-04.05.01.02", "relation": "supports", "note": "Five large community foundations pay DAF grants by cheque by default"}
 {"ref": "R-MIS-329-F11", "outline_id": "DAF-AP.02.01.01", "relation": "supports", "note": "BDC loans dataset labels prior-year comparative rows as current year; defect probably affects other targets"}
 {"ref": "R-MIS-330-F01", "outline_id": "DAF-05.04.02.01", "relation": "supports", "note": "NCF agreement bans credential sharing and scraping; NPT terms ban robot harvesting and AI/ML system use"}
@@ -293,7 +293,7 @@
 {"ref": "R-MIS-313-F01", "outline_id": "DAF-05.02.04.01", "relation": "supports", "note": "22,269 recipient EINs in no BMF file received $4,175.4m; 18,928 have no IRS trace"}
 {"ref": "R-MIS-313-F01", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "14,772 of the untraced are religious by name ($1,348.4m); government entities $595.6m"}
 {"ref": "R-MIS-313-F02", "outline_id": "DAF-05.02.03.02", "relation": "supports", "note": "Grants to recipients revoked before the fiscal year: $5.45-7.24m against a $74bn base"}
-{"ref": "R-MIS-313-F02", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Negligible revoked-recipient dollars despite exhaustive verification practice"}
+{"ref": "R-MIS-313-F02", "outline_id": "DAF-10.05.01.01", "relation": "qualifies", "note": "Negligible revoked-recipient dollars despite exhaustive verification practice"}
 {"ref": "R-MIS-313-F03", "outline_id": "DAF-05.02.04.01", "relation": "qualifies", "note": "$1,594.0m of 'LLC' lines are disregarded entities of a 501(c)(3); treatment for DAF grants by analogy"}
 {"ref": "R-MIS-313-F03", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "Largest unexplained-identifier lines are an identity-resolution issue, not ineligibility"}
 {"ref": "R-MIS-313-F04", "outline_id": "DAF-05.02.02", "relation": "context", "note": "76.85% of top-50 DAF dollars reach rating-eligible recipients (79.0% with look-through); corrected upper bound 76.9%"}

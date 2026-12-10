@@ -70,7 +70,7 @@
 {"ref": "R-CAC-011-F03", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Review correction: headline saving was measured against a hypothetical baseline"}
 {"ref": "R-CAC-011-F04", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "Collecting determination letters is redundant for listed public charities under Rev. Proc. 2018-32; not for subordinates or unlisted bodies"}
 {"ref": "R-CAC-011-F04", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Determination-letter collection for listed charities is a convention not in the outline's list"}
-{"ref": "R-CAC-011-F05", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "Full 180-day human re-review is sponsor or platform policy, not an IRS rule; counsel confirmation required"}
+{"ref": "R-CAC-011-F05", "outline_id": "DAF-04.04.02.01", "relation": "context", "note": "Full 180-day human re-review is sponsor or platform policy, not an IRS rule; counsel confirmation required"}
 {"ref": "R-CAC-011-F05", "outline_id": "DAF-04.04.02.02", "relation": "qualifies", "note": "Source treats dual payment release and sanctions-match disposition as mandatory, not merely auditor expectation"}
 {"ref": "R-CAC-011-F05", "outline_id": "DAF-10.08.02.01", "relation": "supports", "note": "Sponsor approval authority, acknowledgment content and sanctions disposition listed as binding"}
 {"ref": "R-CAC-011-F06", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "No statute requires donor certification for supporting-organisation grants; determination is sponsor duty"}
@@ -87,7 +87,7 @@
 {"ref": "R-CAC-012-F01", "outline_id": "DAF-05.02.01.01", "relation": "context", "note": "Federal sources are full snapshots that overwrite history and must be diffed; only 990 e-file is incremental"}
 {"ref": "R-CAC-012-F02", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "No national state-registry dataset; one state is per-organisation lookup and another requires a records request"}
 {"ref": "R-CAC-012-F03", "outline_id": "DAF-05.02.03.03", "relation": "supports", "note": "Revocations post a median 89 days after effective date (n=369,247); about 70% arrive in an August batch"}
-{"ref": "R-CAC-012-F03", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Detection latency is IRS posting lag, so a 180-day review adds detection only for non-monitorable evidence"}
+{"ref": "R-CAC-012-F03", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Detection latency is IRS posting lag, so a 180-day review adds detection only for non-monitorable evidence"}
 {"ref": "R-CAC-012-F04", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "405 of 236,750 changed c3 records (0.17%) touched an eligibility field, about 90 adversely; one monthly cycle"}
 {"ref": "R-CAC-012-F04", "outline_id": "DAF-05.02.03.02", "relation": "context", "note": "Revocations run about 1.7 per 1,000 Schedule I rows a year (about 0.3% of grantees)"}
 {"ref": "R-CAC-012-F05", "outline_id": "DAF-08.01.01.02", "relation": "supports", "note": "Rev. Proc. 2026-8 effective 2026-01-20 supersedes Rev. Proc. 80-27; transition ends 22 January 2027"}
@@ -173,7 +173,7 @@
 {"ref": "R-CAC-031-F01", "outline_id": "DAF-06.04.02.02", "relation": "supports", "note": "Four agencies proposed replacement third-party risk guidance, 91 FR 58536, dated 2026-09-11, comments due 2026-11-16"}
 {"ref": "R-CAC-031-F02", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Regulated buyers commonly reject SOC 2 Type 1; Type 2 needs a 3-12 month window; vendor-blog source"}
 {"ref": "R-CAC-031-F03", "outline_id": "DAF-04.06.03.02", "relation": "supports", "note": "Hypothesis: a sponsor's auditor will ask for SOC 1 Type 2 on a ledger of record or do its own procedures"}
-{"ref": "R-CAC-031-F03", "outline_id": "DAF-11.05.01.01", "relation": "supports", "note": "Procurement preconditions: licence chain, escrow, second maintainer, financial condition, tested exit plan; role-play"}
+{"ref": "R-CAC-031-F03", "outline_id": "DAF-11.05.01.01", "relation": "context", "note": "Procurement preconditions: licence chain, escrow, second maintainer, financial condition, tested exit plan; role-play"}
 {"ref": "R-CAC-032-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "25 sponsors have 5,300+ accounts and none is a community foundation"}
 {"ref": "R-CAC-032-F02", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Switching cost is mostly internal: staff time, parallel run, auditor re-familiarisation, paid export, termination exposure; unmeasured"}
 {"ref": "R-CAC-032-F02", "outline_id": "DAF-10.04.02.01", "relation": "qualifies", "note": "Sponsor-side labour is a switching cost the outline's contract/audit/distribution list omits"}
@@ -181,8 +181,8 @@
 {"ref": "R-CAC-032-F03", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Fixed renewal dates and notice windows turn a rival quote into a renewal concession; rests on one vendor's terms"}
 {"ref": "R-CAC-033-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation has 47 DAF accounts; median sponsor of any type 30.5"}
 {"ref": "R-CAC-033-F01", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Full modelled saving is about $7k a year for the median community foundation, $0.5-3.3k against an automated incumbent"}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.01.01", "relation": "contradicts", "note": "Universal 180-day human review is a hypothetical baseline typical sponsors do not perform; actual practice unmeasured"}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-04.04.02.01", "relation": "qualifies", "note": "What sponsors actually do (release-time checks plus incumbent vetting) has not been measured"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Universal 180-day human review is a hypothetical baseline typical sponsors do not perform; actual practice unmeasured"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "What sponsors actually do (release-time checks plus incumbent vetting) has not been measured"}
 {"ref": "R-CAC-034-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "Panel of 1,480 sponsors with account counts: 25 at 5,300+ (15 national, 5 processors, 3 religious, 2 other)"}
 {"ref": "R-CAC-034-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation 47 accounts; only 2 community foundations in the 2,650-10,600 band"}
 {"ref": "R-CAC-034-F02", "outline_id": "DAF-03.06.01", "relation": "supports", "note": "Largest administrator took growth investments in July 2023 and October 2025; one acquisition price confirmed in a 10-K"}
@@ -310,7 +310,7 @@
 {"ref": "R-CAC-100-F01", "outline_id": "DAF-07.05.02.02", "relation": "context", "note": "Full-service cash cost falls from 54 bps at one customer to 7.0 bps at ten and 5.6 bps at 100"}
 {"ref": "R-CAC-100-F02", "outline_id": "DAF-07.05.02.02", "relation": "contradicts", "note": "Break-even: never at 5 bps; $0.67B at 10 bps; $0.33B at 15-30 bps; far below $1.5-2.5bn"}
 {"ref": "R-CAC-100-F02", "outline_id": "DAF-11.04.02.01", "relation": "contradicts", "note": "This zero-based model does not give $1.85bn at 20 bps"}
-{"ref": "R-CAC-100-F02", "outline_id": "DAF-10.07.01.01", "relation": "supports", "note": "Full service to small foundations never breaks even, even at 20 bps"}
+{"ref": "R-CAC-100-F02", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Full service to small foundations never breaks even, even at 20 bps"}
 {"ref": "R-CAC-100-F03", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Zero-based licensing breaks even at 7 mixed customers or 1 anchor; 211 if all mid-size foundations"}
 {"ref": "R-CAC-100-F03", "outline_id": "DAF-11.02.01.02", "relation": "supports", "note": "Economics hinge on an anchor-size customer"}
 {"ref": "R-CAC-100-F04", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Shared charity-intelligence subscription at $6k needs about 30 subscribers and depends on unresolved source rights"}

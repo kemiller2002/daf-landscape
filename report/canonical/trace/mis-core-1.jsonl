@@ -80,7 +80,7 @@
 {"ref": "R-MIS-005-F03", "outline_id": "DAF-08.01.02.01", "relation": "supports", "note": "No final regulations as of 2026-11-14; proposed rules 88 FR 77922"}
 {"ref": "R-MIS-005-F03", "outline_id": "DAF-08.01.02.02", "relation": "context", "note": "2026-27 Priority Guidance Plan reframes the project as guidance under ss.4966 and 6033 for 'certain' arrangements"}
 {"ref": "R-MIS-005-F03", "outline_id": "DAF-12.01.01.01", "relation": "context", "note": "Guidance-plan reframing suggests narrower guidance rather than finalisation as drafted; via secondary summaries"}
-{"ref": "R-MIS-005-F04", "outline_id": "DAF-04.04.02.03", "relation": "qualifies", "note": "Whether a standalone sponsor is subject to BSA/AML programme rules was not established; OFAC applies regardless"}
+{"ref": "R-MIS-005-F04", "outline_id": "DAF-04.04.02.03", "relation": "contradicts", "note": "Whether a standalone sponsor is subject to BSA/AML programme rules was not established; OFAC applies regardless"}
 {"ref": "R-MIS-005-F05", "outline_id": "DAF-06.07.02.01", "relation": "supports", "note": "Agent-originated recommendations arrive from donor-side products upstream of sponsor approval"}
 {"ref": "R-MIS-005-F05", "outline_id": "DAF-06.02.02.02", "relation": "supports", "note": "No top-20 sponsor names software as an appointable agent"}
 {"ref": "R-MIS-005-F05", "outline_id": "DAF-06.07.03.01", "relation": "context", "note": "Proposed control is state separation with per-agent limits enforced by the sponsor platform; actual limits untested"}

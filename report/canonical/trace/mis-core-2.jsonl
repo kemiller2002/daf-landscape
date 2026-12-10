@@ -105,7 +105,7 @@
 {"ref": "R-MIS-240-F08", "outline_id": "DAF-AP.07.03.01", "relation": "context", "note": "Entrant two-year capital scenarios $5.0m-$17.0m; illustrative only"}
 {"ref": "R-MIS-241-F01", "outline_id": "DAF-03.02.02.02", "relation": "supports", "note": "Adjudicated FY2024: CR3 45.52%, CR5 55.83%, HHI 830.31 across 1,506 sponsors; about 30% of assets imputed"}
 {"ref": "R-MIS-241-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "CR3 57.7% / HHI 1,289 mixed June-2025 numerators with June-2024 denominator; overstated by about 12 points and 460"}
-{"ref": "R-MIS-241-F02", "outline_id": "DAF-03.02.01.02", "relation": "contradicts", "note": "The three affiliate-administered sponsors hold 39.4%, not over 40%; the 45.5% top three includes independent NPT"}
+{"ref": "R-MIS-241-F02", "outline_id": "DAF-03.02.01.02", "relation": "supports", "note": "The three affiliate-administered sponsors hold 39.4%, not over 40%; the 45.5% top three includes independent NPT"}
 {"ref": "R-MIS-241-F02", "outline_id": "DAF-03.02.01.01", "relation": "context", "note": "Big four hold 52.2% ($66.20bn, $42.12bn, $40.94bn, $21.95bn); nationals-only CR3 63.2%, HHI 1,566"}
 {"ref": "R-MIS-241-F03", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "Three versions of the claim: 60%+, 'approximately half' of $175bn, and $200bn including non-DAF assets"}
 {"ref": "R-MIS-241-F03", "outline_id": "DAF-03.05.02.01", "relation": "context", "note": "60% cannot hold without a big-four sponsor; residual 47.8% plus NPT 12.85% equals 60.6%, a numerical fit only"}
@@ -239,7 +239,7 @@
 {"ref": "R-MIS-331-F02", "outline_id": "DAF-03.02.03.01", "relation": "supports", "note": "Legally separate competing sponsors run portals from the same vendor"}
 {"ref": "R-MIS-331-F03", "outline_id": "DAF-04.01.02.01", "relation": "supports", "note": "Wealth-firm standard programme: sponsor and administrator confirmed from first-party pages; vendor back-office role inferred"}
 {"ref": "R-MIS-331-F03", "outline_id": "DAF-09.02.02.02", "relation": "supports", "note": "One large firm's newer private DAF has no publicly identified sponsor, administrator or vendor"}
-{"ref": "R-MIS-331-F04", "outline_id": "DAF-03.02.01.02", "relation": "contradicts", "note": "Three affiliate-administered sponsors held about 39% of FY2024 assets period-aligned; earlier 49% superseded"}
+{"ref": "R-MIS-331-F04", "outline_id": "DAF-03.02.01.02", "relation": "supports", "note": "Three affiliate-administered sponsors held about 39% of FY2024 assets period-aligned; earlier 49% superseded"}
 {"ref": "R-MIS-331-F04", "outline_id": "DAF-03.03.01.01", "relation": "supports", "note": "Three largest affiliated sponsors administered by commercial affiliates; one is a hybrid paying $4.0m for recordkeeping"}
 {"ref": "R-MIS-331-F05", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "Claims of 60%+, half and $200bn cannot be reconciled with public data; status disputed"}
 {"ref": "R-MIS-331-F05", "outline_id": "DAF-03.05.02.01", "relation": "qualifies", "note": "Early evidenced share was about 9% (four sponsors); later floors 15.4% (payees) and 32.2% (any link)"}

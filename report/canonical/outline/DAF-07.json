@@ -119,7 +119,7 @@
   "words": 350,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -133,7 +133,7 @@
    "What does a donor pay in total?"
   ],
   "arguments": [
-   "All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser",
+   "At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's",
    "Few sponsors publish a numeric cap on adviser fees; where one is published it is 1%",
    "Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF"
   ],
@@ -152,15 +152,15 @@
  },
  {
   "id": "DAF-07.01.02.01",
-  "title": "All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser",
+  "title": "At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's",
   "purpose": "Establish, qualify or reject this estimate within 'The all-in stack', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser"
+   "What evidence supports, qualifies or contradicts the claim: At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Show index-pool options as a separate range; the adviser-managed column is a separate basis and is not part of the 0.26%–2.13% range. The typical pool for each sponsor is the researcher's choice. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -221,7 +221,7 @@
    "Do fee schedules show what the sponsor or administrator earns?"
   ],
   "arguments": [
-   "Realised administrative yield is well below the first-tier schedule rate at the sponsors examined"
+   "Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -238,15 +238,15 @@
  },
  {
   "id": "DAF-07.01.03.01",
-  "title": "Realised administrative yield is well below the first-tier schedule rate at the sponsors examined",
+  "title": "Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis",
   "purpose": "Establish, qualify or reject this fact within 'Headline against realised fees', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate at the sponsors examined"
+   "What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Three sponsors only (23, 39–44 and 42–43 basis points); a fourth sponsor's figure is a support fee on donations and is not comparable.",
   "depends_on": [],
   "words": 400,
   "readiness": "ready-with-caveats",
@@ -344,9 +344,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
-  "depends_on": [],
-  "words": 250,
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-02.03.03.02; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-02.03.03.02"
+  ],
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -385,7 +387,7 @@
   ],
   "arguments": [
    "Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points",
-   "The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more"
+   "At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -423,15 +425,15 @@
  },
  {
   "id": "DAF-07.02.02.02",
-  "title": "The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more",
+  "title": "At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included",
   "purpose": "Establish, qualify or reject this observation within 'Payments to affiliates and channels', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more"
+   "What evidence supports, qualifies or contradicts the claim: At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Return contractor and adviser lines only: the same research records a 7 basis-point platform fee paid by donors to the wealth firm and advisory fees of up to 1.00% on the same assets, neither on the return, so no statement about which party is paid more overall is supported. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -481,7 +483,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -547,7 +549,7 @@
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -590,7 +592,7 @@
   ],
   "contradictory": "Earlier text carried a 27-fold gap, since withdrawn.",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "About 45% of supporting rows come from packages built for the commissioning party; every handling minute in them is an assumption (GAP-002).",
   "depends_on": [
    "DAF-07.02"
   ],
@@ -611,10 +613,10 @@
    "What does it cost to run a DAF programme?"
   ],
   "arguments": [
-   "Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times",
+   "On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
    "Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book",
    "Nationals that run in-house show operating cost in the low tens of basis points",
-   "Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis"
+   "Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced"
   ],
   "contradictory": "Earlier text carried a 27-fold gap, since withdrawn.",
   "strength": "medium",
@@ -631,15 +633,15 @@
  },
  {
   "id": "DAF-07.03.01.01",
-  "title": "Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times",
+  "title": "On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
   "purpose": "Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times"
+   "What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -694,15 +696,15 @@
  },
  {
   "id": "DAF-07.03.01.04",
-  "title": "Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis",
+  "title": "Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced",
   "purpose": "Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis"
+   "What evidence supports, qualifies or contradicts the claim: Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Whole-organisation cost allocated by rule, not measured DAF cost. Two cost-per-grant ranges exist on different bases and are registered as a contradiction: about $17 to $574 at six sponsors on self-reported grant counts, and $61 to $2,487 in a commissioning-party document; neither is a process cost. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -747,8 +749,10 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
-  "depends_on": [],
+  "limitations": "Home statement of the zero-employee finding is DAF-02.03.03.02; this item adds only the count on each test (14 or 15 of the top fifty).",
+  "depends_on": [
+   "DAF-02.03.03.02"
+  ],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
@@ -787,7 +791,7 @@
    "Is there any measured cost-to-serve data?"
   ],
   "arguments": [
-   "No time study of any DAF activity has been published; every model minute in the research is an assumption"
+   "No time study of any DAF activity was found in the research read; every model minute in the research is an assumption"
   ],
   "contradictory": "",
   "strength": "high",
@@ -804,20 +808,20 @@
  },
  {
   "id": "DAF-07.03.03.01",
-  "title": "No time study of any DAF activity has been published; every model minute in the research is an assumption",
+  "title": "No time study of any DAF activity was found in the research read; every model minute in the research is an assumption",
   "purpose": "Establish, qualify or reject this fact within 'What is not measured', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity has been published; every model minute in the research is an assumption"
+   "What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity was found in the research read; every model minute in the research is an assumption"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "",
+  "limitations": "Absence finding bounded by the documents read; most supporting rows are commissioning-party model documents stating their own assumptions.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -837,9 +841,9 @@
    "Software licences",
    "Processor and intermediary take"
   ],
-  "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
+  "contradictory": "Two bands for staffed administration (13 to 19 and 15 to 40 basis points) appear in different packages; the 15 to 40 read-across governs for full scope and 13 is a partial-scope line (registered as a contradiction).",
   "strength": "medium-high",
-  "limitations": "Derived from filings; no price list or executed contract. The per-account software comparator is a single inferred point.",
+  "limitations": "Derived from filings; no price list or executed contract (GAP-003). The per-account software comparator is a single inferred point. About 40% of supporting rows, and the read-across itself, come from a commissioning-party package working from Form 990 lines.",
   "depends_on": [
    "DAF-03.05"
   ],
@@ -860,18 +864,18 @@
    "What does outsourced administration cost?"
   ],
   "arguments": [
-   "Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year",
-   "The per-account figure is more stable than the basis-point figure",
+   "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
+   "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base",
    "Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m"
   ],
   "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "Derived from filings; no price list or executed contract.",
   "depends_on": [],
   "words": 800,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -879,20 +883,20 @@
  },
  {
   "id": "DAF-07.04.01.01",
-  "title": "Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year",
+  "title": "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
   "purpose": "Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year"
+   "What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "Estimate read across from Form 990 lines by a commissioning-party package; four contracts, mostly one vendor; scope differs. Every figure must say average or year-end: one programme is 18.46 basis points on average assets and 16.39 on year-end, $737 per average account and $685 per year-end account; one sponsor's asset denominator is quoted at four values between $8.1bn and $9.4bn. No price list or executed contract was read (GAP-003).",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -900,20 +904,20 @@
  },
  {
   "id": "DAF-07.04.01.02",
-  "title": "The per-account figure is more stable than the basis-point figure",
+  "title": "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base",
   "purpose": "Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The per-account figure is more stable than the basis-point figure"
+   "What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Four observations. The source's statement that the per-account figure is 'more stable' is not adopted.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -929,7 +933,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "State the basis for each ratio: $14.93m over 21,800 year-end accounts is $685 per account ($737 on average accounts). The 98% fee-share relationship is disclosed in audited statements.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1014,7 +1018,7 @@
    "What do grant-side intermediaries earn?"
   ],
   "arguments": [
-   "One workplace platform takes over $50m a year from its pass-through charity",
+   "One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before",
    "Processor take is a far higher share of grants than sponsor-side administration cost"
   ],
   "contradictory": "",
@@ -1032,15 +1036,15 @@
  },
  {
   "id": "DAF-07.04.03.01",
-  "title": "One workplace platform takes over $50m a year from its pass-through charity",
+  "title": "One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before",
   "purpose": "Establish, qualify or reject this fact within 'Processor and intermediary take', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: One workplace platform takes over $50m a year from its pass-through charity"
+   "What evidence supports, qualifies or contradicts the claim: One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Form 990 Part VII-B contractor line; 'over $50m a year' holds for the latest year only.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1086,9 +1090,9 @@
    "Fixed obligations and minimum scale",
    "What automation changes"
   ],
-  "contradictory": "Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons.; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.",
+  "contradictory": "Three model families give break-even at 20 basis points and a $250,000 mean balance of $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled and none governs (CON-014, CON-027).; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.",
   "strength": "low",
-  "limitations": "Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 89% for this chapter. Break-even figures are outputs of models built for the commissioning party at an owner-assumed price of 20 basis points; no input is measured (GAP-002). Two reviewers would cut the chapter to a short labelled box and move the body to DAF-11.04 and DAF-AP.07; it is kept here, labelled, under narrative rule 6.",
   "depends_on": [
    "DAF-07.03",
    "DAF-07.04"
@@ -1100,7 +1104,9 @@
   "substantive": true,
   "exclusions": "",
   "acceptance": [
-   "Modelled figures appear only with scenario, price assumption and the statement that no input is measured"
+   "Modelled figures appear only with model name, price, mean balance and sponsor count, and the statement that no input is measured",
+   "Break-even is always a range across named models, never one headline",
+   "No per-account cost is quoted without the model name and its grants-per-account input"
   ],
   "reviews": [
    "financial/economic analyst",
@@ -1115,13 +1121,13 @@
    "Why does a flat basis-point price misfit both small and large accounts?"
   ],
   "arguments": [
-   "The industry prices on assets and incurs cost on accounts and grants",
+   "Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets",
    "Sponsors averaging under $10,000 per account hold most accounts and almost no assets",
-   "At the industry's mean balance no administration mode is comfortable on basis-point pricing"
+   "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
   ],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
   "depends_on": [],
   "words": 700,
   "readiness": "ready-with-caveats",
@@ -1134,15 +1140,15 @@
  },
  {
   "id": "DAF-07.05.01.01",
-  "title": "The industry prices on assets and incurs cost on accounts and grants",
+  "title": "Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets",
   "purpose": "Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The industry prices on assets and incurs cost on accounts and grants"
+   "What evidence supports, qualifies or contradicts the claim: Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 13 of 16 supporting rows are from those packages. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1168,7 +1174,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1176,20 +1182,20 @@
  },
  {
   "id": "DAF-07.05.01.03",
-  "title": "At the industry's mean balance no administration mode is comfortable on basis-point pricing",
+  "title": "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis",
   "purpose": "Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: At the industry's mean balance no administration mode is comfortable on basis-point pricing"
+   "What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 16 supporting rows are model outputs. The models use $141,000, $250,000 and $300,000 as balance inputs; the filing means are $97,680 (all corrected accounts), $124,808 (ongoing-advisory basis, 2.59m accounts) and $410,174 (excluding two workplace-giving sponsors); the mismatch is registered as a contradiction.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
-  "claim_class": "inference",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1203,17 +1209,17 @@
    "What sets the minimum viable scale?"
   ],
   "arguments": [
-   "Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor",
-   "Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn"
+   "In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed",
+   "Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below"
   ],
-  "contradictory": "Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons.",
+  "contradictory": "Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models.",
   "strength": "low",
-  "limitations": "Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Break-even figures are modelled for a hypothetical firm at an owner-assumed price.",
   "depends_on": [],
   "words": 700,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
-  "claim_class": "inference",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1221,19 +1227,19 @@
  },
  {
   "id": "DAF-07.05.02.01",
-  "title": "Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor",
+  "title": "In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed",
   "purpose": "Establish, qualify or reject this inference within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor"
+   "What evidence supports, qualifies or contradicts the claim: In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. 40 of 42 supporting rows are from those packages.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
@@ -1242,19 +1248,19 @@
  },
  {
   "id": "DAF-07.05.02.02",
-  "title": "Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn",
+  "title": "Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below",
   "purpose": "Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn"
+   "What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020).",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
@@ -1269,18 +1275,18 @@
    "Does automation change the economics?"
   ],
   "arguments": [
-   "Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving",
-   "Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin",
-   "The research finds no order-of-magnitude advantage over a well-run incumbent",
+   "Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes",
+   "In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation",
+   "None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured",
    "Licensing a platform transfers work to the sponsor rather than removing it"
   ],
   "contradictory": "One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Single model family; inputs shared across the models.",
   "depends_on": [],
   "words": 600,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
@@ -1289,19 +1295,19 @@
  },
  {
   "id": "DAF-07.05.03.01",
-  "title": "Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving",
+  "title": "Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes",
   "purpose": "Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving"
+   "What evidence supports, qualifies or contradicts the claim: Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Order-of-attribution problem: one model (R-COM-050) cuts conventional handling from 260 to 124 minutes with AI alone before redesign; the other (R-CDP-011) credits $11 of $194 per account-year to AI after redesign. Neither order is evidenced; the models share inputs and are not independent corroboration. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
@@ -1310,20 +1316,20 @@
  },
  {
   "id": "DAF-07.05.03.02",
-  "title": "Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin",
+  "title": "In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation",
   "purpose": "Establish, qualify or reject this inference within 'What automation changes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin"
+   "What evidence supports, qualifies or contradicts the claim: In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
-  "claim_class": "inference",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "hypothesis",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1331,20 +1337,20 @@
  },
  {
   "id": "DAF-07.05.03.03",
-  "title": "The research finds no order-of-magnitude advantage over a well-run incumbent",
+  "title": "None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured",
   "purpose": "Establish, qualify or reject this observation within 'What automation changes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The research finds no order-of-magnitude advantage over a well-run incumbent"
+   "What evidence supports, qualifies or contradicts the claim: None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. All 18 supporting rows are from those packages.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
-  "claim_class": "observation",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1360,11 +1366,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
-  "scope": "mixed",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",

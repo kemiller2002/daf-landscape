@@ -4,7 +4,7 @@
 
 Part 1 is the curated register of contradictions that matter to the report's arguments (`report/canonical/contradictions.json`). Status `resolved` means the repository itself states which figure governs; `disclosed` means both readings must be shown to the reader; `open` means the question is tied to a research gap. Part 2 lists every contradiction the inventory reviewers recorded at document level.
 
-Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
+Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 
 ## Part 1 — Curated register
 
@@ -38,13 +38,14 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 
 ### CON-003 — Largest administrator's share of DAF assets
 
-- Vendor claims of 'roughly half' to 'over 60%'
-- 27.8% evidenced footprint
-- 32.2% floor including a hosting-only tier; 9.6% named in latest returns
+- Vendor's own claim of more than half of DAF assets
+- Named as a top-five contractor in latest returns by sponsors holding 9.6% of FY2024 assets
+- Any documented technology or administration link: about 19.4%
+- Hosting evidence only, one sponsor that says the platform is its own: a further 12.8%
 
 - **Status:** disclosed
-- **Governing reading:** The evidence-tiered estimates govern over vendor claims; the range 28% to 32% is reported with the hosting-only tier shown separately.
-- **Evidence:** [R-MIS-238-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L138-L184), [R-MIS-238-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L179-L184), [R-MIS-156-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123), [R-CDP-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L34-L37), [R-MIS-234-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L215-L237)
+- **Governing reading:** No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: legal review and right of reply required before publication.
+- **Evidence:** [R-MIS-238-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L138-L184), [R-MIS-238-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L179-L184), [R-MIS-156-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123), [R-CDP-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L34-L37), [R-MIS-234-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L215-L237), [R-MIS-245-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55)
 - **Outline items:** [DAF-03.05.02](../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06)
 - **Research gaps:** [GAP-003](../planning/research-gaps.md#GAP-003)
 
@@ -185,9 +186,9 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 - $1.1bn to $1.5bn in the first study
 - $1.44bn to $2.65bn in later studies; about $1.85bn in the governing zero-based model
 
-- **Status:** disclosed
-- **Governing reading:** The zero-based model governs; all values are modelled and appear only in labelled sections.
-- **Evidence:** [R-COM-046-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/00-source-baseline.md#L25-L33), [R-COM-023-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L7-L9), [R-CDP-021-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58), [R-ZBE-024](../../research/zero-based-operational-economics/23-adversarial-review.md), [R-ZBE-036](../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md)
+- **Status:** open
+- **Governing reading:** No model governs across packages. Report the range across named models (see CON-027): $0.33bn in the rebuilt zero-based model, $1.4bn to $1.9bn lean and $2.5bn to $2.9bn full scope at $250,000 balances, $1.6bn to $9.8bn at $100,000.
+- **Evidence:** [R-COM-046-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/00-source-baseline.md#L25-L33), [R-COM-023-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L7-L9), [R-CDP-021-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58), [R-ZBE-024](../../research/zero-based-operational-economics/23-adversarial-review.md), [R-ZBE-036](../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md), [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46)
 - **Outline items:** [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02), [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
 
@@ -225,7 +226,7 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 
 - **Status:** disclosed
 - **Governing reading:** The refined proxy governs as a screen; the earlier figure is about 3.6% like-for-like; none is an observed rate.
-- **Evidence:** [R-MIS-153-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L400-L409), [R-MIS-153-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L45-L46), [R-MIS-324-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave51a-report.md#L114-L126), [R-CAC-044-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-nonprofit-data-specialist.md#L29)
+- **Evidence:** [R-MIS-153-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L400-L409), [R-MIS-153-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L45-L46), [R-MIS-324-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave51a-report.md#L114-L126), [R-CAC-044-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-nonprofit-data-specialist.md#L29), [R-MIS-140-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md#L27-L29), [R-CAC-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/04-low-cost-commercial-validation.md#L11)
 - **Outline items:** [DAF-04.04.03](../../report/outline/parts/DAF-04.md#DAF-04.04.03)
 - **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
 
@@ -279,16 +280,16 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 
 <a id="CON-022"></a>
 
-### CON-022 — Is the 180-day re-verification cycle needed?
+### CON-022 — Is the 180-day re-verification cycle an industry practice?
 
-- Research: it is policy, not law, and costs about three times change-driven monitoring
-- The owner's design kept a 180-day ceiling
+- Commissioning-party cost models treat full re-review every 180 days as the conventional baseline (R-CDP-006-F05, R-COM-050-F04)
+- The commissioning party's own adversarial review says typical sponsors do not perform it (R-CAC-033-F03), and its architecture note calls the cycle a sponsor or platform policy choice (R-CDP-005-F01)
 
-- **Status:** disclosed
-- **Governing reading:** The legal finding governs in the industry chapters; the design decision is reported only in the labelled case.
-- **Evidence:** [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46), [R-CDP-006-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L56-L63), [R-CDP-026](../../research/competitive-displacement/25-owner-approval-record.md), [R-COM-050-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L94-L125)
-- **Outline items:** [DAF-04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02), [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05)
-- **Research gaps:** [GAP-027](../planning/research-gaps.md#GAP-027)
+- **Status:** resolved
+- **Governing reading:** Both sides are commissioning-party material. R-CAC-033-F03 governs: the practice is not observed. No rule requires periodic re-review; how sponsors re-check is unmeasured (GAP-002).
+- **Evidence:** [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46), [R-CDP-006-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L56-L63), [R-CDP-026](../../research/competitive-displacement/25-owner-approval-record.md), [R-COM-050-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L94-L125), [R-CAC-033-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md#L23)
+- **Outline items:** [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01), [DAF-10.08.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01), [DAF-04.04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.04.02.01)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002), [GAP-027](../planning/research-gaps.md#GAP-027)
 
 <a id="CON-023"></a>
 
@@ -297,10 +298,11 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 - Several documents say no payment to a vendor is verified
 - Its return shows a $653,137 platform fee and an officer paid by a foundation-services firm
 
-- **Status:** resolved
-- **Governing reading:** The return governs; older documents are stale.
-- **Evidence:** [R-ROOT-074-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/sponsor-governance-and-fee-transparency-2026-11-11.md#L119)
+- **Status:** open
+- **Governing reading:** Not resolved: the return does not name the payee; it shows a shared officer and a management arrangement. State only what the return shows. Named-party statement: legal review and right of reply required before publication.
+- **Evidence:** [R-ROOT-074-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/sponsor-governance-and-fee-transparency-2026-11-11.md#L119), [R-MIS-247-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave1-report.md#L40-L45)
 - **Outline items:** [DAF-03.07.01](../../report/outline/parts/DAF-03.md#DAF-03.07.01)
+- **Research gaps:** [GAP-003](../planning/research-gaps.md#GAP-003)
 
 <a id="CON-024"></a>
 
@@ -350,10 +352,10 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 - $1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)
 
 - **Status:** open
-- **Governing reading:** Not reconciled in the research. The models differ in fee level, mean balance, customer count and which costs sit with the sponsor. The report presents break-even as a range across models with each model's assumptions stated, and gives no single figure.
+- **Governing reading:** Unreconciled. Until a line-by-line reconciliation exists, every break-even statement gives the range and names the models.
 - **Evidence:** [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-COM-012-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30), [R-COM-019-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60)
-- **Outline items:** [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03), [DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04)
-- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
+- **Outline items:** [DAF-07.05.02.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01), [DAF-AP.07.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02.01)
+- **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
 
 <a id="CON-028"></a>
 
@@ -363,7 +365,7 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 - Median $17,000 for the same band on positive-value returns only
 
 - **Status:** resolved
-- **Governing reading:** The difference is the treatment of zero and blank lines: the first median includes returns reporting no IT line, the second only positive values. Upper bands agree closely ($455,000 against $468,000 at $250m to $1bn; $1.28m in both above $1bn). The report states which convention is used.
+- **Governing reading:** The difference is the treatment of zero and blank lines: the first median includes returns reporting no IT line, the second only positive values. Upper bands agree closely ($455,000 against $468,000 at $250m to $1bn; $1.28m in both above $1bn). The report states which convention is used. Both medians are cited in the corpus; give the sample and year with whichever is used.
 - **Evidence:** [R-COM-037-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L129-L138), [R-MIS-243-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L16-L20)
 - **Outline items:** [DAF-07.03.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02)
 
@@ -391,6 +393,227 @@ Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 - **Evidence:** [R-MIS-132-F10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L144-L163), [R-MIS-212-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md#L51-L77), [R-MIS-042-F09](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md#L173-L184)
 - **Outline items:** [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06), [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
 - **Research gaps:** [GAP-008](../planning/research-gaps.md#GAP-008)
+
+<a id="CON-031"></a>
+
+### CON-031 — Cost per grant
+
+- About $17 to $574 at six sponsors, from operating cost over self-reported grant counts (R-MIS-243-F03)
+- $61 to $2,487 in a commissioning-party model document (R-AIN-097-F02)
+
+- **Status:** disclosed
+- **Governing reading:** Neither is a process cost. Use the filing-derived range with its basis stated; cite the model range only as a model output.
+- **Evidence:** [R-MIS-243-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139), [R-AIN-097-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L47)
+- **Outline items:** [DAF-07.03.01.04](../../report/outline/parts/DAF-07.md#DAF-07.03.01.04)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
+
+<a id="CON-032"></a>
+
+### CON-032 — Number of intake workflows catalogued
+
+- 38 (R-FIS-001-F01)
+- 37 (R-FIS-004-F01)
+
+- **Status:** open
+- **Governing reading:** Not resolved from the source; write 'about 37' or recount the catalogue before citing.
+- **Evidence:** [R-FIS-001-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/00-EXECUTIVE-FINDINGS.md#L8-L11), [R-FIS-004-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/03-DAF-INGESTION-WORKFLOW-INVENTORY.md#L25-L39)
+- **Outline items:** [DAF-04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.02.01)
+- **Research gaps:** [GAP-008](../planning/research-gaps.md#GAP-008)
+
+<a id="CON-033"></a>
+
+### CON-033 — Whether a data provider's terms bar use of its data in AI systems
+
+- Outright bar (R-AIN-037-F04)
+- Use permitted with qualified consent (R-MIS-055-F03, R-MIS-330-F04)
+
+- **Status:** resolved
+- **Governing reading:** The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: legal review and right of reply required before publication.
+- **Evidence:** [R-AIN-037-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md#L174-L202), [R-MIS-055-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L118-L146), [R-MIS-330-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave9-report.md#L56-L66)
+- **Outline items:** [DAF-05.05.01](../../report/outline/parts/DAF-05.md#DAF-05.05.01)
+- **Research gaps:** [GAP-016](../planning/research-gaps.md#GAP-016)
+
+<a id="CON-034"></a>
+
+### CON-034 — Whether anti-money-laundering programme rules apply to a standalone sponsor
+
+- Not applicable, stated outright (R-AIN-043-F04)
+- Not established; depends on structure and affiliates (R-MIS-005-F04, R-AIN-006-F02, R-AIN-011-F02)
+
+- **Status:** disclosed
+- **Governing reading:** The cautious reading governs: applicability is not established and needs counsel.
+- **Evidence:** [R-AIN-043-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230), [R-MIS-005-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43), [R-AIN-006-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md#L21-L27), [R-AIN-011-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md#L56-L68)
+- **Outline items:** [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02), [DAF-04.04.02.03](../../report/outline/parts/DAF-04.md#DAF-04.04.02.03), [DAF-08.03.04.01](../../report/outline/parts/DAF-08.md#DAF-08.03.04.01)
+- **Research gaps:** [GAP-016](../planning/research-gaps.md#GAP-016)
+
+<a id="CON-035"></a>
+
+### CON-035 — Number of sponsor tax pages audited
+
+- 42 (R-MIS-043-F04)
+- 58 (R-MIS-314-F04)
+
+- **Status:** disclosed
+- **Governing reading:** State the base with each figure; the two reads are different samples.
+- **Evidence:** [R-MIS-043-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L35), [R-MIS-314-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46b-report.md#L81-L101)
+- **Outline items:** [DAF-09.01.03](../../report/outline/parts/DAF-09.md#DAF-09.01.03)
+
+<a id="CON-036"></a>
+
+### CON-036 — Account growth rate and the account basis it belongs to
+
+- 9.7% a year, which belongs to the narrow ongoing-advisory basis of 787,978 accounts
+- 20.6% on corrected totals (about 3.31m accounts)
+- 32.1% on the 2,589,633-account basis; one synthesis document attaches 9.7% to the wrong basis
+
+- **Status:** resolved
+- **Governing reading:** The source table governs (queue-batch36-metrics-rails.md:29): 9.7% with 0.79m accounts, 20.6% with 3.31m, 32.1% with 2.59m. Never pair a rate with another basis.
+- **Evidence:** [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84), [R-MIS-245-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L25)
+- **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-10.02.01.01](../../report/outline/parts/DAF-10.md#DAF-10.02.01.01), [DAF-AP.03.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.03.02.01)
+- **Research gaps:** [GAP-009](../planning/research-gaps.md#GAP-009)
+
+<a id="CON-037"></a>
+
+### CON-037 — Mean account balance
+
+- $97,680 on corrected totals
+- $124,808 on the 2.59m-account basis
+- $410,174 on the narrow ongoing-advisory basis
+- about $141,000 'industry average' in one model document; $250,000 assumed in the break-even models
+
+- **Status:** disclosed
+- **Governing reading:** No single mean governs; every use states its account basis. The models' $250,000 is an assumption about a target customer, not an industry mean.
+- **Evidence:** [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-CDP-011-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L83-L92)
+- **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01)
+- **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
+
+<a id="CON-038"></a>
+
+### CON-038 — Scale elasticity of sponsor operating cost and community-foundation IT-spend medians
+
+- Two published elasticity values and two IT-spend medians in different documents (R-MIS-243-F06, R-MIS-324-F06; R-COM-037-F02, R-MIS-243-F04)
+
+- **Status:** disclosed
+- **Governing reading:** The later re-computation (R-MIS-324-F06) governs for elasticity; give both with sample and specification. See CON-028 for IT spend.
+- **Evidence:** [R-MIS-243-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L157-L170), [R-MIS-324-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave51a-report.md#L132-L148), [R-COM-037-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L129-L138), [R-MIS-243-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L16-L20)
+- **Outline items:** [DAF-07.03.01](../../report/outline/parts/DAF-07.md#DAF-07.03.01)
+- **Research gaps:** [GAP-019](../planning/research-gaps.md#GAP-019)
+
+<a id="CON-039"></a>
+
+### CON-039 — AI's share of the modelled saving
+
+- About 6% of the saving comes from AI on residual exceptions (R-CDP-011-F04)
+- About half of the reduction in minutes is attributed to AI when AI is applied before redesign (R-COM-050-F01)
+
+- **Status:** disclosed
+- **Governing reading:** The share depends on the order in which changes are attributed; neither is measured. State both with the order used.
+- **Evidence:** [R-CDP-011-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56), [R-COM-050-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54)
+- **Outline items:** [DAF-06.06.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01), [DAF-AP.07.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
+
+<a id="CON-040"></a>
+
+### CON-040 — Modelled conventional handling minutes per account-year
+
+- About 183 (R-CAC-011-F01, R-CDP-033-F01)
+- About 260, range 109 to 692 (R-COM-050-F01)
+- 50.7 before redesign in a third document (R-COM-007-F01)
+
+- **Status:** open
+- **Governing reading:** None; all are assumptions with different scope.
+- **Evidence:** [R-CAC-011-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L7), [R-CDP-033-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/model-outputs/results.md#L5-L15), [R-COM-050-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54), [R-COM-007-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L9-L22)
+- **Outline items:** [DAF-AP.07.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02), [DAF-07.03.03.01](../../report/outline/parts/DAF-07.md#DAF-07.03.03.01)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002), [GAP-020](../planning/research-gaps.md#GAP-020)
+
+<a id="CON-041"></a>
+
+### CON-041 — Number of plausible platform buyers
+
+- 17, 10 or 6 after exclusions at three account thresholds (R-CAC-018-F03, R-CAC-073-F01)
+- 19 by arithmetic, 10 fully loaded, 5 at a capped price (R-COM-048-F06)
+
+- **Status:** disclosed
+- **Governing reading:** Different screens for the commissioning party's revenue requirement; give the range and the test.
+- **Evidence:** [R-CAC-018-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L40), [R-CAC-018-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L44), [R-CAC-073-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/platform-classes.md#L1-L6), [R-COM-048-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L22-L27)
+- **Outline items:** [DAF-11.02.01.02](../../report/outline/parts/DAF-11.md#DAF-11.02.01.02)
+- **Research gaps:** [GAP-015](../planning/research-gaps.md#GAP-015)
+
+<a id="CON-042"></a>
+
+### CON-042 — Number of sponsors holding $100m or more
+
+- 164 (R-CDP-013-F01)
+- 156 in another package
+
+- **Status:** disclosed
+- **Governing reading:** Panel and year differ; write 'about 160' with the range.
+- **Evidence:** [R-CDP-013-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/12-market-entry-segments.md#L9-L18)
+- **Outline items:** [DAF-11.02.01.02](../../report/outline/parts/DAF-11.md#DAF-11.02.01.02)
+
+<a id="CON-043"></a>
+
+### CON-043 — Coverage of community-foundation fee schedules
+
+- 34 schedules, 43.0% of top-100 community-foundation DAF assets (R-MIS-098-F01)
+- 37 schedules, 46% (strategic-synthesis.md:90 and audience-analysis.md)
+
+- **Status:** resolved
+- **Governing reading:** The direction document governs: 34 schedules, 43.0%.
+- **Evidence:** [R-MIS-098-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35)
+- **Outline items:** [DAF-07.01.01](../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-12.02.01](../../report/outline/parts/DAF-12.md#DAF-12.02.01)
+- **Research gaps:** [GAP-009](../planning/research-gaps.md#GAP-009)
+
+<a id="CON-044"></a>
+
+### CON-044 — Price band for staffed administration
+
+- 15 to 40 basis points of average assets on four comparable contracts (R-COM-047-F01)
+- 13 to 19 basis points in another package
+
+- **Status:** resolved
+- **Governing reading:** 15 to 40 governs for full scope; 13 is a partial-scope line.
+- **Evidence:** [R-COM-047-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91)
+- **Outline items:** [DAF-07.04.01.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01.01)
+- **Research gaps:** [GAP-003](../planning/research-gaps.md#GAP-003)
+
+<a id="CON-045"></a>
+
+### CON-045 — Manager tax under section 4967
+
+- 10% stated without the cap (R-MIS-003-F05)
+- 10% capped at $10,000 per distribution (R-MIS-291-F08)
+
+- **Status:** resolved
+- **Governing reading:** The capped statement governs; confirm against the statute text when writing.
+- **Evidence:** [R-MIS-003-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L74), [R-MIS-291-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L69-L76)
+- **Outline items:** [DAF-08.01.01.01](../../report/outline/parts/DAF-08.md#DAF-08.01.01.01), [DAF-AP.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.01.01)
+
+<a id="CON-046"></a>
+
+### CON-046 — Share of grants needing non-routine review: second rate in use
+
+- 7.41% of lines, refined to 7.76% (R-MIS-153-F01, R-MIS-140-F05)
+- 11.2% exception rate in a commissioning-party replay of 151,567 rows at 20 sponsors (R-CAC-005-F01)
+
+- **Status:** disclosed
+- **Governing reading:** The filing screen on the larger base governs (7.4% to 7.8% of lines, 11.0% to 11.6% of dollars); both are screens of recipient type, not measured exceptions. See CON-017.
+- **Evidence:** [R-MIS-153-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L400-L409), [R-MIS-140-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md#L27-L29), [R-CAC-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/04-low-cost-commercial-validation.md#L11)
+- **Outline items:** [DAF-04.04.03](../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-12.02.02](../../report/outline/parts/DAF-12.md#DAF-12.02.02)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
+
+<a id="CON-047"></a>
+
+### CON-047 — Status of one state's AI statute
+
+- Statute takes effect 2027-01-01 and probably does not reach grants to organisations
+- Statute status recorded as unverified
+
+- **Status:** open
+- **Governing reading:** Neither governs until the statute text is read; the report states the disagreement.
+- **Evidence:** [R-AIN-043-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52), [R-MIS-005-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L26-L43)
+- **Outline items:** [DAF-06.04.02](../../report/outline/parts/DAF-06.md#DAF-06.04.02)
+- **Research gaps:** [GAP-016](../planning/research-gaps.md#GAP-016)
 
 ## Part 2 — Document-level contradictions recorded during inventory
 

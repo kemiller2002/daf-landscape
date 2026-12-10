@@ -30,7 +30,9 @@
 - Entry, exit and switching
 - How sponsors compete
 
-**Estimated length:** 17,400 words.
+**Estimated length:** 17,530 words.
+
+**Research limitations:** Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).
 
 <a id="DAF-03.01"></a>
 
@@ -50,7 +52,7 @@
 - FY2025: what early filings show
 - DAFs within US giving
 
-**Estimated length:** 1,800 words.
+**Estimated length:** 1,600 words.
 
 **Research limitations:** Partial coverage; totals are lower bounds.
 
@@ -68,8 +70,8 @@
 
 **Expected findings and arguments:**
 
-- Corrected and netted series differ materially from published headline series
-- Netted grant growth is lower than gross grant growth
+- On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors
+- Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors
 
 **Evidence strength:** high (4 high, 10 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
 
@@ -83,15 +85,15 @@
 
 <a id="DAF-03.01.01.01"></a>
 
-#### DAF-03.01.01.01 — Corrected and netted series differ materially from published headline series
+#### DAF-03.01.01.01 — On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'FY2021 to FY2024 on a consistent basis', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Corrected and netted series differ materially from published headline series
+- What evidence supports, qualifies or contradicts the claim: On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors
 
-**Claim class:** fact. **Evidence strength:** high (3 high, 6 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** high (3 high, 6 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -125,15 +127,17 @@
 - R-MIS-278-F04 (qualifies): Using Part X for NPT gives an FY2023 market of $261.44bn, FY2023-24 growth of 23.6% (vs 26.1% on filed values), payout 25.4% and HHI 808; adopting it in headline series is a policy call and the headline keeps the filed value.
 - R-MIS-301-F03 (qualifies): Correcting the two large filing breaks changes market DAF assets to $234.79bn (FY2021) and $261.69bn (FY2023), moving growth rates 38.7% to 39.1%, -2.5% to -2.8%, 12.4% to 14.7% and 26.1% to 23.5%.
 
+**Research limitations:** Governing definition of mean balance for the whole report: any model figure elsewhere must state its balance input beside the output (models built for the commissioning party use about $141,000, $250,000 or $300,000). The ongoing-advisory back-cast to FY2021-23 is a scenario.
+
 <a id="DAF-03.01.01.02"></a>
 
-#### DAF-03.01.01.02 — Netted grant growth is lower than gross grant growth
+#### DAF-03.01.01.02 — Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'FY2021 to FY2024 on a consistent basis', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Netted grant growth is lower than gross grant growth
+- What evidence supports, qualifies or contradicts the claim: Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors
 
 **Claim class:** estimate. **Evidence strength:** high (1 high, 4 medium-high).
 
@@ -151,6 +155,8 @@
 - Same; corrected asset base
 - data/mission-2026-11-14/dafrc-market-totals-netted.csv
 
+**Research limitations:** The 9.7% growth rate belongs to the 0.79m-account basis, not the 2.59m basis (queue-batch36-metrics-rails.md:29); strategic-synthesis.md:505 and one trace note state it against the wrong basis.
+
 <a id="DAF-03.01.02"></a>
 
 ### DAF-03.01.02 — FY2025: what early filings show
@@ -165,7 +171,7 @@
 
 - FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns
 
-**Evidence strength:** medium (6 high, 5 medium-high). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (6 high, 5 medium-high). **Publication readiness:** needs-research. **Estimated length:** 300 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:**  Registered: [CON-029](../../evidence/contradictory-evidence.md#CON-029) (resolved).
 
@@ -227,7 +233,7 @@
 
 **Expected findings and arguments:**
 
-- DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share
+- Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows
 
 **Evidence strength:** medium (3 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
@@ -235,13 +241,13 @@
 
 <a id="DAF-03.01.03.01"></a>
 
-#### DAF-03.01.03.01 — DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share
+#### DAF-03.01.03.01 — Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'DAFs within US giving', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share
+- What evidence supports, qualifies or contradicts the claim: Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows
 
 **Claim class:** estimate. **Evidence strength:** medium (3 medium-high, 1 medium).
 
@@ -259,6 +265,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-007-F09 (qualifies): Giving USA counts DAF contributions as gifts to the public-society-benefit subsector at entry, so adding DAF grants on top of Giving USA totals double counts; the Cerulli '$124tn wealth transfer, $18tn to charity' projection is used by vendors as a TAM but is…
+
+**Research limitations:** 1.6 points compares the published gross (16.46%) with the corrected net (14.88%); on one corrected basis the gap is 2.05 points (16.93% less 14.88%). Source: direction-nonprofit-daf-benchmarks.md:148-175.
 
 <a id="DAF-03.02"></a>
 
@@ -296,10 +304,10 @@
 
 **Expected findings and arguments:**
 
-- The top 50 sponsors hold roughly 85% of assets and the largest about a fifth
-- The three largest sponsors hold about 46% of assets; the three largest commercially affiliated ones about 40%
+- The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed
+- The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4%
 
-**Evidence strength:** high (9 high, 6 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (9 high, 6 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -319,15 +327,15 @@
 
 <a id="DAF-03.02.01.01"></a>
 
-#### DAF-03.02.01.01 — The top 50 sponsors hold roughly 85% of assets and the largest about a fifth
+#### DAF-03.02.01.01 — The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The league table', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The top 50 sponsors hold roughly 85% of assets and the largest about a fifth
+- What evidence supports, qualifies or contradicts the claim: The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed
 
-**Claim class:** fact. **Evidence strength:** high (4 high, 5 medium-high).
+**Claim class:** observation. **Evidence strength:** medium-high (4 high, 5 medium-high).
 
 **Supporting research:**
 
@@ -337,7 +345,7 @@
 - R-MIS-178 [quantitative-datasets-and-data-dictionary.md](../../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md): [§ 4. Key quantitative findings (with caveats), L117–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L117-L121) (R-MIS-178-F03, supports, medium-high)
 - R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 3. Reproduced calculations, L145–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L145-L148) (R-MIS-241-F02, context, high)
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L27–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L27) (R-MIS-245-F03, supports, medium-high)
-- R-MIS-269 [validation-wave29-report.md](../../../research/mission-2026-11-14/validation-wave29-report.md): [§ Headline, L49–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L49-L53) (R-MIS-269-F06, supports, medium-high)
+- R-MIS-269 [validation-wave29-report.md](../../../research/mission-2026-11-14/validation-wave29-report.md): [§ Headline, L49–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L49-L53) (R-MIS-269-F06, context, medium-high)
 - R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 11.27 New directions N31–N33 (validated, wave 30), L899–924](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L899-L924) (R-ROOT-001-F20, supports, medium-high)
 
 **Original external evidence:**
@@ -352,17 +360,19 @@
 
 - R-COM-048-F03 (qualifies): Concentration: the top 4 sponsors hold 58.2% of active DAF assets, the top 10 72.0% and the top 50 87.0%; within the addressable set the top 10 hold 57.6% and the top 50 78.3%.
 
+**Research limitations:** Top-50 share is 83.1% to 85.5%; the largest sponsor's share is 20.2% to 21.7%. The second-largest sponsor's share moves from 8.9% to 10.7% under a correction not yet applied. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).
+
 <a id="DAF-03.02.01.02"></a>
 
-#### DAF-03.02.01.02 — The three largest sponsors hold about 46% of assets; the three largest commercially affiliated ones about 40%
+#### DAF-03.02.01.02 — The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4%
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The league table', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The three largest sponsors hold about 46% of assets; the three largest commercially affiliated ones about 40%
+- What evidence supports, qualifies or contradicts the claim: The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4%
 
-**Claim class:** fact. **Evidence strength:** high (4 high, 1 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (4 high, 1 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -370,9 +380,9 @@
 - R-MIS-002 [FINAL-STATUS.md](../../../research/mission-2026-11-14/FINAL-STATUS.md): [§ Contradictions and unresolved questions, L775–783](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/FINAL-STATUS.md#L775-L783) (R-MIS-002-F10, supports, medium-high)
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ 0. Answers in brief, L23–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L23-L33) (R-MIS-111-F01, qualifies, high)
 - R-MIS-156 [gap19-graph-consolidation.md](../../../research/mission-2026-11-14/gap19-graph-consolidation.md): [§ 4. Dependency and concentration figures, L107–107](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L107) (R-MIS-156-F04, supports, high)
-- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 3. Reproduced calculations, L145–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L145-L148) (R-MIS-241-F02, contradicts, high)
+- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 3. Reproduced calculations, L145–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L145-L148) (R-MIS-241-F02, supports, high)
 - R-MIS-269 [validation-wave29-report.md](../../../research/mission-2026-11-14/validation-wave29-report.md): [§ Headline, L60–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L60-L62) (R-MIS-269-F07, supports, medium)
-- R-MIS-331 [vendor-dependency-concentration.md](../../../research/mission-2026-11-14/vendor-dependency-concentration.md): [§ Red-team corrections (wave 2B, 2026-11-14) — governing, L394–408](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-dependency-concentration.md#L394-L408) (R-MIS-331-F04, contradicts, high)
+- R-MIS-331 [vendor-dependency-concentration.md](../../../research/mission-2026-11-14/vendor-dependency-concentration.md): [§ Red-team corrections (wave 2B, 2026-11-14) — governing, L394–408](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-dependency-concentration.md#L394-L408) (R-MIS-331-F04, supports, high)
 - R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 1. Market size and shape, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L46-L56) (R-ROOT-001-F04, qualifies, medium)
 
 **Original external evidence:**
@@ -387,9 +397,9 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-111-F01 (qualifies): Fidelity Charitable is #1 every year with 20.5-21.7% of corrected DAF assets ($49.26bn FY2021 to $66.20bn FY2024); the top four are all national sponsors (Fidelity, NPT, DAFgiving360, Vanguard); NPT overtook DAFgiving360 for #2 in FY2024 ($42.12bn vs $40.94bn…
-- R-MIS-241-F02 (contradicts): Period-aligned on DAFRC FY2024, the big four sponsors (Fidelity, NPT, DAFgiving360, Vanguard) hold 52.2% of DAF assets ($66.20bn, $42.12bn, $40.94bn, $21.95bn), the three affiliate-administered sponsors 39.4%, and everyone else 47.8%; national-sponsors-only c…
-- R-MIS-331-F04 (contradicts): Fidelity Charitable, DAFgiving360 and Vanguard Charitable are administered by their commercial affiliates (per audited statements or own disclosure) and together held about 39% of DAFRC FY2024 sponsor assets (period-aligned); Vanguard is a hybrid (Vanguard Gr…
 - R-ROOT-001-F04 (qualifies): Concentration differs by layer: sponsor assets CR3 45.5%, CR5 55.8%, HHI ~830 (unconcentrated; nationals only CR3 63.2%, HHI ~1,566); about 39% of assets are administered by three affiliate-linked nationals; one custodian family (Fidelity Brokerage) holds ~20…
+
+**Research limitations:** Published-panel basis is used for all Part 3 concentration figures because the sponsor-level panel has not been recomputed on the corrected total; say so where the figure is printed.
 
 <a id="DAF-03.02.02"></a>
 
@@ -403,10 +413,10 @@
 
 **Expected findings and arguments:**
 
-- Asset concentration is rising while grant concentration is falling
-- HHI is low by antitrust convention despite a high CR3
+- On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024
+- The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5%
 
-**Evidence strength:** high (5 high, 6 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (5 high, 6 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** Earlier repository text carried a CR3 of 58%, since corrected.
 
@@ -416,20 +426,20 @@
 
 <a id="DAF-03.02.02.01"></a>
 
-#### DAF-03.02.02.01 — Asset concentration is rising while grant concentration is falling
+#### DAF-03.02.02.01 — On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Concentration measures and trend', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Asset concentration is rising while grant concentration is falling
+- What evidence supports, qualifies or contradicts the claim: On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024
 
-**Claim class:** fact. **Evidence strength:** high (2 high, 3 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 3 medium-high, 1 medium).
 
 **Supporting research:**
 
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F03, supports, high); [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F04, supports, high); [§ 4.2 Gross vs netted grants and contributions (R5), L183–198](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L183-L198) (R-MIS-111-F06, method, medium-high)
-- R-MIS-269 [validation-wave29-report.md](../../../research/mission-2026-11-14/validation-wave29-report.md): [§ Headline, L49–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L49-L53) (R-MIS-269-F06, supports, medium-high); [§ Headline, L60–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L60-L62) (R-MIS-269-F07, qualifies, medium)
+- R-MIS-269 [validation-wave29-report.md](../../../research/mission-2026-11-14/validation-wave29-report.md): [§ Headline, L49–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L49-L53) (R-MIS-269-F06, context, medium-high); [§ Headline, L60–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave29-report.md#L60-L62) (R-MIS-269-F07, qualifies, medium)
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L27–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L27) (R-MIS-245-F03, supports, medium-high)
 
 **Contradictory and qualifying evidence:** 
@@ -438,15 +448,15 @@
 
 <a id="DAF-03.02.02.02"></a>
 
-#### DAF-03.02.02.02 — HHI is low by antitrust convention despite a high CR3
+#### DAF-03.02.02.02 — The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5%
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Concentration measures and trend', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: HHI is low by antitrust convention despite a high CR3
+- What evidence supports, qualifies or contradicts the claim: The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5%
 
-**Claim class:** fact. **Evidence strength:** high (3 high, 3 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high, 2 medium).
 
 **Supporting research:**
 
@@ -455,7 +465,7 @@
 - R-MIS-156 [gap19-graph-consolidation.md](../../../research/mission-2026-11-14/gap19-graph-consolidation.md): [§ 4. Dependency and concentration figures, L107–107](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L107) (R-MIS-156-F04, supports, high)
 - R-MIS-178 [quantitative-datasets-and-data-dictionary.md](../../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md): [§ 4. Key quantitative findings (with caveats), L117–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L117-L121) (R-MIS-178-F03, supports, medium-high)
 - R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 2. Adjudications, L94–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L94-L100) (R-MIS-241-F01, supports, high)
-- R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L44–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L44-L47) (R-MIS-272-F05, supports, medium-high)
+- R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L44–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L44-L47) (R-MIS-272-F05, context, medium-high)
 - R-MIS-280 [validation-wave34s-report.md](../../../research/mission-2026-11-14/validation-wave34s-report.md): [§ Counts, L9–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L9-L18) (R-MIS-280-F02, supports, high)
 - R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 1. Market size and shape, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L46-L56) (R-ROOT-001-F04, supports, medium)
 
@@ -466,6 +476,8 @@
 - DAFRC sponsor dataset via derived-metrics.csv
 - Independent recomputation from DAFRC dataset; Fidelity audited net assets $66.54bn at 6/30/2024 matching DAFRC FY2024 row
 - DAFRC FY2024 dataset; Fidelity/Vanguard/DAFgiving360 audited statements; relationship-graph-edges.csv; derivative: research/mission-2026-11-14/vendor-dependency-concentration.md
+
+**Research limitations:** The supporting rows restate one computation; count it as one analysis. About 30% of FY2024 panel assets are imputed.
 
 <a id="DAF-03.02.03"></a>
 
@@ -479,25 +491,25 @@
 
 **Expected findings and arguments:**
 
-- Platform-level concentration exceeds sponsor-level concentration because several large programmes share one administrator or codebase
+- Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators
 
 **Evidence strength:** medium (2 high, 8 medium-high, 9 medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Synthesised insights (inference):** [SYN-004](../../reviews/cross-disciplinary-synthesis.md#SYN-004)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-003](../../planning/research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
 
 <a id="DAF-03.02.03.01"></a>
 
-#### DAF-03.02.03.01 — Platform-level concentration exceeds sponsor-level concentration because several large programmes share one administrator or codebase
+#### DAF-03.02.03.01 — Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Concentration that the sponsor table does not show', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Platform-level concentration exceeds sponsor-level concentration because several large programmes share one administrator or codebase
+- What evidence supports, qualifies or contradicts the claim: Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators
 
-**Claim class:** inference. **Evidence strength:** medium (2 high, 8 medium-high, 9 medium, 1 low).
+**Claim class:** inference. **Evidence strength:** low-medium (2 high, 8 medium-high, 9 medium, 1 low).
 
 **Supporting research:**
 
@@ -536,6 +548,8 @@
 - R-ROOT-063-F03 (qualifies): Multiple wealth brands depending on one administrator is a concentration consideration, but exposure depends on actual shared infrastructure and continuity plans, which are not evidenced; 'one platform means one shared database' is not established and no Ren …
 - R-ROOT-067-F05 (qualifies): Ren runs a verified multi-product portfolio (iPhi CoreEnterprise with PrivateViews; DonorFirstX/administration services) under separate MSAs; a unified architecture, shared data model or shared charity decision engine is unverified, as is the opposite claim o…
 
+**Research limitations:** Do not compare a vendor-link floor with one sponsor's asset share as if both measured concentration. Do not write 'administrator' for a hosting-only relationship. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.03"></a>
 
 ## DAF-03.03 — Sponsor segments
@@ -558,7 +572,7 @@
 - Faith-based, single-issue and other sponsors
 - Workplace processors and pass-through charities
 
-**Estimated length:** 3,200 words.
+**Estimated length:** 3,400 words.
 
 **Contradictory and qualifying evidence:** The sponsor of record for the UBS programme is unreconciled.; The corpus carries three different counts of community foundations.
 
@@ -760,7 +774,7 @@
 
 **Expected findings and arguments:**
 
-- The median community foundation keeps over four-fifths of grant dollars in-state (about two-thirds on a pooled basis), against under a tenth for nationals
+- Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors
 - The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand
 
 **Evidence strength:** medium-high (3 high, 8 medium-high, 5 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -780,15 +794,15 @@
 
 <a id="DAF-03.03.03.01"></a>
 
-#### DAF-03.03.03.01 — The median community foundation keeps over four-fifths of grant dollars in-state (about two-thirds on a pooled basis), against under a tenth for nationals
+#### DAF-03.03.03.01 — Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Community foundations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The median community foundation keeps over four-fifths of grant dollars in-state (about two-thirds on a pooled basis), against under a tenth for nationals
+- What evidence supports, qualifies or contradicts the claim: Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 high, 6 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (1 high, 6 medium-high, 1 medium).
 
 **Supporting research:**
 
@@ -812,6 +826,8 @@
 - R-MIS-050-F03 (qualifies): Across community foundations, in-state share falls as the DAF share of grants rises: Pearson r = -0.45 (95% CI -0.59 to -0.27, n=95); OLS slope -0.25 own-state share per unit DAF share (CI -0.39 to -0.10), i.e. 10 points more DAF share goes with about 2.5 poi…
 - R-MIS-050-F06 (qualifies): Pooled (dollar-weighted) own-state share across the 96 community foundations is 65.3%, well below the 83.1% median, because the largest foundations are least local; median own-county share is 54.5%, the median foundation reaches 37.5 states and territories, a…
 
+**Research limitations:** Two bases: all community-foundation grants (first pair) and DAF grant dollars only (second pair); never compare across them. Recipient address is not place of benefit; grants of $5,000 or less are omitted.
+
 <a id="DAF-03.03.03.02"></a>
 
 #### DAF-03.03.03.02 — The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand
@@ -822,7 +838,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand
 
-**Claim class:** fact. **Evidence strength:** medium-high (2 high, 2 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 2 medium-high, 2 medium).
 
 **Supporting research:**
 
@@ -844,6 +860,8 @@
 
 - R-MIS-112-F05 (qualifies): The median tail sponsor runs 24 DAF accounts with a median average account of $133k; under $1m it is 6 accounts at $40k; the top-50 median is 1,464 accounts at $836k.
 
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-03.03.04"></a>
 
 ### DAF-03.03.04 — Faith-based, single-issue and other sponsors
@@ -857,8 +875,9 @@
 **Expected findings and arguments:**
 
 - Faith-based sponsors show distinct platform choices and ownership links to vendors
+- Jewish federations and communal funds, and university- and hospital-hosted programmes, appear in the data but were not researched as segments: nine faith federations in one tabulation have a median of about $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total
 
-**Evidence strength:** medium (6 high, 7 medium-high, 9 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (6 high, 8 medium-high, 10 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -884,7 +903,7 @@
 
 - R-MIS-078-F04 (qualifies): How much institutional DAF grant money stays with the host cannot be pinned from filings: the dollar-weighted bound for FY2024 is 6%–69% (39%–91% in FY2023), because a university paying itself does not appear on Schedule I. Where explicit, Cornell University …
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-012](../../planning/research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced
 
 <a id="DAF-03.03.04.01"></a>
 
@@ -930,6 +949,32 @@
 - R-MIS-093-F03 (qualifies): Community, faith and affinity sponsors remain the least-covered segment despite rising from about one third to about three fifths investigated.
 - R-MIS-256-F11 (qualifies): Faith segment: 186 sponsors hold $20.18bn of DAF assets (FY2024) with no common platform; NCF's $5.46bn and The Signatry's $0.40bn are DAFRC-imputed values; five pass-through sponsors made about $4.378bn of FY2024 DAF grants, of which PayPal Giving Fund's (69…
 
+<a id="DAF-03.03.04.02"></a>
+
+#### DAF-03.03.04.02 — Jewish federations and communal funds, and university- and hospital-hosted programmes, appear in the data but were not researched as segments: nine faith federations in one tabulation have a median of about $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Faith-based, single-issue and other sponsors', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Jewish federations and communal funds, and university- and hospital-hosted programmes, appear in the data but were not researched as segments: nine faith federations in one tabulation have a median of about $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total
+
+**Claim class:** observation. **Evidence strength:** low (1 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ Answer in brief, L40–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L40) (R-CAC-018-F02, supports, medium-high)
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1c: sponsor value model and archetypes, L77–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L77-L85) (R-COM-015-F06, supports, medium)
+
+**Original external evidence:**
+
+- DAFRC FY2024 panel (P3-CLM-CE002)
+- Form 990 opex x DAF asset share; fee schedules
+
+**Research limitations:** Both figures come from commissioning-party tabulations of the public panel, not from segment research; trust-form bank programmes were not researched. Say so rather than describe these segments.
+
+**Additional research required:** [GAP-012](../../planning/research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced
+
 <a id="DAF-03.03.05"></a>
 
 ### DAF-03.03.05 — Workplace processors and pass-through charities
@@ -942,7 +987,7 @@
 
 **Expected findings and arguments:**
 
-- Platform owners control pass-through charities that carry several billion dollars of grants a year
+- Five pass-through charities tied to giving-software platforms made about $4.3bn of FY2024 DAF grants on filed returns; three are affiliated with the platform owner, two are vendor-customer links, and one of those has been controlled by an unrelated nonprofit since 2024
 - Their accounts are numerous and near-empty
 
 **Evidence strength:** high (14 high, 4 medium-high, 8 medium). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -955,15 +1000,15 @@
 
 <a id="DAF-03.03.05.01"></a>
 
-#### DAF-03.03.05.01 — Platform owners control pass-through charities that carry several billion dollars of grants a year
+#### DAF-03.03.05.01 — Five pass-through charities tied to giving-software platforms made about $4.3bn of FY2024 DAF grants on filed returns; three are affiliated with the platform owner, two are vendor-customer links, and one of those has been controlled by an unrelated nonprofit since 2024
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Workplace processors and pass-through charities', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Platform owners control pass-through charities that carry several billion dollars of grants a year
+- What evidence supports, qualifies or contradicts the claim: Five pass-through charities tied to giving-software platforms made about $4.3bn of FY2024 DAF grants on filed returns; three are affiliated with the platform owner, two are vendor-customer links, and one of those has been controlled by an unrelated nonprofit since 2024
 
-**Claim class:** fact. **Evidence strength:** high (7 high, 2 medium-high, 5 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (7 high, 2 medium-high, 5 medium).
 
 **Supporting research:**
 
@@ -997,6 +1042,8 @@
 
 - R-MIS-248-F10 (qualifies): Goodstack Impact Foundation US (Percent Impact Foundation, EIN 87-3165286) FY2025 return: total revenue $16,344,032, contributions $16,343,906, grants $6,942,359, 3 DAFs holding $10,772,483 at year-end; it should be described as Goodstack-linked (service-prov…
 
+**Research limitations:** 'Control' holds for three of the five only. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.03.05.02"></a>
 
 #### DAF-03.03.05.02 — Their accounts are numerous and near-empty
@@ -1021,7 +1068,7 @@
 - R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 1.1 Givinga: one sponsor, a technology company, many channe…, L39–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L39-L60) (R-MIS-224-F01, supports, high)
 - R-MIS-253 [validation-wave15-report.md](../../../research/mission-2026-11-14/validation-wave15-report.md): [§ Verdicts, L35–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave15-report.md#L35-L36) (R-MIS-253-F05, supports, high)
 - R-MIS-297 [validation-wave40a-report.md](../../../research/mission-2026-11-14/validation-wave40a-report.md): [§ Schema map and processor accounts (b40n13-03-g1913-03), L75–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave40a-report.md#L75-L90) (R-MIS-297-F01, supports, high)
-- R-MIS-321 [validation-wave5-report.md](../../../research/mission-2026-11-14/validation-wave5-report.md): [§ V5-01 and V5-02: Givinga, L37–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave5-report.md#L37) (R-MIS-321-F06, supports, medium)
+- R-MIS-321 [validation-wave5-report.md](../../../research/mission-2026-11-14/validation-wave5-report.md): [§ V5-01 and V5-02: Givinga, L37–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave5-report.md#L37) (R-MIS-321-F06, context, medium)
 
 **Original external evidence:**
 
@@ -1071,7 +1118,7 @@
 **Expected findings and arguments:**
 
 - About four in five sponsors hold under $50m and together under 3% of assets
-- Only a few dozen sponsors have several thousand accounts
+- In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more
 
 **Evidence strength:** high (7 high, 3 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
 
@@ -1093,7 +1140,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: About four in five sponsors hold under $50m and together under 3% of assets
 
-**Claim class:** fact. **Evidence strength:** high (4 high, 2 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** high (4 high, 2 medium-high, 3 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -1120,15 +1167,15 @@
 
 <a id="DAF-03.04.01.02"></a>
 
-#### DAF-03.04.01.02 — Only a few dozen sponsors have several thousand accounts
+#### DAF-03.04.01.02 — In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Scale of the tail', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Only a few dozen sponsors have several thousand accounts
+- What evidence supports, qualifies or contradicts the claim: In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more
 
-**Claim class:** fact. **Evidence strength:** high (1 high, 1 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high, 4 medium).
 
 **Supporting research:**
 
@@ -1146,6 +1193,8 @@
 - Reviewer count on DAFRC FY2024 panel
 - DAFRC FY2024 panel classified by model sponsor-sizes input
 
+**Research limitations:** The counts are from the public panel; the two thresholds come from a commissioning-party screen and have no industry meaning of their own. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-03.04.02"></a>
 
 ### DAF-03.04.02 — Tail economics and payout
@@ -1158,8 +1207,8 @@
 
 **Expected findings and arguments:**
 
-- The tail's realised administrative-fee pool is in the tens of millions of dollars a year
-- Tail community-foundation cost per DAF dollar is a multiple of realised fees
+- Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m
+- Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule
 - Median tail payout is lower than top-50 payout
 
 **Evidence strength:** medium (6 high, 6 medium-high, 14 medium, 7 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -1184,15 +1233,15 @@
 
 <a id="DAF-03.04.02.01"></a>
 
-#### DAF-03.04.02.01 — The tail's realised administrative-fee pool is in the tens of millions of dollars a year
+#### DAF-03.04.02.01 — Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Tail economics and payout', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The tail's realised administrative-fee pool is in the tens of millions of dollars a year
+- What evidence supports, qualifies or contradicts the claim: Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m
 
-**Claim class:** estimate. **Evidence strength:** medium (1 high, 2 medium-high, 6 medium, 5 low-medium, 2 low).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium-high, 6 medium, 5 low-medium, 2 low).
 
 **Supporting research:**
 
@@ -1223,17 +1272,19 @@
 - R-MIS-281-F03 (qualifies): Non-CF tail sponsors hold $3,078.8m (religious $1,429.2m, single-issue $831.8m, national $411.2m, university/hospital $343.7m, processors $62.9m) and only 1 of 29 sampled publishes a rate; charging them CF prices is an upper bracket, and a flat 60 bps assumpt…
 - R-MIS-303-F03 (qualifies): Only 6 of 29 sampled non-CF tail sponsors show any fee line (vs 22 of 31 CFs in the test) and none is worded as an internal fund fee; non-CF tail DAF assets are $3,078.8m.
 
+**Research limitations:** Sensitive to the matching rule ($32m to $57m); the schedule-based list-price ceiling is $138m.
+
 <a id="DAF-03.04.02.02"></a>
 
-#### DAF-03.04.02.02 — Tail community-foundation cost per DAF dollar is a multiple of realised fees
+#### DAF-03.04.02.02 — Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Tail economics and payout', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Tail community-foundation cost per DAF dollar is a multiple of realised fees
+- What evidence supports, qualifies or contradicts the claim: Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule
 
-**Claim class:** estimate. **Evidence strength:** medium (1 high, 2 medium-high, 7 medium, 2 low-medium).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium-high, 7 medium, 2 low-medium).
 
 **Supporting research:**
 
@@ -1263,6 +1314,8 @@
 - R-MIS-276-F08 (qualifies): The admin-only (column C) cost 'floor' is not a floor: column C carries line 11f investment fees (69% of column C at one CF); removing them gives $829 per account and 61 bps for tail CFs vs stated $1,179 and 90 bps.
 - R-MIS-318-F03 (qualifies): The two samples agree per DAF dollar (258 vs 276 bps; pooled 261 bps, CI 203-335) but not per account ($4,500 vs $2,108); pooled 47 CFs give $4,036 per account (CI $2,515-$4,956).
 
+**Research limitations:** Aggregate fee divided by cost at the median published schedule is 0.58 (asset rule), 0.36 (grant rule) and 1.67 (administration-only); the source calls the loss shares upper-leaning because the first two rules load non-DAF activity onto DAFs. Realised fee is 94% imputed.
+
 <a id="DAF-03.04.02.03"></a>
 
 #### DAF-03.04.02.03 — Median tail payout is lower than top-50 payout
@@ -1273,7 +1326,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Median tail payout is lower than top-50 payout
 
-**Claim class:** fact. **Evidence strength:** medium (4 high, 2 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high).
 
 **Supporting research:**
 
@@ -1313,7 +1366,7 @@
 - Portal is not ledger
 - Recipient-side and payment vendors
 
-**Estimated length:** 2,800 words.
+**Estimated length:** 3,400 words.
 
 **Contradictory and qualifying evidence:** Foundant client counts of '700+' and about 360 coexist.; The research's own estimates (27.8% and a 32.2% floor) use different tiers.
 
@@ -1334,7 +1387,7 @@
 **Expected findings and arguments:**
 
 - The vendor market splits between full administration for national programmes and portal or ledger software for community foundations
-- Foundant leads community foundations by client count
+- By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal
 - Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021
 
 **Evidence strength:** medium-high (7 high, 16 medium-high, 26 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 900 words. **Scope:** independent-industry.
@@ -1353,7 +1406,7 @@
 
 **Recommended exhibits:** EXH-010 Community-foundation portals and ledgers (bar chart)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn
 
 <a id="DAF-03.05.01.01"></a>
 
@@ -1402,15 +1455,15 @@
 
 <a id="DAF-03.05.01.02"></a>
 
-#### DAF-03.05.01.02 — Foundant leads community foundations by client count
+#### DAF-03.05.01.02 — By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Administrators and platforms: who they are', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Foundant leads community foundations by client count
+- What evidence supports, qualifies or contradicts the claim: By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal
 
-**Claim class:** fact. **Evidence strength:** medium-high (12 medium-high, 12 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (12 medium-high, 12 medium).
 
 **Supporting research:**
 
@@ -1445,6 +1498,8 @@
 
 - R-MIS-085-F04 (qualifies): The long-tail community-foundation software market is concentrated around Foundant CommunitySuite (vendor-stated '700+ community foundations', '$62B' AUM, '99% renewal rate'; merged with SmartSimple Aug 2024), with NPact (bought FIMS and DonorCentral NXT from…
 - R-MIS-189-F03 (qualifies): A real 'no online fund portal' category exists among community foundations: of 12 hand-checked homepages that loaded, 5 showed no fund login, so an unmapped row is not always a missed vendor.
+
+**Research limitations:** Portal vendor, not ledger; point in time 2026-11-14.
 
 <a id="DAF-03.05.01.03"></a>
 
@@ -1488,36 +1543,36 @@
 
 **Expected findings and arguments:**
 
-- The largest administrator is named as a paid contractor by sponsors holding about 9% to 15% of DAF assets and is linked on any confirmed evidence to about 32%, against its own claims of half to over 60%
-- Part of that footprint rests on hosting evidence alone
+- Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%
+- The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it
 - Vendor scale claims are mutually inconsistent and lack a denominator
 
-**Evidence strength:** medium (11 high, 29 medium-high, 60 medium, 7 low-medium, 4 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 900 words. **Scope:** independent-industry.
+**Evidence strength:** medium (11 high, 29 medium-high, 60 medium, 7 low-medium, 4 low). **Publication readiness:** needs-research. **Estimated length:** 1,500 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** The research's own estimates (27.8% and a 32.2% floor) use different tiers. Registered: [CON-003](../../evidence/contradictory-evidence.md#CON-003) (disclosed).
 
-**Research limitations:** No executed contract or second source confirms the largest inferred relationship.
+**Research limitations:** No executed contract or second source confirms the largest inferred relationship. Vendor links are inferred from returns, first-party documents and web reconnaissance (DNS and CNAME records, login redirects, published JavaScript, status pages); state beside the tier table what each method can and cannot show. Part of this evidence was read from hosts whose access rules disallow automated agents (GAP-005); resolve that, and obtain both organisations' replies, before drafting. Named-party statement: legal review and right of reply required before publication.
 
 **Recommended exhibits:** EXH-009 Largest administrator: claimed against evidenced share (waterfall chart)
 
-**Additional research required:** [GAP-003](../../planning/research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
+**Additional research required:** [GAP-003](../../planning/research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-03.05.02.01"></a>
 
-#### DAF-03.05.02.01 — The largest administrator is named as a paid contractor by sponsors holding about 9% to 15% of DAF assets and is linked on any confirmed evidence to about 32%, against its own claims of half to over 60%
+#### DAF-03.05.02.01 — Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Evidenced share against claimed share', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The largest administrator is named as a paid contractor by sponsors holding about 9% to 15% of DAF assets and is linked on any confirmed evidence to about 32%, against its own claims of half to over 60%
+- What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%
 
 **Claim class:** estimate. **Evidence strength:** medium (3 high, 6 medium-high, 18 medium, 1 low).
 
 **Supporting research:**
 
 - R-MIS-270 [validation-wave3-report.md](../../../research/mission-2026-11-14/validation-wave3-report.md): [§ Ren share by evidence tier (DAFRC FY2024, denominator $327.…, L57–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave3-report.md#L57-L65) (R-MIS-270-F01, supports, medium); [§ Recommended wording for the synthesis, L72–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave3-report.md#L72) (R-MIS-270-F08, supports, medium)
-- R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L62–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L62-L70) (R-MIS-272-F06, supports, medium); [§ Headline, L66–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L66-L69) (R-MIS-272-F07, method, medium)
+- R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L62–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L62-L70) (R-MIS-272-F06, context, medium); [§ Headline, L66–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L66-L69) (R-MIS-272-F07, method, medium)
 - R-CDP-030 [trackC-notes.md](../../../research/competitive-displacement/data/evidence/trackC-notes.md): [§ What this pass adds to prior repo work, L34–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L34-L37) (R-CDP-030-F01, context, medium)
 - R-MIS-059 [b4428-02-ren-private-label-defaults.md](../../../research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md): [§ 5. Asset share by default (computed by the script), L165–190](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md#L165-L190) (R-MIS-059-F04, context, medium)
 - R-MIS-092 [consolidation-changelog.md](../../../research/mission-2026-11-14/consolidation-changelog.md): [§ 4. Conflicts not resolved (left visible in the text), L179–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog.md#L179-L187) (R-MIS-092-F04, qualifies, medium-high)
@@ -1554,15 +1609,17 @@
 - R-MIS-327-F05 (qualifies): NCF: eGrants enrolment and Salesforce/Skuid login confirmed, but ncfgiving.com page data keys each office to an iphiDonorWebId and NCF pays Stellar ($2.50m), so NCF should be counted as a Ren/Stellar back-office customer of uncertain scope.
 - R-MIS-331-F05 (qualifies): Ren's market-share claims ('>60%' on its website; 'approximately half', $175bn+, Oct 2025; 'approximately $200 billion of donor-advised funds and other charitable assets', Apr 2026) cannot be reconciled with public data: four sponsors with public Ren evidence…
 
+**Research limitations:** One denominator throughout: $327.87bn published panel. 9.6% is 19 sponsors, $31.56bn, and includes a merged sponsor's final return (9.2%, 18 sponsors, on another count); 19.4% is the 32.2% any-link floor ($105.62bn, 54 sponsors) less the hosting-only sponsor ($42.12bn, 12.8%). Cumulative FY2022-25 figures (14.8%, 15.4%) use other denominators and are not mixed in. The hosting-only sponsor presents the platform as its own; do not describe the vendor as administering its funds or call it a confirmed customer (research publication rule, R-ROOT-052-F03). Use 'the vendor', not 'the largest administrator', wherever that sponsor is in scope. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.05.02.02"></a>
 
-#### DAF-03.05.02.02 — Part of that footprint rests on hosting evidence alone
+#### DAF-03.05.02.02 — The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Evidenced share against claimed share', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Part of that footprint rests on hosting evidence alone
+- What evidence supports, qualifies or contradicts the claim: The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it
 
 **Claim class:** observation. **Evidence strength:** medium (6 high, 15 medium-high, 18 medium, 1 low-medium).
 
@@ -1605,6 +1662,8 @@
 - R-MIS-234-F04 (qualifies): A live iPhi login page is weak evidence of a current client: legacy pages for Arkansas, Flint, Gulf Coast and WaterStone still answer after the switch, and NPT-family hosts redirect to Ren's own GivingPoint (a within-Ren move, not an exit).
 - R-MIS-234-F06 (qualifies): None of the PNC, Truist or UBS iPhi hosts is a separate Ren-administered DAF: Truist's is a foundations-and-endowments client-reporting login, UBS's DAF is an NPT programme, and PNC's tenant path is dead.
 - R-MIS-250-F01 (qualifies): All 13 NPT GivingPoint sites return 200 with the same IIS-served Angular build, share one WAF id and carry renpsg.atlassian.net links; 8 resolve to the ren-workload-02 ELB and 5 (Tolleson, Pitcairn, NPT Transatlantic, Rathbones, ICGF) to an AWS Global Acceler…
+
+**Research limitations:** A second-source pass found no sponsor document naming the vendor; the link remains single-source. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-03.05.02.03"></a>
 
@@ -1699,7 +1758,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Tenants of one portal product run another vendor's ledger in almost every case where the ledger can be identified
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 high, 4 medium-high, 9 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (1 high, 4 medium-high, 9 medium).
 
 **Supporting research:**
 
@@ -1711,8 +1770,8 @@
 - R-MIS-226 [queue-ledgers-behind-portals.md](../../../research/mission-2026-11-14/queue-ledgers-behind-portals.md): [§ Key findings, L32–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledgers-behind-portals.md#L32-L38) (R-MIS-226-F04, supports, medium)
 - R-MIS-234 [queue-ren-iphi-attrition.md](../../../research/mission-2026-11-14/queue-ren-iphi-attrition.md): [§ 5. P-BMG-02: spectrumportal.net (Foundation Cloud) tenants, L184–213](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L184-L213) (R-MIS-234-F07, qualifies, medium)
 - R-MIS-253 [validation-wave15-report.md](../../../research/mission-2026-11-14/validation-wave15-report.md): [§ Verdicts, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave15-report.md#L47) (R-MIS-253-F10, supports, medium-high)
-- R-MIS-254 [validation-wave16-report.md](../../../research/mission-2026-11-14/validation-wave16-report.md): [§ Verdicts, L49–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L49-L50) (R-MIS-254-F12, supports, medium-high)
-- R-MIS-327 [validation-wave6-report.md](../../../research/mission-2026-11-14/validation-wave6-report.md): [§ Issues found beyond the claims, L69–71](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave6-report.md#L69-L71) (R-MIS-327-F05, supports, medium)
+- R-MIS-254 [validation-wave16-report.md](../../../research/mission-2026-11-14/validation-wave16-report.md): [§ Verdicts, L49–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L49-L50) (R-MIS-254-F12, context, medium-high)
+- R-MIS-327 [validation-wave6-report.md](../../../research/mission-2026-11-14/validation-wave6-report.md): [§ Issues found beyond the claims, L69–71](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave6-report.md#L69-L71) (R-MIS-327-F05, context, medium)
 - R-ROOT-034 [daf-vendor-dns-cname-reconnaissance-2026-11-11.md](../../../research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md): [§ Why this investigation matters, L6–6](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md#L6) (R-ROOT-034-F03, context, medium)
 
 **Original external evidence:**
@@ -1740,7 +1799,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The ledger is unknown for most portal-layer assets
 
-**Claim class:** fact. **Evidence strength:** medium-high (2 medium-high, 11 medium, 1 low).
+**Claim class:** observation. **Evidence strength:** medium-high (2 medium-high, 11 medium, 1 low).
 
 **Supporting research:**
 
@@ -1872,9 +1931,9 @@
 
 **Expected findings and arguments:**
 
-- One platform is almost wholly owned by a competing sponsor and loss-making
-- Another vendor's owner cannot be confirmed from public documents
-- Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
+- One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024
+- Another vendor's owner could not be confirmed from the public documents read
+- Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence
 
 **Evidence strength:** medium-high (7 high, 21 medium-high, 5 medium, 1 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
@@ -1915,13 +1974,13 @@
 
 <a id="DAF-03.06.01.01"></a>
 
-#### DAF-03.06.01.01 — One platform is almost wholly owned by a competing sponsor and loss-making
+#### DAF-03.06.01.01 — One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One platform is almost wholly owned by a competing sponsor and loss-making
+- What evidence supports, qualifies or contradicts the claim: One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024
 
 **Claim class:** fact. **Evidence strength:** medium-high (1 high, 4 medium-high).
 
@@ -1944,17 +2003,19 @@
 
 - R-MIS-218-F06 (qualifies): Give Interactive LLC's ownership could not be checked in public registries (Delaware CAPTCHA-gated; Kansas, Missouri and OpenCorporates blocked; no SEC filings); control evidence remains the Signatry Charitable Trust's Schedule R showing a 99% interest for CY…
 
+**Research limitations:** Stated once here; later parts refer to this item. 'Loss-making' is the partnership loss on the owner's return, not the vendor's own accounts. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.06.01.02"></a>
 
-#### DAF-03.06.01.02 — Another vendor's owner cannot be confirmed from public documents
+#### DAF-03.06.01.02 — Another vendor's owner could not be confirmed from the public documents read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Another vendor's owner cannot be confirmed from public documents
+- What evidence supports, qualifies or contradicts the claim: Another vendor's owner could not be confirmed from the public documents read
 
-**Claim class:** fact. **Evidence strength:** medium-high (5 high, 1 medium-high, 2 medium, 1 low-medium, 2 low).
+**Claim class:** observation. **Evidence strength:** medium-high (5 high, 1 medium-high, 2 medium, 1 low-medium, 2 low).
 
 **Supporting research:**
 
@@ -1964,7 +2025,7 @@
 - R-MIS-225 [queue-ledger-segment-npact-owner.md](../../../research/mission-2026-11-14/queue-ledger-segment-npact-owner.md): [§ 4. P-ADV-04: who owns NPact (Fusion Laboratories LLC) today?, L152–170](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L152-L170) (R-MIS-225-F06, supports, low)
 - R-MIS-226 [queue-ledgers-behind-portals.md](../../../research/mission-2026-11-14/queue-ledgers-behind-portals.md): [§ Key findings, L20–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledgers-behind-portals.md#L20-L26) (R-MIS-226-F03, supports, high)
 - R-MIS-249 [validation-wave11-report.md](../../../research/mission-2026-11-14/validation-wave11-report.md): [§ V11-08: NPact ownership, L143–147](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L143-L147) (R-MIS-249-F10, context, medium-high)
-- R-MIS-250 [validation-wave12-report.md](../../../research/mission-2026-11-14/validation-wave12-report.md): [§ Verdicts, L18–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave12-report.md#L18) (R-MIS-250-F07, supports, high)
+- R-MIS-250 [validation-wave12-report.md](../../../research/mission-2026-11-14/validation-wave12-report.md): [§ Verdicts, L18–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave12-report.md#L18) (R-MIS-250-F07, context, high)
 - R-MIS-251 [validation-wave13-report.md](../../../research/mission-2026-11-14/validation-wave13-report.md): [§ Part A: batch 28 verdicts, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave13-report.md#L19) (R-MIS-251-F05, context, high)
 - R-MIS-254 [validation-wave16-report.md](../../../research/mission-2026-11-14/validation-wave16-report.md): [§ Verdicts, L47–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave16-report.md#L47-L48) (R-MIS-254-F11, supports, high)
 
@@ -1979,17 +2040,19 @@
 - NPact Standard Terms s18; Form 990 Part VII-B TY2023-24
 - Blackbaud 10-Q Q3 2022; Trident World Ventures release via search capture/CB Insights; cambriagroup.com
 
+**Research limitations:** Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.06.01.03"></a>
 
-#### DAF-03.06.01.03 — Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
+#### DAF-03.06.01.03 — Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
+- What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence
 
-**Claim class:** fact. **Evidence strength:** medium-high (5 medium-high, 1 medium).
+**Claim class:** inference. **Evidence strength:** medium (5 medium-high, 1 medium).
 
 **Supporting research:**
 
@@ -2006,6 +2069,8 @@
 - Foundation Source, Charityvest, TIFIN and TIAA announcements [U04-U10,U31,U32,U47]
 - investor announcements [N05-N09]
 
+**Research limitations:** Source labels the routing point an inference from public partnership announcements only. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.06.02"></a>
 
 ### DAF-03.06.02 — Debt and financial stress
@@ -2018,8 +2083,8 @@
 
 **Expected findings and arguments:**
 
-- One vendor's loan was amended to payment-in-kind interest and later refinanced
-- The main alternatives to the largest administrator each carry a continuity risk of their own
+- Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed
+- Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced
 - Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt
 
 **Evidence strength:** medium (21 high, 6 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -2051,19 +2116,19 @@
 
 **Research limitations:** Credit evidence comes from lenders' public filings, not from the vendors.
 
-**Additional research required:** [GAP-023](../../planning/research-gaps.md#GAP-023) (desirable) Vendor ownership and financial condition partly unknown
+**Additional research required:** [GAP-023](../../planning/research-gaps.md#GAP-023) (desirable) Vendor ownership and financial condition partly unknown; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-03.06.02.01"></a>
 
-#### DAF-03.06.02.01 — One vendor's loan was amended to payment-in-kind interest and later refinanced
+#### DAF-03.06.02.01 — Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Debt and financial stress', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One vendor's loan was amended to payment-in-kind interest and later refinanced
+- What evidence supports, qualifies or contradicts the claim: Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed
 
-**Claim class:** fact. **Evidence strength:** medium (9 high, 1 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (9 high, 1 medium-high).
 
 **Supporting research:**
 
@@ -2087,17 +2152,19 @@
 - Golub, BlackRock, Monroe, AB 10-K/10-Q schedules of investments
 - FY2025 10-Ks (Golub, BlackRock, Monroe), AB PCI 10-Q Q3-2025, FS KKR 10-Q
 
+**Research limitations:** The loan was not converted to payment-in-kind; an incremental tranche was added. The underlying dataset mislabelled prior-year comparative rows and was corrected in a later re-check. Do not carry the source's characterisation of the credit history into the report. Named-party statement: legal review and right of reply required before publication.
+
 <a id="DAF-03.06.02.02"></a>
 
-#### DAF-03.06.02.02 — The main alternatives to the largest administrator each carry a continuity risk of their own
+#### DAF-03.06.02.02 — Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Debt and financial stress', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The main alternatives to the largest administrator each carry a continuity risk of their own
+- What evidence supports, qualifies or contradicts the claim: Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced
 
-**Claim class:** inference. **Evidence strength:** medium (3 high, 2 medium).
+**Claim class:** inference. **Evidence strength:** low-medium (3 high, 2 medium).
 
 **Supporting research:**
 
@@ -2117,6 +2184,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-329-F01 (qualifies): Audax Private Credit Fund's Q3-2026 10-Q (filed 2026-11-12) shows Foundation Source loans: term loan $13.37m, delayed-draw $4.21m, revolver $0.34m, all S+5.00% at par (term/DDTL mature 9/6/2030); LP interests at 1.38x cost (1.44x at 12/31/2025). Audax is a cu…
+
+**Research limitations:** Continuity risk is the research's inference about named going concerns; state the filed facts only. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-03.06.02.03"></a>
 
@@ -2166,7 +2235,7 @@
 **Expected findings and arguments:**
 
 - A related sponsor passes nearly all individual-fundholder administrative fees to its administrator
-- Observable administrator revenue is concentrated in a few programmes
+- Payments named in sponsors' returns put the largest vendor's revenue at $45m or more in tax year 2024, from 18 sponsors, with 85.8% from three relationships; contractors outside a sponsor's top five or paid under $100,000 are not reportable
 
 **Evidence strength:** medium-high (22 high, 12 medium-high, 8 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
@@ -2221,13 +2290,13 @@
 
 <a id="DAF-03.06.03.02"></a>
 
-#### DAF-03.06.03.02 — Observable administrator revenue is concentrated in a few programmes
+#### DAF-03.06.03.02 — Payments named in sponsors' returns put the largest vendor's revenue at $45m or more in tax year 2024, from 18 sponsors, with 85.8% from three relationships; contractors outside a sponsor's top five or paid under $100,000 are not reportable
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Revenue concentration at vendors', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Observable administrator revenue is concentrated in a few programmes
+- What evidence supports, qualifies or contradicts the claim: Payments named in sponsors' returns put the largest vendor's revenue at $45m or more in tax year 2024, from 18 sponsors, with 85.8% from three relationships; contractors outside a sponsor's top five or paid under $100,000 are not reportable
 
 **Claim class:** observation. **Evidence strength:** medium-high (7 high, 5 medium-high, 5 medium, 1 low-medium).
 
@@ -2268,6 +2337,8 @@
 - R-ROOT-062-F05 (qualifies): Concentration is conditional algebra only: if the $19,225,546 RCF payment equals recognised Ren revenue, Ren needs more than $19.23m of non-RCF revenue for RCF to be under 50% of revenue, more than $57.68m for under 25% and more than $173.03m for under 10%.
 - R-ROOT-079-F03 (qualifies): No defensible vendor-wide profitability ranking is possible; five tempting inferences (sponsor AUM growth proxies vendor revenue; integration lowers total cost; grant-vetting AI is the best opportunity; large service payments imply high margins; a vendor exit…
 
+**Research limitations:** A floor, not a revenue figure; one related sponsor's share of the vendor's total revenue is below 42.7% by an unknown margin.
+
 <a id="DAF-03.07"></a>
 
 ## DAF-03.07 — Entry, exit and switching
@@ -2288,7 +2359,7 @@
 - Platform switching
 - Why displacement is rare
 
-**Estimated length:** 2,900 words.
+**Estimated length:** 2,580 words.
 
 **Contradictory and qualifying evidence:** One sizeable fund was excluded from the entrant cohort by an inconsistently applied rule.; Three exit-rate estimates coexist.; The two explanations cannot be separated without win/loss data.
 
@@ -2309,7 +2380,7 @@
 **Expected findings and arguments:**
 
 - Tracked entrants show no documented shutdown, with several of unknown status
-- One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it
+- One fintech sponsor's return books a $653,137 platform fee with no payee named and lists no contractor over $100,000; its Schedule O says management is delegated to a foundation-services firm that compensates its president
 - Much apparent sponsor entry is a data-coverage effect
 
 **Evidence strength:** medium (11 high, 11 medium-high, 12 medium, 7 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -2325,11 +2396,11 @@
 - DAFRC panel first appearances matched to IRS BMF ruling dates
 - validation wave 1 item V1-09; Charityvest TY2024 Form 990
 
-**Contradictory and qualifying evidence:** One sizeable fund was excluded from the entrant cohort by an inconsistently applied rule. Registered: [CON-023](../../evidence/contradictory-evidence.md#CON-023) (resolved).
+**Contradictory and qualifying evidence:** One sizeable fund was excluded from the entrant cohort by an inconsistently applied rule. Registered: [CON-023](../../evidence/contradictory-evidence.md#CON-023) (open).
 
 - R-ROOT-075-F03 (qualifies): Validation (2026-11-14): Charityvest's 2025 figures ($265.5M contributions, $119.2M grants, 48,744 grants, $224.6M AUM) are self-reported and not comparable with its Form 990 (TY2024 990 contributions $111.9M versus a company-reported 2024 baseline of $99.2M;…
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists
 
 <a id="DAF-03.07.01.01"></a>
 
@@ -2382,15 +2453,15 @@
 
 <a id="DAF-03.07.01.02"></a>
 
-#### DAF-03.07.01.02 — One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it
+#### DAF-03.07.01.02 — One fintech sponsor's return books a $653,137 platform fee with no payee named and lists no contractor over $100,000; its Schedule O says management is delegated to a foundation-services firm that compensates its president
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Entrants since 2021', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it
+- What evidence supports, qualifies or contradicts the claim: One fintech sponsor's return books a $653,137 platform fee with no payee named and lists no contractor over $100,000; its Schedule O says management is delegated to a foundation-services firm that compensates its president
 
-**Claim class:** fact. **Evidence strength:** medium (6 high, 3 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (6 high, 3 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -2422,6 +2493,8 @@
 - R-ROOT-018-F04 (qualifies): Charityvest's exact FY2024/FY2025 payments to Foundation Source or Vennfi are not established from public documents; Charityvest states it pays Foundation Source for technology and administration but the rate and amount are unpublished.
 - R-ROOT-018-F05 (qualifies): History of the arrangement: a draft-stamped FY2019 statement describes a comprehensive services agreement with affiliated for-profit Vennfi for a monthly percentage-based payment (rate unspecified); FY2022 Form 990 Schedule O confirms management functions del…
 - R-ROOT-042-F10 (qualifies): Charityvest's FY2024 $811,940 of expenses other than grants is an arithmetic residual, not a fee paid to Foundation Source; no named-payee Charityvest-to-Foundation Source payment has been verified, unlike the audited RCF-to-Ren series; IRS-derived 2024 data …
+
+**Research limitations:** That the fee is paid to the foundation-services firm is the research's inference from the services agreement; the research's own check notes the return does not name the payee. Do not name the officer (GAP-006). Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-03.07.01.03"></a>
 
@@ -2457,7 +2530,7 @@
 **Expected findings and arguments:**
 
 - Estimates of the annual sponsor exit rate run from about 0.2% to about 1.5% by count depending on the test; about 0.9% is the central corrected figure
-- The largest recorded exit followed a failed public-support test, not commercial failure
+- The largest recorded exit: a sponsor with seven accounts transferred $1.32bn to other sponsors in 2022; its public-support ratio for that year was 13%; it then filed as a private foundation and dissolved; it gave no public reason
 - Balances moved to other sponsors on exit
 
 **Evidence strength:** medium-high (17 high, 16 medium-high, 10 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -2471,7 +2544,7 @@
 
 **Recommended exhibits:** EXH-012 Sponsor exits and their recorded reasons (table)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-03.07.02.01"></a>
 
@@ -2499,7 +2572,7 @@
 - R-MIS-255 [validation-wave17-report.md](../../../research/mission-2026-11-14/validation-wave17-report.md): [§ Verdicts, L45–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L45-L47) (R-MIS-255-F06, qualifies, medium-high)
 - R-MIS-256 [validation-wave18-report.md](../../../research/mission-2026-11-14/validation-wave18-report.md): [§ Verdicts, L56–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave18-report.md#L56) (R-MIS-256-F03, supports, medium-high)
 - R-MIS-292 [validation-wave38c-report.md](../../../research/mission-2026-11-14/validation-wave38c-report.md): [§ Comparison with the mortality study (V38C-22 to -25), L88–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38c-report.md#L88-L97) (R-MIS-292-F08, qualifies, high)
-- R-MIS-296 [validation-wave4-report.md](../../../research/mission-2026-11-14/validation-wave4-report.md): [§ Material findings, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave4-report.md#L21) (R-MIS-296-F05, supports, medium-high)
+- R-MIS-296 [validation-wave4-report.md](../../../research/mission-2026-11-14/validation-wave4-report.md): [§ Material findings, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave4-report.md#L21) (R-MIS-296-F05, context, medium-high)
 - R-ROOT-001 [DAF-INDUSTRY-REPORT-2026-11.md](../../../research/DAF-INDUSTRY-REPORT-2026-11.md): [§ 11.6 Capital markets: owners, lenders, buyers, failures and…, L634–686](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/DAF-INDUSTRY-REPORT-2026-11.md#L634-L686) (R-ROOT-001-F19, qualifies, medium)
 - …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-03.07.02.01`.
 
@@ -2525,15 +2598,15 @@
 
 <a id="DAF-03.07.02.02"></a>
 
-#### DAF-03.07.02.02 — The largest recorded exit followed a failed public-support test, not commercial failure
+#### DAF-03.07.02.02 — The largest recorded exit: a sponsor with seven accounts transferred $1.32bn to other sponsors in 2022; its public-support ratio for that year was 13%; it then filed as a private foundation and dissolved; it gave no public reason
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Exits', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The largest recorded exit followed a failed public-support test, not commercial failure
+- What evidence supports, qualifies or contradicts the claim: The largest recorded exit: a sponsor with seven accounts transferred $1.32bn to other sponsors in 2022; its public-support ratio for that year was 13%; it then filed as a private foundation and dissolved; it gave no public reason
 
-**Claim class:** fact. **Evidence strength:** medium-high (4 high, 1 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (4 high, 1 medium-high, 2 medium).
 
 **Supporting research:**
 
@@ -2556,6 +2629,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-ROOT-046-F02 (qualifies): National Heritage Foundation, a DAF sponsoring charity, entered Chapter 11 in 2009 (documented in a federal appellate opinion) and had its charitable determination revoked by the IRS in 2011; an IRS-derived entry shows a June 2014 exemption-issued date; its F…
+
+**Research limitations:** Do not state cause: the sponsor qualified that year only on the prior-year test, transfers began before the year's ratio could be known, and the research's causal reading is an inference with no stated reason or press coverage. Do not name directors (GAP-006). Stated once here; later parts refer to this item. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-03.07.02.03"></a>
 
@@ -2613,7 +2688,7 @@
 **Expected findings and arguments:**
 
 - Portal switching is concentrated among community and faith foundations and mostly toward one vendor; ledger moves go to general-purpose platforms
-- Almost no national programme has switched administrator in the period, though portal migrations occur
+- In 2023 to 2026, 1 of 26 national, faith or affinity sponsors on the largest vendor's platform left it; one independent national moved onto it in 2026; one adviser programme changed sponsor and platform; one top-three national has an unobserved ledger change in progress; none changed staffed administrator
 - Most switch records state no reason
 
 **Evidence strength:** medium (5 high, 22 medium-high, 35 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -2629,11 +2704,11 @@
 - impactassets.org; redirect chain
 - researcher framework
 
-**Research limitations:** Small counts; no win/loss interviews.
+**Research limitations:** Small counts; no win/loss interviews. Tenant and host evidence in this section is partly affected by GAP-005.
 
 **Recommended exhibits:** EXH-011 Platform switches 2015-2026 (timeline)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-033](../../planning/research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
 
 <a id="DAF-03.07.03.01"></a>
 
@@ -2654,7 +2729,7 @@
 - R-COM-041 [sponsors-notes.md](../../../research/commercial-opportunity/prospect-profiles/sponsors-notes.md): [§ Segment patterns, L43–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L43-L48) (R-COM-041-F04, qualifies, medium); [§ Segment patterns, L49–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L49-L52) (R-COM-041-F05, context, medium)
 - R-MIS-223 [queue-give-interactive-displacement.md](../../../research/mission-2026-11-14/queue-give-interactive-displacement.md): [§ 0. Headline findings, L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-give-interactive-displacement.md#L28) (R-MIS-223-F03, supports, high); [§ 0. Headline findings, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-give-interactive-displacement.md#L31) (R-MIS-223-F05, context, medium)
 - R-MIS-234 [queue-ren-iphi-attrition.md](../../../research/mission-2026-11-14/queue-ren-iphi-attrition.md): [§ 1. Findings, L15–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L15-L18) (R-MIS-234-F01, supports, medium-high); [§ 1. Findings, L19–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L19-L22) (R-MIS-234-F03, supports, medium-high)
-- R-MIS-249 [validation-wave11-report.md](../../../research/mission-2026-11-14/validation-wave11-report.md): [§ V11-01: Ren iPhi attrition, L40–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L40-L62) (R-MIS-249-F01, supports, medium-high); [§ V11-01: Ren iPhi attrition, L49–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L49-L58) (R-MIS-249-F02, supports, high)
+- R-MIS-249 [validation-wave11-report.md](../../../research/mission-2026-11-14/validation-wave11-report.md): [§ V11-01: Ren iPhi attrition, L40–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L40-L62) (R-MIS-249-F01, context, medium-high); [§ V11-01: Ren iPhi attrition, L49–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave11-report.md#L49-L58) (R-MIS-249-F02, supports, high)
 - R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 1. Response catalogue with public precedent, L18–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L18-L22) (R-CAC-014-F04, supports, medium)
 - R-CDP-007 [06-competitive-displacement.md](../../../research/competitive-displacement/06-competitive-displacement.md): [§ 6. Conclusion, L68–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/06-competitive-displacement.md#L68-L70) (R-CDP-007-F01, supports, medium)
 - R-CDP-013 [12-market-entry-segments.md](../../../research/competitive-displacement/12-market-entry-segments.md): [§ 2. Underserved segments (positive evidence only), L24–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/12-market-entry-segments.md#L24-L26) (R-CDP-013-F02, supports, medium)
@@ -2688,15 +2763,15 @@
 
 <a id="DAF-03.07.03.02"></a>
 
-#### DAF-03.07.03.02 — Almost no national programme has switched administrator in the period, though portal migrations occur
+#### DAF-03.07.03.02 — In 2023 to 2026, 1 of 26 national, faith or affinity sponsors on the largest vendor's platform left it; one independent national moved onto it in 2026; one adviser programme changed sponsor and platform; one top-three national has an unobserved ledger change in progress; none changed staffed administrator
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Platform switching', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Almost no national programme has switched administrator in the period, though portal migrations occur
+- What evidence supports, qualifies or contradicts the claim: In 2023 to 2026, 1 of 26 national, faith or affinity sponsors on the largest vendor's platform left it; one independent national moved onto it in 2026; one adviser programme changed sponsor and platform; one top-three national has an unobserved ledger change in progress; none changed staffed administrator
 
-**Claim class:** fact. **Evidence strength:** medium (2 high, 11 medium-high, 9 medium, 3 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 11 medium-high, 9 medium, 3 low-medium).
 
 **Supporting research:**
 
@@ -2737,6 +2812,8 @@
 - R-MIS-182-F08 (qualifies): AEF moved to Ren's DFX platform on 2026-04-06; the documented 'Export' step describes legacy Blackbaud DonorCentral, the new platform shows only two years of granting history, and no donor-side export is documented on it.
 - R-MIS-223-F02 (qualifies): Give Interactive is at some implementation stage at five sponsors that pay Ren/Stellar (ImpactAssets, Minneapolis Foundation, Thrivent Charitable, Stifel Charitable, WaterStone), together $5.86bn or 1.8% of FY2024 DAF assets; only WaterStone ($0.54bn) has cut…
 - R-MIS-223-F04 (qualifies): At Vanguard Charitable ($21.95bn), Give Interactive's scope is inferred to be ledger/recordkeeping replacement behind a Salesforce Experience Cloud donor front end that Vanguard keeps; go-live was not observed for donors by 2026-11-14, and Give appears in nei…
+
+**Research limitations:** Distinguish administrator change, ledger change and portal change. Six of 57 tenant sponsors left the platform overall, all community or faith foundations ($1.23bn, 1.5% of the in-scope book). Part of the tenant evidence is affected by GAP-005. Named-party statement: legal review and right of reply required before publication.
 
 <a id="DAF-03.07.03.03"></a>
 
@@ -2788,13 +2865,13 @@
 - Distribution and fee-sharing arrangements, not technology, are the binding barrier
 - Migration cost and audit continuity bind self-administered sponsors
 - Those who feel operating pain often do not control the purchase
-- On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
+- On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants
 
-**Evidence strength:** low-medium (2 high, 5 medium-high, 17 medium, 5 low-medium, 5 low). **Publication readiness:** needs-research. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (2 high, 5 medium-high, 17 medium, 5 low-medium, 5 low). **Publication readiness:** needs-research. **Estimated length:** 480 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** The two explanations cannot be separated without win/loss data.
 
-**Research limitations:** Hypotheses; no buyer evidence.
+**Research limitations:** Hypotheses; no buyer evidence. Provenance: more than half the supporting rows come from research packages built for the commissioning party.
 
 **Synthesised insights (inference):** [SYN-006](../../reviews/cross-disciplinary-synthesis.md#SYN-006)
 
@@ -2848,6 +2925,8 @@
 - R-MIS-131-F03 (qualifies): Common private-equity ownership has not produced captive distribution: Bain holds Ren and owns Envestnet, yet Envestnet added Foundation Source; GTCR owns Foundation Source and AssetMark, yet AssetMark's DAF partner is TIFIN Give / GiveClear.
 - R-ROOT-003-F01 (qualifies): Later commercial packages listed in the index converge on one headline: distribution and incentive alignment, not technology, networks or onboarding, appear to be the binding barrier to entry; AI-native administration lowers variable but not total cost at ent…
 
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-03.07.04.02"></a>
 
 #### DAF-03.07.04.02 — Migration cost and audit continuity bind self-administered sponsors
@@ -2888,6 +2967,8 @@
 
 - R-CAD-012-F06 (qualifies): No public source gives a cost per migrated account or fund that transfers to DAF sponsors; any dollar migration-cost figure for a DAF platform would be an assumption.
 
+**Research limitations:** Provenance: more than half the supporting rows come from research packages built for the commissioning party.
+
 <a id="DAF-03.07.04.03"></a>
 
 #### DAF-03.07.04.03 — Those who feel operating pain often do not control the purchase
@@ -2906,15 +2987,15 @@
 
 <a id="DAF-03.07.04.04"></a>
 
-#### DAF-03.07.04.04 — On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
+#### DAF-03.07.04.04 — On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants
 
 **Editorial purpose:** Establish, qualify or reject this hypothesis within 'Why displacement is rare', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
+- What evidence supports, qualifies or contradicts the claim: On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants
 
-**Claim class:** hypothesis. **Evidence strength:** low-medium (1 medium-high, 1 medium, 1 low-medium, 1 low).
+**Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 1 medium, 1 low-medium, 1 low).
 
 **Supporting research:**
 
@@ -2934,6 +3015,8 @@
 - R-CAC-014-F09 (qualifies): A rational incumbent does not start a book-wide price war against a sub-scale entrant; it concedes price at the contested renewal, extends contracts, bundles, matches promises and, on traction, buys the channel or the entrant; under that response a new licens…
 - R-CAC-032-F03 (qualifies): With roughly 20-25 sponsors at 3-10k-account scale on staggered 3-5 year contracts with fixed renewal dates and notice windows, only a handful are contestable in any year; an entrant's quote is most likely to be converted into a renewal concession from the in…
 
+**Research limitations:** Model reasoning, not observation; no contract end dates or buyer evidence (GAP-001).
+
 <a id="DAF-03.08"></a>
 
 ## DAF-03.08 — How sponsors compete
@@ -2952,7 +3035,7 @@
 - Features, announcements and delivery
 - Service quality: what can and cannot be compared
 
-**Estimated length:** 1,700 words.
+**Estimated length:** 1,550 words.
 
 **Depends on:** [DAF-03.03](../../../report/outline/parts/DAF-03.md#DAF-03.03)
 
@@ -2969,9 +3052,9 @@
 **Expected findings and arguments:**
 
 - Adviser channels add providers rather than replace them
-- Sponsors pay wealth firms directly
+- Some sponsors' returns list wealth firms among their five highest-paid contractors, at between about $1m and $12m a year; the returns do not say whether this pays for investment advice on adviser-managed accounts or for anything else
 
-**Evidence strength:** medium (4 high, 6 medium-high, 10 medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (4 high, 6 medium-high, 10 medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 450 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -3023,13 +3106,13 @@
 
 <a id="DAF-03.08.01.02"></a>
 
-#### DAF-03.08.01.02 — Sponsors pay wealth firms directly
+#### DAF-03.08.01.02 — Some sponsors' returns list wealth firms among their five highest-paid contractors, at between about $1m and $12m a year; the returns do not say whether this pays for investment advice on adviser-managed accounts or for anything else
 
-**Editorial purpose:** Establish, qualify or reject this fact within 'Distribution', citing the mapped findings and stating its limits.
+**Editorial purpose:** State the filed fact briefly and refer to DAF-09.02.01.02, where it is given once in full.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sponsors pay wealth firms directly
+- What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at between about $1m and $12m a year; the returns do not say whether this pays for investment advice on adviser-managed accounts or for anything else
 
 **Claim class:** fact. **Evidence strength:** medium (4 high, 2 medium-high, 1 medium).
 
@@ -3056,6 +3139,10 @@
 
 - R-MIS-299-F05 (qualifies): Adviser-related expense lines exist at several sponsors: Fidelity 'OTH CHARITABL INV ADVISOR PRGM' $8,178,569, $9,982,465, $20,670,116, $15,615,744 (FY2022-25); DAFgiving360 'COMMISSIONS' $0.47-0.60m; Morgan Stanley GIFT FA commissions $1.9-2.8m (TY2022-24). …
 
+**Research limitations:** Separate adviser-related expense lines exist without named payees and are not established as adviser compensation. Do not describe the payments as distribution compensation.
+
+**Depends on:** [DAF-09.02.01.02](../../../report/outline/parts/DAF-09.md#DAF-09.02.01.02)
+
 <a id="DAF-03.08.02"></a>
 
 ### DAF-03.08.02 — Features, announcements and delivery
@@ -3068,7 +3155,7 @@
 
 **Expected findings and arguments:**
 
-- Of tracked announcements, fewer than half were delivered in full
+- Of 57 tracked product announcements from 2021 to 2026, 25 could be confirmed as delivered from public pages, 14 in part, 16 showed no public evidence yet and 2 were contradicted; missing evidence is not non-delivery
 - Much of the donor-feature matrix could not be assessed from public sources
 
 **Evidence strength:** medium (3 high, 2 medium-high, 12 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -3087,28 +3174,30 @@
 
 <a id="DAF-03.08.02.01"></a>
 
-#### DAF-03.08.02.01 — Of tracked announcements, fewer than half were delivered in full
+#### DAF-03.08.02.01 — Of 57 tracked product announcements from 2021 to 2026, 25 could be confirmed as delivered from public pages, 14 in part, 16 showed no public evidence yet and 2 were contradicted; missing evidence is not non-delivery
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Features, announcements and delivery', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Of tracked announcements, fewer than half were delivered in full
+- What evidence supports, qualifies or contradicts the claim: Of 57 tracked product announcements from 2021 to 2026, 25 could be confirmed as delivered from public pages, 14 in part, 16 showed no public evidence yet and 2 were contradicted; missing evidence is not non-delivery
 
-**Claim class:** fact. **Evidence strength:** medium (1 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 4 medium).
 
 **Supporting research:**
 
 - R-MIS-154 [gap19-fee-and-delivery-refresh.md](../../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md): [§ 2.2 New rows (2025–26 announcements from the repo's newer d…, L119–140](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L119-L140) (R-MIS-154-F03, supports, medium); [§ 2.2 New rows (2025–26 announcements from the repo's newer d…, L119–137](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L119-L137) (R-MIS-154-F05, context, medium)
 - R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 4.1 Announced versus delivered, L300–327](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L300-L327) (R-MIS-088-F01, supports, medium)
 - R-MIS-239 [queue-watchlist-and-vendor-moves.md](../../../research/mission-2026-11-14/queue-watchlist-and-vendor-moves.md): [§ 0. Answers, L27–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-watchlist-and-vendor-moves.md#L27) (R-MIS-239-F02, supports, medium-high)
-- R-MIS-273 [validation-wave31b-report.md](../../../research/mission-2026-11-14/validation-wave31b-report.md): [§ Headline, L66–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31b-report.md#L66) (R-MIS-273-F12, supports, medium)
+- R-MIS-273 [validation-wave31b-report.md](../../../research/mission-2026-11-14/validation-wave31b-report.md): [§ Headline, L66–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31b-report.md#L66) (R-MIS-273-F12, context, medium)
 
 **Original external evidence:**
 
 - First-party help centres, release notes, product pages read 2026-11-19
 - Vendor pages and sitemaps
 - impactassets.org home and transition page; iPhi login page
+
+**Research limitations:** Several of the 16 had no promised date; delivery evidence is often vendor-authored.
 
 <a id="DAF-03.08.02.02"></a>
 
@@ -3159,7 +3248,7 @@
 **Expected findings and arguments:**
 
 - Rankings from complaint data flip with the denominator chosen
-- No sponsor publishes binding service standards; a few publish indicative turnaround times
+- No binding service standard was found in the sponsor documents read; a few sponsors publish indicative turnaround times
 
 **Evidence strength:** medium-high (6 high, 4 medium-high, 12 medium, 6 low-medium, 2 low). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** independent-industry.
 
@@ -3183,7 +3272,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Rankings from complaint data flip with the denominator chosen
 
-**Claim class:** fact. **Evidence strength:** medium-high (4 high, 4 medium-high, 6 medium, 5 low-medium, 1 low).
+**Claim class:** observation. **Evidence strength:** medium-high (4 high, 4 medium-high, 6 medium, 5 low-medium, 1 low).
 
 **Supporting research:**
 
@@ -3214,15 +3303,15 @@
 
 <a id="DAF-03.08.03.02"></a>
 
-#### DAF-03.08.03.02 — No sponsor publishes binding service standards; a few publish indicative turnaround times
+#### DAF-03.08.03.02 — No binding service standard was found in the sponsor documents read; a few sponsors publish indicative turnaround times
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Service quality: what can and cannot be compared', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No sponsor publishes binding service standards; a few publish indicative turnaround times
+- What evidence supports, qualifies or contradicts the claim: No binding service standard was found in the sponsor documents read; a few sponsors publish indicative turnaround times
 
-**Claim class:** fact. **Evidence strength:** medium-high (2 high, 6 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 6 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -3250,3 +3339,5 @@
 - R-FIS-003-F04 (qualifies): Published grant timing claims: Vanguard Charitable 'a few days'; TIFIN 2-5 days; NPT 5 business days or less (international up to 8 weeks); Daffy up to 1 week; DAFgiving360 7-10 business days to mail; Fidelity Charitable '10 or more' business days.
 - R-ROOT-010-F02 (qualifies): Published sponsor turnaround statements (2026-11): Fidelity 'may take 10+ business days'; Vanguard most grants reviewed and issued within 2 business days, new-charity due diligence 2-10 business days; DAFgiving360 checks mailed on average in 7-10 business day…
 - R-ROOT-029-F02 (qualifies): Published rails: Vanguard Charitable uses PayPal Grant Payments for enrolled charities (page claims funds within minutes); Fidelity Charitable uses Stripe or ACH EFT with published 1-2 day delivery after processing, and says grant recommendations may take 10 …
+
+**Research limitations:** Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Stated once here; DAF-04.05.02.01 and DAF-04.07.02.01 refer to this item.

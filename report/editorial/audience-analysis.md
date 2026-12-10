@@ -4,9 +4,9 @@ Ten audiences were specified. The table states what each needs to decide, what t
 
 | Audience | Decision they face | What the report gives them | Where the report cannot serve them yet |
 |---|---|---|---|
-| National and independent DAF sponsors | Platform renewal, payment modernisation, grant-review policy, fee structure | Role map, vendor footprint and concentration, review-need proxy, rail evidence, peer cost structure | No measured exception, handling-time or QA data from any sponsor; no executed contract terms |
-| Community foundations | Whether the cost gap is survivable; vendor choice; local-knowledge positioning | Fee and staff-cost gap against nationals, tail vendor map, in-state grant share, consolidation evidence | Fee schedules cover 46% of top-100 community-foundation DAF assets; whole-organisation cost allocation |
-| Financial institutions (banks, broker-dealers) | Build, white-label or refer; which sponsor of record; how to keep the adviser relationship | Institutional programme comparison, private-label defaults, related-party fee evidence, portability findings | Programme adoption counts and contract economics are not public |
+| National and independent DAF sponsors | Platform renewal, whether and when to change platform (see DAF-11.05), payment modernisation, grant-review policy, fee structure | Role map, vendor footprint and concentration, review-need proxy, rail evidence, peer cost structure | No measured exception, handling-time or QA data from any sponsor; no executed contract terms |
+| Community foundations | Whether the cost gap is survivable; vendor choice; local-knowledge positioning | Fee and staff-cost gap against nationals, tail vendor map, in-state grant share, consolidation evidence | Fee schedules cover 43.0% of top-100 community-foundation DAF assets (34 schedules); whole-organisation cost allocation |
+| Financial institutions (banks, broker-dealers) | Build, white-label or refer; which sponsor of record; what sponsor-of-record programmes cost and what their terms are; how to keep the adviser relationship | Institutional programme comparison, private-label defaults, related-party fee evidence, portability findings | Programme adoption counts and contract economics are not public; the report cannot say what sponsor-of-record programmes cost or what their terms are (GAP-017) |
 | Wealth management firms and financial advisers | Which programme to recommend; all-in cost; fee and conflict disclosure | All-in cost comparison, adviser-fee evidence, investment-menu performance, tax scenarios from 2026 | Adviser behaviour is inferred from brochures and filings, not observed |
 | DAF administrators and servicers | Pricing, staffing, scope of service, where automation pays | Activity inventory, control obligations, staffing thresholds, break-even sensitivity (modelled) | All cost models are unvalidated against a live operation |
 | Technology providers | Where the product gaps are; integration and data-rights constraints; AI claims | Announced-versus-delivered record, contractual access limits, absence of an open grant standard, AI value-pool scenarios | No product was tested; capability rows are vendor-reported |
@@ -17,7 +17,7 @@ Ten audiences were specified. The table states what each needs to decide, what t
 
 ## Common needs
 
-Every audience needs the same four things first: the role map (Part 2), the corrected headline statistics (Part 2), the operating workflow with its legal and conventional elements separated (Part 4), and an honest statement of evidence strength (every section; Part 12). These are written once and referenced.
+Every audience needs the same four things first: the role map (Part 2), the corrected headline statistics (Part 2), the operating workflow with its legal and conventional elements separated (Part 4), and an honest statement of evidence strength (every section; Part 12). These are written once and referenced; the rule for where a repeated finding lives is rule 9 of the [narrative architecture](narrative-architecture.md).
 
 ## Where interests diverge
 
@@ -34,9 +34,9 @@ Every audience needs the same four things first: the role map (Part 2), the corr
 
 The report is long, so it must support non-linear reading. Part 1 is self-contained. Each later part opens with a one-page statement of findings, evidence strength and dependencies. Suggested paths:
 
-- **Executive (30 minutes):** Part 1, then the opening page of Parts 10 and 13.
+- **Executive (30 minutes):** Part 1, then the opening page of Part 10 and, for method and limits, the appendices (DAF-AP).
 - **Sponsor or community-foundation operator:** Parts 1, 4, 5, 7, 8, 10.
 - **Financial institution or adviser:** Parts 1, 2, 3, 9, 7.2–7.3.
 - **Technology provider:** Parts 1, 3, 5, 6, 10, 11.
 - **Investor or entrant:** Parts 1, 3, 7, 10, 11, 12.
-- **Researcher:** Parts 2, 5, 13 and the method and data appendices.
+- **Researcher:** Parts 2 and 5 and the appendices (DAF-AP), in particular the method and data appendices.

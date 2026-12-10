@@ -6,7 +6,7 @@ How the report gets from this architecture to a reviewed draft. Chapter-level in
 
 | Task | Owner | Closes |
 |---|---|---|
-| Decide each open compliance item; record outcomes | Repository owner | GAP-005 |
+| Decide each open compliance item; record outcomes. An owner decision does not clear a third party's access rules; clearance follows condition 1 in [publication readiness](publication-readiness.md) | Repository owner | GAP-005 (in part) |
 | Redaction pass over datasets attached to exhibits | Editor with owner sign-off | GAP-006 |
 | Re-read filed sources for each open contradiction | Research agent | GAP-008 |
 | Reconcile the two tail-cost estimates and the two venture cost models, or fix which is cited | Research agent | GAP-019, GAP-020 |
@@ -32,7 +32,7 @@ Suggested grouping for seven writers: Part 3; Part 4; Part 5; Part 6; Part 7; Pa
 
 ## Stage 3: diagnosis and options (Parts 10 and 11)
 
-Written after Stage 2 drafts pass first review. Part 10 follows the canonical EDF order for each of six outcomes; Part 11 applies the Clarity framework to each option (mechanism, signal, incentive, bound, trade-off, posture). Chapter DAF-11.04 is written by a writer who has not drafted Part 7, to keep the commercial case at arm's length.
+Written after Stage 2 drafts pass first review. Part 10 follows the canonical EDF order for each of the four diagnosed outcomes (DAF-10.02, DAF-10.03, DAF-10.04, DAF-10.06) and writes the two candidate diagnoses (DAF-10.05, DAF-10.07) as hypotheses; Part 11 applies the Clarity framework to each option (mechanism, signal, incentive, bound, trade-off, posture). Chapter DAF-11.04 is written by a writer who has not drafted Part 7, to keep the commercial case at arm's length.
 
 ## Stage 4: outlook and executive report (Parts 12 and 1)
 
@@ -44,7 +44,7 @@ Each part passes the seven review perspectives defined in the [independent revie
 
 ## Stage 6: assembly
 
-Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; right-of-reply round; final validation run.
+Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; legal review by counsel and right-of-reply round for the public edition; final validation run.
 
 ## Research that runs alongside
 

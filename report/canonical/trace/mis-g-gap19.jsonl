@@ -148,8 +148,8 @@
 {"ref": "R-MIS-147-F02", "outline_id": "DAF-AP.01.01.01", "relation": "qualifies", "note": "Citation audit: 207 of 225 flagged lines rest only on an internal pointer; regex under-flags key sections"}
 {"ref": "R-MIS-147-F03", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Validation registers through wave 32B: 1,036 rows; 784 confirmed, 195 partial, 32 contradicted, 15 unverifiable"}
 {"ref": "R-MIS-147-F04", "outline_id": "DAF-AP.03.02.01", "relation": "supports", "note": "Stale figures: graph counts, Ren footprint, the 2.5-3% exception share"}
-{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.02.01", "relation": "supports", "note": "79.5% of 3.59m FY2024 accounts sit in 22 processors holding 0.9% of assets (restated governing reading)"}
-{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.04.01", "relation": "supports", "note": "FY2024 payout: 25.9% aggregate, 22.8% net of transfers, 12.7% at the median sponsor (restated)"}
+{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.02.01", "relation": "context", "note": "79.5% of 3.59m FY2024 accounts sit in 22 processors holding 0.9% of assets (restated governing reading)"}
+{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.04.01", "relation": "context", "note": "FY2024 payout: 25.9% aggregate, 22.8% net of transfers, 12.7% at the median sponsor (restated)"}
 {"ref": "R-MIS-148-F01", "outline_id": "DAF-06.05.02.01", "relation": "supports", "note": "Field studies: 9-15% per case in customer support; 3-5.4% of work hours; one RCT found 19% slower"}
 {"ref": "R-MIS-148-F02", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "No public source measures QA sampling rate, override rate, or time and error together for grant review"}
 {"ref": "R-MIS-148-F02", "outline_id": "DAF-04.04.03.02", "relation": "supports", "note": "No measured handling time or error rate for grant review exists publicly"}

@@ -64,7 +64,7 @@
 
 **Expected findings and arguments:**
 
-- The research used public sources only, graded by a stated hierarchy, with successive correction waves
+- The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
 **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
@@ -72,15 +72,15 @@
 
 <a id="DAF-AP.01.01.01"></a>
 
-#### DAF-AP.01.01.01 — The research used public sources only, graded by a stated hierarchy, with successive correction waves
+#### DAF-AP.01.01.01 — The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Method and assurance standards', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive correction waves
+- What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
-**Claim class:** fact. **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low).
+**Claim class:** observation. **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low).
 
 **Supporting research:**
 
@@ -151,7 +151,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Pre-2021 history was deliberately deprioritised
 
-**Claim class:** fact. **Evidence strength:** high (1 high, 3 medium).
+**Claim class:** observation. **Evidence strength:** high (1 high, 3 medium).
 
 **Supporting research:**
 
@@ -175,7 +175,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term
 
-**Claim class:** fact. **Evidence strength:** high (1 medium).
+**Claim class:** observation. **Evidence strength:** high (1 medium).
 
 **Supporting research:**
 
@@ -231,7 +231,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Each exhibit dataset is listed with provenance and known defects
 
-**Claim class:** fact. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -294,7 +294,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reproduction notes exist for the main filing analyses
 
-**Claim class:** fact. **Evidence strength:** medium (7 high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (7 high, 1 medium).
 
 **Supporting research:**
 
@@ -353,7 +353,7 @@
 
 **Expected findings and arguments:**
 
-- Validation was internal re-checking by the same model family; no independent human review occurred
+- All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 - Lists of corrections exist that were not applied to all affected documents
 
 **Evidence strength:** high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
@@ -368,15 +368,15 @@
 
 <a id="DAF-AP.03.01.01"></a>
 
-#### DAF-AP.03.01.01 — Validation was internal re-checking by the same model family; no independent human review occurred
+#### DAF-AP.03.01.01 — All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Validation waves', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Validation was internal re-checking by the same model family; no independent human review occurred
+- What evidence supports, qualifies or contradicts the claim: All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 
-**Claim class:** fact. **Evidence strength:** high (67 high, 11 medium-high, 10 medium).
+**Claim class:** observation. **Evidence strength:** high (67 high, 11 medium-high, 10 medium).
 
 **Supporting research:**
 
@@ -411,6 +411,8 @@
 
 - R-CAC-021-F06 (qualifies): Still unverified after review: the Nacha 31 December audit deadline rests on secondary sources (Nacha's page confirms only that the audit is annual); the Blackbaud-YourCause price is rounded to ~$157M; the status of programmes hosted by BNY Mellon Charitable …
 
+**Research limitations:** Re-checks are reported as 're-checked within the research programme' and never as independent, confirmed or verified (GAP-004).
+
 <a id="DAF-AP.03.01.02"></a>
 
 #### DAF-AP.03.01.02 — Lists of corrections exist that were not applied to all affected documents
@@ -421,7 +423,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Lists of corrections exist that were not applied to all affected documents
 
-**Claim class:** fact. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -480,7 +482,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A register of superseded figures and governing replacements is maintained
 
-**Claim class:** fact. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
+**Claim class:** observation. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
 
 **Supporting research:**
 
@@ -511,6 +513,10 @@
 - IRS diffs and Schedule I replay vs Phase II Registry.fs inputs
 - Model revisions 1-3
 
+**Contradictory and qualifying evidence:**  Registered: [CON-036](../../evidence/contradictory-evidence.md#CON-036) (resolved).
+
+**Research limitations:** The register does not yet carry the account-growth basis correction (9.7% belongs to the narrow ongoing-advisory basis of 0.79m accounts; 20.6% to corrected totals; 32.1% to the 2.59m basis) or the fee-schedule coverage correction (34 schedules, 43.0%); both are registered as contradictions.
+
 <a id="DAF-AP.04"></a>
 
 ## DAF-AP.04 — Compliance, access and privacy notes
@@ -529,6 +535,8 @@
 
 **Estimated length:** 800 words.
 
+**Research limitations:** Blocked until the access and personal-data conditions for a public edition are met (GAP-005, GAP-006). The owner's decision to proceed is recorded as a decision; it is not clearance by the operators of the sites concerned.
+
 <a id="DAF-AP.04.01"></a>
 
 ### DAF-AP.04.01 — Access rules and withdrawn material
@@ -541,23 +549,24 @@
 
 **Expected findings and arguments:**
 
-- Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision
+- Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
+- One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
 
-**Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (21 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-AP.04.01.01"></a>
 
-#### DAF-AP.04.01.01 — Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision
+#### DAF-AP.04.01.01 — Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Access rules and withdrawn material', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision
+- What evidence supports, qualifies or contradicts the claim: Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 
-**Claim class:** fact. **Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium).
+**Claim class:** observation. **Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium).
 
 **Supporting research:**
 
@@ -588,6 +597,29 @@
 - Repository shared rules as recorded in this document
 - Google Public DNS CNAME lookups; portal page title
 
+**Research limitations:** Counts in the research's own re-checks: 74 lines in 37 files cite one disallowing host; 27 scripted requests went to one site whose terms bar automated extraction; of 70 claims resting only on certificate logs, 20 were re-sourced and the rest downgraded. An owner decision is not permission from the site operator. Named-party statement: legal review and right of reply required before publication.
+
+<a id="DAF-AP.04.01.02"></a>
+
+#### DAF-AP.04.01.02 — One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Access rules and withdrawn material', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
+
+**Claim class:** observation. **Evidence strength:** high (2 high).
+
+**Supporting research:**
+
+- R-MIS-275 [validation-wave32b-report.md](../../../research/mission-2026-11-14/validation-wave32b-report.md): [§ 3. Findings: P-GAP19-14 (50-state check), L85–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave32b-report.md#L85) (R-MIS-275-F10, supports, high)
+- R-MIS-279 [validation-wave34b-report.md](../../../research/mission-2026-11-14/validation-wave34b-report.md): [§ Study 2: long-tail fee census, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34b-report.md#L80) (R-MIS-279-F10, supports, high)
+
+**Research limitations:** From the programme's own re-check reports.
+
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn
+
 <a id="DAF-AP.04.02"></a>
 
 ### DAF-AP.04.02 — Personal data
@@ -600,23 +632,23 @@
 
 **Expected findings and arguments:**
 
-- Individual names remain in some datasets and must be redacted before use
+- Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
 **Evidence strength:** high (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal names remain in datasets and research notes proposed for exhibits
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists
 
 <a id="DAF-AP.04.02.01"></a>
 
-#### DAF-AP.04.02.01 — Individual names remain in some datasets and must be redacted before use
+#### DAF-AP.04.02.01 — Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Personal data', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Individual names remain in some datasets and must be redacted before use
+- What evidence supports, qualifies or contradicts the claim: Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
-**Claim class:** fact. **Evidence strength:** high (2 high, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** high (2 high, 1 low-medium).
 
 **Supporting research:**
 
@@ -631,6 +663,8 @@
 - Sponsor Schedule I FY2023-24
 - validation-register-wave43c.csv
 - Heuristic scan of CSV
+
+**Research limitations:** No complete inventory of personal data in the repository exists; known instances include donor names in one flow file, political-contribution data and officer names from returns (GAP-006).
 
 <a id="DAF-AP.05"></a>
 
@@ -666,7 +700,7 @@
 
 **Evidence strength:** medium-high (5 high, 7 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 3,000 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-AP.05.01.01"></a>
 
@@ -729,7 +763,7 @@
 
 **Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
 
 <a id="DAF-AP.05.02.01"></a>
 
@@ -788,6 +822,8 @@
 
 **Estimated length:** 2,500 words.
 
+**Research limitations:** Desk research by the commissioning programme, not legal advice and not reviewed by counsel (GAP-016); about two thirds of supporting rows are from commissioning-party packages. Statutory tables must be written from the statute and regulation text, not from the research summaries.
+
 <a id="DAF-AP.06.01"></a>
 
 ### DAF-AP.06.01 — Federal and state tables
@@ -800,25 +836,25 @@
 
 **Expected findings and arguments:**
 
-- Tables list federal provisions, pending rules and state instruments
+- Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
 **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
 
 **Recommended exhibits:** EXH-037 State instruments affecting DAFs (map)
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-034](../../planning/research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
 
 <a id="DAF-AP.06.01.01"></a>
 
-#### DAF-AP.06.01.01 — Tables list federal provisions, pending rules and state instruments
+#### DAF-AP.06.01.01 — Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Federal and state tables', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments
+- What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
-**Claim class:** fact. **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium).
 
 **Supporting research:**
 
@@ -842,6 +878,10 @@
 - P.L. 119-21 section 70426 (govinfo, 139 Stat. 237-238); 26 USC 170(a)(2), (b)(2), (d)(2)
 - state-daf-law-50-state-check CSV
 
+**Contradictory and qualifying evidence:**  Registered: [CON-045](../../evidence/contradictory-evidence.md#CON-045) (resolved).
+
+**Research limitations:** Manager taxes are capped at $10,000 per distribution; one research note omits the cap (registered as a contradiction). The proposed regulations and one state order were read through secondary summaries.
+
 <a id="DAF-AP.06.02"></a>
 
 ### DAF-AP.06.02 — Applicability map
@@ -854,24 +894,24 @@
 
 **Expected findings and arguments:**
 
-- A map classifies commonly assumed requirements as law, auditor expectation or convention
+- A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
 - Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 
 **Evidence strength:** medium (2 high, 6 medium-high, 10 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-016](../../planning/research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion
 
 <a id="DAF-AP.06.02.01"></a>
 
-#### DAF-AP.06.02.01 — A map classifies commonly assumed requirements as law, auditor expectation or convention
+#### DAF-AP.06.02.01 — A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: A map classifies commonly assumed requirements as law, auditor expectation or convention
+- What evidence supports, qualifies or contradicts the claim: A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
 
-**Claim class:** observation. **Evidence strength:** medium (2 high, 5 medium-high, 7 medium, 1 low-medium).
+**Claim class:** inference. **Evidence strength:** low-medium (2 high, 5 medium-high, 7 medium, 1 low-medium).
 
 **Supporting research:**
 
@@ -905,6 +945,8 @@
 
 - R-CAC-105-F03 (qualifies): Open legal questions kept unresolved: the platform's third-party sender or service-provider role under Nacha rules; redistribution rights for shared charity data; whether screening against CSL, UK sanctions, SAM and FAC lists is legally required.
 
+**Research limitations:** Not reviewed by counsel (GAP-016). A reader must not rely on it to drop a control.
+
 <a id="DAF-AP.06.02.02"></a>
 
 #### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
@@ -915,7 +957,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 
-**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 3 medium).
+**Claim class:** inference. **Evidence strength:** medium (1 medium-high, 3 medium).
 
 **Supporting research:**
 
@@ -931,7 +973,7 @@
 - statutes and guidance per REG rows
 - authors' search of regulatory sources
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-034](../../evidence/contradictory-evidence.md#CON-034) (disclosed).
 
 - R-AIN-043-F04 (contradicts): Sixteen commonly assumed requirements do not legally apply to a DAF sponsor, including a BSA/AML programme with CIP and SARs, section 4944 jeopardising-investment rules, any minimum payout or inactivity rule, a flat ban on grants satisfying pledges (Notice 20…
 
@@ -955,6 +997,8 @@
 
 **Estimated length:** 3,500 words.
 
+**Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 77% for this appendix. Every model is a scenario built for the commissioning party; no input on handling time or exception rate was measured (GAP-002).
+
 <a id="DAF-AP.07.01"></a>
 
 ### DAF-AP.07.01 — AI-economics model
@@ -971,7 +1015,7 @@
 
 **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** echelon-commercial (labelled).
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-AP.07.01.01"></a>
 
@@ -983,7 +1027,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The model's priors, calibration attempts and withdrawn anchors are documented
 
-**Claim class:** fact. **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low).
+**Claim class:** observation. **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low).
 
 **Supporting research:**
 
@@ -1026,23 +1070,26 @@
 
 **Expected findings and arguments:**
 
-- The zero-based model governs; earlier models are superseded and must not be cited by component
+- No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+- The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
-**Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** medium (6 high, 7 medium-high, 27 medium, 9 low-medium, 21 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
 
-**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
+**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
 
 <a id="DAF-AP.07.02.01"></a>
 
-#### DAF-AP.07.02.01 — The zero-based model governs; earlier models are superseded and must not be cited by component
+#### DAF-AP.07.02.01 — No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The zero-based model governs; earlier models are superseded and must not be cited by component
+- What evidence supports, qualifies or contradicts the claim: No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
 
-**Claim class:** fact. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
+**Claim class:** observation. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
 
 **Supporting research:**
 
@@ -1073,10 +1120,42 @@
 - Reconstruction of Phase II results.md s2b
 - Code trace of Phase II Enterprise.fs / Registry.fs
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
 
 - R-CAC-004-F02 (qualifies): Phase II's G1 $1.0-1.5M cumulative figure has no line-item derivation and is not reproducible; the full evidence budget's low end is ~$95k short of its stated $0.35M; PR #87 Gate 1/2 stated ranges do not match component sums ($45-240k vs stated $0.12-0.15M; $…
 - R-CAC-107-F01 (qualifies): Volume parameters contradict across the corpus's own models: grants per account-year are 7.1 (synthetic year), 8 (work inventory), 9 (event model; observed 5.6-18.5) or 10 (servicing economics); assets per account are $250k in model inputs against an industry…
+
+**Research limitations:** The research's statements that one model 'governs' refer to supersession inside one package, not to agreement across packages (GAP-020).
+
+<a id="DAF-AP.07.02.02"></a>
+
+#### DAF-AP.07.02.02 — The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 1 low-medium, 2 low).
+
+**Supporting research:**
+
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L7) (R-CAC-011-F01, supports, low)
+- R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 9. Volume parameters (contradictions), L89–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L89-L94) (R-CAC-107-F01, supports, medium-high)
+- R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, supports, low)
+- R-COM-050 [04-activity-cost-and-capacity.md](../../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md): [§ ACT-0 Summary and verdict, L49–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54) (R-COM-050-F01, supports, low-medium)
+
+**Original external evidence:**
+
+- Recomputation of Phase II event-model assumptions
+- Cross-model extraction
+- F# model (data/model-outputs/results.md); inputs anchored to internal activity register
+- activity model
+
+**Research limitations:** Read from the models' own documents; none of the inputs is measured (GAP-002).
+
+**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
 
 <a id="DAF-AP.07.03"></a>
 
@@ -1094,7 +1173,7 @@
 
 **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-AP.07.03.01"></a>
 
@@ -1106,7 +1185,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
-**Claim class:** fact. **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low).
+**Claim class:** observation. **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low).
 
 **Supporting research:**
 
@@ -1136,6 +1215,8 @@
 - design; tested as invariants in F# model
 - design reasoning
 - agent-catalog.csv
+
+**Research limitations:** Detection-probability estimates use average-filer examination coverage and are not a bound for a large sponsor.
 
 <a id="DAF-AP.08"></a>
 
@@ -1167,23 +1248,23 @@
 
 **Expected findings and arguments:**
 
-- The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
+- The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
 **Evidence strength:** high (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
 
 <a id="DAF-AP.08.01.01"></a>
 
-#### DAF-AP.08.01.01 — The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
+#### DAF-AP.08.01.01 — The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Framework application', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
+- What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
-**Claim class:** fact. **Evidence strength:** high (3 high, 3 medium, 2 low).
+**Claim class:** observation. **Evidence strength:** high (3 high, 3 medium, 2 low).
 
 **Supporting research:**
 
@@ -1209,6 +1290,8 @@
 **Contradictory and qualifying evidence:** 
 
 - R-SRC-001-F01 (qualifies): The tool checks structured evidence consistency for three pre-reviewed conclusions and explicitly cannot establish that a publication is true, that an audit was transcribed faithfully, or that a conclusion follows from the evidence; it is not a tax engine, pr…
+
+**Research limitations:** The editorial standards list five claim states and are to be corrected to seven. The structural or habit test is the research programme's addition.
 
 <a id="DAF-AP.08.02"></a>
 
@@ -1239,7 +1322,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Process documents are inventoried and dispositioned as apparatus
 
-**Claim class:** fact. **Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
+**Claim class:** observation. **Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
 
 **Supporting research:**
 
@@ -1337,7 +1420,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Terms follow the report vocabulary and the research's state glossary
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (1 medium).
 
 **Supporting research:**
 
@@ -1346,3 +1429,5 @@
 **Original external evidence:**
 
 - Researcher design informed by Ren and Chariot public documentation
+
+**Research limitations:** No evidence row is needed for a glossary; terms must match the editorial standards' terminology table, including the statutory terms for sections 4966 and 4967.

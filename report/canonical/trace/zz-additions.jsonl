@@ -1,5 +1,5 @@
 {"ref": "R-MIS-197-F08", "outline_id": "DAF-02.01.02.03", "relation": "supports", "note": "Schedule G screen of 5,272 returns: three sponsors besides Givinga book sweepstakes or auction agents' gross receipts as DAF contributions; agents keep 40-85%"}
-{"ref": "R-MIS-255-F04", "outline_id": "DAF-02.01.02.03", "relation": "supports", "note": "Byte-identical re-run confirms four sponsors, with gross and retained amounts by year"}
+{"ref": "R-MIS-255-F04", "outline_id": "DAF-02.01.02.03", "relation": "context", "note": "Byte-identical re-run confirms four sponsors, with gross and retained amounts by year"}
 {"ref": "R-MIS-243-F09", "outline_id": "DAF-02.01.02.03", "relation": "supports", "note": "One processor's Schedule D DAF contributions equal gross receipts including the fundraiser's retained share; a sweepstakes operator kept $13.2m of $15.4m in 2022"}
 {"ref": "R-MIS-199-F04", "outline_id": "DAF-02.01.02.03", "relation": "qualifies", "note": "Small in dollars: $41m-$92m a year, 0.05-0.12% of published contributions; agents retained $20m-$71m that never reached a charity; pro-rata attribution"}
 {"ref": "R-MIS-256-F04", "outline_id": "DAF-02.01.02.03", "relation": "qualifies", "note": "Upper bound 0.17% of market contributions (FY2022), 0.05% in FY2024"}
@@ -63,7 +63,7 @@
 {"ref": "R-MIS-095-F02", "outline_id": "DAF-04.07.01.03", "relation": "qualifies", "note": "Category mix is an artefact of venue (app-store reviews dominate); counts are not prevalence"}
 {"ref": "R-MIS-095-F11", "outline_id": "DAF-04.07.01.03", "relation": "context", "note": "Governance failures coded critical concentrate in small or unconventional sponsors, not nationals; allegations not all adjudicated"}
 {"ref": "R-MIS-095-F01", "outline_id": "DAF-04.07.01.03", "relation": "method", "note": "Corpus of 244 records: 149 complaints, 16 mixed, 79 praise, from app reviews, forums, review sites and 28 other items"}
-{"ref": "R-MIS-122-F01", "outline_id": "DAF-05.01.01.04", "relation": "contradicts", "note": "42.2% of covered DAF dollars go to recipients that report any lobbying (20.0% of recipients); 'negligible share of dollars' is wrong on this measure"}
+{"ref": "R-MIS-122-F01", "outline_id": "DAF-05.01.01.04", "relation": "supports", "note": "42.2% of covered DAF dollars go to recipients that report any lobbying (20.0% of recipients); 'negligible share of dollars' is wrong on this measure"}
 {"ref": "R-MIS-122-F02", "outline_id": "DAF-05.01.01.04", "relation": "supports", "note": "Lobbying is small within those recipients: median 0.20% of expenses, about 0.25% dollar-weighted, none above 20%; self-reported"}
 {"ref": "R-MIS-122-F05", "outline_id": "DAF-05.01.01.04", "relation": "supports", "note": "Campaign-activity disclosures: 36 of 12,985 recipients receiving $73.5m, 0.13% of covered dollars; some probably form errors"}
 {"ref": "R-MIS-271-F07", "outline_id": "DAF-05.01.01.04", "relation": "qualifies", "note": "Validation: 71.15% of net top-50 grants are covered; bounds 30.0-58.8% of all dollars; describes recipients, not the use of DAF grants"}
@@ -102,7 +102,7 @@
 {"ref": "R-MIS-107-F03", "outline_id": "DAF-05.06.02.03", "relation": "supports", "note": "Three sponsors read first-hand bar ticket benefits and bifurcated grants; recipients differ on tickets and priority points"}
 {"ref": "R-MIS-044-F03", "outline_id": "DAF-05.06.02.03", "relation": "supports", "note": "Top-30 gift offices: 2 follow the notice, 8 forbid or book as intentions, 20 unknown; top-15 sponsors: 2 follow, 5 bar, 8 unknown"}
 {"ref": "R-MIS-044-F01", "outline_id": "DAF-05.06.02.03", "relation": "context", "note": "The governing notice permits pledge payment where the sponsor makes no reference to the pledge; not superseded as of 2026-11-19"}
-{"ref": "R-MIS-266-F05", "outline_id": "DAF-05.06.02.03", "relation": "supports", "note": "Validation pass confirms the split in gift-office and sponsor terms: convention, not a uniform legal rule"}
+{"ref": "R-MIS-266-F05", "outline_id": "DAF-05.06.02.03", "relation": "context", "note": "Validation pass confirms the split in gift-office and sponsor terms: convention, not a uniform legal rule"}
 {"ref": "R-MIS-107-F07", "outline_id": "DAF-05.06.02.03", "relation": "context", "note": "Settled workaround is a non-binding statement of intent, keeping DAF-funded commitments out of booked pledges"}
 {"ref": "R-CAD-010-F03", "outline_id": "DAF-05.07.01.03", "relation": "supports", "note": "FinCEN: 15,417 mail-theft cheque-fraud reports totalling more than $688m in six months; 44% altered and deposited; full alert not read"}
 {"ref": "R-FIS-006-F04", "outline_id": "DAF-05.07.01.03", "relation": "supports", "note": "Industry survey: 63% of organisations reported cheque fraud in 2024 and 58% in 2025; not specific to grant cheques"}
@@ -240,7 +240,7 @@
 {"ref": "R-ROOT-032-F05", "outline_id": "DAF-10.09.01.01", "relation": "qualifies", "note": "A standard alone may not suffice: processor identifiers already exist; adoption and budget ownership are the gap"}
 {"ref": "R-MIS-062-F03", "outline_id": "DAF-10.09.01.02", "relation": "supports", "note": "One sponsor preselects full acknowledgement and 80% of its 2025 grants carried name and address: a default within one sponsor's authority; upper bound on retention"}
 {"ref": "R-AIN-097-F03", "outline_id": "DAF-10.09.01.02", "relation": "supports", "note": "Model: carrying the grant ID in remittance is a near-zero-cost sponsor-side change; parameters assumed"}
-{"ref": "R-MIS-210-F01", "outline_id": "DAF-10.09.01.02", "relation": "supports", "note": "No sponsor publishes a mandatory callback before bank-detail changes; the control is within each sponsor's own authority; absence from public documents only"}
+{"ref": "R-MIS-210-F01", "outline_id": "DAF-10.09.01.02", "relation": "context", "note": "No sponsor publishes a mandatory callback before bank-detail changes; the control is within each sponsor's own authority; absence from public documents only"}
 {"ref": "R-AIN-043-F04", "outline_id": "DAF-10.09.01.02", "relation": "context", "note": "Callback verification is not a legal requirement, so adopting it needs no rule change; desk research, not legal advice"}
 {"ref": "R-MIS-210-F02", "outline_id": "DAF-10.09.01.02", "relation": "qualifies", "note": "Several sponsors already manage payee risk by not holding bank details, shifting it to the rail; payee verification is partly outside the sponsor"}
 {"ref": "R-ZBE-033-F01", "outline_id": "DAF-11.01.01.02", "relation": "supports", "note": "Ownership and exclusive legal control cannot be held by an administrator, software provider or AI agent: the boundary for a guarded posture"}

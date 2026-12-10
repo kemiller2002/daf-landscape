@@ -25,9 +25,9 @@
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "State at the head of the part: no sponsor's handling times, exception rates, review routing or error rates were measured (GAP-002); no sponsor or vendor product was tested or accessed with credentials, so statements about what systems do are read from public documents, and a capability described as absent was not found in the documents read. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).",
   "depends_on": [],
-  "words": 13600,
+  "words": 14210,
   "readiness": "needs-research",
   "scope": "",
   "claim_class": "",
@@ -54,7 +54,7 @@
   "depends_on": [
    "DAF-02.03"
   ],
-  "words": 1100,
+  "words": 1050,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "",
@@ -78,7 +78,7 @@
   "strength": "low-medium",
   "limitations": "Onboarding is among the thinnest areas of the research; no observed onboarding data.",
   "depends_on": [],
-  "words": 500,
+  "words": 300,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -99,7 +99,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -120,7 +120,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "industry-claim",
@@ -137,14 +137,15 @@
    "How does a wealth firm or employer get a DAF programme?"
   ],
   "arguments": [
-   "Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own",
-   "Published template contracts show what a programme sponsor commits to"
+   "A financial firm cannot itself be a sponsoring organisation: it forms an affiliated public charity or uses a partner sponsor; sub-scale wealth firms mostly take the partner route under their own brand",
+   "Published template contracts show what a programme sponsor commits to",
+   "Published terms of sponsor-of-record programmes (fees, minimums, adviser-fee policy, donor-data default, export and transfer-out) have not been compared side by side; half the top twenty sponsors' terms were not read"
   ],
   "contradictory": "",
   "strength": "medium",
   "limitations": "Template terms only; no executed agreement.",
   "depends_on": [],
-  "words": 600,
+  "words": 750,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -155,10 +156,10 @@
  },
  {
   "id": "DAF-04.01.02.01",
-  "title": "Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own",
+  "title": "A financial firm cannot itself be a sponsoring organisation: it forms an affiliated public charity or uses a partner sponsor; sub-scale wealth firms mostly take the partner route under their own brand",
   "purpose": "Establish, qualify or reject this observation within 'Bringing on a programme or a book', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own"
+   "What evidence supports, qualifies or contradicts the claim: A financial firm cannot itself be a sponsoring organisation: it forms an affiliated public charity or uses a partner sponsor; sub-scale wealth firms mostly take the partner route under their own brand"
   ],
   "arguments": [],
   "contradictory": "",
@@ -196,6 +197,27 @@
   "reviews": []
  },
  {
+  "id": "DAF-04.01.02.03",
+  "title": "Published terms of sponsor-of-record programmes (fees, minimums, adviser-fee policy, donor-data default, export and transfer-out) have not been compared side by side; half the top twenty sponsors' terms were not read",
+  "purpose": "Establish, qualify or reject this observation within 'Bringing on a programme or a book', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Published terms of sponsor-of-record programmes (fees, minimums, adviser-fee policy, donor-data default, export and transfer-out) have not been compared side by side; half the top twenty sponsors' terms were not read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "gap",
+  "limitations": "A gap statement for the financial-institution reader; unread terms are shown as unread, not as absent. Migration cost to a sponsor, in money or staff time, was also not measured.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
   "id": "DAF-04.02",
   "title": "Contributions and non-cash assets",
   "purpose": "Describe how gifts arrive and are attributed, including complex assets.",
@@ -211,11 +233,11 @@
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Thin evidence; terms from published pages only.",
+  "limitations": "Thin evidence; terms from published pages only. Handling rates in this chapter are assumptions or analogues, not measurements (GAP-002); no product was tested.",
   "depends_on": [
    "DAF-02.04"
   ],
-  "words": 1600,
+  "words": 2250,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "",
@@ -233,13 +255,15 @@
   ],
   "arguments": [
    "Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts",
-   "No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake"
+   "No intake exception or straight-through rate was found in any sponsor document read; four vendor or sponsor documents describe structured bulk intake (two ledger vendors' file imports, two bulk securities uploads; two known only from search snippets); none was found at a national sponsor",
+   "On the research's reading, the time-critical December task is dating and accepting contributions, which fixes the donor's deduction year, not paying grants: 57% of contributions arrive in the fourth quarter against 32% of grants in the compiler's voluntary sample",
+   "Sanctions rules reach contributions as well as grants: blocking and reject reports are due within ten business days, with an annual report and ten-year records; how sponsors screen donors and handle a blocked contribution was not researched"
   ],
   "contradictory": "",
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 700,
+  "words": 1050,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -271,20 +295,62 @@
  },
  {
   "id": "DAF-04.02.01.02",
-  "title": "No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake",
+  "title": "No intake exception or straight-through rate was found in any sponsor document read; four vendor or sponsor documents describe structured bulk intake (two ledger vendors' file imports, two bulk securities uploads; two known only from search snippets); none was found at a national sponsor",
   "purpose": "Establish, qualify or reject this fact within 'Cash and securities intake', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake"
+   "What evidence supports, qualifies or contradicts the claim: No intake exception or straight-through rate was found in any sponsor document read; four vendor or sponsor documents describe structured bulk intake (two ledger vendors' file imports, two bulk securities uploads; two known only from search snippets); none was found at a national sponsor"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. The unidentified-receipt rate used in models (2% to 10% at 20 minutes each) is an assumption. Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.01.03",
+  "title": "On the research's reading, the time-critical December task is dating and accepting contributions, which fixes the donor's deduction year, not paying grants: 57% of contributions arrive in the fourth quarter against 32% of grants in the compiler's voluntary sample",
+  "purpose": "Establish, qualify or reject this inference within 'Cash and securities intake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: On the research's reading, the time-critical December task is dating and accepting contributions, which fixes the donor's deduction year, not paying grants: 57% of contributions arrive in the fourth quarter against 32% of grants in the compiler's voluntary sample"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Which transfer types must complete by 31 December, and how sponsors staff the contribution peak, were not researched (GAP-012). Seasonal shares come from a voluntary sample of 111 programmes.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.01.04",
+  "title": "Sanctions rules reach contributions as well as grants: blocking and reject reports are due within ten business days, with an annual report and ten-year records; how sponsors screen donors and handle a blocked contribution was not researched",
+  "purpose": "Establish, qualify or reject this inference within 'Cash and securities intake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sanctions rules reach contributions as well as grants: blocking and reject reports are due within ten business days, with an annual report and ten-year records; how sponsors screen donors and handle a blocked contribution was not researched"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). One supporting row is a proposed control from a commissioning-party package. Sanctions liability is strict; the absence of public penalties is not a base rate.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -299,13 +365,15 @@
   ],
   "arguments": [
    "Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams",
-   "No API-capable vendor exists for non-cash processing"
+   "No public API documentation was found for any real-estate, private-equity or other illiquid-asset processor read; one crypto-asset processor's API is reported in press as used by partners but has no public reference and was not inspected",
+   "The legal constraints on holding contributed business interests (excess business holdings, unrelated business income on pass-through interests) and the appraisal and Form 8283 and 8282 duties are not researched; the repository's own gap analysis lists them among its weakest areas",
+   "How sponsors accept, appraise and liquidate complex assets, the indemnity and liquidation terms they require, and who bears the cost are known only from published pages describing intermediaries, manual pre-approval and appraisal"
   ],
   "contradictory": "",
   "strength": "low-medium",
   "limitations": "Thin evidence; terms from published pages only.",
   "depends_on": [],
-  "words": 600,
+  "words": 900,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -337,20 +405,62 @@
  },
  {
   "id": "DAF-04.02.02.02",
-  "title": "No API-capable vendor exists for non-cash processing",
+  "title": "No public API documentation was found for any real-estate, private-equity or other illiquid-asset processor read; one crypto-asset processor's API is reported in press as used by partners but has no public reference and was not inspected",
   "purpose": "Establish, qualify or reject this fact within 'Non-cash and complex assets', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No API-capable vendor exists for non-cash processing"
+   "What evidence supports, qualifies or contradicts the claim: No public API documentation was found for any real-estate, private-equity or other illiquid-asset processor read; one crypto-asset processor's API is reported in press as used by partners but has no public reference and was not inspected"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Single source, from a commissioning-party architecture review; nonprofit-side non-cash vendors publish per-gift pricing of 1.5% to 3.9%.",
   "depends_on": [],
   "words": 300,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.02.03",
+  "title": "The legal constraints on holding contributed business interests (excess business holdings, unrelated business income on pass-through interests) and the appraisal and Form 8283 and 8282 duties are not researched; the repository's own gap analysis lists them among its weakest areas",
+  "purpose": "Establish, qualify or reject this observation within 'Non-cash and complex assets', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The legal constraints on holding contributed business interests (excess business holdings, unrelated business income on pass-through interests) and the appraisal and Form 8283 and 8282 duties are not researched; the repository's own gap analysis lists them among its weakest areas"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "gap",
+  "limitations": "A stated gap, not a description of practice; none of these topics has a finding beyond the gap analysis.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.02.04",
+  "title": "How sponsors accept, appraise and liquidate complex assets, the indemnity and liquidation terms they require, and who bears the cost are known only from published pages describing intermediaries, manual pre-approval and appraisal",
+  "purpose": "Establish, qualify or reject this observation within 'Non-cash and complex assets', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: How sponsors accept, appraise and liquidate complex assets, the indemnity and liquidation terms they require, and who bears the cost are known only from published pages describing intermediaries, manual pre-approval and appraisal"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "gap",
+  "limitations": "A stated gap; no workflow, timing or cost evidence exists in the research.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -418,7 +528,7 @@
   "strength": "medium",
   "limitations": "Investments are thinly researched; performance comparison covers few sponsors.",
   "depends_on": [],
-  "words": 1600,
+  "words": 1700,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -436,14 +546,15 @@
   ],
   "arguments": [
    "In-fund and wrap fees sit outside the sponsor's expense statement",
-   "One large sponsor's pools trail benchmarks by about the embedded fee",
-   "Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor"
+   "One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above",
+   "Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme",
+   "How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched"
   ],
   "contradictory": "",
   "strength": "medium",
   "limitations": "Investments are thinly researched; performance comparison covers few sponsors.",
   "depends_on": [],
-  "words": 700,
+  "words": 800,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -475,10 +586,31 @@
  },
  {
   "id": "DAF-04.03.01.02",
-  "title": "One large sponsor's pools trail benchmarks by about the embedded fee",
+  "title": "One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above",
   "purpose": "Establish, qualify or reject this observation within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: One large sponsor's pools trail benchmarks by about the embedded fee"
+   "What evidence supports, qualifies or contradicts the claim: One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Attribution to the fee is suggestive only. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.01.03",
+  "title": "Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme",
+  "purpose": "Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme"
   ],
   "arguments": [],
   "contradictory": "",
@@ -495,21 +627,21 @@
   "reviews": []
  },
  {
-  "id": "DAF-04.03.01.03",
-  "title": "Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor",
-  "purpose": "Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
+  "id": "DAF-04.03.01.04",
+  "title": "How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched",
+  "purpose": "Establish, qualify or reject this observation within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor"
+   "What evidence supports, qualifies or contradicts the claim: How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "gap",
+  "limitations": "A stated gap; investment operations are covered in the research only as fees and adviser-managed share.",
   "depends_on": [],
-  "words": 250,
-  "readiness": "ready-with-caveats",
+  "words": 100,
+  "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -534,7 +666,7 @@
   "words": 600,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -659,7 +791,7 @@
   ],
   "arguments": [
    "The approval workflow",
-   "What the law requires and what sponsors add",
+   "What the law requires and what sponsors add: a desk reading not reviewed by counsel",
    "How much of the flow is non-routine",
    "Shared recipients across sponsors"
   ],
@@ -669,7 +801,7 @@
   "depends_on": [
    "DAF-02.01"
   ],
-  "words": 3200,
+  "words": 3650,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -741,7 +873,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -770,24 +902,27 @@
  },
  {
   "id": "DAF-04.04.02",
-  "title": "What the law requires and what sponsors add",
+  "title": "What the law requires and what sponsors add: a desk reading not reviewed by counsel",
   "purpose": "Separate statutory duties from auditor expectation and policy.",
   "questions": [
    "Which review steps are legally required?"
   ],
   "arguments": [
-   "The legal checks attach at approval and release; periodic re-verification is policy",
-   "Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute",
-   "Several commonly assumed requirements do not legally apply"
+   "No rule read requires periodic re-review of a previously approved recipient: on the research's desk reading, reliance turns on published status at the time of each grant; how sponsors actually re-check recipients is unmeasured",
+   "On a desk reading by the commissioning programme, no statute, regulation or guidance read requires two-person release, independent reconciliation or per-grant human sign-off, and none expressly permits automated approval; these controls bind in practice until an auditor accepts an alternative, which is untested",
+   "On the same desk reading, sixteen commonly assumed requirements do not apply to a sponsor; twelve questions were deferred to counsel, and whether bank anti-money-laundering programme rules reach a standalone sponsor was not established",
+   "Grants to supporting organisations need a judgement the public files do not settle: the statute excludes disqualified supporting organisations from the safe harbour and imposes expenditure responsibility; donor certification is practice drawn from notices and proposed rules, and the duty stays with the sponsor",
+   "Foreign and non-charity grantees need an equivalency determination or expenditure responsibility: 41 of 70 top-50 sponsor-years with foreign grants describe one or both, covering 94.7% of foreign dollars; material counts of non-equivalent recipients appear at one community foundation, not at nationals",
+   "More-than-incidental donor benefit (tickets, pledges, split gifts) is judged grant by grant and is not seen by the recipient-based review screen; on pledges, 5 of the top 15 sponsors bar binding pledges, 2 follow the 2017 notice and 8 are unknown"
   ],
   "contradictory": "The research recommended dropping the 180-day cycle; the owner's design kept it as a ceiling.",
-  "strength": "medium",
-  "limitations": "Desk research; a number of points are unconfirmed by counsel.",
+  "strength": "low-medium",
+  "limitations": "Desk research; a number of points are unconfirmed by counsel. The classification of legal requirement against sponsor policy is desk research by the commissioning programme, not reviewed by counsel or by a sponsor compliance officer; counsel review is a condition of publication (GAP-016, GAP-004). Provenance: more than half the supporting rows come from research packages built for the commissioning party. A 180-day re-verification cycle is the commissioning venture's design rule and modelled baseline, not an observed sponsor practice; it is not described as an industry convention anywhere in this section.",
   "depends_on": [],
-  "words": 900,
-  "readiness": "ready-with-caveats",
+  "words": 1350,
+  "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -795,20 +930,20 @@
  },
  {
   "id": "DAF-04.04.02.01",
-  "title": "The legal checks attach at approval and release; periodic re-verification is policy",
+  "title": "No rule read requires periodic re-review of a previously approved recipient: on the research's desk reading, reliance turns on published status at the time of each grant; how sponsors actually re-check recipients is unmeasured",
   "purpose": "Establish, qualify or reject this fact within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The legal checks attach at approval and release; periodic re-verification is policy"
+   "What evidence supports, qualifies or contradicts the claim: No rule read requires periodic re-review of a previously approved recipient: on the research's desk reading, reliance turns on published status at the time of each grant; how sponsors actually re-check recipients is unmeasured"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). The mission-package finding did not read the revenue procedure's primary text; auditor acceptance of any alternative to scheduled re-review is untested (GAP-027); what sponsors do between grants is unmeasured (GAP-002). A 180-day cycle is the commissioning venture's design rule and modelled baseline, not an observed practice. This item does not advise any sponsor to reduce a control. Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 300,
-  "readiness": "ready-with-caveats",
-  "scope": "independent-industry",
-  "claim_class": "fact",
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -816,17 +951,80 @@
  },
  {
   "id": "DAF-04.04.02.02",
-  "title": "Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute",
+  "title": "On a desk reading by the commissioning programme, no statute, regulation or guidance read requires two-person release, independent reconciliation or per-grant human sign-off, and none expressly permits automated approval; these controls bind in practice until an auditor accepts an alternative, which is untested",
   "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute"
+   "What evidence supports, qualifies or contradicts the claim: On a desk reading by the commissioning programme, no statute, regulation or guidance read requires two-person release, independent reconciliation or per-grant human sign-off, and none expressly permits automated approval; these controls bind in practice until an auditor accepts an alternative, which is untested"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party. Every supporting row is from a commissioning-party package. Two-person review may also catch account-takeover patterns; the research rates 'conventions carry no hidden risk value' as unsupported.",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.03",
+  "title": "On the same desk reading, sixteen commonly assumed requirements do not apply to a sponsor; twelve questions were deferred to counsel, and whether bank anti-money-laundering programme rules reach a standalone sponsor was not established",
+  "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: On the same desk reading, sixteen commonly assumed requirements do not apply to a sponsor; twelve questions were deferred to counsel, and whether bank anti-money-laundering programme rules reach a standalone sponsor was not established"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party. The source map is headed 'not legal advice'. The pledge row rests on a 2017 notice that is interim guidance; check its status with counsel before stating the pledge position as settled (reviewer note, not repository evidence).",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.04",
+  "title": "Grants to supporting organisations need a judgement the public files do not settle: the statute excludes disqualified supporting organisations from the safe harbour and imposes expenditure responsibility; donor certification is practice drawn from notices and proposed rules, and the duty stays with the sponsor",
+  "purpose": "Establish, qualify or reject this inference within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Grants to supporting organisations need a judgement the public files do not settle: the statute excludes disqualified supporting organisations from the safe harbour and imposes expenditure responsibility; donor certification is practice drawn from notices and proposed rules, and the duty stays with the sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Both supporting rows are from a commissioning-party package's reading of the statute.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.05",
+  "title": "Foreign and non-charity grantees need an equivalency determination or expenditure responsibility: 41 of 70 top-50 sponsor-years with foreign grants describe one or both, covering 94.7% of foreign dollars; material counts of non-equivalent recipients appear at one community foundation, not at nationals",
+  "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Foreign and non-charity grantees need an equivalency determination or expenditure responsibility: 41 of 70 top-50 sponsor-years with foreign grants describe one or both, covering 94.7% of foreign dollars; material counts of non-equivalent recipients appear at one community foundation, not at nationals"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "That 'other organisation' recipients require expenditure responsibility is the author's inference; some count lines are blank in the filings read.",
   "depends_on": [],
-  "words": 300,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -836,18 +1034,18 @@
   "reviews": []
  },
  {
-  "id": "DAF-04.04.02.03",
-  "title": "Several commonly assumed requirements do not legally apply",
+  "id": "DAF-04.04.02.06",
+  "title": "More-than-incidental donor benefit (tickets, pledges, split gifts) is judged grant by grant and is not seen by the recipient-based review screen; on pledges, 5 of the top 15 sponsors bar binding pledges, 2 follow the 2017 notice and 8 are unknown",
   "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Several commonly assumed requirements do not legally apply"
+   "What evidence supports, qualifies or contradicts the claim: More-than-incidental donor benefit (tickets, pledges, split gifts) is judged grant by grant and is not seen by the recipient-based review screen; on pledges, 5 of the top 15 sponsors bar binding pledges, 2 follow the 2017 notice and 8 are unknown"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "Unknowns dominate the dollars and several rows rest on search text only. The review-need proxy in DAF-04.04.03 screens recipients and cannot observe this category at all.",
   "depends_on": [],
-  "words": 300,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -864,13 +1062,13 @@
    "What share of grants needs more than routine review?"
   ],
   "arguments": [
-   "On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review",
-   "This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time",
+   "On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000",
+   "This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases",
    "Identity defects, not eligibility law, drive most of the non-routine volume"
   ],
   "contradictory": "Earlier text carried a 2.5% to 3% share on a different basis; filing-based rates are biased toward large grants.",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Part of the recipient evidence (ratings coverage and grant counts) is affected by GAP-005.",
   "depends_on": [],
   "words": 1000,
   "readiness": "ready-with-caveats",
@@ -883,15 +1081,15 @@
  },
  {
   "id": "DAF-04.04.03.01",
-  "title": "On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review",
+  "title": "On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000",
   "purpose": "Establish, qualify or reject this estimate within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review"
+   "What evidence supports, qualifies or contradicts the claim: On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Shares are of recipient lines and dollars, not of grants; a line aggregates a year's grants to one recipient. The commissioning party's models use 11.2% from a separate replay of 20 sponsors (R-CAC-005-F01); see CON-017.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
@@ -904,20 +1102,20 @@
  },
  {
   "id": "DAF-04.04.03.02",
-  "title": "This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time",
+  "title": "This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases",
   "purpose": "Establish, qualify or reject this fact within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time"
+   "What evidence supports, qualifies or contradicts the claim: This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -953,16 +1151,16 @@
   ],
   "arguments": [
    "Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared",
-   "A shared record would avoid about half of pair verifications, with benefit depending heavily on join order"
+   "If every determination were reusable across sponsors, a shared record would avoid at most 51% of first-time recipient reviews among 48 top-50 sponsors, and 10% if sponsors join in random order; whether one sponsor may rely on another's determination is unverified and the saving per reuse is unmeasured"
   ],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "No reuse, handling time or saving was measured (GAP-002).",
   "depends_on": [],
   "words": 600,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -978,12 +1176,12 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
-  "scope": "independent-industry",
-  "claim_class": "fact",
+  "scope": "mixed",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -991,19 +1189,19 @@
  },
  {
   "id": "DAF-04.04.04.02",
-  "title": "A shared record would avoid about half of pair verifications, with benefit depending heavily on join order",
+  "title": "If every determination were reusable across sponsors, a shared record would avoid at most 51% of first-time recipient reviews among 48 top-50 sponsors, and 10% if sponsors join in random order; whether one sponsor may rely on another's determination is unverified and the saving per reuse is unmeasured",
   "purpose": "Establish, qualify or reject this estimate within 'Shared recipients across sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A shared record would avoid about half of pair verifications, with benefit depending heavily on join order"
+   "What evidence supports, qualifies or contradicts the claim: If every determination were reusable across sponsors, a shared record would avoid at most 51% of first-time recipient reviews among 48 top-50 sponsors, and 10% if sponsors join in random order; whether one sponsor may rely on another's determination is unverified and the saving per reuse is unmeasured"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "low-medium",
+  "limitations": "An upper bound from a commissioning-party experiment on public filings, not a recommendation; assumes perfect reuse in the best join order (GAP-002). Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
-  "scope": "independent-industry",
+  "scope": "mixed",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
@@ -1032,7 +1230,7 @@
   "depends_on": [
    "DAF-04.04"
   ],
-  "words": 2300,
+  "words": 2100,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "",
@@ -1049,20 +1247,20 @@
    "How are grants paid?"
   ],
   "arguments": [
-   "A third of the largest sponsor's grants still go by cheque",
-   "Cheque-only or cheque-default payment at some programmes is a programme choice",
+   "The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists",
+   "Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable",
    "The announced move to electronic-only payment at the largest sponsor is not in force",
    "Community foundations holding a large block of DAF assets document cheque payment",
    "A small number of providers supply electronic grant payment to sponsors"
   ],
   "contradictory": "The effective date of the electronic-only rule is secondary-sourced.",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 800,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1070,20 +1268,20 @@
  },
  {
   "id": "DAF-04.05.01.01",
-  "title": "A third of the largest sponsor's grants still go by cheque",
+  "title": "The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists",
   "purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A third of the largest sponsor's grants still go by cheque"
+   "What evidence supports, qualifies or contradicts the claim: The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "Sponsor self-report by count; 'a third by cheque' is the complement, and the figure of about 1m cheques reaches the research through a payments vendor that sells a competing rail. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "industry-claim",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1091,20 +1289,20 @@
  },
  {
   "id": "DAF-04.05.01.02",
-  "title": "Cheque-only or cheque-default payment at some programmes is a programme choice",
+  "title": "Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable",
   "purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Cheque-only or cheque-default payment at some programmes is a programme choice"
+   "What evidence supports, qualifies or contradicts the claim: Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
-  "limitations": "",
+  "strength": "medium",
+  "limitations": "Do not print 'cheque only' for any sponsor whose current terms were not read; absence in unread documents is not evidence of the rail. Put these rows first in the right-of-reply list. Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1146,7 +1344,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1181,14 +1379,14 @@
    "How long does a grant take to arrive?"
   ],
   "arguments": [
-   "No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times",
+   "No binding or measured timing commitment was found in the sponsor documents read; several sponsors publish indicative turnaround times",
    "Measured timing data are published by the seller of a competing rail"
   ],
   "contradictory": "",
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 500,
+  "words": 300,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1199,20 +1397,22 @@
  },
  {
   "id": "DAF-04.05.02.01",
-  "title": "No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times",
+  "title": "No binding or measured timing commitment was found in the sponsor documents read; several sponsors publish indicative turnaround times",
   "purpose": "Establish, qualify or reject this fact within 'Timing', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times"
+   "What evidence supports, qualifies or contradicts the claim: No binding or measured timing commitment was found in the sponsor documents read; several sponsors publish indicative turnaround times"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 250,
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
+  "depends_on": [
+   "DAF-03.08.03.02"
+  ],
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1230,7 +1430,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "industry-claim",
@@ -1248,17 +1448,17 @@
   ],
   "arguments": [
    "Where a rule is published the grant returns to the donor's fund after about 90 days",
-   "No sponsor states an escheat treatment",
-   "Voids run at a fraction of 1% where itemised"
+   "No escheat treatment was found in the sponsor documents read",
+   "Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists"
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "No void, reissue or handling rate was measured at any sponsor (GAP-002, GAP-013).",
   "depends_on": [],
   "words": 600,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1287,20 +1487,20 @@
  },
  {
   "id": "DAF-04.05.03.02",
-  "title": "No sponsor states an escheat treatment",
+  "title": "No escheat treatment was found in the sponsor documents read",
   "purpose": "Establish, qualify or reject this fact within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No sponsor states an escheat treatment"
+   "What evidence supports, qualifies or contradicts the claim: No escheat treatment was found in the sponsor documents read"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1308,15 +1508,15 @@
  },
  {
   "id": "DAF-04.05.03.03",
-  "title": "Voids run at a fraction of 1% where itemised",
+  "title": "Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists",
   "purpose": "Establish, qualify or reject this estimate within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Voids run at a fraction of 1% where itemised"
+   "What evidence supports, qualifies or contradicts the claim: Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Dollars, not counts; includes refunds; single-issue charities' median is 1.5%. Disclosing sponsors hold 37.5% of the scanned group's DAF assets.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1335,13 +1535,13 @@
    "Is the December deadline a legal one?"
   ],
   "arguments": [
-   "Paying grants by 31 December is a service expectation, not a legal deadline",
+   "On the research's reading, not counsel's, no legal deadline requires a grant to be paid by 31 December; what is time-critical at year-end is dating completed gifts and accepting contributions",
    "Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage",
-   "In the research's model, deferring December execution is the largest cost lever and needs no AI"
+   "In one model built for the commissioning party, moving December grant execution into January is the largest staffing lever (about 29% of peak specialist staff at 100,000 accounts); acceptance is untested, the delay falls on recipients, and a second model does not list it"
   ],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party. Legal readings in this section are venture-package readings marked 'not counsel'; staffing effects are model outputs (GAP-002).",
   "depends_on": [],
   "words": 400,
   "readiness": "needs-research",
@@ -1354,20 +1554,20 @@
  },
  {
   "id": "DAF-04.05.04.01",
-  "title": "Paying grants by 31 December is a service expectation, not a legal deadline",
+  "title": "On the research's reading, not counsel's, no legal deadline requires a grant to be paid by 31 December; what is time-critical at year-end is dating completed gifts and accepting contributions",
   "purpose": "Establish, qualify or reject this fact within 'The year-end peak', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Paying grants by 31 December is a service expectation, not a legal deadline"
+   "What evidence supports, qualifies or contradicts the claim: On the research's reading, not counsel's, no legal deadline requires a grant to be paid by 31 December; what is time-critical at year-end is dating completed gifts and accepting contributions"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1396,19 +1596,19 @@
  },
  {
   "id": "DAF-04.05.04.03",
-  "title": "In the research's model, deferring December execution is the largest cost lever and needs no AI",
+  "title": "In one model built for the commissioning party, moving December grant execution into January is the largest staffing lever (about 29% of peak specialist staff at 100,000 accounts); acceptance is untested, the delay falls on recipients, and a second model does not list it",
   "purpose": "Establish, qualify or reject this estimate within 'The year-end peak', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: In the research's model, deferring December execution is the largest cost lever and needs no AI"
+   "What evidence supports, qualifies or contradicts the claim: In one model built for the commissioning party, moving December grant execution into January is the largest staffing lever (about 29% of peak specialist staff at 100,000 accounts); acceptance is untested, the delay falls on recipients, and a second model does not list it"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
-  "limitations": "",
+  "strength": "low",
+  "limitations": "Model output, not an industry finding and not a recommendation: AI-native enterprise workflow model (R-AIN-095, R-AIN-097), about $1.4m a year at inputs of 100,000 accounts and an assumed synchronised December surge; seasonality input is graded low. The research records that deferral works against recipients (R-COM-054-F06). Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 150,
   "readiness": "needs-research",
-  "scope": "independent-industry",
+  "scope": "echelon-commercial (labelled)",
   "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
@@ -1433,7 +1633,7 @@
   "strength": "medium",
   "limitations": "No observation of reconciliation practice.",
   "depends_on": [],
-  "words": 1600,
+  "words": 1360,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "",
@@ -1451,13 +1651,13 @@
   ],
   "arguments": [
    "Fund accounting requires reconciling pooled cash and investments to individual fund balances",
-   "General ledgers at many large community foundations cannot be identified from public sources"
+   "General ledgers at many large community foundations could not be identified from public sources"
   ],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "No observation of reconciliation practice.",
+  "limitations": "No observation of reconciliation practice. No reconciliation practice, break count or handling time was observed (GAP-002).",
   "depends_on": [],
-  "words": 600,
+  "words": 360,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1476,11 +1676,11 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
-  "words": 300,
+  "words": 180,
   "readiness": "needs-research",
-  "scope": "independent-industry",
+  "scope": "mixed",
   "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
@@ -1489,20 +1689,20 @@
  },
  {
   "id": "DAF-04.06.01.02",
-  "title": "General ledgers at many large community foundations cannot be identified from public sources",
+  "title": "General ledgers at many large community foundations could not be identified from public sources",
   "purpose": "Establish, qualify or reject this fact within 'Fund accounting and the system of record', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: General ledgers at many large community foundations cannot be identified from public sources"
+   "What evidence supports, qualifies or contradicts the claim: General ledgers at many large community foundations could not be identified from public sources"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 180,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1516,7 +1716,7 @@
    "What can and cannot be learned from a sponsor's filings?"
   ],
   "arguments": [
-   "Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading",
+   "Attachment-only Schedule I filings hid about $1.8bn to $2.6bn of grants from machine reading in FY2024, depending on which sponsors are included, and about $1.4bn in FY2023",
    "Some filings fail their own roll-forward or contain apparent filer errors"
   ],
   "contradictory": "",
@@ -1526,7 +1726,7 @@
   "words": 600,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1534,20 +1734,20 @@
  },
  {
   "id": "DAF-04.06.02.01",
-  "title": "Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading",
+  "title": "Attachment-only Schedule I filings hid about $1.8bn to $2.6bn of grants from machine reading in FY2024, depending on which sponsors are included, and about $1.4bn in FY2023",
   "purpose": "Establish, qualify or reject this fact within 'What sponsors report, and what their filings omit', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading"
+   "What evidence supports, qualifies or contradicts the claim: Attachment-only Schedule I filings hid about $1.8bn to $2.6bn of grants from machine reading in FY2024, depending on which sponsors are included, and about $1.4bn in FY2023"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "FY2024: $1.76bn for two sponsors, $2.07bn with a third, $2.60bn including a non-itemising sponsor; FY2023 $1.38bn.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1582,7 +1782,7 @@
    "What do sponsors' audits say about operations?"
   ],
   "arguments": [
-   "Several large sponsors publish no audit notes",
+   "No published audit notes were found for several large sponsors",
    "Audit expectations shape controls more than statute does"
   ],
   "contradictory": "",
@@ -1600,20 +1800,20 @@
  },
  {
   "id": "DAF-04.06.03.01",
-  "title": "Several large sponsors publish no audit notes",
+  "title": "No published audit notes were found for several large sponsors",
   "purpose": "Establish, qualify or reject this fact within 'Audit and assurance of operations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Several large sponsors publish no audit notes"
+   "What evidence supports, qualifies or contradicts the claim: No published audit notes were found for several large sponsors"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1654,11 +1854,11 @@
   ],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Automated scans only; several sites unreadable.",
+  "limitations": "Automated scans only; several sites unreadable. No error or service rate was measured at any sponsor (GAP-002).",
   "depends_on": [
    "DAF-04.05"
   ],
-  "words": 1000,
+  "words": 900,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "",
@@ -1676,7 +1876,7 @@
   ],
   "arguments": [
    "Recorded failures stem from deterministic data plumbing and third-party vendors",
-   "Grant delay is the leading complaint category and most recent records concern processors",
+   "Grant delay is the largest category in the complaint records collected (33 of 169); the concentration of recent records on five processors reflects a search targeted at those processors",
    "Most complaint records concern fixable service matters, but the most serious are structural"
   ],
   "contradictory": "",
@@ -1715,20 +1915,20 @@
  },
  {
   "id": "DAF-04.07.01.02",
-  "title": "Grant delay is the leading complaint category and most recent records concern processors",
+  "title": "Grant delay is the largest category in the complaint records collected (33 of 169); the concentration of recent records on five processors reflects a search targeted at those processors",
   "purpose": "Establish, qualify or reject this fact within 'Recorded failures', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Grant delay is the leading complaint category and most recent records concern processors"
+   "What evidence supports, qualifies or contradicts the claim: Grant delay is the largest category in the complaint records collected (33 of 169); the concentration of recent records on five processors reflects a search targeted at those processors"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "Venue-driven counts, not prevalence; 42 of 46 newer records concern the five processors searched for.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1763,14 +1963,14 @@
    "Do sponsors publish service levels or meet accessibility norms?"
   ],
   "arguments": [
-   "Published service levels are rare",
-   "Automated accessibility scans find defects on sponsor sites"
+   "Published service levels are rare in the sponsor documents read",
+   "Automated accessibility scans find defects on sponsor sites; results are reported as counts by segment, not by named site, and an automated scan does not establish non-compliance"
   ],
   "contradictory": "",
   "strength": "low-medium",
   "limitations": "Automated scans only; several sites unreadable.",
   "depends_on": [],
-  "words": 400,
+  "words": 300,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1781,20 +1981,22 @@
  },
  {
   "id": "DAF-04.07.02.01",
-  "title": "Published service levels are rare",
-  "purpose": "Establish, qualify or reject this fact within 'Accessibility and service levels', citing the mapped findings and stating its limits.",
+  "title": "Published service levels are rare in the sponsor documents read",
+  "purpose": "Cross-reference: stated once in DAF-03.08.03.02; one sentence and a pointer here.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Published service levels are rare"
+   "What evidence supports, qualifies or contradicts the claim: Published service levels are rare in the sponsor documents read"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
-  "depends_on": [],
-  "words": 200,
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
+  "depends_on": [
+   "DAF-03.08.03.02"
+  ],
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1802,15 +2004,15 @@
  },
  {
   "id": "DAF-04.07.02.02",
-  "title": "Automated accessibility scans find defects on sponsor sites",
+  "title": "Automated accessibility scans find defects on sponsor sites; results are reported as counts by segment, not by named site, and an automated scan does not establish non-compliance",
   "purpose": "Establish, qualify or reject this observation within 'Accessibility and service levels', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Automated accessibility scans find defects on sponsor sites"
+   "What evidence supports, qualifies or contradicts the claim: Automated accessibility scans find defects on sponsor sites; results are reported as counts by segment, not by named site, and an automated scan does not establish non-compliance"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "",
+  "limitations": "Named-party statement: legal review and right of reply required before publication.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1835,7 +2037,7 @@
   ],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Templates only; no executed contract examined.",
+  "limitations": "Templates only; no executed contract examined. Provenance: more than half the supporting rows come from research packages built for the commissioning party. Many of those rows are public donor notices and template terms collected by commissioning-party packages. Migration cost to a sponsor in money or staff time was not measured; no product was tested.",
   "depends_on": [
    "DAF-03.07"
   ],
@@ -1856,7 +2058,7 @@
    "What happens to donors and grants during a platform change?"
   ],
   "arguments": [
-   "Every observed cutover froze operations, from days to about nine weeks",
+   "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
    "History carried over is negotiated and sometimes truncated to a few years"
   ],
   "contradictory": "",
@@ -1866,7 +2068,7 @@
   "words": 700,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1874,20 +2076,20 @@
  },
  {
   "id": "DAF-04.08.01.01",
-  "title": "Every observed cutover froze operations, from days to about nine weeks",
+  "title": "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
   "purpose": "Establish, qualify or reject this fact within 'Cutovers observed', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Every observed cutover froze operations, from days to about nine weeks"
+   "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "Stated once here; later parts refer to this item.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1932,7 +2134,7 @@
   "words": 500,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
