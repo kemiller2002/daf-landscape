@@ -2,7 +2,9 @@
 
 How the report gets from this architecture to a reviewed draft. Chapter-level instructions are in the [chapter production queue](chapter-production-queue.md); dependencies and the wave order are in [chapter dependencies](../outline/chapter-dependencies.md).
 
-## Stage 0: decisions and preparation (before any drafting)
+## Stage 0: decisions and preparation (before affected drafting)
+
+The [owner decision and remediation queue](../editorial/owner-publication-decision-2026-12-10.md) governs this stage. Counsel review is not a prerequisite.
 
 | Task | Owner | Closes |
 |---|---|---|
@@ -13,6 +15,8 @@ How the report gets from this architecture to a reviewed draft. Chapter-level in
 | Extract the tables that exhibits need but that have no dataset | Research agent | Exhibit register "additional work" |
 | Add a "governing finding" field to each argument and cap the evidence rows a writer must read; change the strength tally to count distinct analyses and exclude restatements and internal-process documents | Tool maintainer | Review findings ED-08, ED-14 |
 | Rebuild the break-even exhibit from the three named models, or withdraw it | Research agent | EXH-035, CON-014, CON-027 |
+| Implement evidence-supported chapter moves with stable IDs; reconcile dependencies and generated outputs | Lead editor / tool maintainer | ED-10 |
+| Establish claim-level publication risk register and perform source-based legal risk assessment | Research editor | GAP-016, GAP-031 (risk mitigation, not counsel review) |
 | Fix the vocabulary sheet and segment definitions from chapter DAF-02.01 and DAF-02.03 and circulate to all writers | Lead editor | Consistency |
 
 Stage 0 does not block drafting of chapters whose evidence is unaffected; the production queue marks which chapters wait.
@@ -46,11 +50,11 @@ Each part passes the seven review perspectives defined in the [independent revie
 
 ## Stage 6: assembly
 
-Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; legal review by counsel and right-of-reply round for the public edition; final validation run.
+Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; research-based legal and publication risk assessment and authorized right-of-reply round for the public edition; final validation run.
 
 ## Research that runs alongside
 
-The significant and critical gaps that need new evidence (interviews, operating data, contracts, counsel's opinion, FY2025 filings) are independent of drafting and should start at once. Their results enter through the canonical inventory and trace files, so that a new finding reaches the chapter that needs it by the same route as existing ones.
+The significant and critical gaps that need new evidence (interviews, operating data, contracts, authoritative legal sources, FY2025 filings) are independent of drafting and should start at once. Their results enter through the canonical inventory and trace files, so that a new finding reaches the chapter that needs it by the same route as existing ones.
 
 ## Keeping the architecture current
 
