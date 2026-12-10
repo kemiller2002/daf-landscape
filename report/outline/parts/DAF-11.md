@@ -65,7 +65,7 @@
 - Change-driven verification, payee-verification controls and default donor disclosure are available without new law
 - Reversible changes can be trialled; changes touching legal control need a guarded posture
 
-**Evidence strength:** medium (1 high, 3 medium-high, 11 medium, 7 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 3 medium-high, 13 medium, 8 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -134,7 +134,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reversible changes can be trialled; changes touching legal control need a guarded posture
 
-**Claim class:** recommendation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** recommendation. **Evidence strength:** medium (1 high, 2 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): [§ 1.1 Notes on the hardest cases, L65–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md#L65-L78) (R-AIN-054-F02, supports, medium)
+- R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ 4.12 Reversibility, L319–328](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L319-L328) (R-CAC-018-F07, context, medium)
+- R-TEV-007 [state-models.md](../../../research/theoretical-enterprise-validation/06-state-models/state-models.md): [§ 0. Cross-cutting rules, L15–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/06-state-models/state-models.md#L15-L17) (R-TEV-007-F04, context, low-medium)
+- R-ZBE-033 [control-obligations-notes.md](../../../research/zero-based-operational-economics/data/evidence/control-obligations-notes.md): [§ (1) Which decisions are reserved to the sponsor, which can …, L38–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L38-L40) (R-ZBE-033-F01, supports, high)
+
+**Original external evidence:**
+
+- Clarity assumption challenge AC-14
+- IRS release practice (P3-DEC-HI004)
+- author analysis
+- IRC 4966, 170(f)(18)
 
 <a id="DAF-11.01.02"></a>
 
@@ -452,7 +466,7 @@
 - Recent entrants relied on an established sponsor of record or services firm, or on a niche channel
 - Challengers may relocate cost rather than remove it
 
-**Evidence strength:** low-medium (2 high, 3 medium-high, 6 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (2 high, 3 medium-high, 9 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -510,7 +524,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: Challengers may relocate cost rather than remove it
 
-**Claim class:** hypothesis. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (3 medium, 1 low).
+
+**Supporting research:**
+
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, supports, low)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, context, medium)
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 4.4 Cost per grant (self-reported counts matched to the nea…, L127–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139) (R-MIS-243-F03, context, medium)
+- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Clarity / EDF interpretation, L48–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L48-L49) (R-ROOT-016-F05, supports, medium)
+
+**Original external evidence:**
+
+- Phase II MD-5/MD-6 modes
+- Zero-based model
+- Form 990 Part IX divided by sponsor self-reported grant counts
+- Clarity assessment of published prices
 
 <a id="DAF-11.03"></a>
 
@@ -548,9 +576,9 @@
 
 - Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution
 - The research's own packages reach conflicting recommendations between advisory and administration
-- An assessor paid by the vendors it rates has an independence conflict
+- An assessor paid by the vendors it rates would have an independence conflict
 
-**Evidence strength:** low-medium (1 high, 1 medium-high, 12 medium, 25 low-medium, 17 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+**Evidence strength:** low-medium (1 high, 1 medium-high, 12 medium, 27 low-medium, 17 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
 
 **Contradictory and qualifying evidence:** The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other. Registered: [CON-015](../../evidence/contradictory-evidence.md#CON-015) (disclosed).
 
@@ -636,15 +664,25 @@
 
 <a id="DAF-11.03.01.03"></a>
 
-#### DAF-11.03.01.03 — An assessor paid by the vendors it rates has an independence conflict
+#### DAF-11.03.01.03 — An assessor paid by the vendors it rates would have an independence conflict
 
-**Editorial purpose:** Establish, qualify or reject this observation within 'Four models', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this inference within 'Four models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates has an independence conflict
+- What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates would have an independence conflict
 
-**Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** inference. **Evidence strength:** low-medium (2 low-medium).
+
+**Supporting research:**
+
+- R-COM-036 [executive-report.md](../../../research/commercial-opportunity/executive-report.md): [§ 3. Business-model options, L55–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/executive-report.md#L55-L73) (R-COM-036-F03, supports, low-medium)
+- R-COM-042 [vendors-investors-other-notes.md](../../../research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md): [§ 2. Conflicts of interest (most material first), L27–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md#L27-L33) (R-COM-042-F04, supports, low-medium)
+
+**Original external evidence:**
+
+- analyst inference
+- analyst judgement
 
 <a id="DAF-11.03.02"></a>
 

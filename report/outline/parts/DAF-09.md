@@ -259,7 +259,7 @@
 - Feature availability varies and over half the comparison cells could not be assessed publicly
 - Sponsors' tax pages and calculators contain errors and lag 2026 law
 
-**Evidence strength:** low-medium (7 high, 6 medium-high, 8 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (7 high, 11 medium-high, 10 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -331,7 +331,27 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sponsors' tax pages and calculators contain errors and lag 2026 law
 
-**Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** low-medium (5 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-044 [b41n16-b42n20-daf-tax-guidance.md](../../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md): [§ 0. Answers in brief, L33–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L33) (R-MIS-044-F06, supports, medium-high); [§ 0. Answers in brief, L34–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L34) (R-MIS-044-F07, supports, medium-high); [§ 5.2 Calculators compared with H1–H3 (3-year totals, cash, m…, L201–215](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L201-L215) (R-MIS-044-F11, supports, medium-high)
+- R-MIS-043 [b4142-04-tax-page-audit-11-25.md](../../../research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md): [§ 0. Answers in brief, L30–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L30-L31) (R-MIS-043-F02, supports, medium); [§ 0. Answers in brief, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L35) (R-MIS-043-F04, supports, medium-high)
+- R-MIS-314 [validation-wave46b-report.md](../../../research/mission-2026-11-14/validation-wave46b-report.md): [§ 2. Findings, L81–101](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46b-report.md#L81-L101) (R-MIS-314-F04, qualifies, medium-high); [§ 2. Findings, L95–98](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46b-report.md#L95-L98) (R-MIS-314-F07, supports, medium)
+
+**Original external evidence:**
+
+- Ported calculator vs repo engine mission_tax_scenarios.py
+- Script classification of sponsor statements and worked examples
+- Calculator code read and ported
+- Sponsor pages vs statute
+- Line-for-line ports of sponsor calculator formulas; repo 2026 tax engine
+- Audit script rerun; served JS bundle; hand calculations
+- Validator hand calculation
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-314-F04 (qualifies): Tax pages at sponsors ranked 11-25: of 58 audited statements 18 correct, 13 outdated, 1 arithmetic error, 10 ambiguous against 2026 law; one sponsor's tax calculator overstates savings by 7-69% in hand-checked cases; DonorsTrust's guide predates the 4 July 20…
 
 <a id="DAF-09.02"></a>
 
@@ -514,9 +534,9 @@
 
 - Wealth firms offer DAFs through captive sponsors or white-label programmes
 - One large firm's private sponsor is opaque in public data
-- Banks act as paid managers and custodians for other sponsors
+- Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only
 
-**Evidence strength:** medium (6 high, 16 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (7 high, 16 medium-high, 9 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** A reported asset figure for one firm's programme is unverifiable.
 
@@ -601,15 +621,24 @@
 
 <a id="DAF-09.02.02.03"></a>
 
-#### DAF-09.02.02.03 — Banks act as paid managers and custodians for other sponsors
+#### DAF-09.02.02.03 — Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors
+- What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-152 [gap19-edward-jones-wealth-channels.md](../../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md): [§ 4. Bank and wirehouse channel check (P-GAP19-08, part 2), L204–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L204-L249) (R-MIS-152-F10, supports, high); [§ 4.3 PNC, L233–237](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L233-L237) (R-MIS-152-F11, supports, medium)
+
+**Original external evidence:**
+
+- Form 990 Part VII-B e-file XML, CY2024 to FYE 2025-06; SEI row at lines 179-181
+- PNC release 2021-03-08
 
 <a id="DAF-09.02.03"></a>
 
@@ -627,7 +656,7 @@
 - The industry adviser survey is a sponsor-funded convenience sample
 - Adviser curricula omit payout, fees and portability
 
-**Evidence strength:** low (1 medium-high, 11 medium, 2 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low (3 medium-high, 11 medium, 1 low-medium, 2 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Additional research required:** [GAP-011](../../planning/research-gaps.md#GAP-011) (significant) Donor behaviour and demographics lack probability-sample evidence
 
@@ -706,7 +735,18 @@
 
 - What evidence supports, qualifies or contradicts the claim: Adviser curricula omit payout, fees and portability
 
-**Claim class:** observation. **Evidence strength:** low (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** low (2 medium-high, 1 low-medium).
+
+**Supporting research:**
+
+- R-DCP-002 [01-executive-investigation-report.md](../../../research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md): [§ 1. Bottom line, L30–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L30-L33) (R-DCP-002-F04, supports, medium-high)
+- R-DCP-010 [09-edf-assessment.md](../../../research/dafcp-investigation-2026-11-20/09-edf-assessment.md): [§ 3. Outcome O3 (EDF-1): public curriculum covers law, tax an…, L116–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/09-edf-assessment.md#L116-L127) (R-DCP-010-F01, context, low-medium)
+- R-MIS-210 [queue-batch37-controls-education.md](../../../research/mission-2026-11-14/queue-batch37-controls-education.md): [§ 4. P-ANL-06: curricula audit against repo findings, L123–137](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L123-L137) (R-MIS-210-F07, supports, medium-high)
+
+**Original external evidence:**
+
+- Programme page; director WealthManagement.com article (DE044-047)
+- Public curriculum outlines and learning objectives (adviser-curricula-daf-content-2026.csv)
 
 <a id="DAF-09.03"></a>
 
@@ -1023,9 +1063,9 @@
 
 - Workplace giving runs through pass-through charities controlled by platform owners
 - Matching policies treat DAF gifts inconsistently
-- Corporate-advised funds are a small, share-funded niche distinct from workplace processors
+- Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
 
-**Evidence strength:** medium (14 high, 8 medium-high, 8 medium, 3 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (17 high, 9 medium-high, 10 medium, 4 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1121,15 +1161,36 @@
 
 <a id="DAF-09.05.01.03"></a>
 
-#### DAF-09.05.01.03 — Corporate-advised funds are a small, share-funded niche distinct from workplace processors
+#### DAF-09.05.01.03 — Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
 
-**Editorial purpose:** Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this observation within 'Programme structure', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small, share-funded niche distinct from workplace processors
+- What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (3 high, 1 medium-high, 2 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-100 [direction-corporate-dafs.md](../../../research/mission-2026-11-14/direction-corporate-dafs.md): [§ 0. Answers in brief, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L21) (R-MIS-100-F01, supports, high); [§ 0. Answers in brief, L23–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L23) (R-MIS-100-F03, supports, high); [§ 2. Programs by sponsor (CSV CD rows), L49–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L49-L94) (R-MIS-100-F05, qualifies, high); [§ 4. Why companies choose DAFs over private foundations, L121–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L121-L139) (R-MIS-100-F06, context, medium-high)
+- R-MIS-046 [b41n18-01-corporate-daf-segment.md](../../../research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md): [§ 4. Bounded estimate, L150–158](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L150-L158) (R-MIS-046-F02, supports, medium); [§ 4. Bounded estimate, L160–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L160-L162) (R-MIS-046-F04, qualifies, medium)
+- R-MIS-284 [validation-wave36a-report.md](../../../research/mission-2026-11-14/validation-wave36a-report.md): [§ Study 2: corporate DAF segment, L78–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36a-report.md#L78-L111) (R-MIS-284-F09, qualifies, low-medium)
+
+**Original external evidence:**
+
+- SVCF audit notes; Fidelity reports; AOGF Schedule D
+- AOGF and Fidelity Schedule D
+- SEC EDGAR full-text search; hit documents read in EDGAR Archives
+- Fidelity Charitable 2026 Giving Report; SVCF FY2025 audited statements; validated wave 36A
+- Company 10-K and proxy filings (URLs per row)
+- SEC filings quoted; Cognizant US Foundation TY2022 990-PF (wave 49B)
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-046-F04 (qualifies): Corporate share of DAF assets is not estimable from published data; the one sponsor with column data (AOGF) shows a pass-through pattern with year-end value 0.15x grants versus 5.6x at Fidelity overall.
+- R-MIS-100-F05 (qualifies): Fifteen of the 49 programs fund the DAF with company shares or warrants, typically Pledge 1% IPO pledges (e.g. Circle 268,239 shares/$23.1m charge in 2025; Braze up to 964,647 shares through 2031; Twilio 88,408 shares a year); the largest disclosed single fun…
+- R-MIS-284-F09 (qualifies): Where published (Fidelity plus SVCF), corporate DAFs are 3.9% of grants in 2024 and 3.4% in 2025; counting AOGF's DAF column ($1.39bn) as wholly corporate gives 9.1%, a ceiling for that three-sponsor pool only; extrapolated market corporate DAF grants of $278…
 
 <a id="DAF-09.05.02"></a>
 
@@ -1310,10 +1371,10 @@
 
 - A small share of large education and health charities show a DAF signal
 - Demand among the rest is unmeasured
-- Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor
+- Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
 - Institutions that host DAFs set minimum shares for the host
 
-**Evidence strength:** low-medium (2 high, 6 medium-high, 8 medium, 4 low-medium). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (6 high, 7 medium-high, 8 medium, 5 low-medium). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1401,15 +1462,24 @@
 
 <a id="DAF-09.06.02.03"></a>
 
-#### DAF-09.06.02.03 — Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor
+#### DAF-09.06.02.03 — Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Unserved institutions', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor
+- What evidence supports, qualifies or contradicts the claim: Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
 
-**Claim class:** fact. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** low-medium (1 high, 1 medium-high).
+
+**Supporting research:**
+
+- R-CAC-006 [05-untapped-institutional-markets.md](../../../research/competitive-advantage-creation/05-untapped-institutional-markets.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L7) (R-CAC-006-F01, supports, high); [§ 4.2 Financial and commercial institutions (cannot sponsor; …, L174–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L174-L183) (R-CAC-006-F09, supports, medium-high)
+
+**Original external evidence:**
+
+- IRC 4966(d)(1); IRS DAF page; public programme pages
+- FDIC BankFind 2025-12-31; NCUA Q2 2026; IAA/COMPLY 2026; OCC
 
 <a id="DAF-09.06.02.04"></a>
 
@@ -1421,7 +1491,23 @@
 
 - What evidence supports, qualifies or contradicts the claim: Institutions that host DAFs set minimum shares for the host
 
-**Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** low-medium (3 high, 1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-078 [b50-03-institutional-daf-programs.md](../../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md): [§ 4.2 Verbatim quotes [F], L255–269](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L255-L269) (R-MIS-078-F02, supports, high); [§ 4.3 Patterns [I], L271–278](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L271-L278) (R-MIS-078-F03, supports, high); [§ 3.1 Sample table [C], L192–199](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L192-L199) (R-MIS-078-F04, qualifies, low-medium)
+- R-MIS-323 [validation-wave50b-report.md](../../../research/mission-2026-11-14/validation-wave50b-report.md): [§ 3. Findings, L81–84](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave50b-report.md#L81-L84) (R-MIS-323-F02, supports, high)
+
+**Original external evidence:**
+
+- Programme pages and brochures read 2026-11-20
+- Programme pages and brochures
+- Schedule D and Schedule I, 18 returns with positive DAF grants
+- 18 policy fragments re-read verbatim on live pages
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-078-F04 (qualifies): How much institutional DAF grant money stays with the host cannot be pinned from filings: the dollar-weighted bound for FY2024 is 6%–69% (39%–91% in FY2023), because a university paying itself does not appear on Schedule I. Where explicit, Cornell University …
 
 <a id="DAF-09.07"></a>
 

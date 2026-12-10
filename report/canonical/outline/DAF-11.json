@@ -484,7 +484,7 @@
   "arguments": [
    "Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution",
    "The research's own packages reach conflicting recommendations between advisory and administration",
-   "An assessor paid by the vendors it rates has an independence conflict"
+   "An assessor paid by the vendors it rates would have an independence conflict"
   ],
   "contradictory": "The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other.",
   "strength": "low-medium",
@@ -543,10 +543,10 @@
  },
  {
   "id": "DAF-11.03.01.03",
-  "title": "An assessor paid by the vendors it rates has an independence conflict",
-  "purpose": "Establish, qualify or reject this observation within 'Four models', citing the mapped findings and stating its limits.",
+  "title": "An assessor paid by the vendors it rates would have an independence conflict",
+  "purpose": "Establish, qualify or reject this inference within 'Four models', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates has an independence conflict"
+   "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates would have an independence conflict"
   ],
   "arguments": [],
   "contradictory": "",
@@ -556,7 +556,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

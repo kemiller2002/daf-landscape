@@ -725,7 +725,7 @@
   ],
   "arguments": [
    "A map classifies commonly assumed requirements as law, auditor expectation or convention",
-   "Applicability of anti-money-laundering rules to standalone sponsors is not established"
+   "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -763,10 +763,10 @@
  },
  {
   "id": "DAF-AP.06.02.02",
-  "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established",
+  "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel",
   "purpose": "Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established"
+   "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
   ],
   "arguments": [],
   "contradictory": "",

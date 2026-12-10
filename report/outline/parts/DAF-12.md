@@ -202,24 +202,47 @@
 
 **Expected findings and arguments:**
 
-- Sanctioned delegated access and an open standard are possible but have no present sponsor
+- Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor
 - A post-2025 contribution hangover would test growth assumptions
 
-**Evidence strength:** low (1 high, 3 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** low (2 high, 2 medium-high, 5 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Additional research required:** [GAP-007](../../planning/research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 
 <a id="DAF-12.01.03.01"></a>
 
-#### DAF-12.01.03.01 — Sanctioned delegated access and an open standard are possible but have no present sponsor
+#### DAF-12.01.03.01 — Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor
 
 **Editorial purpose:** Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access and an open standard are possible but have no present sponsor
+- What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor
 
-**Claim class:** hypothesis. **Evidence strength:** low (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low (1 high, 2 medium-high, 2 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-CDP-014 [13-compounding-competitive-advantages.md](../../../research/competitive-displacement/13-compounding-competitive-advantages.md): [§ 4. What would make an advantage compound for real, L46–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L46-L48) (R-CDP-014-F07, supports, medium)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 3.1 DAF-specific mechanisms worth emphasizing, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L76) (R-MIS-005-F06, qualifies, low-medium)
+- R-MIS-024 [b4013-03-02-daf-grant-record-schema.md](../../../research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md): [§ 7. Limits, L273–273](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md#L273) (R-MIS-024-F04, supports, high)
+- R-MIS-182 [queue-all-in-cost-dafpay-access.md](../../../research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md): [§ 2.2 What Chariot documents about access methods, L153–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L153-L162) (R-MIS-182-F07, qualifies, medium)
+- R-MIS-207 [queue-batch36-agent-terms-controls.md](../../../research/mission-2026-11-14/queue-batch36-agent-terms-controls.md): [§ Validation corrections (wave 21, 2026-11-15) — governing, L266–273](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L266-L273) (R-MIS-207-F03, supports, medium-high)
+- R-MIS-231 [queue-payment-rails-cluster.md](../../../research/mission-2026-11-14/queue-payment-rails-cluster.md): [§ 4. P-CON-04: Live DAFpay providers and third-party grant in…, L143–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L143-L153) (R-MIS-231-F06, supports, medium-high)
+
+**Original external evidence:**
+
+- adversarial finding CHL-011
+- 26 USC 4966(d)(2); proposed regulations
+- document status banner
+- Chariot help center, insights notes and changelog
+- Endaoment T&C and developer docs
+- Chariot docs v2026-04-01; changelog 2026-05-08; help centre
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-005-F06 (qualifies): Whether an AI agent acting on a donor's OAuth token could be a 'person appointed by a donor' with advisory privileges under s.4966(d)(2) is an open legal question not addressed in any source found; the proposed regulations' donor/advisor definitions pre-date …
+- R-MIS-182-F07 (qualifies): Chariot names only DAFgiving360 (emailed code/passkey, 2026-05-31) and Foundant CommunitySuite community foundations (API, 2026-09) as using credential-free tokenised access; its OAuth and Donor Accounts APIs list no live sponsors.
 
 <a id="DAF-12.01.03.02"></a>
 

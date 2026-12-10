@@ -613,7 +613,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-09.02.02](../../report/outline/parts/DAF-09.md#DAF-09.02.02) — Wealth-firm programmes · evidence medium · ready-with-caveats
       - [DAF-09.02.02.01](../../report/outline/parts/DAF-09.md#DAF-09.02.02.01) — Wealth firms offer DAFs through captive sponsors or white-label programmes
       - [DAF-09.02.02.02](../../report/outline/parts/DAF-09.md#DAF-09.02.02.02) — One large firm's private sponsor is opaque in public data
-      - [DAF-09.02.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.02.03) — Banks act as paid managers and custodians for other sponsors
+      - [DAF-09.02.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.02.03) — Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only
     - [DAF-09.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.03) — Evidence on adviser demand · evidence low · needs-research
       - [DAF-09.02.03.01](../../report/outline/parts/DAF-09.md#DAF-09.02.03.01) — Evidence that DAFs improve retention is stated preference only
       - [DAF-09.02.03.02](../../report/outline/parts/DAF-09.md#DAF-09.02.03.02) — The industry adviser survey is a sponsor-funded convenience sample
@@ -632,7 +632,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-09.05.01](../../report/outline/parts/DAF-09.md#DAF-09.05.01) — Programme structure · evidence medium · ready-with-caveats
       - [DAF-09.05.01.01](../../report/outline/parts/DAF-09.md#DAF-09.05.01.01) — Workplace giving runs through pass-through charities controlled by platform owners
       - [DAF-09.05.01.02](../../report/outline/parts/DAF-09.md#DAF-09.05.01.02) — Matching policies treat DAF gifts inconsistently
-      - [DAF-09.05.01.03](../../report/outline/parts/DAF-09.md#DAF-09.05.01.03) — Corporate-advised funds are a small, share-funded niche distinct from workplace processors
+      - [DAF-09.05.01.03](../../report/outline/parts/DAF-09.md#DAF-09.05.01.03) — Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
     - [DAF-09.05.02](../../report/outline/parts/DAF-09.md#DAF-09.05.02) — Effects on recipients · evidence medium · ready-with-caveats
       - [DAF-09.05.02.01](../../report/outline/parts/DAF-09.md#DAF-09.05.02.01) — Thresholds, batching and redirection are written policy
       - [DAF-09.05.02.02](../../report/outline/parts/DAF-09.md#DAF-09.05.02.02) — A widely quoted decline-rate improvement measures match requests, not charity vetting
@@ -643,7 +643,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-09.06.02](../../report/outline/parts/DAF-09.md#DAF-09.06.02) — Unserved institutions · evidence low-medium · needs-research
       - [DAF-09.06.02.01](../../report/outline/parts/DAF-09.md#DAF-09.06.02.01) — A small share of large education and health charities show a DAF signal
       - [DAF-09.06.02.02](../../report/outline/parts/DAF-09.md#DAF-09.06.02.02) — Demand among the rest is unmeasured
-      - [DAF-09.06.02.03](../../report/outline/parts/DAF-09.md#DAF-09.06.02.03) — Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor
+      - [DAF-09.06.02.03](../../report/outline/parts/DAF-09.md#DAF-09.06.02.03) — Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor
       - [DAF-09.06.02.04](../../report/outline/parts/DAF-09.md#DAF-09.06.02.04) — Institutions that host DAFs set minimum shares for the host
 - **[DAF-09.07](../../report/outline/parts/DAF-09.md#DAF-09.07) — Professional education and credentials** (600 words)
     - [DAF-09.07.01](../../report/outline/parts/DAF-09.md#DAF-09.07.01) — The credential · evidence medium · ready-with-caveats
@@ -666,7 +666,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-10.02.02](../../report/outline/parts/DAF-10.md#DAF-10.02.02) — Origin network and propagation · evidence low-medium · ready-with-caveats
       - [DAF-10.02.02.01](../../report/outline/parts/DAF-10.md#DAF-10.02.02.01) — Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them
       - [DAF-10.02.02.02](../../report/outline/parts/DAF-10.md#DAF-10.02.02.02) — Those who compile the statistics are funded by those the statistics describe
-      - [DAF-10.02.02.03](../../report/outline/parts/DAF-10.md#DAF-10.02.02.03) — Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia
+      - [DAF-10.02.02.03](../../report/outline/parts/DAF-10.md#DAF-10.02.02.03) — Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced
     - [DAF-10.02.03](../../report/outline/parts/DAF-10.md#DAF-10.02.03) — Control points and sufficiency · evidence low-medium · ready-with-caveats
       - [DAF-10.02.03.01](../../report/outline/parts/DAF-10.md#DAF-10.02.03.01) — Netted reporting by the dataset compiler or by the largest sponsors would correct most of the overstatement
 - **[DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03) — The recipient does not know who gave** (1,600 words)
@@ -712,7 +712,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-10.07.02](../../report/outline/parts/DAF-10.md#DAF-10.07.02) — Origin network and propagation · evidence low-medium · ready-with-caveats
       - [DAF-10.07.02.01](../../report/outline/parts/DAF-10.md#DAF-10.07.02.01) — Asset-based pricing is inherited from investment management through the adviser channel
       - [DAF-10.07.02.02](../../report/outline/parts/DAF-10.md#DAF-10.07.02.02) — It persists because those who set price are paid on assets
-      - [DAF-10.07.02.03](../../report/outline/parts/DAF-10.md#DAF-10.07.02.03) — Competing explanation: asset pricing is what donors accept and understand
+      - [DAF-10.07.02.03](../../report/outline/parts/DAF-10.md#DAF-10.07.02.03) — Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad
     - [DAF-10.07.03](../../report/outline/parts/DAF-10.md#DAF-10.07.03) — Control points and sufficiency · evidence low-medium · ready-with-caveats
       - [DAF-10.07.03.01](../../report/outline/parts/DAF-10.md#DAF-10.07.03.01) — Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges
 - **[DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08) — Convention and necessity** (1,200 words)
@@ -751,7 +751,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-11.03.01](../../report/outline/parts/DAF-11.md#DAF-11.03.01) — Four models · evidence low-medium · ready-with-caveats
       - [DAF-11.03.01.01](../../report/outline/parts/DAF-11.md#DAF-11.03.01.01) — Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution
       - [DAF-11.03.01.02](../../report/outline/parts/DAF-11.md#DAF-11.03.01.02) — The research's own packages reach conflicting recommendations between advisory and administration
-      - [DAF-11.03.01.03](../../report/outline/parts/DAF-11.md#DAF-11.03.01.03) — An assessor paid by the vendors it rates has an independence conflict
+      - [DAF-11.03.01.03](../../report/outline/parts/DAF-11.md#DAF-11.03.01.03) — An assessor paid by the vendors it rates would have an independence conflict
     - [DAF-11.03.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02) — Demand evidence · evidence low · needs-research
       - [DAF-11.03.02.01](../../report/outline/parts/DAF-11.md#DAF-11.03.02.01) — No buyer interview, tender or quoted price supports any model
       - [DAF-11.03.02.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02.02) — Ability to pay was at first read as willingness; the research corrected this
@@ -781,7 +781,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-12.01.02.01](../../report/outline/parts/DAF-12.md#DAF-12.01.02.01) — Continued asset concentration through the adviser channel is the base case
       - [DAF-12.01.02.02](../../report/outline/parts/DAF-12.md#DAF-12.01.02.02) — A vendor ownership change or failure is the main discontinuity
     - [DAF-12.01.03](../../report/outline/parts/DAF-12.md#DAF-12.01.03) — Technology scenarios · evidence low · ready-with-caveats
-      - [DAF-12.01.03.01](../../report/outline/parts/DAF-12.md#DAF-12.01.03.01) — Sanctioned delegated access and an open standard are possible but have no present sponsor
+      - [DAF-12.01.03.01](../../report/outline/parts/DAF-12.md#DAF-12.01.03.01) — Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor
       - [DAF-12.01.03.02](../../report/outline/parts/DAF-12.md#DAF-12.01.03.02) — A post-2025 contribution hangover would test growth assumptions
 - **[DAF-12.02](../../report/outline/parts/DAF-12.md#DAF-12.02) — Conclusions by confidence** (1,400 words)
     - [DAF-12.02.01](../../report/outline/parts/DAF-12.md#DAF-12.02.01) — Established · evidence high · ready-with-caveats
@@ -831,7 +831,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.01.01) — Tables list federal provisions, pending rules and state instruments
     - [DAF-AP.06.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02) — Applicability map · evidence medium · ready-with-caveats
       - [DAF-AP.06.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.01) — A map classifies commonly assumed requirements as law, auditor expectation or convention
-      - [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02) — Applicability of anti-money-laundering rules to standalone sponsors is not established
+      - [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02) — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 - **[DAF-AP.07](../../report/outline/parts/DAF-AP.md#DAF-AP.07) — Model documentation** (3,500 words)
     - [DAF-AP.07.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01) — AI-economics model · evidence medium · ready-with-caveats
       - [DAF-AP.07.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01.01) — The model's priors, calibration attempts and withdrawn anchors are documented

@@ -388,7 +388,7 @@
   "arguments": [
    "Wealth firms offer DAFs through captive sponsors or white-label programmes",
    "One large firm's private sponsor is opaque in public data",
-   "Banks act as paid managers and custodians for other sponsors"
+   "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only"
   ],
   "contradictory": "A reported asset figure for one firm's programme is unverifiable.",
   "strength": "medium",
@@ -447,10 +447,10 @@
  },
  {
   "id": "DAF-09.02.02.03",
-  "title": "Banks act as paid managers and custodians for other sponsors",
+  "title": "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only",
   "purpose": "Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors"
+   "What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only"
   ],
   "arguments": [],
   "contradictory": "",
@@ -820,7 +820,7 @@
   "arguments": [
    "Workplace giving runs through pass-through charities controlled by platform owners",
    "Matching policies treat DAF gifts inconsistently",
-   "Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
+   "Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -879,10 +879,10 @@
  },
  {
   "id": "DAF-09.05.01.03",
-  "title": "Corporate-advised funds are a small, share-funded niche distinct from workplace processors",
-  "purpose": "Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.",
+  "title": "Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated",
+  "purpose": "Establish, qualify or reject this observation within 'Programme structure', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
+   "What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated"
   ],
   "arguments": [],
   "contradictory": "",
@@ -892,7 +892,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1067,7 +1067,7 @@
   "arguments": [
    "A small share of large education and health charities show a DAF signal",
    "Demand among the rest is unmeasured",
-   "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+   "Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor",
    "Institutions that host DAFs set minimum shares for the host"
   ],
   "contradictory": "",
@@ -1127,10 +1127,10 @@
  },
  {
   "id": "DAF-09.06.02.03",
-  "title": "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+  "title": "Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor",
   "purpose": "Establish, qualify or reject this fact within 'Unserved institutions', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor"
+   "What evidence supports, qualifies or contradicts the claim: Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor"
   ],
   "arguments": [],
   "contradictory": "",

@@ -292,7 +292,7 @@
   "arguments": [
    "Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them",
    "Those who compile the statistics are funded by those the statistics describe",
-   "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+   "Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced"
   ],
   "contradictory": "Whether overstatement is incentive-driven or inertial cannot be settled from public evidence.",
   "strength": "low-medium",
@@ -351,10 +351,10 @@
  },
  {
   "id": "DAF-10.02.02.03",
-  "title": "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia",
+  "title": "Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced",
   "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1379,7 +1379,7 @@
   "arguments": [
    "Asset-based pricing is inherited from investment management through the adviser channel",
    "It persists because those who set price are paid on assets",
-   "Competing explanation: asset pricing is what donors accept and understand"
+   "Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1438,10 +1438,10 @@
  },
  {
   "id": "DAF-10.07.02.03",
-  "title": "Competing explanation: asset pricing is what donors accept and understand",
+  "title": "Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad",
   "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Competing explanation: asset pricing is what donors accept and understand"
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad"
   ],
   "arguments": [],
   "contradictory": "",

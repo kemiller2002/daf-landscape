@@ -52536,7 +52536,64 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-043-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md",
+          "heading": "0. Answers in brief",
+          "lines": "30-31",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L30-L31"
+        },
+        {
+          "ref": "R-MIS-043-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md",
+          "heading": "0. Answers in brief",
+          "lines": "35-35",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L35"
+        },
+        {
+          "ref": "R-MIS-044-F06",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md",
+          "heading": "0. Answers in brief",
+          "lines": "33-33",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L33"
+        },
+        {
+          "ref": "R-MIS-044-F07",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md",
+          "heading": "0. Answers in brief",
+          "lines": "34-34",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L34"
+        },
+        {
+          "ref": "R-MIS-044-F11",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md",
+          "heading": "5.2 Calculators compared with H1–H3 (3-year totals, cash, married filing jointly) [C]",
+          "lines": "201-215",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L201-L215"
+        },
+        {
+          "ref": "R-MIS-314-F04",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/validation-wave46b-report.md",
+          "heading": "2. Findings",
+          "lines": "81-101",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46b-report.md#L81-L101"
+        },
+        {
+          "ref": "R-MIS-314-F07",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/validation-wave46b-report.md",
+          "heading": "2. Findings",
+          "lines": "95-98",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46b-report.md#L95-L98"
+        }
+      ]
     },
     {
       "id": "DAF-09.02",
@@ -52920,7 +52977,7 @@
       "arguments": [
         "Wealth firms offer DAFs through captive sponsors or white-label programmes",
         "One large firm's private sponsor is opaque in public data",
-        "Banks act as paid managers and custodians for other sponsors"
+        "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only"
       ],
       "claim_class": "observation",
       "evidence_strength": "medium",
@@ -53230,10 +53287,10 @@
       "id": "DAF-09.02.02.03",
       "level": "argument",
       "parent": "DAF-09.02.02",
-      "title": "Banks act as paid managers and custodians for other sponsors",
+      "title": "Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors"
+        "What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors at some community foundations; the fees shown cover the whole foundation, not DAFs only"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -53248,7 +53305,24 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-152-F10",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md",
+          "heading": "4. Bank and wirehouse channel check (P-GAP19-08, part 2)",
+          "lines": "204-249",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L204-L249"
+        },
+        {
+          "ref": "R-MIS-152-F11",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md",
+          "heading": "4.3 PNC",
+          "lines": "233-237",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L233-L237"
+        }
+      ]
     },
     {
       "id": "DAF-09.02.03",
@@ -53464,7 +53538,32 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-DCP-002-F04",
+          "relation": "supports",
+          "path": "research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md",
+          "heading": "1. Bottom line",
+          "lines": "30-33",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L30-L33"
+        },
+        {
+          "ref": "R-DCP-010-F01",
+          "relation": "context",
+          "path": "research/dafcp-investigation-2026-11-20/09-edf-assessment.md",
+          "heading": "3. Outcome O3 (EDF-1): public curriculum covers law, tax and complex assets but omits sponsor economics and operational technology",
+          "lines": "116-127",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/09-edf-assessment.md#L116-L127"
+        },
+        {
+          "ref": "R-MIS-210-F07",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-batch37-controls-education.md",
+          "heading": "4. P-ANL-06: curricula audit against repo findings",
+          "lines": "123-137",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L123-L137"
+        }
+      ]
     },
     {
       "id": "DAF-09.03",
@@ -54161,7 +54260,7 @@
       "arguments": [
         "Workplace giving runs through pass-through charities controlled by platform owners",
         "Matching policies treat DAF gifts inconsistently",
-        "Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
+        "Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated"
       ],
       "claim_class": "fact",
       "evidence_strength": "medium",
@@ -54512,13 +54611,13 @@
       "id": "DAF-09.05.01.03",
       "level": "argument",
       "parent": "DAF-09.05.01",
-      "title": "Corporate-advised funds are a small, share-funded niche distinct from workplace processors",
-      "editorial_purpose": "Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.",
+      "title": "Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated",
+      "editorial_purpose": "Establish, qualify or reject this observation within 'Programme structure', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
+        "What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated"
       ],
       "arguments": [],
-      "claim_class": "fact",
+      "claim_class": "observation",
       "evidence_strength": "medium",
       "contradictory_evidence": "",
       "limitations": "",
@@ -54530,7 +54629,64 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-046-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md",
+          "heading": "4. Bounded estimate",
+          "lines": "150-158",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L150-L158"
+        },
+        {
+          "ref": "R-MIS-046-F04",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md",
+          "heading": "4. Bounded estimate",
+          "lines": "160-162",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L160-L162"
+        },
+        {
+          "ref": "R-MIS-100-F01",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/direction-corporate-dafs.md",
+          "heading": "0. Answers in brief",
+          "lines": "21-21",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L21"
+        },
+        {
+          "ref": "R-MIS-100-F03",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/direction-corporate-dafs.md",
+          "heading": "0. Answers in brief",
+          "lines": "23-23",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L23"
+        },
+        {
+          "ref": "R-MIS-100-F05",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/direction-corporate-dafs.md",
+          "heading": "2. Programs by sponsor (CSV CD rows)",
+          "lines": "49-94",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L49-L94"
+        },
+        {
+          "ref": "R-MIS-100-F06",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/direction-corporate-dafs.md",
+          "heading": "4. Why companies choose DAFs over private foundations",
+          "lines": "121-139",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L121-L139"
+        },
+        {
+          "ref": "R-MIS-284-F09",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/validation-wave36a-report.md",
+          "heading": "Study 2: corporate DAF segment",
+          "lines": "78-111",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36a-report.md#L78-L111"
+        }
+      ]
     },
     {
       "id": "DAF-09.05.02",
@@ -54872,7 +55028,7 @@
       "arguments": [
         "A small share of large education and health charities show a DAF signal",
         "Demand among the rest is unmeasured",
-        "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+        "Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor",
         "Institutions that host DAFs set minimum shares for the host"
       ],
       "claim_class": "observation",
@@ -55106,10 +55262,10 @@
       "id": "DAF-09.06.02.03",
       "level": "argument",
       "parent": "DAF-09.06.02",
-      "title": "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+      "title": "Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Unserved institutions', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor"
+        "What evidence supports, qualifies or contradicts the claim: Banks, credit unions and advisory firms cannot sponsor a DAF themselves; each needs an affiliated public charity or a partner sponsor"
       ],
       "arguments": [],
       "claim_class": "fact",
@@ -55124,7 +55280,24 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-CAC-006-F01",
+          "relation": "supports",
+          "path": "research/competitive-advantage-creation/05-untapped-institutional-markets.md",
+          "heading": "Answer in brief",
+          "lines": "7-7",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L7"
+        },
+        {
+          "ref": "R-CAC-006-F09",
+          "relation": "supports",
+          "path": "research/competitive-advantage-creation/05-untapped-institutional-markets.md",
+          "heading": "4.2 Financial and commercial institutions (cannot sponsor; need a partner sponsor)",
+          "lines": "174-183",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L174-L183"
+        }
+      ]
     },
     {
       "id": "DAF-09.06.02.04",
@@ -55148,7 +55321,40 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-078-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b50-03-institutional-daf-programs.md",
+          "heading": "4.2 Verbatim quotes [F]",
+          "lines": "255-269",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L255-L269"
+        },
+        {
+          "ref": "R-MIS-078-F03",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b50-03-institutional-daf-programs.md",
+          "heading": "4.3 Patterns [I]",
+          "lines": "271-278",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L271-L278"
+        },
+        {
+          "ref": "R-MIS-078-F04",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/b50-03-institutional-daf-programs.md",
+          "heading": "3.1 Sample table [C]",
+          "lines": "192-199",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L192-L199"
+        },
+        {
+          "ref": "R-MIS-323-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/validation-wave50b-report.md",
+          "heading": "3. Findings",
+          "lines": "81-84",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave50b-report.md#L81-L84"
+        }
+      ]
     },
     {
       "id": "DAF-09.07",
@@ -55960,7 +56166,16 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-COM-021-F09",
+          "relation": "method",
+          "path": "research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md",
+          "heading": "EDF applicability",
+          "lines": "217-234",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L217-L234"
+        }
+      ]
     },
     {
       "id": "DAF-10.01.02.02",
@@ -56258,7 +56473,7 @@
       "arguments": [
         "Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them",
         "Those who compile the statistics are funded by those the statistics describe",
-        "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+        "Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced"
       ],
       "claim_class": "inference",
       "evidence_strength": "low-medium",
@@ -56384,10 +56599,10 @@
       "id": "DAF-10.02.02.03",
       "level": "argument",
       "parent": "DAF-10.02.02",
-      "title": "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia",
+      "title": "Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced",
       "editorial_purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+        "What evidence supports, qualifies or contradicts the claim: Competing explanation: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose is not evidenced"
       ],
       "arguments": [],
       "claim_class": "hypothesis",
@@ -56402,7 +56617,32 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-209-F04",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/queue-batch36-metrics-rails.md",
+          "heading": "1.2 Filed evidence for the processors [F]",
+          "lines": "52-63",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L52-L63"
+        },
+        {
+          "ref": "R-MIS-211-F03",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/queue-batch37-filing-questions.md",
+          "heading": "2. P-STF-03: are DAF-to-DAF grants reported separately?",
+          "lines": "84-103",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-filing-questions.md#L84-L103"
+        },
+        {
+          "ref": "R-MIS-284-F07",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/validation-wave36a-report.md",
+          "heading": "Study 2: corporate DAF segment",
+          "lines": "79-95",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36a-report.md#L79-L95"
+        }
+      ]
     },
     {
       "id": "DAF-10.02.03",
@@ -58879,7 +59119,56 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-026-F09",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4014-b4427-sponsor-economics.md",
+          "heading": "1. Headlines",
+          "lines": "47-53",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4014-b4427-sponsor-economics.md#L47-L53"
+        },
+        {
+          "ref": "R-MIS-075-F07",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/b49-05-sponsor-governance-quality.md",
+          "heading": "3.2 Sponsors that answer \"No\" to key policies (latest return, TY2024) [F]",
+          "lines": "299-305",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-05-sponsor-governance-quality.md#L299-L305"
+        },
+        {
+          "ref": "R-MIS-132-F08",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md",
+          "heading": "3.2 DAF-relevant vendors, full universe",
+          "lines": "119-142",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L119-L142"
+        },
+        {
+          "ref": "R-MIS-230-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md",
+          "heading": "4.2 Assessment",
+          "lines": "164-168",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md#L164-L168"
+        },
+        {
+          "ref": "R-ROOT-054-F06",
+          "relation": "supports",
+          "path": "research/oneascent-onegive-charityvest-disclosed-incentives-2026-11-11.md",
+          "heading": "Diligence and commercial implications",
+          "lines": "83-87",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/oneascent-onegive-charityvest-disclosed-incentives-2026-11-11.md#L83-L87"
+        },
+        {
+          "ref": "R-ROOT-061-F08",
+          "relation": "qualifies",
+          "path": "research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md",
+          "heading": "Decision",
+          "lines": "56-56",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md#L56"
+        }
+      ]
     },
     {
       "id": "DAF-10.07",
@@ -59080,7 +59369,7 @@
       "arguments": [
         "Asset-based pricing is inherited from investment management through the adviser channel",
         "It persists because those who set price are paid on assets",
-        "Competing explanation: asset pricing is what donors accept and understand"
+        "Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad"
       ],
       "claim_class": "inference",
       "evidence_strength": "low-medium",
@@ -59166,10 +59455,10 @@
       "id": "DAF-10.07.02.03",
       "level": "argument",
       "parent": "DAF-10.07.02",
-      "title": "Competing explanation: asset pricing is what donors accept and understand",
+      "title": "Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad",
       "editorial_purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Competing explanation: asset pricing is what donors accept and understand"
+        "What evidence supports, qualifies or contradicts the claim: Competing explanation: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor and abroad"
       ],
       "arguments": [],
       "claim_class": "hypothesis",
@@ -59184,7 +59473,32 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-109-F06",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/direction-international-comparison.md",
+          "heading": "1. Executive summary",
+          "lines": "57-60",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-international-comparison.md#L57-L60"
+        },
+        {
+          "ref": "R-MIS-182-F03",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md",
+          "heading": "0. Headline answers",
+          "lines": "20-24",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L20-L24"
+        },
+        {
+          "ref": "R-ROOT-075-F01",
+          "relation": "qualifies",
+          "path": "research/startups-and-emerging-competitors-2026-11-12.md",
+          "heading": "Daffy — consumer DAF sponsor/platform (P0)",
+          "lines": "8-8",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/startups-and-emerging-competitors-2026-11-12.md#L8"
+        }
+      ]
     },
     {
       "id": "DAF-10.07.03",
@@ -60287,7 +60601,64 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-CAD-012-F01",
+          "relation": "context",
+          "path": "research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md",
+          "heading": "Summary",
+          "lines": "9-9",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L9"
+        },
+        {
+          "ref": "R-CDP-014-F07",
+          "relation": "supports",
+          "path": "research/competitive-displacement/13-compounding-competitive-advantages.md",
+          "heading": "4. What would make an advantage compound for real",
+          "lines": "46-48",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L46-L48"
+        },
+        {
+          "ref": "R-MIS-018-F07",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md",
+          "heading": "4.4 Treatment settled [I]",
+          "lines": "249-252",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md#L249-L252"
+        },
+        {
+          "ref": "R-MIS-023-F09",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md",
+          "heading": "(A) P-B40N13-02: how the top-10 sponsors' electronic grants carry remittance data",
+          "lines": "21-32",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md#L21-L32"
+        },
+        {
+          "ref": "R-MIS-024-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md",
+          "heading": "7. Limits",
+          "lines": "273-273",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md#L273"
+        },
+        {
+          "ref": "R-MIS-211-F03",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-batch37-filing-questions.md",
+          "heading": "2. P-STF-03: are DAF-to-DAF grants reported separately?",
+          "lines": "84-103",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-filing-questions.md#L84-L103"
+        },
+        {
+          "ref": "R-ROOT-032-F05",
+          "relation": "qualifies",
+          "path": "research/daf-reconciliation-economics-scenario-model-2026-11-11.md",
+          "heading": "Clarity: claims and counterarguments",
+          "lines": "44-48",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-reconciliation-economics-scenario-model-2026-11-11.md#L44-L48"
+        }
+      ]
     },
     {
       "id": "DAF-10.09.01.02",
@@ -60311,7 +60682,48 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-AIN-043-F04",
+          "relation": "context",
+          "path": "research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md",
+          "heading": "13. Commonly assumed requirements that do not legally apply to a DAF sponsor",
+          "lines": "211-230",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230"
+        },
+        {
+          "ref": "R-AIN-097-F03",
+          "relation": "supports",
+          "path": "research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md",
+          "heading": "Disbursement (E3, 100,000 grants)",
+          "lines": "51-60",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L51-L60"
+        },
+        {
+          "ref": "R-MIS-062-F03",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b44n28-01-donor-info-defaults.md",
+          "heading": "3.3 Outcomes, where published",
+          "lines": "124-131",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b44n28-01-donor-info-defaults.md#L124-L131"
+        },
+        {
+          "ref": "R-MIS-210-F01",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-batch37-controls-education.md",
+          "heading": "1. P-PRC-06: how DAF sponsors control grant-payment redirection",
+          "lines": "49-81",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L49-L81"
+        },
+        {
+          "ref": "R-MIS-210-F02",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/queue-batch37-controls-education.md",
+          "heading": "1.2 What each sponsor or rail publishes",
+          "lines": "62-80",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L62-L80"
+        }
+      ]
     },
     {
       "id": "DAF-11",
@@ -60658,7 +61070,40 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-AIN-054-F02",
+          "relation": "supports",
+          "path": "research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md",
+          "heading": "1.1 Notes on the hardest cases",
+          "lines": "65-78",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md#L65-L78"
+        },
+        {
+          "ref": "R-CAC-018-F07",
+          "relation": "context",
+          "path": "research/competitive-advantage-creation/17-clarity-and-edf-assessment.md",
+          "heading": "4.12 Reversibility",
+          "lines": "319-328",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L319-L328"
+        },
+        {
+          "ref": "R-TEV-007-F04",
+          "relation": "context",
+          "path": "research/theoretical-enterprise-validation/06-state-models/state-models.md",
+          "heading": "0. Cross-cutting rules",
+          "lines": "15-17",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/06-state-models/state-models.md#L15-L17"
+        },
+        {
+          "ref": "R-ZBE-033-F01",
+          "relation": "supports",
+          "path": "research/zero-based-operational-economics/data/evidence/control-obligations-notes.md",
+          "heading": "(1) Which decisions are reserved to the sponsor, which can be delegated, and which can be automated",
+          "lines": "38-40",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/control-obligations-notes.md#L38-L40"
+        }
+      ]
     },
     {
       "id": "DAF-11.01.02",
@@ -61597,7 +62042,40 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-CAC-011-F10",
+          "relation": "supports",
+          "path": "research/competitive-advantage-creation/10-structural-cost-elimination.md",
+          "heading": "3. Totals per account-year",
+          "lines": "94-96",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96"
+        },
+        {
+          "ref": "R-CAC-099-F03",
+          "relation": "context",
+          "path": "research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md",
+          "heading": "Sponsor-borne cost (not in Echelon Foundry cost)",
+          "lines": "52-63",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63"
+        },
+        {
+          "ref": "R-MIS-243-F03",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md",
+          "heading": "4.4 Cost per grant (self-reported counts matched to the nearest 990)",
+          "lines": "127-139",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139"
+        },
+        {
+          "ref": "R-ROOT-016-F05",
+          "relation": "supports",
+          "path": "research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md",
+          "heading": "Clarity / EDF interpretation",
+          "lines": "48-49",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L48-L49"
+        }
+      ]
     },
     {
       "id": "DAF-11.03",
@@ -61641,7 +62119,7 @@
       "arguments": [
         "Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution",
         "The research's own packages reach conflicting recommendations between advisory and administration",
-        "An assessor paid by the vendors it rates has an independence conflict"
+        "An assessor paid by the vendors it rates would have an independence conflict"
       ],
       "claim_class": "inference",
       "evidence_strength": "low-medium",
@@ -62161,13 +62639,13 @@
       "id": "DAF-11.03.01.03",
       "level": "argument",
       "parent": "DAF-11.03.01",
-      "title": "An assessor paid by the vendors it rates has an independence conflict",
-      "editorial_purpose": "Establish, qualify or reject this observation within 'Four models', citing the mapped findings and stating its limits.",
+      "title": "An assessor paid by the vendors it rates would have an independence conflict",
+      "editorial_purpose": "Establish, qualify or reject this inference within 'Four models', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates has an independence conflict"
+        "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates would have an independence conflict"
       ],
       "arguments": [],
-      "claim_class": "observation",
+      "claim_class": "inference",
       "evidence_strength": "low-medium",
       "contradictory_evidence": "",
       "limitations": "",
@@ -62179,7 +62657,24 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-COM-036-F03",
+          "relation": "supports",
+          "path": "research/commercial-opportunity/executive-report.md",
+          "heading": "3. Business-model options",
+          "lines": "55-73",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/executive-report.md#L55-L73"
+        },
+        {
+          "ref": "R-COM-042-F04",
+          "relation": "supports",
+          "path": "research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md",
+          "heading": "2. Conflicts of interest (most material first)",
+          "lines": "27-33",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md#L27-L33"
+        }
+      ]
     },
     {
       "id": "DAF-11.03.02",
@@ -65507,7 +66002,7 @@
         "How could technology change the system?"
       ],
       "arguments": [
-        "Sanctioned delegated access and an open standard are possible but have no present sponsor",
+        "Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor",
         "A post-2025 contribution hangover would test growth assumptions"
       ],
       "claim_class": "hypothesis",
@@ -65530,10 +66025,10 @@
       "id": "DAF-12.01.03.01",
       "level": "argument",
       "parent": "DAF-12.01.03",
-      "title": "Sanctioned delegated access and an open standard are possible but have no present sponsor",
+      "title": "Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor",
       "editorial_purpose": "Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access and an open standard are possible but have no present sponsor"
+        "What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access exists at a few sponsors and an open standard is drafted, but neither has an industry sponsor"
       ],
       "arguments": [],
       "claim_class": "hypothesis",
@@ -65548,7 +66043,56 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-CDP-014-F07",
+          "relation": "supports",
+          "path": "research/competitive-displacement/13-compounding-competitive-advantages.md",
+          "heading": "4. What would make an advantage compound for real",
+          "lines": "46-48",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L46-L48"
+        },
+        {
+          "ref": "R-MIS-005-F06",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/ai-governance-failure-modes.md",
+          "heading": "3.1 DAF-specific mechanisms worth emphasizing",
+          "lines": "76-76",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L76"
+        },
+        {
+          "ref": "R-MIS-024-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md",
+          "heading": "7. Limits",
+          "lines": "273-273",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md#L273"
+        },
+        {
+          "ref": "R-MIS-182-F07",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md",
+          "heading": "2.2 What Chariot documents about access methods",
+          "lines": "153-162",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L153-L162"
+        },
+        {
+          "ref": "R-MIS-207-F03",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-batch36-agent-terms-controls.md",
+          "heading": "Validation corrections (wave 21, 2026-11-15) — governing",
+          "lines": "266-273",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L266-L273"
+        },
+        {
+          "ref": "R-MIS-231-F06",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/queue-payment-rails-cluster.md",
+          "heading": "4. P-CON-04: Live DAFpay providers and third-party grant initiation",
+          "lines": "143-153",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L143-L153"
+        }
+      ]
     },
     {
       "id": "DAF-12.01.03.02",
@@ -66493,7 +67037,16 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-001-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md",
+          "heading": "4. Prioritization method",
+          "lines": "79-85",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L79-L85"
+        }
+      ]
     },
     {
       "id": "DAF-AP.02",
@@ -70338,7 +70891,7 @@
       ],
       "arguments": [
         "A map classifies commonly assumed requirements as law, auditor expectation or convention",
-        "Applicability of anti-money-laundering rules to standalone sponsors is not established"
+        "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
       ],
       "claim_class": "observation",
       "evidence_strength": "medium",
@@ -70509,10 +71062,10 @@
       "id": "DAF-AP.06.02.02",
       "level": "argument",
       "parent": "DAF-AP.06.02",
-      "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established",
+      "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established"
+        "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -70527,7 +71080,40 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-AIN-006-F02",
+          "relation": "supports",
+          "path": "research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md",
+          "heading": "3 Legal and risk constraints",
+          "lines": "21-27",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md#L21-L27"
+        },
+        {
+          "ref": "R-AIN-011-F02",
+          "relation": "supports",
+          "path": "research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md",
+          "heading": "3 Legal and risk constraints",
+          "lines": "56-68",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md#L56-L68"
+        },
+        {
+          "ref": "R-AIN-043-F04",
+          "relation": "contradicts",
+          "path": "research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md",
+          "heading": "13. Commonly assumed requirements that do not legally apply to a DAF sponsor",
+          "lines": "211-230",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230"
+        },
+        {
+          "ref": "R-MIS-005-F04",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/ai-governance-failure-modes.md",
+          "heading": "2. Regulatory and standards baseline",
+          "lines": "43-43",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43"
+        }
+      ]
     },
     {
       "id": "DAF-AP.07",
@@ -72305,7 +72891,80 @@
       "exhibits": [],
       "research_gaps": [],
       "contradictions": [],
-      "evidence": []
+      "evidence": [
+        {
+          "ref": "R-MIS-168-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-A1-blind-rationale.md",
+          "heading": "Positions (blind)",
+          "lines": "27-27",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-A1-blind-rationale.md#L27"
+        },
+        {
+          "ref": "R-MIS-168-F03",
+          "relation": "method",
+          "path": "research/mission-2026-11-14/quadrant-A1-blind-rationale.md",
+          "heading": "",
+          "lines": "1-8",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-A1-blind-rationale.md#L1-L8"
+        },
+        {
+          "ref": "R-MIS-174-F01",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-calibration.md",
+          "heading": "2.1 Provider status from the calibration CSV (primary vs blind, before adjudication)",
+          "lines": "44-53",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L44-L53"
+        },
+        {
+          "ref": "R-MIS-174-F03",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/quadrant-calibration.md",
+          "heading": "2.2 Criterion-level agreement",
+          "lines": "68-68",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L68"
+        },
+        {
+          "ref": "R-MIS-174-F05",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-calibration.md",
+          "heading": "4.1 Status summary",
+          "lines": "260-278",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L260-L278"
+        },
+        {
+          "ref": "R-MIS-174-F10",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-calibration.md",
+          "heading": "6. Evidence gaps that would move positions",
+          "lines": "320-324",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L320-L324"
+        },
+        {
+          "ref": "R-MIS-175-F02",
+          "relation": "qualifies",
+          "path": "research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md",
+          "heading": "3. Agreement with v11 (from the calibration CSVs)",
+          "lines": "84-92",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md#L84-L92"
+        },
+        {
+          "ref": "R-MIS-176-F01",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-v11-rescore.md",
+          "heading": "0. Summary",
+          "lines": "9-13",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L9-L13"
+        },
+        {
+          "ref": "R-MIS-176-F02",
+          "relation": "supports",
+          "path": "research/mission-2026-11-14/quadrant-v11-rescore.md",
+          "heading": "0. Summary",
+          "lines": "13-18",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L13-L18"
+        }
+      ]
     },
     {
       "id": "DAF-AP.09",

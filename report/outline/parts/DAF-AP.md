@@ -137,7 +137,7 @@
 - Pre-2021 history was deliberately deprioritised
 - The ranking of research tasks carried a commercial-impact term
 
-**Evidence strength:** high (1 high, 3 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (1 high, 4 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -175,7 +175,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (1 medium).
+
+**Supporting research:**
+
+- R-MIS-001 [00-baseline-inventory-and-mission-plan.md](../../../research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md): [§ 4. Prioritization method, L79–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L79-L85) (R-MIS-001-F04, supports, medium)
+
+**Original external evidence:**
+
+- scripts/mission_prioritize.py; research-priority-inputs.csv
 
 <a id="DAF-AP.02"></a>
 
@@ -847,9 +855,9 @@
 **Expected findings and arguments:**
 
 - A map classifies commonly assumed requirements as law, auditor expectation or convention
-- Applicability of anti-money-laundering rules to standalone sponsors is not established
+- Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 
-**Evidence strength:** medium (2 high, 5 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 6 medium-high, 10 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -899,15 +907,33 @@
 
 <a id="DAF-AP.06.02.02"></a>
 
-#### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established
+#### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established
+- What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 3 medium).
+
+**Supporting research:**
+
+- R-AIN-006 [B-donor-onboarding.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md): [§ 3 Legal and risk constraints, L21–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md#L21-L27) (R-AIN-006-F02, supports, medium)
+- R-AIN-011 [G-compliance-and-legal.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md): [§ 3 Legal and risk constraints, L56–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md#L56-L68) (R-AIN-011-F02, supports, medium)
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, contradicts, medium-high)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 2. Regulatory and standards baseline, L43–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43) (R-MIS-005-F04, supports, medium)
+
+**Original external evidence:**
+
+- BSA/OFAC reading; unconfirmed by counsel
+- authors' reading of the regulatory applicability map
+- statutes and guidance per REG rows
+- authors' search of regulatory sources
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-043-F04 (contradicts): Sixteen commonly assumed requirements do not legally apply to a DAF sponsor, including a BSA/AML programme with CIP and SARs, section 4944 jeopardising-investment rules, any minimum payout or inactivity rule, a flat ban on grants satisfying pledges (Notice 20…
 
 <a id="DAF-AP.07"></a>
 
@@ -1199,7 +1225,7 @@
 - Process documents are inventoried and dispositioned as apparatus
 - The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (9 high, 6 medium-high, 16 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -1254,7 +1280,18 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Claim class:** observation. **Evidence strength:** high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** high (3 medium-high, 6 medium).
+
+**Supporting research:**
+
+- R-MIS-174 [quadrant-calibration.md](../../../research/mission-2026-11-14/quadrant-calibration.md): [§ 2.1 Provider status from the calibration CSV (primary vs bl…, L44–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L44-L53) (R-MIS-174-F01, supports, medium-high); [§ 2.2 Criterion-level agreement, L68–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L68) (R-MIS-174-F03, context, medium-high); [§ 4.1 Status summary, L260–278](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L260-L278) (R-MIS-174-F05, supports, medium); [§ 6. Evidence gaps that would move positions, L320–324](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-calibration.md#L320-L324) (R-MIS-174-F10, supports, medium)
+- R-MIS-168 [quadrant-A1-blind-rationale.md](../../../research/mission-2026-11-14/quadrant-A1-blind-rationale.md): [§ Positions (blind), L27–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-A1-blind-rationale.md#L27) (R-MIS-168-F02, supports, medium); [L1–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-A1-blind-rationale.md#L1-L8) (R-MIS-168-F03, method, medium)
+- R-MIS-176 [quadrant-v11-rescore.md](../../../research/mission-2026-11-14/quadrant-v11-rescore.md): [§ 0. Summary, L9–13](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L9-L13) (R-MIS-176-F01, supports, medium); [§ 0. Summary, L13–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L13-L18) (R-MIS-176-F02, supports, medium)
+- R-MIS-175 [quadrant-v11-blind-and-calibration.md](../../../research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md): [§ 3. Agreement with v11 (from the calibration CSVs), L84–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md#L84-L92) (R-MIS-175-F02, qualifies, medium-high)
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-175-F02 (qualifies): Of the 28 providers both scorers could plot, 22 (79%) reproduced the same quadrant; all six disputes are boundary cases decided by a single criterion; 14 providers were insufficient evidence in at least one score set.
 
 <a id="DAF-AP.09"></a>
 
