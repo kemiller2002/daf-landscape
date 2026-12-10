@@ -91,7 +91,7 @@
 {"ref": "R-AIN-043-F07", "outline_id": "DAF-08.03.04.01", "relation": "supports", "note": "Money-transmitter status is one of twelve questions left for counsel"}
 {"ref": "R-AIN-043-F07", "outline_id": "DAF-08.03.03.01", "relation": "context", "note": "Escheat of voided grant payments is listed as an open question for counsel"}
 {"ref": "R-AIN-043", "outline_id": "DAF-AP.06.02.01", "relation": "method", "note": "Applicability map is desk research by the commissioning programme, not legal advice; twelve questions deferred to counsel"}
-{"ref": "R-AIN-044-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "'Federated where possible' superseded by federation by default with SCIM provisioning"}
+{"ref": "R-AIN-044-F03", "outline_id": "DAF-AP.07.03.01", "relation": "context", "note": "'Federated where possible' superseded by federation by default with SCIM provisioning"}
 {"ref": "R-AIN-045-F01", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "23 of the model's 30 parameters are assumptions; 7 are sourced"}
 {"ref": "R-AIN-045-F01", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "No measured time-and-motion, break-cost or contact-volume data exists in the repository"}
 {"ref": "R-AIN-045-F01", "outline_id": "DAF-AP.07.03.01", "relation": "supports", "note": "Parameter provenance: 7 sourced, 23 assumed"}
@@ -116,7 +116,7 @@
 {"ref": "R-AIN-049-F01", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "None of 14 commercial hypotheses tested: data access, counsel acceptance of auto-approval, nonprofit willingness to pay, auditor reliance all open"}
 {"ref": "R-AIN-049-F01", "outline_id": "DAF-11.04.01.01", "relation": "supports", "note": "No interviews held and no hypothesis tested"}
 {"ref": "R-AIN-050-F01", "outline_id": "DAF-11.03.01.02", "relation": "supports", "note": "This package recommends infrastructure first then hybrid administration (first in 63.4% and 36.5% of weight draws); single-analyst scores"}
-{"ref": "R-AIN-050-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "'A new sponsor is dominated' softened to dominated on risk-adjusted time to evidence after the model showed best steady-state margins"}
+{"ref": "R-AIN-050-F02", "outline_id": "DAF-AP.07.03.01", "relation": "context", "note": "'A new sponsor is dominated' softened to dominated on risk-adjusted time to evidence after the model showed best steady-state margins"}
 {"ref": "R-AIN-050-F02", "outline_id": "DAF-11.03.01.01", "relation": "qualifies", "note": "The sponsor model has the best modelled steady-state margins; it loses on time to evidence and growth path, not on unit economics"}
 {"ref": "R-AIN-050-F03", "outline_id": "DAF-11.04.02.02", "relation": "contradicts", "note": "Below about $200 per account the infrastructure model is called 'a feature, not a business'; only observed reference is about $745"}
 {"ref": "R-AIN-050-F05", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "Stated falsifiers: no sponsor data access in 12 months, measured exception rate near 0.5%, liability transfer demanded, consolidators shipping open exports"}
