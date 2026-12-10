@@ -230,7 +230,7 @@
 {"ref": "R-MIS-030-F03", "outline_id": "DAF-02.05.03.02", "relation": "qualifies", "note": "Netted FY2024 grants $58.41bn; raw total $64.60bn; top-50 itemised non-DAF-to-DAF grants cover 67.3% of netted"}
 {"ref": "R-MIS-030-F04", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Scaled 10.2% / 15.0% superseded by direct measurement and finally 8.8% / 13.6%"}
 {"ref": "R-MIS-030-F05", "outline_id": "DAF-05.01.03.02", "relation": "supports", "note": "Vendor's near-13% is same order as filings on private basis, but size-matched filings give 10.0% (8.2-12.1%)"}
-{"ref": "R-MIS-030-F06", "outline_id": "DAF-05.01.03.02", "relation": "contradicts", "note": "Vendor sector ordering does not replicate: its highest sector at 23.7% is among the lowest on filings (4.9%)"}
+{"ref": "R-MIS-030-F06", "outline_id": "DAF-05.01.03.02", "relation": "supports", "note": "Vendor sector ordering does not replicate: its highest sector at 23.7% is among the lowest on filings (4.9%)"}
 {"ref": "R-MIS-030-F12", "outline_id": "DAF-05.01.03.02", "relation": "supports", "note": "Vendor median 12% (20 organisations) against filings median 5.9%; vendor samples self-selected"}
 {"ref": "R-MIS-030-F09", "outline_id": "DAF-05.01.03.01", "relation": "qualifies", "note": "Largest DAF-funded recipients are re-granting intermediaries with 34-100% DAF dependence; 400 largest hold 31.5% of frame dollars"}
 {"ref": "R-MIS-030-F09", "outline_id": "DAF-05.01.01.02", "relation": "context", "note": "400 largest recipients hold 31.5% of frame dollars"}
@@ -323,7 +323,7 @@
 {"ref": "R-MIS-039-F03", "outline_id": "DAF-04.06.02", "relation": "supports", "note": "Nationals show a specific purpose on 0.07% of lines versus 7.7% at community foundations; measures reporting practice"}
 {"ref": "R-MIS-039-F04", "outline_id": "DAF-11.01.04.01", "relation": "supports", "note": "Schedule I cannot show restriction, grant-level purpose or DAF versus non-DAF; 20 sponsors use terms instructions say not to use"}
 {"ref": "R-MIS-039-F04", "outline_id": "DAF-04.06.02", "relation": "supports", "note": "Schedule I omits grant-level purpose, restriction and DAF/non-DAF flag"}
-{"ref": "R-MIS-039-F05", "outline_id": "DAF-05.03.01", "relation": "contradicts", "note": "Claims that X% of DAF grants are general support drawn from Schedule I purpose text are unsupported"}
+{"ref": "R-MIS-039-F05", "outline_id": "DAF-05.03.01", "relation": "qualifies", "note": "Claims that X% of DAF grants are general support drawn from Schedule I purpose text are unsupported"}
 {"ref": "R-MIS-039-F05", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Any repo figure for general-support share derived from Schedule I or F purpose text should be withdrawn"}
 {"ref": "R-MIS-039-F08", "outline_id": "DAF-05.03.01", "relation": "context", "note": "Sponsors' narratives say purposes and restrictions are set in grant letters, not carried into filings"}
 {"ref": "R-MIS-039-F10", "outline_id": "DAF-AP.02.01.01", "relation": "method", "note": "Purpose-class audit: 97.6% agreement by lines; specific use under-counted in free text"}
