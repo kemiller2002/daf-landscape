@@ -24,8 +24,8 @@ This file lets the work resume without conversation history. Update it at the en
 - `check` passes with 0 errors. Seventeen warnings remain and are intended: items that cite superseded documents alongside current ones, and two `restates` targets written as relative paths.
 - The outline was first authored through a scratch script; the JSON files in `canonical/outline/` are now the only source. Edit them directly.
 - Work the review round asked for that is not done: a "governing finding" field per argument; evidence-strength tallies that exclude restatements and internal-process documents; EXH-035 rebuilt from the three break-even models; the twelve open contradictions re-read at source. See `planning/production-roadmap.md`.
-- Decisions that belong to the repository owner: lifting the outreach bar for right of reply; access clearance (GAP-005); the personal-data inventory (GAP-006); counsel review; independent human review. No public edition before these.
-- Next editorial step: Stage 1 of the roadmap (Part 2), in parallel with the research that closes the critical gaps.
+- Decisions that belong to the repository owner: lifting the outreach bar for right of reply; access clearance (GAP-005); the personal-data inventory (GAP-006); independent human review. External counsel review is expressly not required. See [owner decision and Stage 0 remediation](editorial/owner-publication-decision-2026-12-10.md). No public edition before these.
+- Next editorial step: Stage 0 remediation, then Stage 1 (Part 2); unaffected drafting and critical-gap research may proceed in parallel as the roadmap permits. Canonical and generated wording about counsel review must be reconciled; do not edit generated outputs manually.
 
 ## How to resume
 
