@@ -1,0 +1,401 @@
+[
+ {
+  "outline_id": "DAF-05.01.01.01",
+  "governing": "R-MIS-123-F02",
+  "governing_note": "Education is 25.8% of net DAF grant dollars (Schedule I joined to NTEE codes); human services 14.3%, public-society benefit 14.1%, religion 13.6%. Another panel gives education 23.0% (FY2023-24, $101.01bn base).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule I lines for all itemising sponsors; sector codes for the 4.9% unclassified."
+ },
+ {
+  "outline_id": "DAF-05.01.01.02",
+  "governing": "R-MIS-081-F01",
+  "governing_note": "Top 1,000 recipients' share of top-50 sponsors' net DAF grants fell from 54.3% (FY2021) to 49.1% (FY2024); balanced panel of 44 sponsors; Gini 0.885-0.891.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule I lines for the same panel; a panel including sponsors outside the top 50."
+ },
+ {
+  "outline_id": "DAF-05.01.01.03",
+  "governing": "R-MIS-082-F01",
+  "governing_note": "Lines of $1m or more are 1.9% of itemised lines and 66.0% of dollars (top-50 sponsors, FY2021-24, 182 sponsor-years). Median grant $750 at one sponsor, FY2023 (R-MIS-082-F03).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Grant-level rather than line-level data from more than two sponsors."
+ },
+ {
+  "outline_id": "DAF-05.01.01.04",
+  "governing": "R-MIS-122-F01",
+  "governing_note": "42.2% of covered DAF grant dollars go to recipients reporting any lobbying on Schedule C; they are 20.0% of covered recipients. Coverage is 71.15% of $77.34bn net top-50 grants.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Schedule C data for the uncovered 29% of dollars; any record of how DAF grants themselves were spent."
+ },
+ {
+  "outline_id": "DAF-05.01.02.01",
+  "governing": "R-MIS-108-F01",
+  "governing_note": "Five states (CA, NY, DC, MA, MD) take 50.7% of $77.34bn of top-50 sponsors' net Schedule I grants, FY2023-24 pooled, against 21.4% of population.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 recipient addresses; recoding from headquarters address to place of spending."
+ },
+ {
+  "outline_id": "DAF-05.01.02.02",
+  "governing": "R-MIS-050-F06",
+  "governing_note": "96 of the 100 largest community foundations, FY2023-24: pooled own-state share 65.3% of grant dollars; median foundation 83.1% (R-MIS-050-F01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule I addresses; a different rule for removing DAF-to-DAF lines."
+ },
+ {
+  "outline_id": "DAF-05.01.03.01",
+  "governing": "R-MIS-032-F01",
+  "governing_note": "DAF grants are 8.81% of recipient contributions (Form 990 line 1h; 95% CI 7.94-9.70%) and 13.58% of private contributions; 6,132 recipient EINs, FY2023-24.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A census of recipients' Part VIII against every sponsor's Schedule I; grants from non-itemising sponsors."
+ },
+ {
+  "outline_id": "DAF-05.01.03.02",
+  "governing": "R-MIS-030-F05",
+  "governing_note": "Vendor-partnered study: DAFs 'nearly 13%' of giving, $3.3bn of $26.1bn over 2021-25 at 54 participating nonprofits. Filings-based figures govern (CON-012).",
+  "evidence_basis": "vendor-claim",
+  "would_change": "The study's participant list and method; filings for the same 54 organisations."
+ },
+ {
+  "outline_id": "DAF-05.02.01.01",
+  "governing": "R-CAD-005-F02",
+  "governing_note": "Publication 78 lists 0 of 237,380 BMF 501(c)(3) group-ruling subordinates; 242,141 BMF 501(c)(3) EINs are absent from it (125,381 church-coded). Same-week IRS files, November 2026.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "An IRS file or interface listing subordinates and churches with current status."
+ },
+ {
+  "outline_id": "DAF-05.02.01.02",
+  "governing": "R-CDP-003-F01",
+  "governing_note": "IRS status, revocation, sanctions and exclusion facts are free public data; governmental units, new charities, supporting-organisation control, expenditure responsibility and foreign equivalency are not. State registration: R-CDP-003-F02.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A national state-registration dataset; public supporting-organisation control or equivalency data."
+ },
+ {
+  "outline_id": "DAF-05.02.01.03",
+  "governing": "R-MIS-140-F06",
+  "governing_note": "Dated monthly copies of the IRS master file are public from a third-party archive, 37 complete months 2023-06 to 2026-07 (HTTP checks 2026-11-19). Publication 78 scarcity: R-CDP-014-F02.",
+  "evidence_basis": "web-observation",
+  "would_change": "A dated public archive of Publication 78 snapshots."
+ },
+ {
+  "outline_id": "DAF-05.02.02.01",
+  "governing": "R-CAD-004-F01",
+  "governing_note": "Published directory counts run from 1m+ to 10m+ (vendors' own); all US counts rest on the downloadable IRS base (master file 1,984,891 records, posted 2026-11-10, R-FIS-006-F03).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A directory shown to hold US eligibility data not derivable from IRS files."
+ },
+ {
+  "outline_id": "DAF-05.02.02.02",
+  "governing": "R-CDP-014-F07",
+  "governing_note": "Research inference, not measured: only an adopted standard would create a network effect; none of fourteen candidate data assets does (R-CDP-014-F01).",
+  "evidence_basis": "editorial",
+  "would_change": "A data asset whose value demonstrably rises with each added sponsor; a standard with named adopters."
+ },
+ {
+  "outline_id": "DAF-05.02.02.03",
+  "governing": "R-MIS-037-F04",
+  "governing_note": "76.9% of top-50 FY2023-24 DAF-weighted grant dollars ($56.93bn of $74.07bn) but 51.2% of recipient units pass the rating rules that filings can test; 72.66% at grant time.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Actual ratings read under licence; FY2025 filings."
+ },
+ {
+  "outline_id": "DAF-05.02.02.04",
+  "governing": "R-MIS-055-F01",
+  "governing_note": "24 provider-by-use cells, six commercial providers, public terms fetched 2026-11-20: permitted 1, prohibited 5, requires licence 6, silent 12 (8 not determinable because terms were blocked).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The two providers' blocked terms; a signed licence granting AI use."
+ },
+ {
+  "outline_id": "DAF-05.02.03.01",
+  "governing": "R-CAD-007-F01",
+  "governing_note": "June to July 2026 master-file snapshots: 236,750 501(c)(3) records changed; 405 (0.024% of all 501(c)(3) records) changed an eligibility-relevant field. One month only.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Twelve consecutive monthly diffs, including the August revocation batch."
+ },
+ {
+  "outline_id": "DAF-05.02.03.02",
+  "governing": "R-MIS-121-F01",
+  "governing_note": "Grants to charities revoked before or during the grant year: $74.8m on 1,837 lines, 0.082% of $91.02bn of Schedule I dollars.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Grant-date rather than fiscal-year data from sponsors; FY2025 Schedule I."
+ },
+ {
+  "outline_id": "DAF-05.02.03.03",
+  "governing": "R-CAD-005-F04",
+  "governing_note": "All 38,826 August 2026 revocation postings landed 88 days after effective date; the August batch is about 70% of a year's 53,000-66,000 postings (IRS auto-revocation list).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A change in IRS posting practice; 2027 posting dates."
+ },
+ {
+  "outline_id": "DAF-05.02.04.01",
+  "governing": "R-MIS-035-F01",
+  "governing_note": "22,269 recipient EINs receiving $4,175.4m DAF-weighted (5.64% of $74.07bn; top-50 sponsors, FY2023-24) are not in the November 2026 master file; blank-EIN lines add 0.5% (R-MIS-031-F07).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor corrections of identifiers; IRS listing of disregarded entities and government units."
+ },
+ {
+  "outline_id": "DAF-05.02.04.02",
+  "governing": "R-AIN-060-F02",
+  "governing_note": "Names shared by six or more organisations are 4.3% of lines and variants absent from the master file 18.5%: about a quarter of 18,222 labelled FY2023 Schedule I lines.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A hand-labelled sample that includes lines filed without an identifier."
+ },
+ {
+  "outline_id": "DAF-05.02.04.03",
+  "governing": "R-MIS-140-F03",
+  "governing_note": "Of 29,082 recipient lines ($5.52bn) flagged as recently ruled, 9,799 ($1.06bn), about one in three, are not new organisations (ruling resets, reinstatements, re-determinations).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "IRS ruling-history data separating original from reset ruling dates."
+ },
+ {
+  "outline_id": "DAF-05.03.01.01",
+  "governing": "R-MIS-062-F01",
+  "governing_note": "FY2024 top-20 sponsors ($250.63bn): full-contact default 33.2% of assets, withholding default 17.2%, donor-must-choose or no stated default 25.9%, not determinable 23.7%. The 5.0%/44.6% split is a re-check (R-MIS-278-F07).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The unread sponsors' grant-letter terms; grant-level data on what recipients receive."
+ },
+ {
+  "outline_id": "DAF-05.03.01.02",
+  "governing": "R-MIS-117-F03",
+  "governing_note": "Vendor survey (2026): 72% of nonprofits say their biggest DAF challenge is not knowing which donors have a DAF; 33% flag DAF donors in their records. Sample and method not stated.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "A probability survey of nonprofits not run by a vendor of donor-identification products."
+ },
+ {
+  "outline_id": "DAF-05.03.01.03",
+  "governing": "R-MIS-059-F02",
+  "governing_note": "Every dated donor guide on one administrator's platform to February 2026 states a 'Fund Name Only' default; the October 2026 guide defaults to adviser name, email and address.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A statute, regulation or sponsor legal opinion requiring fund-name-only remittance."
+ },
+ {
+  "outline_id": "DAF-05.03.01.04",
+  "governing": "R-MIS-025-F02",
+  "governing_note": "Sponsor-published unrestricted shares by grant count: 63-74% at three sponsors (2020-2025 reports). By dollars the one publishing sponsor reports about half (R-MIS-293-F06).",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Grant-level purpose data from sponsors, by dollars."
+ },
+ {
+  "outline_id": "DAF-05.03.02.01",
+  "governing": "R-MIS-208-F01",
+  "governing_note": "Vendor developer documentation (v2026-04-01): the anonymity flag governs only the sponsor's grant letter; the vendor separately pulls donor name, email, phone and address for the nonprofit-facing record.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An end-to-end product test of an anonymous grant; vendor confirmation of what the nonprofit sees."
+ },
+ {
+  "outline_id": "DAF-05.03.03.01",
+  "governing": "R-MIS-101-F01",
+  "governing_note": "No open multi-sponsor grant-request standard was found: one widget is closed, with three sponsors and no public specification; the checkout vendor's sponsor guide is documented but vendor-governed.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A published specification adopted by two or more unaffiliated sponsors."
+ },
+ {
+  "outline_id": "DAF-05.03.03.02",
+  "governing": "R-MIS-116-F01",
+  "governing_note": "Donate-page scan, 2026-11-15, of the most DAF-funded charities: checkout option on 25 of 182 pages (13.7%), a second widget on 3 (1.6%); 36% display the EIN (R-MIS-116-F03).",
+  "evidence_basis": "web-observation",
+  "would_change": "A rescan with rendered checkout flows; a random sample of charities."
+ },
+ {
+  "outline_id": "DAF-05.04.01.01",
+  "governing": "R-MIS-231-F06",
+  "governing_note": "No sponsor is publicly documented as live on the vendor's provider-side API; volume runs through a 'compatible flow' in which the donor authenticates with sponsor credentials (vendor docs v2026-04-01).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor or vendor statement naming a live integration; a product test."
+ },
+ {
+  "outline_id": "DAF-05.04.01.02",
+  "governing": "R-MIS-181-F05",
+  "governing_note": "List price per $1,000 gift (2026 pages): checkout rail $29 at default terms against $29.30 for a card payment; $39-$48.50 on four platforms; $0 on three routes.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Realised fee mix by platform; share of card fees covered by donors; a time study of staff handling."
+ },
+ {
+  "outline_id": "DAF-05.04.01.03",
+  "governing": "R-MIS-213-F06",
+  "governing_note": "The vendor says subscriptions with free volume were '80% of usage in the past year'; its published pricing shows no fee-free tier. Electronic shares of 92-98% are also vendor-published (R-MIS-209-F07).",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Audited or filed volume by fee regime and payment method."
+ },
+ {
+  "outline_id": "DAF-05.04.02.01",
+  "governing": "R-MIS-201-F04",
+  "governing_note": "Six of the top 20 sponsors (about $84bn of FY2024 DAF assets) have explicit contractual limits on automated or third-party access; terms read November 2026. Home item DAF-06.02.02.01.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Terms of the sponsors not read; evidence of enforcement or waiver."
+ },
+ {
+  "outline_id": "DAF-05.04.02.02",
+  "governing": "R-MIS-207-F01",
+  "governing_note": "Three digital operators' terms place loss from unauthorised use on the user; issued donations are irreversible; the checkout vendor's liability is capped at US$1,000. National sponsors: R-MIS-235-F02.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor or intermediary reimbursing such a loss; a court ruling on these clauses."
+ },
+ {
+  "outline_id": "DAF-05.04.02.03",
+  "governing": "R-MIS-182-F06",
+  "governing_note": "Two sponsors' agreements (May 2025; 2025-09-17) prohibit giving credentials to third-party grant services; the vendor's help centre says its default flow passes donor credentials through.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An executed sponsor-vendor agreement; a product test at either sponsor."
+ },
+ {
+  "outline_id": "DAF-05.04.03.01",
+  "governing": "R-MIS-145-F01",
+  "governing_note": "Published processor terms: one pays unenrolled charities by cheque only once donations reach $100 and sweeps balances of $20+ about yearly; void windows run 120-180 days (R-MIS-145-F05).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Processor payment-timing data; revised fee schedules."
+ },
+ {
+  "outline_id": "DAF-05.04.03.02",
+  "governing": "R-MIS-228-F01",
+  "governing_note": "Sponsors and their payout rails charge nonprofits nothing to receive a grant; intermediaries charge (one processor 2.99% capped at $500 plus cheque fees; the checkout rail 2.9% by default).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor schedule charging recipients; realised processor fees from filings."
+ },
+ {
+  "outline_id": "DAF-05.04.03.03",
+  "governing": "R-MIS-229-F08",
+  "governing_note": "Published terms show workplace intermediaries deducting fees and batching payments; in the complaints corpus delay is 10 of 28 nonprofit records, concentrated at those intermediaries (R-MIS-095-F07). Venue-driven sample.",
+  "evidence_basis": "web-observation",
+  "would_change": "Sponsor and processor payment-timing data; a representative recipient survey."
+ },
+ {
+  "outline_id": "DAF-05.05.01.01",
+  "governing": "R-MIS-018-F04",
+  "governing_note": "Foreign grants (Part IX line 3) are 3.1% of the extended base and 2.4% at the top 50 (FY2023-24, DAF-weighted); 1.957% top-50 FY2024 (R-MIS-142-F04); 4.74% traced through intermediaries (R-MIS-106-F07).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "DAF-only foreign grant lines; intermediaries' foreign grants by source of funds."
+ },
+ {
+  "outline_id": "DAF-05.05.01.02",
+  "governing": "R-MIS-143-F06",
+  "governing_note": "One sponsor only: at most $134.9m (18.2%) of its FY2023-24 foreign grants went through its London disregarded entity; grants to related organisations are $0 as filed on Schedule R.",
+  "evidence_basis": "filed-document",
+  "would_change": "The sponsor's explanation; IRS guidance on Schedule R for disregarded entities; a second sponsor's case."
+ },
+ {
+  "outline_id": "DAF-05.05.02.01",
+  "governing": "R-MIS-035-F02",
+  "governing_note": "Recipients outside the master file, by dollars: LLC subsidiaries/disregarded entities 38.6% ($1,610.7m; four LLCs $1,594.0m). By count the largest bucket is 14,772 religious-pattern identifiers ($1,348.4m). Top-50 sponsors, FY2023-24.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "IRS confirmation of church and subordinate status; results excluding one donor's LLCs."
+ },
+ {
+  "outline_id": "DAF-05.05.02.02",
+  "governing": "R-MIS-141-F01",
+  "governing_note": "Of 2,790 top-50 sponsor Schedule I lines ($1,824.8m) to 347 fiscal-sponsor host identifiers, 2,440 use the host's own name; 122 ($23.54m) carry a project-like name.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsor grant-purpose fields naming the project; a complete host list."
+ },
+ {
+  "outline_id": "DAF-05.05.03.01",
+  "governing": "R-AIN-060-F04",
+  "governing_note": "Fuzzy sanctions screening of 149,950 distinct recipient names: 2,106 alerts at threshold 0.88 and 218 at 0.92; one token-coverage rule removes 81-84%. No alert adjudicated.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Adjudication of the alerts; a recall test on transliterated names."
+ },
+ {
+  "outline_id": "DAF-05.05.03.02",
+  "governing": "R-MIS-136-F06",
+  "governing_note": "No OFAC civil penalty or finding of violation from 2021 to 2026 year to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A penalty, criminal case or non-public settlement naming a charity or giving platform."
+ },
+ {
+  "outline_id": "DAF-05.05.03.03",
+  "governing": "R-CDP-003-F03",
+  "governing_note": "The federal Consolidated Screening List combines 11 US lists (26,339 rows, daily file); screening against the OFAC list alone omits the others. Legal relevance to grants is open.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Counsel's view or regulator guidance on which lists apply to charitable grants."
+ },
+ {
+  "outline_id": "DAF-05.05.03.04",
+  "governing": "R-AIN-061-F06",
+  "governing_note": "A 2017 study (n=305) reported that two-thirds of US nonprofits working abroad had financial-access problems; no source read attributes a case to a DAF sponsor.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A post-2021 survey; a documented de-risking or over-screening case at a DAF sponsor."
+ },
+ {
+  "outline_id": "DAF-05.06.01.01",
+  "governing": "R-ROOT-032-F03",
+  "governing_note": "Research reasoning, not measurement: the recipient may bear reconciliation cost while the sponsor or processor holds the data needed to solve it. No traced finding measures staff time.",
+  "evidence_basis": "editorial",
+  "would_change": "A time study of DAF grant reconciliation at one or more nonprofits."
+ },
+ {
+  "outline_id": "DAF-05.06.01.02",
+  "governing": "R-MIS-224-F06",
+  "governing_note": "Modelled all-in nonprofit cost per $1,000 DAF grant: about $1.2-$2.4 on electronic sponsor rails, $5-$8 for paper cheques, about $32 for the checkout rail at default terms.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured handling minutes per grant by rail; realised fees."
+ },
+ {
+  "outline_id": "DAF-05.06.02.01",
+  "governing": "R-MIS-228-F02",
+  "governing_note": "Every electronic grant rail read falls back to a mailed cheque when the charity is not enrolled or does not claim in time (five business days to 14 days by rail).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Enrolment rates by sponsor; the share of grants falling back to cheque."
+ },
+ {
+  "outline_id": "DAF-05.06.02.02",
+  "governing": "R-CAD-008-F03",
+  "governing_note": "One rail requires the recipient to receive into the vendor's deposit account ('you cannot bring your own bank account') and reconcile there (vendor help centre).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A change in the rail's terms; a product test of an unclaimed payment."
+ },
+ {
+  "outline_id": "DAF-05.06.02.03",
+  "governing": "R-MIS-044-F03",
+  "governing_note": "Pledge payments: of the top-30 university and medical gift offices, 2 follow the IRS notice, 8 forbid or book as non-binding and 20 are unknown; the top-15 sponsors are also split.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Final rules on pledges; policies of the 20 gift offices not found."
+ },
+ {
+  "outline_id": "DAF-05.07.01.01",
+  "governing": "R-CAD-010-F01",
+  "governing_note": "Press-reported: a private foundation lost a $1m grant payment (2023) and a non-DAF nonprofit a $650,000 wire (2020), both by bank-detail substitution; plus one federal alert.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A disclosed diversion at a DAF sponsor; court or insurer loss data."
+ },
+ {
+  "outline_id": "DAF-05.07.01.02",
+  "governing": "R-MIS-233-F04",
+  "governing_note": "Across 5,272 returns of 1,512 DAF sponsors (FY2022-25), the diversion question (Part VI line 5) was answered Yes on 7 returns (0.13%); three are payment redirection (R-MIS-074-F08).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Insurer, bank or law-enforcement loss data; later returns."
+ },
+ {
+  "outline_id": "DAF-05.07.01.03",
+  "governing": "R-CAD-010-F03",
+  "governing_note": "FinCEN counted 15,417 mail-theft cheque-fraud reports totalling more than $688m in six months, across all sectors.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Cheque-fraud loss data specific to charities or grant payments."
+ },
+ {
+  "outline_id": "DAF-05.07.01.04",
+  "governing": "R-MIS-210-F01",
+  "governing_note": "No DAF sponsor publishes a mandatory callback before every bank-detail change; one publishes a discretionary call plus documentary checks. Absence from public documents, not proof of practice.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sponsors' internal payment-control procedures or assurance reports."
+ },
+ {
+  "outline_id": "DAF-05.07.02.01",
+  "governing": "R-MIS-233-F08",
+  "governing_note": "Press-reported from the creditor schedule (D. Del. 25-12246; Chapter 7 from 2026-04-28): more than $29m owed to about 3,200 nonprofits; assets sold for $400,000.",
+  "evidence_basis": "secondary-report",
+  "would_change": "The docket's creditor schedule; any ruling on title to donations."
+ },
+ {
+  "outline_id": "DAF-05.07.02.02",
+  "governing": "R-MIS-233-F09",
+  "governing_note": "Research inference from press-reported cases: operator insolvency with commingled donations ($29m+ in one case) exceeds disclosed external-fraud losses ($316,184 the largest filed line).",
+  "evidence_basis": "secondary-report",
+  "would_change": "Adjudicated outcomes; a loss of either kind at a DAF sponsor."
+ },
+ {
+  "outline_id": "DAF-05.07.03.01",
+  "governing": "R-CAD-008-F06",
+  "governing_note": "Nacha fraud-monitoring Phase 2, effective 19 June 2026: Originators, third-party service providers and Third-Party Senders must run risk-based processes to identify entries authorised under false pretences.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Nacha guidance on grant payments; counsel's reading of a sponsor's role under the rules."
+ }
+]

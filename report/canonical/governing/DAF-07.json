@@ -1,0 +1,268 @@
+[
+ {
+  "outline_id": "DAF-07.01.01.01",
+  "governing": "R-MIS-098-F01",
+  "governing_note": "34 of the top-100 community foundations publish a 2021+ schedule (43.0% of top-100 CF DAF assets): median effective admin fee 100 bps at $100k, 100 at $1m, 67 at $10m; 1.7x nationals at $100k (R-MIS-098-F02).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Schedules or realised fees for the 66 non-publishers."
+ },
+ {
+  "outline_id": "DAF-07.01.01.02",
+  "governing": "R-MIS-154-F01",
+  "governing_note": "After three refreshed schedules (n=37, 46.1% of top-100 CF DAF assets) medians remain 100/100/67.2 bps at $100k/$1m/$10m.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Archived 2021 schedules for the same foundations."
+ },
+ {
+  "outline_id": "DAF-07.01.02.01",
+  "governing": "R-MIS-182-F01",
+  "governing_note": "At a $250k balance, self-directed all-in annual cost with each sponsor's typical pool runs 0.26% to 2.13% across seven sponsors (published fee schedules and pool expense ratios, 2024-26).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Asset-weighted actual pool allocations by sponsor."
+ },
+ {
+  "outline_id": "DAF-07.01.02.02",
+  "governing": "R-MIS-179-F01",
+  "governing_note": "None of four sponsors in scope publishes a numeric cap on adviser fees for adviser-managed accounts; one comparison sponsor publishes a 1% cap (programme documents 2023-2026).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Adviser fees actually charged inside DAF accounts."
+ },
+ {
+  "outline_id": "DAF-07.01.02.03",
+  "governing": "R-MIS-192-F02",
+  "governing_note": "One sponsor's returns: investment-management fees are 0.40-0.46% of average assets (TY2022-24); if fee-charging accounts pay 1.00% they hold about 46% of assets, at 0.75% about 62%.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Account-level adviser fee data; fees charged outside the return."
+ },
+ {
+  "outline_id": "DAF-07.01.03.01",
+  "governing": "R-MIS-026-F05",
+  "governing_note": "Audited fee revenue over average Schedule D DAF assets, FY2023-24: 22.9-23.4 bps (against a 0.60% first tier), 38.7-43.7 bps and 42.2-42.7 bps at the three comparable sponsors.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Audited fee disclosure by more sponsors; fee revenue by balance tier."
+ },
+ {
+  "outline_id": "DAF-07.02.01.01",
+  "governing": "R-MIS-126-F04",
+  "governing_note": "Programme-service revenue is $0 at all 15 affiliated-commercial sponsors; labelled fee lines cover 2.7-13.5% of operating cost by group (Form 990 Part VIII).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A return line or audited note separating DAF fee income."
+ },
+ {
+  "outline_id": "DAF-07.02.01.02",
+  "governing": "",
+  "governing_note": "Cross-reference: home item DAF-02.03.03.02. Closest traced finding: R-MIS-125-F01 (10 of 12 affiliated-commercial top-50 sponsors report no paid top officer, TY2024).",
+  "evidence_basis": "editorial",
+  "would_change": "Parent-firm pay disclosure for sponsor officers."
+ },
+ {
+  "outline_id": "DAF-07.02.01.03",
+  "governing": "R-ROOT-009-F01",
+  "governing_note": "One national's 0.60% base fee is embedded in investment income (audited statements FY2025, Note 7), so comparing return expense totals across business models understates fee layers.",
+  "evidence_basis": "filed-document",
+  "would_change": "Audited fee and affiliate-cost disclosure on a common basis."
+ },
+ {
+  "outline_id": "DAF-07.02.02.01",
+  "governing": "R-MIS-125-F07",
+  "governing_note": "Adding back service and trustee fees that replace payroll, affiliated-commercial sponsors' cost ranges 2-51 bps of DAF assets; the labour share inside the fees is unknown.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Affiliates' cost of serving the sponsor; executed services agreements."
+ },
+ {
+  "outline_id": "DAF-07.02.02.02",
+  "governing": "R-COM-015-F02",
+  "governing_note": "Traced finding gives the 7 bps platform fee paid by donors and advisory fees up to 1.00%, not the title's $14.9m and $4.2m return lines ($14.93m is in R-MIS-332-F02, traced elsewhere).",
+  "evidence_basis": "filed-document",
+  "would_change": "The FY2024 return's contractor and adviser lines traced to this item; the wealth firm's fee disclosure."
+ },
+ {
+  "outline_id": "DAF-07.02.03.01",
+  "governing": "R-MIS-126-F01",
+  "governing_note": "At national sponsors DAF assets are 99-100% of net assets; several show zero or negative non-DAF net assets (one -$93m). 78 of 96 stripped 'deficits' are mechanical (R-MIS-126-F11).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Audited statements showing unrestricted operating reserves."
+ },
+ {
+  "outline_id": "DAF-07.02.03.02",
+  "governing": "R-MIS-126-F09",
+  "governing_note": "TY2024 non-DAF net assets in months of operating cost among nationals: from 63.2 months to -86.8 months.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Reserves and parent support agreements that are not on the return."
+ },
+ {
+  "outline_id": "DAF-07.02.04.01",
+  "governing": "R-MIS-127-F02",
+  "governing_note": "One sponsor accounts for $20.3m of the affiliated group's $21.7m of reported advertising (TY2021-24); the largest sponsor reports $0 on line 12 every year.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Affiliate marketing spend attributable to the DAF programme."
+ },
+ {
+  "outline_id": "DAF-07.02.04.02",
+  "governing": "R-MIS-127-F09",
+  "governing_note": "Returns: one digital sponsor books a 'platform fee' of $507k-$653k with no payee named; another's membership fees go to the platform company; a third reports $5.2m-$18.6m a year of professional fundraising.",
+  "evidence_basis": "filed-document",
+  "would_change": "The platform companies' acquisition spend."
+ },
+ {
+  "outline_id": "DAF-07.03.01.01",
+  "governing": "R-MIS-125-F03",
+  "governing_note": "Staff cost (Part IX lines 5-10): 78.7 bps of DAF assets pooled at community foundations, 5.6-8.6 at three self-staffed nationals, 2.9 at affiliated-commercial (78.7/2.9 = 27x). The 15.0 figure is a re-check (R-MIS-268-F08).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "DAF-only staff cost at community foundations; affiliate staff cost."
+ },
+ {
+  "outline_id": "DAF-07.03.01.02",
+  "governing": "R-MIS-324-F06",
+  "governing_note": "CON-038: the re-computed elasticities govern: community-foundation operating cost 0.636 on DAF assets (0.556 full universe). Whole-foundation result: 0.78 on total assets, DAF terms 0.03 (R-MIS-083-F02).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A panel regression on DAF-only cost; FY2025 returns."
+ },
+ {
+  "outline_id": "DAF-07.03.01.03",
+  "governing": "R-COM-047-F05",
+  "governing_note": "Large nationals that run operations in-house spend about 14-27 bps of assets excluding investment fees (lowest 13.6 bps); return operating cost over DAF assets.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Cost borne by affiliates; in-fund expenses."
+ },
+ {
+  "outline_id": "DAF-07.03.01.04",
+  "governing": "R-MIS-243-F01",
+  "governing_note": "FY2024 sponsor operating cost allocated to DAFs: $2.14bn or 67 bps of DAF assets by asset share; $2.83bn or 89 bps by grant share (5,272 returns re-read).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Measured DAF cost at sponsors; affiliate-borne cost; audited grant counts."
+ },
+ {
+  "outline_id": "DAF-07.03.02.01",
+  "governing": "R-MIS-083-F04",
+  "governing_note": "Fourteen of the top 50 sponsors report zero employees with documented affiliate staffing (Form 990 Part I line 5). Home statement: DAF-02.03.03.02.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "TY2025 returns; staffing documents for the fifteenth sponsor."
+ },
+ {
+  "outline_id": "DAF-07.03.02.02",
+  "governing": "R-MIS-232-F06",
+  "governing_note": "Median loaded labour cost $38.87 an hour across 898 staffed sponsors (IQR $26.84-$52.91); $57.35 at $250m-$1bn, $73.28 at $1-10bn and $60.05 above $10bn of DAF assets.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Payroll by role for grant-processing staff."
+ },
+ {
+  "outline_id": "DAF-07.03.03.01",
+  "governing": "R-ROOT-028-F01",
+  "governing_note": "Negative search as of 2026-11-12: no published per-grant exception frequencies, reviewer minutes, labour cost, appeal rates or error costs for DAF grant review.",
+  "evidence_basis": "web-observation",
+  "would_change": "A time study at one sponsor."
+ },
+ {
+  "outline_id": "DAF-07.04.01.01",
+  "governing": "R-COM-047-F01",
+  "governing_note": "Fully staffed outsourced administration is observed at about 15-40 bps of average assets, or about $390-$815 per account-year (return contractor lines over Schedule D averages; four contracts).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "An executed administration contract with scope and price."
+ },
+ {
+  "outline_id": "DAF-07.04.01.02",
+  "governing": "R-COM-047-F01",
+  "governing_note": "Same four contracts: $390-$815 per account-year and 15-40 bps. The title's 1.9x, 2.2x and 4.6x ratios are derived, not stated; the finding's 'more stable' wording is not adopted.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "More contract observations with account counts."
+ },
+ {
+  "outline_id": "DAF-07.04.01.03",
+  "governing": "R-MIS-332-F02",
+  "governing_note": "Form 990 Part VII-B, CY2024: a related sponsor paid the administrator $19,225,546 and a wealth-firm programme paid it $14,930,249.",
+  "evidence_basis": "filed-document",
+  "would_change": "The contracts behind the lines; FY2025 returns."
+ },
+ {
+  "outline_id": "DAF-07.04.02.01",
+  "governing": "R-COM-047-F04",
+  "governing_note": "Software-only licences observed at about 0.5-9 bps of assets ($34-$611 per account); small clients pay an apparent flat floor of about $120k-$175k a year (return software lines).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Price lists or contracts below the $100,000 reporting floor."
+ },
+ {
+  "outline_id": "DAF-07.04.02.02",
+  "governing": "R-COM-041-F01",
+  "governing_note": "Mid-size community foundations ($200m-$5bn of DAF assets) report paying platform vendors $151k-$416k a year (TY2023-24 contractor lines); outside IT firms $120k-$410k (R-COM-041-F02).",
+  "evidence_basis": "filed-document",
+  "would_change": "Contracts showing scope; payments below the reporting floor."
+ },
+ {
+  "outline_id": "DAF-07.04.03.01",
+  "governing": "R-MIS-233-F01",
+  "governing_note": "The pass-through charity's Form 990 Part VII-B: $45.97m (year to March 2024) and $54.45m (year to March 2025) paid to the platform, 2.56% of grants paid in the latest year.",
+  "evidence_basis": "filed-document",
+  "would_change": "The following year's return; the services agreement."
+ },
+ {
+  "outline_id": "DAF-07.04.03.02",
+  "governing": "R-MIS-233-F02",
+  "governing_note": "Processor non-grant cost: about 0.6-1.7% of grants where a payments or software parent owns it; 2.3-10% at independent foundations renting a platform (latest returns).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Like-for-like sponsor grant-processing cost; realised processor fees."
+ },
+ {
+  "outline_id": "DAF-07.05.01.01",
+  "governing": "R-MIS-083-F02",
+  "governing_note": "Measured part: community-foundation cost follows total assets (elasticity 0.78); DAF terms fall to 0.03. That cost follows accounts and grants is a model premise (R-COM-051-F03), not measured.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Activity-based costing at one administrator."
+ },
+ {
+  "outline_id": "DAF-07.05.01.02",
+  "governing": "R-COM-048-F02",
+  "governing_note": "Sponsors averaging under $10k per account hold 61% of reported DAF accounts and 0.1% of assets (Schedule D account counts and values).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Reclassification of processor accounts on later returns."
+ },
+ {
+  "outline_id": "DAF-07.05.01.03",
+  "governing": "R-CDP-016-F06",
+  "governing_note": "Model output: basis-point-priced administration fails at average balances near about $141k and at fees of 10 bps or less. The filing-derived means ($97,680; $124,808) are in no traced finding.",
+  "evidence_basis": "model-estimate",
+  "would_change": "An operator's actual cost per account; the mean-balance finding traced to this item."
+ },
+ {
+  "outline_id": "DAF-07.05.02.01",
+  "governing": "R-COM-007-F02",
+  "governing_note": "Model output: labour at 50.7 minutes is about $55 of $877 revenue per account-year; break-even moves only from $0.98bn to $0.92bn at zero human minutes; fixed control and engineering cost sets the floor.",
+  "evidence_basis": "model-estimate",
+  "would_change": "An operator's audited fixed-cost base."
+ },
+ {
+  "outline_id": "DAF-07.05.02.02",
+  "governing": "R-COM-012-F04",
+  "governing_note": "One model: break-even at 20 bps, five sponsors, $250k balance, $1.05bn-$2.03bn by design. No model governs (CON-014, CON-027); the $0.33bn model is traced only as contradicting.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A line-by-line reconciliation of the models; an operator's actual costs."
+ },
+ {
+  "outline_id": "DAF-07.05.03.01",
+  "governing": "R-CDP-011-F04",
+  "governing_note": "Model output: AI on residual exceptions is about $11 of about $194 saved per account-year (about 6%); another model has AI alone cutting 260 minutes to 124 (R-COM-050-F01). Order-dependent.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured minutes under each change applied in a fixed order."
+ },
+ {
+  "outline_id": "DAF-07.05.03.02",
+  "governing": "R-COM-007-F02",
+  "governing_note": "Model output: zero human minutes lowers break-even assets only from $0.98bn to $0.92bn. That incumbents would keep the saving as margin is analyst expectation (R-COM-018-F02).",
+  "evidence_basis": "model-estimate",
+  "would_change": "Observed incumbent price changes after automation."
+ },
+ {
+  "outline_id": "DAF-07.05.03.03",
+  "governing": "R-ZBE-021-F03",
+  "governing_note": "CON-016: the comparison re-check governs: the model 'does not suggest an order-of-magnitude AI-native cost advantage over a well-run incumbent'; modelled gap about $11-71 per account-year (R-CAC-014-F05).",
+  "evidence_basis": "model-estimate",
+  "would_change": "A measured incumbent cost per account."
+ },
+ {
+  "outline_id": "DAF-07.05.03.04",
+  "governing": "R-CAC-011-F10",
+  "governing_note": "Model output: licensing moves about 53 residual minutes to the sponsor at 1.4x (about 74 minutes); system cost $197 against $167 per account under full administration.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured sponsor-side minutes under a licence."
+ }
+]

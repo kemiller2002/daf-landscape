@@ -18,7 +18,7 @@ let repoPath (relative: string) = Path.Combine(repoRoot, relative)
 
 /// Parse CSV text into rows of fields. Handles quoted fields, doubled quotes and embedded newlines.
 let parseCsv (text: string) : string list list =
-    let text = if text.StartsWith "﻿" then text.Substring 1 else text
+    let text = if text.Length > 0 && int text.[0] = 0xFEFF then text.Substring 1 else text
     let rec go (i: int) (inQuotes: bool) (field: StringBuilder) (row: string list) (rows: string list list) =
         if i >= text.Length then
             let row' = field.ToString() :: row

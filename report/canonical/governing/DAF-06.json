@@ -1,0 +1,352 @@
+[
+ {
+  "outline_id": "DAF-06.01.01.01",
+  "governing": "R-CDP-008-F08",
+  "governing_note": "Large national or faith sponsors have built or bought their own platforms (public announcements). No traced finding states that smaller sponsors buy packaged portals.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A census of portals at sponsors below the top 50."
+ },
+ {
+  "outline_id": "DAF-06.01.01.02",
+  "governing": "R-MIS-184-F01",
+  "governing_note": "Two wealth-firm programmes run on one vendor's portals (hosts, stylesheet, vendor mailboxes, identical terms); one return lists the vendor at $14.93m (CY2024). Shared codebase, ledger or operations not verified.",
+  "evidence_basis": "web-observation",
+  "would_change": "An executed contract or vendor confirmation of architecture."
+ },
+ {
+  "outline_id": "DAF-06.01.02.01",
+  "governing": "R-MIS-213-F01",
+  "governing_note": "TY2024 Form 990 Part VII-B (top-five contractors over $100,000): core-platform payments of $118k-$498k a year across 18 sponsor relationships, median about $218k.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Executed platform contracts; payments below the $100,000 reporting floor."
+ },
+ {
+  "outline_id": "DAF-06.01.02.02",
+  "governing": "R-MIS-243-F04",
+  "governing_note": "FY2024 Part IX line 14, positive values only: median community-foundation IT spend $17k under $10m of DAF assets, rising to $1.28m at $1-10bn. Blank-as-zero series: $81 (R-COM-037-F02, n=796).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "IT spend from audited statements; confirmation that blank lines mean zero."
+ },
+ {
+  "outline_id": "DAF-06.01.03.01",
+  "governing": "R-COM-047-F10",
+  "governing_note": "Search log: no executed DAF servicing contract, minimum, implementation fee or termination price is public; no procurement record or board minute disclosing a contract price was found.",
+  "evidence_basis": "web-observation",
+  "would_change": "An executed administration contract or a public tender."
+ },
+ {
+  "outline_id": "DAF-06.01.03.02",
+  "governing": "R-COM-029-F07",
+  "governing_note": "Research inference: no public request for proposals for DAF administration software appeared in 2024-26 and no analyst covers the platforms; selection runs through migrations and referral. Cause not established.",
+  "evidence_basis": "editorial",
+  "would_change": "Buyer interviews or procurement records showing how vendors were chosen."
+ },
+ {
+  "outline_id": "DAF-06.02.01.01",
+  "governing": "R-AIN-037-F02",
+  "governing_note": "Three large custodians publish no readable API reference (documentation gated behind relationship or login); daily files and batch are the documented integration path. Pages read November 2026.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Access to the gated integrator documentation."
+ },
+ {
+  "outline_id": "DAF-06.02.01.02",
+  "governing": "R-MIS-231-F06",
+  "governing_note": "No sponsor is publicly documented as live on the checkout vendor's provider-side API (vendor docs v2026-04-01; changelog 2026-05-08; help centre).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor or vendor announcement naming a live provider integration."
+ },
+ {
+  "outline_id": "DAF-06.02.01.03",
+  "governing": "R-MIS-195-F01",
+  "governing_note": "One sponsor has a named feed in a public adviser-system directory (one entry among 406 portfolio feeds; none among about 110 partners elsewhere). Custodian feed codes: R-MIS-208-F04.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Directory updates; sponsors' private feed agreements."
+ },
+ {
+  "outline_id": "DAF-06.02.02.01",
+  "governing": "R-MIS-201-F04",
+  "governing_note": "Six of the top 20 sponsors (about $84bn, FY2024) contractually limit automated or third-party access; four of the top 10 (R-MIS-235-F01). A re-check records at least one document read for 18 of 20.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Terms for sponsors unread or read only on old text."
+ },
+ {
+  "outline_id": "DAF-06.02.02.02",
+  "governing": "R-MIS-204-F01",
+  "governing_note": "No top-20 sponsor document read names a software service as an appointable party; delegated access appoints a person or at most an advisory firm, with their own credentials.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's terms or form admitting a software agent."
+ },
+ {
+  "outline_id": "DAF-06.02.02.03",
+  "governing": "R-MIS-231-F08",
+  "governing_note": "One vendor's public standard terms expressly ban third-party products from initiating grants; this and other vendors' restrictions can be overridden by an order form or statement of work. Public templates only.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Executed order forms."
+ },
+ {
+  "outline_id": "DAF-06.02.03.01",
+  "governing": "R-MIS-205-F01",
+  "governing_note": "Eight third-party wrappers expose one digital sponsor's money-moving API; at least five document a write action; each stores the donor's key; no key scopes, expiry or spend limit are documented (read 2026-11-15).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A product test; the sponsor's statement of undocumented controls."
+ },
+ {
+  "outline_id": "DAF-06.02.03.02",
+  "governing": "R-MIS-207-F03",
+  "governing_note": "One platform documents a registered OAuth client validated before production, or a separate partner key; its published scopes are data scopes only and none narrows grant submission.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A product test of client registration and scopes."
+ },
+ {
+  "outline_id": "DAF-06.03.01.01",
+  "governing": "R-MIS-215-F05",
+  "governing_note": "One national sponsor's tutorial (dated 2026-03) documents donor-side Excel export of grant activity, issued grants and contributions; the same export code appears in another programme's bundles, not confirmed enabled.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A logged-in product test at the top-ten sponsors."
+ },
+ {
+  "outline_id": "DAF-06.03.01.02",
+  "governing": "R-COM-039-F03",
+  "governing_note": "No public export schema exists for five named DAF platforms; no top-10 sponsor offers a donor-facing machine-readable export beyond grants paid (repository platform audit).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Vendor export documentation released under contract."
+ },
+ {
+  "outline_id": "DAF-06.03.02.01",
+  "governing": "R-MIS-236-F01",
+  "governing_note": "None of eight sponsors reviewed publishes an outbound DAF-to-DAF transfer procedure or a history-export right (programme documents).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sponsors' internal transfer procedures; documents of sponsors not reviewed."
+ },
+ {
+  "outline_id": "DAF-06.03.02.02",
+  "governing": "R-MIS-236-F06",
+  "governing_note": "One sponsor's FY2022 Schedule I (amended return) shows $271.4m of noncash transfers to another sponsor; published terms are silent on in-kind transfers.",
+  "evidence_basis": "filed-document",
+  "would_change": "Sponsor transfer policies; counts of in-kind transfers across sponsors."
+ },
+ {
+  "outline_id": "DAF-06.03.03.01",
+  "governing": "R-CAD-012-F02",
+  "governing_note": "No rule obliges a platform vendor or sponsor to export on any clock; there is no central utility or standard format; sponsor-to-sponsor transfers are discretionary grants. Comparators: R-CAD-012-F01.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "A regulation, industry rule or contract standard imposing a transfer clock."
+ },
+ {
+  "outline_id": "DAF-06.03.03.02",
+  "governing": "R-MIS-220-F01",
+  "governing_note": "Public vendor contract templates give sponsors ownership of their data but no API right or right to connect a third-party layer; live access requires vendor consent.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Executed contracts; a measured breakdown of one migration's cost."
+ },
+ {
+  "outline_id": "DAF-06.03.03.03",
+  "governing": "R-CAD-012-F07",
+  "governing_note": "Regulatory analogues read: retirement-plan blackout notice (29 CFR 2520.101-3), successor W-2 procedure (Rev. Proc. 2004-53), health-record export (45 CFR 170.315(b)(10)). None caps exit fees.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A DAF-specific rule or model contract clause on transition."
+ },
+ {
+  "outline_id": "DAF-06.04.01.01",
+  "governing": "R-MIS-183-F01",
+  "governing_note": "None of 13 vendors publishes a scoped SOC report: five state a SOC 2 Type 2 without period or scope, three rest on marketing claims, five show no claim (pages read 2026-11-14).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A SOC report obtained on request."
+ },
+ {
+  "outline_id": "DAF-06.04.01.02",
+  "governing": "R-ROOT-073-F02",
+  "governing_note": "The Type II and Type I statements sit in the administrator's own boilerplate within sponsor-hosted joint releases; they are claims about the administrator, not sponsor attestations. Report type unknown (CON-010).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The sponsor's own assurance report or statement."
+ },
+ {
+  "outline_id": "DAF-06.04.02.01",
+  "governing": "R-AIN-061-F05",
+  "governing_note": "US interagency model-risk guidance was replaced on 2026-04-17 (OCC Bulletin 2026-13) and places generative and agentic AI outside its scope; it binds banks, not charities.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "The second agency's primary text; guidance addressed to charities."
+ },
+ {
+  "outline_id": "DAF-06.04.02.02",
+  "governing": "R-CAC-031-F01",
+  "governing_note": "OCC, Federal Reserve, FDIC and NCUA proposed third-party risk guidance on 2026-09-11 (91 FR 58536; comments due 2026-11-16). R-CAC-006-F11 gives 2026-09-15.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "The Federal Register notice re-read for its date; final guidance."
+ },
+ {
+  "outline_id": "DAF-06.04.02.03",
+  "governing": "R-AIN-043-F06",
+  "governing_note": "Desk reading (Federal Register check 2026-11-20): no federal AI statute governs sponsor decisions; one state's automated-decision law, effective 2027-01-01, likely does not reach grants to organisations. Status disputed (CON-047).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "The state statute text; counsel's opinion."
+ },
+ {
+  "outline_id": "DAF-06.04.02.04",
+  "governing": "R-CAD-014-F03",
+  "governing_note": "Desk reading in one commissioning-party document: the federal safeguards rule probably does not bind a 501(c)(3) sponsor directly; six states' privacy laws cover nonprofits.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's analysis of each rule for sponsor, affiliate and vendor."
+ },
+ {
+  "outline_id": "DAF-06.04.02.05",
+  "governing": "R-MIS-015-F06",
+  "governing_note": "No breach-register entry in Massachusetts (13,760 rows, 2021-2026) or Vermont (570 rows; 2,463 archived titles) names a charitable or DAF entity. Vendor-case penalties sum to $59.25m (R-MIS-118-F05).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Breach notices describing affected systems; other states' registers."
+ },
+ {
+  "outline_id": "DAF-06.04.02.06",
+  "governing": "R-CAC-008-F03",
+  "governing_note": "One ledger vendor's trust page states daily backups, a 24-hour recovery point and an 8-hour recovery time. Vendor's own claim; continuity elsewhere was not researched.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Sponsor or vendor continuity plans and test results."
+ },
+ {
+  "outline_id": "DAF-06.05.01.01",
+  "governing": "R-MIS-097-F02",
+  "governing_note": "Vendor documents: two products can move DAF money through AI, both donor-side with sponsor approval downstream; of 30 products catalogued none completes a money-moving action without documented approval (R-MIS-097-F01). None tested.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Product tests; sponsor approval logs."
+ },
+ {
+  "outline_id": "DAF-06.05.01.02",
+  "governing": "R-MIS-097-F03",
+  "governing_note": "Public pages of the large platforms and sponsors show no generative or agentic AI in approval or money movement; one sponsor's assistant is site search (pages read November 2026).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Vendor or sponsor disclosure of AI in production workflows."
+ },
+ {
+  "outline_id": "DAF-06.05.01.03",
+  "governing": "R-MIS-149-F01",
+  "governing_note": "Among the 13 of 20 entities whose first-party pages could be read (page reads and sitemap term scans, 2026-11-19), none documents AI in grant approval, eligibility or money movement.",
+  "evidence_basis": "web-observation",
+  "would_change": "Readable pages for the other seven; internal process documents."
+ },
+ {
+  "outline_id": "DAF-06.05.02.01",
+  "governing": "R-MIS-148-F01",
+  "governing_note": "Published field studies: customer-support AI about 9-15% per case; general tool users about 3-5.4% of work hours. None is from DAF operations.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A field study in grant or charity-eligibility operations."
+ },
+ {
+  "outline_id": "DAF-06.05.02.02",
+  "governing": "R-MIS-133-F04",
+  "governing_note": "Federal inspector-general audits: one found 1,015 hours saved, 7% of the estimate (2023); the other found 9 of 10 sampled bots off estimate. Hours are expected or user-reported.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "An audit measuring hours directly; an audit of automation in a grant-making organisation."
+ },
+ {
+  "outline_id": "DAF-06.05.02.03",
+  "governing": "R-AIN-061-F01",
+  "governing_note": "A Federal Reserve staff paper reports language models cutting sanctions-matching false positives 92% and raising detection 11% against fuzzy matching; no evidence comes from charity populations.",
+  "evidence_basis": "secondary-report",
+  "would_change": "An accuracy study on charity names or Form 990 extraction."
+ },
+ {
+  "outline_id": "DAF-06.05.03.01",
+  "governing": "R-AIN-060-F01",
+  "governing_note": "On 18,222 labelled FY2023 Schedule I lines a deterministic cascade resolves 77.0% of names to the filed EIN at 99.3% precision (82.0% at 99.05% with a fuzzy step).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A labelled sample of lines without a filed identifier."
+ },
+ {
+  "outline_id": "DAF-06.05.03.02",
+  "governing": "R-CDP-011-F04",
+  "governing_note": "Model output: of about $194 saved per account-year, deterministic workflow gives about $124, exception-only design $39, prevention $20 and AI on residual exceptions $11 (about 6%).",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured handling minutes before and after each change at one sponsor."
+ },
+ {
+  "outline_id": "DAF-06.06.01.01",
+  "governing": "R-MIS-148-F04",
+  "governing_note": "Model output: median AI gross value $445k a year at a large national (p25-p75 $145k-$1.06m); routing $1.06m-$1.36m (R-MIS-134-F01); $44k at an escaped-error cost of 20 units (R-MIS-134-F02).",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured review minutes, auto-close share and error cost at a large sponsor."
+ },
+ {
+  "outline_id": "DAF-06.06.01.02",
+  "governing": "R-MIS-134-F02",
+  "governing_note": "The routing pool turns on two unmeasured numbers: escaped-error cost ($44k at 20 handling units, $0 at 50) and auto-close share ($328k at 10%). Re-check: R-MIS-246-F02.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A time study and an error-cost record at one sponsor."
+ },
+ {
+  "outline_id": "DAF-06.06.02.01",
+  "governing": "R-MIS-134-F01",
+  "governing_note": "Model output: routing raises the large-national AI pool from $445k to $1.06m-$1.36m a year but changes the most likely winner in none of 15 processes at any archetype.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Measured savings from redesign, automation and AI in the same process."
+ },
+ {
+  "outline_id": "DAF-06.06.02.02",
+  "governing": "R-MIS-134-F02",
+  "governing_note": "Model sweep: at a 10% auto-close share the routing pool ($328k) falls below assistance. The recall-equals-human-catch result appears only in a re-check (R-AIN-094-F03).",
+  "evidence_basis": "model-estimate",
+  "would_change": "An audit of realised against claimed auto-close share; measured AI recall against human catch."
+ },
+ {
+  "outline_id": "DAF-06.06.03.01",
+  "governing": "R-AIN-043-F03",
+  "governing_note": "Desk reading: twelve decision classes need an accountable human, including grant approval or approval of the auto-approve policy, equivalency determinations, return signatures and sanctions true-match decisions.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of the decision list."
+ },
+ {
+  "outline_id": "DAF-06.06.03.02",
+  "governing": "R-MIS-243-F07",
+  "governing_note": "The model's assumed fixed AI project cost ($150k-$750k) is 1.3-45 times the median annual IT line of 742 community foundations; its labour pool is 3-8% of observed cost per grant at the largest sponsors.",
+  "evidence_basis": "model-estimate",
+  "would_change": "Actual AI project costs and vendor prices at a mid-size sponsor."
+ },
+ {
+  "outline_id": "DAF-06.06.03.03",
+  "governing": "R-AIN-041-F01",
+  "governing_note": "Design argument in a commissioning-party requirements document: with 33 of 81 decision types left human, authority concentrates in whoever sets thresholds, match cut-offs and tool scopes. Not observed.",
+  "evidence_basis": "editorial",
+  "would_change": "Observation of rule-change governance at an automated sponsor."
+ },
+ {
+  "outline_id": "DAF-06.07.01.01",
+  "governing": "R-MIS-229-F09",
+  "governing_note": "No public DAF contract read (a member agreement, a set of terms, one vendor's nonprofit terms and provider addendum; 2026-11-14) defines an AI agent as a role.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Updated terms adding an agent clause; executed contracts."
+ },
+ {
+  "outline_id": "DAF-06.07.01.02",
+  "governing": "R-MIS-005-F06",
+  "governing_note": "Open question, addressed in no source found: whether an AI agent acting on a donor's token could be a 'person appointed by a donor' under section 4966(d)(2).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "IRS guidance, final regulations or counsel's opinion."
+ },
+ {
+  "outline_id": "DAF-06.07.02.01",
+  "governing": "R-MIS-181-F01",
+  "governing_note": "Of 21 agentic philanthropy products classified (2024-2026): 5 announced, 8 demonstrated, 8 deployed, 0 with independent outcome evidence; none touches sponsor approval (R-MIS-181-F02).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An independent evaluation of any product."
+ },
+ {
+  "outline_id": "DAF-06.07.02.02",
+  "governing": "R-MIS-207-F07",
+  "governing_note": "No public document (launch release 2025-10-27; 36 help articles) states a limit, confirmation step or audit field for the assistant; only the sponsor's later review is documented.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A product test or vendor disclosure of controls."
+ },
+ {
+  "outline_id": "DAF-06.07.03.01",
+  "governing": "R-MIS-180-F02",
+  "governing_note": "Liability for an erroneous or unauthorised agent action falls on the donor, user or customer in every public contract read (four operators); none mentions an AI agent in its liability clause.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A contract, insurance policy or assurance report allocating agent-error loss elsewhere."
+ },
+ {
+  "outline_id": "DAF-06.07.03.02",
+  "governing": "R-MIS-207-F09",
+  "governing_note": "One ledger product accepts a donor-consented grant recommendation from an outside app with staff review kept ('cannot move money'); vendor article and product brief.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A product test; published API terms."
+ }
+]

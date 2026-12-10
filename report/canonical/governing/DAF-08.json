@@ -1,0 +1,366 @@
+[
+ {
+  "outline_id": "DAF-08.01.01.01",
+  "governing": "R-MIS-138-F02",
+  "governing_note": "26 U.S.C. 4966 and 4967: sponsor pays 20% of a taxable distribution; adviser 125% of a prohibited benefit; manager 10% capped at $10,000 (the capped statement governs, CON-045).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Amendment of sections 4966-4967, or final regulations."
+ },
+ {
+  "outline_id": "DAF-08.01.01.02",
+  "governing": "R-CAC-012-F05",
+  "governing_note": "Rev. Proc. 2026-8 (effective 2026-01-20) supersedes Rev. Proc. 80-27; transition ends 22 January 2027 (section 12.02(2)). The Rev. Proc. 2018-32 statement is in no traced finding.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "IRS modification of either revenue procedure."
+ },
+ {
+  "outline_id": "DAF-08.01.01.03",
+  "governing": "R-MIS-188-F06",
+  "governing_note": "One data licence (2026-09-14) requires all use of its data to cease on termination; Rev. Proc. 2018-32 section 8.01(2) conditions reliance on the grantor retaining a copy. Desk reading.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's reading; the licensor's position on retained records."
+ },
+ {
+  "outline_id": "DAF-08.01.02.01",
+  "governing": "R-MIS-242-F01",
+  "governing_note": "As of 2026-11-14 the 14 November 2023 proposed section 4966 regulations (REG-142338-07) are neither final nor withdrawn (Federal Register documents and API query).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A final rule, withdrawal or re-proposal."
+ },
+ {
+  "outline_id": "DAF-08.01.02.02",
+  "governing": "R-MIS-242-F02",
+  "governing_note": "Law-firm summary of the proposal: a personal investment adviser managing a donor's personal assets and DAF would be a donor-advisor. The rule text was not read.",
+  "evidence_basis": "secondary-report",
+  "would_change": "The Federal Register text and preamble read first-hand."
+ },
+ {
+  "outline_id": "DAF-08.01.03.01",
+  "governing": "R-MIS-119-F07",
+  "governing_note": "P.L. 119-21, from tax year 2026: $1,000/$2,000 non-itemiser deduction excluding gifts to DAFs; 0.5% floor for itemisers; 35% cap on deduction value for top-bracket donors; 1% corporate floor.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Amending legislation; IRS guidance narrowing the exclusion."
+ },
+ {
+  "outline_id": "DAF-08.01.04.01",
+  "governing": "R-MIS-033-F05",
+  "governing_note": "Treas. Reg. 1.170A-9(f)(6)(v) withdraws the 2% exemption where a grant represents amounts 'expressly or impliedly earmarked by a donor'; neither regulation nor instructions settle DAF grants.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "IRS guidance or a ruling on earmarking of DAF grants."
+ },
+ {
+  "outline_id": "DAF-08.02.01.01",
+  "governing": "R-MIS-136-F01",
+  "governing_note": "The IRS examined 666-1,383 Form 990/990-EZ/990-N returns a year in FY2021-FY2025: 0.12%-0.29% of e-filed 990 and 990-EZ returns (IRS Data Book over e-file counts).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Examination counts for DAF sponsors specifically."
+ },
+ {
+  "outline_id": "DAF-08.02.01.02",
+  "governing": "R-MIS-136-F02",
+  "governing_note": "IRS statistics: 7, 15, 10 and 6 Form 4720 returns reported the sponsor's section 4966 tax in CY2021-24; total tax between $101,894 and $1,150,071 a year.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "CY2025 statistics tables."
+ },
+ {
+  "outline_id": "DAF-08.02.01.03",
+  "governing": "R-MIS-136-F03",
+  "governing_note": "No count of section 4967 assessments is published in any source checked; IRS statistics report individual-level chapter 42 taxes as not available.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "An IRS release of individual-level chapter 42 data."
+ },
+ {
+  "outline_id": "DAF-08.02.02.01",
+  "governing": "R-MIS-136-F06",
+  "governing_note": "No OFAC civil penalty or finding of violation from 2021 to 2026 year to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read). Home item DAF-05.05.03.02.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A penalty, criminal case or non-public settlement naming a charity or giving platform."
+ },
+ {
+  "outline_id": "DAF-08.02.02.02",
+  "governing": "R-AIN-061-F07",
+  "governing_note": "One 2022 OFAC case: one erroneously closed alert, 214 violations, $430,500 penalty; no penalty against a charity, foundation or DAF sponsor found for 2021-2026. The tail reading is inference.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A sanctions action or criminal case involving a grant-maker."
+ },
+ {
+  "outline_id": "DAF-08.02.02.03",
+  "governing": "R-ZBE-007-F03",
+  "governing_note": "31 CFR 501 as cited: blocking and reject reports due within 10 business days; annual report by 30 September. Application to DAF contributions is a desk reading.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "A sponsor's contribution-screening procedure; counsel's reading."
+ },
+ {
+  "outline_id": "DAF-08.03.01.01",
+  "governing": "R-MIS-159-F01",
+  "governing_note": "No 2021-2026 bill or enacted text found in 50 of 51 jurisdictions imposes a payout, account-level reporting or donor-intent mandate on DAF sponsors (aggregator text search plus official sites; Connecticut unchecked).",
+  "evidence_basis": "web-observation",
+  "would_change": "Official legislative searches in each state, including Connecticut."
+ },
+ {
+  "outline_id": "DAF-08.03.01.02",
+  "governing": "R-MIS-128-F01",
+  "governing_note": "State legislative sources and the California attorney-general rulemaking page: California's three DAF reporting bills failed and no 'CT-DAF' form exists.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "An enacted bill or a published form."
+ },
+ {
+  "outline_id": "DAF-08.03.01.03",
+  "governing": "R-MIS-128-F06",
+  "governing_note": "Illinois (2024-25) and Kansas (K.A.R. 92-12-152, 2026) exclude DAF gifts from state tax credits; attorneys general press platforms on disclosure (R-MIS-128-F05).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "New state enactments."
+ },
+ {
+  "outline_id": "DAF-08.03.02.01",
+  "governing": "R-MIS-128-F02",
+  "governing_note": "California Gov. Code 12599.9 (2023) and Hawaii Acts 205/108 (effective 2026-07-01): a sponsor is a regulated platform if it lists charities for solicitation to people without advisory privileges. The research's reading.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Attorney-general guidance or enforcement on the exclusion."
+ },
+ {
+  "outline_id": "DAF-08.03.02.02",
+  "governing": "R-MIS-191-F02",
+  "governing_note": "Research's application of section 12599.9 and 11 CCR 314 to four vendor designs: an own-brand donor app is likely a platform; a white-label portal has textual exposure. Desk reading.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Attorney-general guidance; a registration decision for a DAF product."
+ },
+ {
+  "outline_id": "DAF-08.03.02.03",
+  "governing": "R-MIS-244-F09",
+  "governing_note": "Press-reported: a state Secretary of State cease-and-desist with a $100k penalty and an attorney-general receivership suit (2026); the entity remains in IRS files. Order and complaint not read.",
+  "evidence_basis": "secondary-report",
+  "would_change": "The order and complaint; adjudication."
+ },
+ {
+  "outline_id": "DAF-08.03.03.01",
+  "governing": "R-MIS-201-F03",
+  "governing_note": "Searches, a Schedule O/D text scan and sponsor documents found no audit, case, settlement or regulator statement on escheat of DAF grant cheques.",
+  "evidence_basis": "web-observation",
+  "would_change": "A state unclaimed-property audit of a sponsor."
+ },
+ {
+  "outline_id": "DAF-08.03.03.02",
+  "governing": "R-MIS-201-F01",
+  "governing_note": "State unclaimed-property statutes cover nonprofit holders; the uniform act lists two rebuttals fitting grant cheques (issued without consideration; voided for a valid reason). Desk reading of statutes.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "A state administrator's ruling; counsel's opinion."
+ },
+ {
+  "outline_id": "DAF-08.03.04.01",
+  "governing": "R-AIN-043-F05",
+  "governing_note": "Desk reading (31 CFR 1010.100(ff)(5); state statutes): a sponsor paying grants from its own funds is probably not a money transmitter; a provider holding several sponsors' funds probably is. Untested.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "A counsel opinion or regulator determination."
+ },
+ {
+  "outline_id": "DAF-08.04.01.01",
+  "governing": "R-MIS-076-F01",
+  "governing_note": "Court opinions read: no private donor suit against a DAF sponsor has succeeded since 2021 (one dismissed for standing, affirmed 2022-09-14; one judgment for the sponsor after trial).",
+  "evidence_basis": "filed-document",
+  "would_change": "A full docket search including state trial courts; the pending case's outcome."
+ },
+ {
+  "outline_id": "DAF-08.04.01.02",
+  "governing": "R-MIS-076-F02",
+  "governing_note": "Ninth Circuit slip opinion No. 21-16299: a donor who agreed to disclosed fees and a pre-selected investment menu has no Article III standing to challenge them.",
+  "evidence_basis": "filed-document",
+  "would_change": "A ruling on undisclosed or unagreed fees."
+ },
+ {
+  "outline_id": "DAF-08.04.01.03",
+  "governing": "R-MIS-188-F01",
+  "governing_note": "Court documents: one successor-adviser suit (D. Colo. 1:26-cv-00179; $21,071,102 balance) is pending; the motion to dismiss has been fully briefed since 2026-05-26.",
+  "evidence_basis": "filed-document",
+  "would_change": "The ruling on the motion to dismiss."
+ },
+ {
+  "outline_id": "DAF-08.04.02.01",
+  "governing": "R-MIS-235-F05",
+  "governing_note": "No sponsor's terms read give donors ownership of account data or a right to port it; one has a permissive export clause with no live feature found.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Terms of sponsors not read; executed vendor contracts."
+ },
+ {
+  "outline_id": "DAF-08.04.02.02",
+  "governing": "",
+  "governing_note": "Cross-reference: home item DAF-05.04.02.02. Closest traced finding: R-MIS-235-F02 (losses from shared credentials fall on the donor at every national sponsor checked).",
+  "evidence_basis": "editorial",
+  "would_change": "A sponsor reimbursing such a loss; a court ruling on these clauses."
+ },
+ {
+  "outline_id": "DAF-08.04.02.03",
+  "governing": "R-MIS-073-F01",
+  "governing_note": "With no successor or charity named, the balance goes to the sponsor's own fund at 11 of the 15 top-20 sponsors whose default is known (programme documents).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "The five unknown sponsors' terms; counts of balances actually swept."
+ },
+ {
+  "outline_id": "DAF-08.04.02.04",
+  "governing": "R-MIS-161-F07",
+  "governing_note": "State attorney-general release, 2026-05-22: after the 21 April 2026 indictment three national sponsors restricted or halted payments; sixteen attorneys general wrote on 21 May 2026.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "The sponsors' own statements; whether the holds continued."
+ },
+ {
+  "outline_id": "DAF-08.05.01.01",
+  "governing": "",
+  "governing_note": "Cross-reference: home item DAF-02.03.03.02. Closest traced finding: R-MIS-026-F10 (one sponsor pays its administrator 98% of fee revenue, $19.2m of $19.6m, FY2024).",
+  "evidence_basis": "editorial",
+  "would_change": "Executed services agreements between sponsors and affiliates."
+ },
+ {
+  "outline_id": "DAF-08.05.01.02",
+  "governing": "R-MIS-056-F04",
+  "governing_note": "Form 990 Part IX line 11a, Part VII-B and Schedule L, TY2021-24, 8 filers: the management-fee line is not comparable across affiliated sponsors (whole donor fee at one; part of a trust payment at another).",
+  "evidence_basis": "filed-document",
+  "would_change": "Consistent Schedule L and R reporting; the services agreements."
+ },
+ {
+  "outline_id": "DAF-08.05.01.03",
+  "governing": "R-MIS-075-F05",
+  "governing_note": "The five top-50 sponsors with non-DAF net assets at or below zero all report audits, audit committees and conflict policies (Form 990 Part VI, TY2024).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Governance measures that are not self-reported."
+ },
+ {
+  "outline_id": "DAF-08.05.02.01",
+  "governing": "",
+  "governing_note": "Cross-reference: home item DAF-03.06.01.01. Closest traced finding: R-MIS-223-F01 (platform company 99% owned by a sponsor's trust on every Schedule R, CY2020-24).",
+  "evidence_basis": "editorial",
+  "would_change": "The platform's client contracts and data-access terms."
+ },
+ {
+  "outline_id": "DAF-08.05.02.02",
+  "governing": "R-MIS-198-F05",
+  "governing_note": "Each large giving-software owner is tied to a pass-through DAF charity; two ties are vendor and customer links; the five charities made about $4.32bn of FY2024 DAF grants on filed returns.",
+  "evidence_basis": "filed-document",
+  "would_change": "Governing documents showing board control."
+ },
+ {
+  "outline_id": "DAF-08.05.02.03",
+  "governing": "R-COM-017-F06",
+  "governing_note": "Analyst risk note in one commissioning-party document: a charity paying above fair value for vendor-owned technology raises private-benefit exposure. No instance, case or ruling.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's opinion; an IRS ruling on such a prepayment."
+ },
+ {
+  "outline_id": "DAF-08.05.03.01",
+  "governing": "R-MIS-203-F07",
+  "governing_note": "Forms 990 for 2020-22 and Form 990-PF for 2023: seven DAFs, $1.43bn; public-support ratio 13.15% in 2022; $1.319bn transferred to two sponsors, 93% in kind.",
+  "evidence_basis": "filed-document",
+  "would_change": "The sponsor's stated reason; board minutes."
+ },
+ {
+  "outline_id": "DAF-08.05.03.02",
+  "governing": "R-MIS-206-F04",
+  "governing_note": "Screen of 553 returns from 123 large-balance, few-account sponsors: two show a failed public-support test (13.15% in 2022; 30.04% in FY2025).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Later Schedule A filings for the at-risk sponsors."
+ },
+ {
+  "outline_id": "DAF-08.06.01.01",
+  "governing": "R-MIS-017-F06",
+  "governing_note": "Australian legislation as of 2026-11-19: public-fund minimum 4%, private 5%, per fund entity. Canada's charity-level quota: R-MIS-016-F11. UK 'no floor' appears only in a re-check (R-MIS-262-F07).",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Amended Australian guidelines (6%); UK or US legislation."
+ },
+ {
+  "outline_id": "DAF-08.06.01.02",
+  "governing": "R-MIS-119-F03",
+  "governing_note": "Docket IRS-2023-0053, 249 postings: community foundations 77, individuals 32, associations 29, national sponsors 24; reform-side voices close to absent (regulations.gov API).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The 13 unread 2026 submissions; hearing transcripts."
+ },
+ {
+  "outline_id": "DAF-08.06.01.03",
+  "governing": "R-MIS-017-F09",
+  "governing_note": "Public foundations hold 91% of Canadian DAF assets (C$16.91bn across 251 sponsors, 2025); the charity-level quota does not reach accounts (R-MIS-016-F11).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Account-level Canadian data; the final 2025 release."
+ },
+ {
+  "outline_id": "DAF-08.06.02.01",
+  "governing": "R-MIS-120-F01",
+  "governing_note": "Two advocate-commissioned opt-in polls: 69% (2022) and 71% (2024) support a 10% payout. The traced probability-panel finding measures familiarity (11.4%), not opposition (R-MIS-120-F02).",
+  "evidence_basis": "secondary-report",
+  "would_change": "A probability survey that asks the payout question."
+ },
+ {
+  "outline_id": "DAF-08.06.02.02",
+  "governing": "R-MIS-096-F09",
+  "governing_note": "Literature search (about 16 Crossref queries plus listings): no household-level causal study of DAF crowd-out or additionality for 2021-26; no academic work disputes or covers the vendor findings.",
+  "evidence_basis": "web-observation",
+  "would_change": "A causal study using account-level data."
+ },
+ {
+  "outline_id": "DAF-08.06.03.01",
+  "governing": "R-MIS-015-F08",
+  "governing_note": "Lobbying Disclosure Act filings naming DAFs, 2021-26 (whole-filing amounts): one sponsor 24 filings ($1.74m), another 25 ($1.09m), a third 23 ($0.18m). Dataset supporters: R-ROOT-052-F02.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The dataset's funding accounts; the credential's sponsorship accounts."
+ },
+ {
+  "outline_id": "DAF-08.06.03.02",
+  "governing": "R-MIS-120-F07",
+  "governing_note": "Synthesis judgement: public opinion is not a present constraint because salience is low; it is a latent, event-driven risk.",
+  "evidence_basis": "editorial",
+  "would_change": "A reform bill advancing; polling showing rising salience."
+ },
+ {
+  "outline_id": "DAF-08.07.01.01",
+  "governing": "R-MIS-130-F03",
+  "governing_note": "Press-reported: money went missing or unremitted where a single operator controlled donor money (about EUR 3.8m; more than $29m owed to 3,200+ organisations; one alleged). None at an established DAF sponsor.",
+  "evidence_basis": "secondary-report",
+  "would_change": "Adjudicated outcomes; a disclosed loss at an established sponsor."
+ },
+ {
+  "outline_id": "DAF-08.07.01.02",
+  "governing": "R-MIS-015-F06",
+  "governing_note": "No breach-register entry in Massachusetts (13,760 rows, 2021-2026) or Vermont (570 rows; 2,463 archived titles) names a charitable or DAF entity.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Breach notices describing affected systems; other states' registers."
+ },
+ {
+  "outline_id": "DAF-08.07.01.03",
+  "governing": "R-MIS-244-F08",
+  "governing_note": "Form 990: DAF value $13.1m (TY2019), $238.0m (TY2020), $10.10bn (TY2021, 152 accounts) on $9.86bn of contributions; one noncash line of $10.077bn.",
+  "evidence_basis": "filed-document",
+  "would_change": "An appraisal or custody record for the contributed assets; adjudication."
+ },
+ {
+  "outline_id": "DAF-08.07.02.01",
+  "governing": "R-MIS-132-F08",
+  "governing_note": "985 of 1,512 sponsors (7.7% of assets) list no Part VII-B contractor in any year, so filings cannot show the platform vendor for most small sponsors. See DAF-10.06.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Executed vendor contracts or vendor client lists."
+ },
+ {
+  "outline_id": "DAF-08.07.02.02",
+  "governing": "",
+  "governing_note": "Cross-reference: home item DAF-04.08.01.01. Closest traced finding: R-CAD-011-F03 (six notices; holds from 4 days to about 5.5 weeks, not nine).",
+  "evidence_basis": "editorial",
+  "would_change": "Cutover records for conversions without public notices."
+ },
+ {
+  "outline_id": "DAF-08.07.03.01",
+  "governing": "R-MIS-242-F02",
+  "governing_note": "Rests on a law-firm summary of the 2023 proposal (adviser as donor-advisor; 25% excess-benefit tax) and state attorney-general actions (R-MIS-076-F06). Ranking these as 'main' is inference.",
+  "evidence_basis": "secondary-report",
+  "would_change": "Final regulations; state platform-law enforcement against a sponsor."
+ },
+ {
+  "outline_id": "DAF-08.07.03.02",
+  "governing": "R-MIS-136-F05",
+  "governing_note": "Traced finding: detection probability bounded at about 0.1%-1% a year, computed from examination rates. The title's 0.12%-0.29% coverage is in R-MIS-136-F01, traced to DAF-08.02.01.01.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Examination counts for DAF sponsors; a measure of sponsors' review effort."
+ },
+ {
+  "outline_id": "DAF-08.07.03.03",
+  "governing": "",
+  "governing_note": "Register entry with no traced finding: evidence sits at DAF-08.02.02, DAF-06.04 and DAF-04.08.",
+  "evidence_basis": "editorial",
+  "would_change": "A sponsor continuity plan; counsel's privacy-law analysis."
+ }
+]
