@@ -200,7 +200,7 @@
   "governing": "R-MIS-332-F06",
   "governing_note": "632 of 713 imputed FY2024 rows now have a filed return ($90.98bn filed against $95.86bn imputed); substituting filed values lowers the compiler's FY2024 total by $4.88bn (-1.5%) and accounts by 286,799.",
   "evidence_basis": "computed-from-public-data",
-  "would_change": "The compiler's next dataset revision and its published cut-off date; amended returns."
+  "would_change": "The compiler's next dataset revision; a re-test of the filing-lag attribution against the compiler's stated cut-off of 1 October 2025 (CON-053); amended returns."
  },
  {
   "outline_id": "DAF-02.05.01.03",

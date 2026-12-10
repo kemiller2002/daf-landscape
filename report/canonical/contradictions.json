@@ -1235,5 +1235,29 @@
    "DAF-02.03.03"
   ],
   "gap_ids": []
+ },
+ {
+  "id": "CON-053",
+  "topic": "Whether the dataset compiler publishes its data cut-off date",
+  "sides": [
+   "Cut-off date unpublished (R-MIS-332-F06 caveat; the full-universe harvest document)",
+   "Cut-off of 1 October 2025, with a later data update, stated in a validation document and in the compiler's own report"
+  ],
+  "refs": [
+   "R-MIS-332-F06"
+  ],
+  "status": "resolved",
+  "governing": "The later reading governs: the compiler states a cut-off. The draft no longer says the cut-off is unpublished. The research's attribution of imputed rows to filing lag was made without that date and should be re-tested against it before it is stated as the cause.",
+  "outline_ids": [
+   "DAF-02.05.01"
+  ],
+  "gap_ids": [],
+  "reread": {
+   "date": "2026-12-10",
+   "sources": [
+    "research/mission-2026-11-14/validation-wave39b-report.md:61"
+   ],
+   "result": "The validation document gives the compiler's cut-off as 1 October 2025; the Part 2 draft reviewer also read the compiler's report PDF on this date and found the same."
+  }
  }
 ]
