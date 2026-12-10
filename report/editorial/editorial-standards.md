@@ -35,7 +35,7 @@ The claim states are the seven in the diagnostic framework's canonical policy (`
 - `superseded`: replaced by a newer claim definition or measurement.
 - `planned`: a research design exists but execution has not occurred.
 
-**Validation wording.** Checks performed inside the research programme by the same model family are described as "re-checked within the research programme" (or "re-computed", "re-read"). The words "independent", "independently", "confirmed", "verified" and "validated" are used only where a person or organisation outside the programme did the checking. Rows of type internal-process are not counted towards an item's evidence strength.
+**Validation wording.** Checks performed inside the research programme by the same model family are described as "re-checked within the research programme" (or "re-computed", "re-read"). The words "independent", "independently", "confirmed", "verified" and "validated" are used only where a person or organisation outside the programme did the checking. Rows of type internal-process and restatements are not counted towards an item's evidence strength as independent support. Track common source origins, designate a governing finding per substantive argument (or an explicit gap), and record contrary evidence. Adversarial source re-reads and independent derivation within the programme are useful checks but not external corroboration.
 
 ## 3. Numbers
 
@@ -93,4 +93,4 @@ Each chapter opens with a boxed summary: findings (three to six), evidence stren
 
 ## 10. Naming policy
 
-An organisation is named only for what a cited public record shows; no motive is imputed. Every such item carries the line "Named-party statement: legal review and right of reply required before publication."
+An organisation is named only for what a cited public record shows; no motive is imputed. Every such item carries the line "Named-party statement: source-based publication risk assessment and applicable right of reply required before publication." Counsel review is not required under the [owner decision](owner-publication-decision-2026-12-10.md). Record claim-level residual risk and narrow or exclude unsupported claims.
