@@ -6,10 +6,9 @@ Scope: every Markdown file under `report/` (39 files). Relative links are resolv
 
 | Check | Count |
 |---|---|
-| Links examined | 14694 |
+| Links examined | 14722 |
 | Relative links | 9447 |
-| Commit-pinned permalinks | 5246 |
-| Broken | 2 |
+| Commit-pinned permalinks | 5274 |
+| Broken | 0 |
 
-- LNK-04: report/evidence/calculation-reproduction.md: broken relative link calculation-reproduction.csv
-- LNK-04: report/planning/publication-risk-register.md: broken relative link publication-risk-register.csv
+No broken internal links.

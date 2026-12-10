@@ -114,7 +114,7 @@
  {
   "outline_id": "DAF-09.03.01.01",
   "governing": "R-MIS-070-F02",
-  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only); the 81 bps realised fee (94% imputed) is from R-MIS-057-F03. The 61 bps lower bound is not in this finding.",
+  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only). The 81 bps fee (94% imputed) is R-MIS-057-F03; 61 bps is untraced.",
   "evidence_basis": "model-estimate",
   "would_change": "A time study or audited functional-cost allocation at one or more tail community foundations."
  },

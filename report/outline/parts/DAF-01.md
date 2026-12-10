@@ -2,6 +2,8 @@
 
 [Master outline](../master-outline.md)
 
+*Evidence base lines count independent supporting documents: research documents with a `supports` row whose finding restates nothing, excluding syntheses, validation re-checks, indexes, plans, process logs and internal-process documents. The strength ceiling is derived from that count; re-checks of the same evidence never raise it.*
+
 <a id="DAF-01"></a>
 
 # DAF-01 — Executive intelligence
@@ -73,7 +75,7 @@
 
 **Evidence strength:** low (5 high, 6 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,000 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 12 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 12 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
 **Research limitations:** A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
@@ -93,7 +95,7 @@
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 medium-high).
 
-**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -119,7 +121,7 @@
 
 **Claim class:** inference. **Evidence strength:** low-medium (1 medium-high).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -141,7 +143,7 @@
 
 **Claim class:** hypothesis. **Evidence strength:** low (1 medium-high).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -171,7 +173,7 @@
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 medium).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -193,7 +195,7 @@
 
 **Claim class:** observation. **Evidence strength:** high (1 high).
 
-**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -217,7 +219,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium-high (1 high, 1 medium-high).
 
-**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -243,7 +245,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high).
 
-**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -267,7 +269,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high).
 
-**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -291,7 +293,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium-high (2 high).
 
-**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -316,7 +318,7 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (1 medium-high).
 
-**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Supporting research:**
 
@@ -345,7 +347,7 @@
 
 **Evidence strength:** high (3 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Derived from the gap register. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
@@ -353,7 +355,7 @@
 
 **Recommended exhibits:** EXH-041 How each kind of claim is evidenced (bar chart)
 
-**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 
 <a id="DAF-01.01.02.01"></a>
 
@@ -367,7 +369,7 @@
 
 **Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high).
 
-**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -395,7 +397,7 @@
 
 **Claim class:** observation. **Evidence strength:** high (2 high).
 
-**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -427,7 +429,7 @@
 
 **Evidence strength:** low (2 high, 1 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. The commissioning party should see and sign this statement before publication.
 
@@ -447,7 +449,7 @@
 
 **Claim class:** observation. **Evidence strength:** low (2 high).
 
-**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -475,7 +477,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Supporting research:**
 
@@ -533,7 +535,7 @@
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -553,7 +555,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -576,7 +578,7 @@
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -596,7 +598,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -614,7 +616,7 @@
 
 **Claim class:** observation. **Evidence strength:** gap (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own. The comparison this reader needs does not exist in the research: half the top twenty sponsors' terms were unread and migration cost was not measured.
 
@@ -636,7 +638,7 @@
 
 **Evidence strength:** low-medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -656,7 +658,7 @@
 
 **Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -678,7 +680,7 @@
 
 **Evidence strength:** low (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -698,7 +700,7 @@
 
 **Claim class:** observation. **Evidence strength:** low (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -720,7 +722,7 @@
 
 **Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -740,7 +742,7 @@
 
 **Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
 
-**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 

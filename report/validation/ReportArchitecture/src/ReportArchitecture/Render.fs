@@ -245,7 +245,7 @@ let private renderItem (c: Ctx) (o: OutlineItem) =
     let words = if level = "argument" then 0 else wordsIn c o.Id
     let strength = c.Strength[o.Id]
     let base' =
-        sprintf "**Evidence base:** %d trace rows; %d independent supporting documents (%d Echelon-commercial); strength ceiling %s. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent."
+        sprintf "**Evidence base:** %d trace rows; %d independent supporting documents (%d Echelon-commercial); strength ceiling %s."
             strength.Rows strength.Independent.Length strength.Commercial strength.Ceiling
     let governing =
         match level, Map.tryFind o.Id c.Governing with
@@ -294,6 +294,9 @@ let private renderItem (c: Ctx) (o: OutlineItem) =
     |> List.concat
     |> String.concat "\n\n"
 
+let private evidenceBaseNote =
+    "*Evidence base lines count independent supporting documents: research documents with a `supports` row whose finding restates nothing, excluding syntheses, validation re-checks, indexes, plans, process logs and internal-process documents. The strength ceiling is derived from that count; re-checks of the same evidence never raise it.*"
+
 let private partFiles (c: Ctx) =
     let titles = outlineById c.M
     let dir = "report/outline/parts"
@@ -309,7 +312,7 @@ let private partFiles (c: Ctx) =
                 ch.Id ch.Title (partName p.PlacedIn) (itemLink c dir ch.Id) (if p.Reason.Trim() = "" then "" else " " + p.Reason.Trim()) (p.PointerWords.ToString "N0")
     c.Layout
     |> List.map (fun (p, entries) ->
-        partFile p.Id, generated + "\n[Master outline](../master-outline.md)\n\n" + (renderItem c p :: (entries |> List.map entry) |> String.concat "\n\n") + "\n")
+        partFile p.Id, generated + "\n[Master outline](../master-outline.md)\n\n" + evidenceBaseNote + "\n\n" + (renderItem c p :: (entries |> List.map entry) |> String.concat "\n\n") + "\n")
 
 let private masterOutline (c: Ctx) =
     let dir = "report/outline"

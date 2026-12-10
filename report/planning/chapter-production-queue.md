@@ -23,7 +23,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-01.01"></a>
 
 ## DAF-01.01 — The report in brief
-- **Wave:** 12 · **Expected length:** 2,800 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 12 · **Expected length:** 2,800 words · **Status:** requires upstream chapters
 - **Placement:** printed in DAF-01
 - **Editorial objectives:** State what the report establishes, in order of confidence, and what it cannot establish.
 - **Scope:** DAF-01.01.01 Ten findings and how far each can be trusted: nine evidenced findings and one open hypothesis; DAF-01.01.02 What the evidence cannot say; DAF-01.01.03 Independence statement
@@ -69,7 +69,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-01.02"></a>
@@ -144,7 +144,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-02.02"></a>
@@ -533,7 +533,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-018](research-gaps.md#GAP-018) (significant) General ledgers and systems of record unknown for most community-foundation assets; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-018](research-gaps.md#GAP-018) (significant) General ledgers and systems of record unknown for most community-foundation assets; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.06"></a>
@@ -577,7 +577,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-023](research-gaps.md#GAP-023) (desirable) Vendor ownership and financial condition partly unknown; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-023](research-gaps.md#GAP-023) (desirable) Vendor ownership and financial condition partly unknown; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.07"></a>
@@ -626,7 +626,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations; [GAP-033](research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered; [GAP-033](research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.08"></a>
@@ -754,7 +754,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-035](research-gaps.md#GAP-035) (significant) Grant-compliance practice on supporting organisations, expenditure responsibility and complex-asset intake is not described
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-035](research-gaps.md#GAP-035) (significant) Grant-compliance practice on supporting organisations, expenditure responsibility and complex-asset intake is not described
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.03"></a>
@@ -849,7 +849,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-035](research-gaps.md#GAP-035) (significant) Grant-compliance practice on supporting organisations, expenditure responsibility and complex-asset intake is not described
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place; [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-035](research-gaps.md#GAP-035) (significant) Grant-compliance practice on supporting organisations, expenditure responsibility and complex-asset intake is not described
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.05"></a>
@@ -1202,7 +1202,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.05"></a>
@@ -1416,7 +1416,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-06.03"></a>
@@ -1465,7 +1465,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-06.04"></a>
 
 ## DAF-06.04 — Security and assurance
-- **Wave:** 7 · **Expected length:** 1,300 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 7 · **Expected length:** 1,300 words · **Status:** requires upstream chapters
 - **Placement:** printed in DAF-06
 - **Editorial objectives:** Assess published evidence of control.
 - **Scope:** DAF-06.04.01 Assurance reports; DAF-06.04.02 Third-party risk expectations
@@ -1503,7 +1503,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-032](research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
+- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash and complex assets, investment operations and fund accounting are thinly evidenced; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-032](research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-06.05"></a>
@@ -1676,7 +1676,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-021](research-gaps.md#GAP-021) (desirable) Customer-acquisition cost unpublished in every segment; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-021](research-gaps.md#GAP-021) (desirable) Customer-acquisition cost unpublished in every segment; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-07.03"></a>
@@ -1808,7 +1808,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-08.01"></a>
 
 ## DAF-08.01 — The federal framework
-- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** requires upstream chapters
 - **Placement:** printed in DAF-08
 - **Editorial objectives:** Describe federal law and pending rules.
 - **Scope:** DAF-08.01.01 Statute and guidance; DAF-08.01.02 The 2023 proposed regulations; DAF-08.01.03 2026 tax-law changes; DAF-08.01.04 Public support and earmarking
@@ -1845,7 +1845,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
 - **Review requirements:** regulatory/risk; research editor
 
 <a id="DAF-08.02"></a>
@@ -1932,13 +1932,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
+- **Outstanding research:** [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-08.04"></a>
 
 ## DAF-08.04 — Litigation and donor rights
-- **Wave:** 6 · **Expected length:** 1,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 6 · **Expected length:** 1,100 words · **Status:** requires upstream chapters
 - **Placement:** printed in DAF-08
 - **Editorial objectives:** Report what courts have decided.
 - **Scope:** DAF-08.04.01 Donor suits; DAF-08.04.02 Contract terms that allocate risk
@@ -1975,7 +1975,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-10.08"></a>
@@ -2018,7 +2018,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules; [GAP-027](research-gaps.md#GAP-027) (significant) Auditor acceptance of change-driven verification untested
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules; [GAP-027](research-gaps.md#GAP-027) (significant) Auditor acceptance of change-driven verification untested
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader; regulatory/risk
 
 <a id="DAF-08.05"></a>
@@ -2062,7 +2062,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-08.06"></a>
@@ -2149,7 +2149,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations; [GAP-032](research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered; [GAP-032](research-gaps.md#GAP-032) (significant) Privacy, breach and continuity evidence for sponsors and vendors is thin
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-09.01"></a>
@@ -2442,7 +2442,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-10.01"></a>
 
 ## DAF-10.01 — How the diagnosis is built
-- **Wave:** 7 · **Expected length:** 900 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 7 · **Expected length:** 900 words · **Status:** requires upstream chapters
 - **Placement:** printed in DAF-10
 - **Editorial objectives:** Explain the method so the reader can audit it.
 - **Scope:** DAF-10.01.01 The diagnostic method; DAF-10.01.02 Selection of outcomes
@@ -2477,7 +2477,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.02"></a>
@@ -2526,7 +2526,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-010](research-gaps.md#GAP-010) (significant) Pre-2021 history not researched; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-010](research-gaps.md#GAP-010) (significant) Pre-2021 history not researched; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.03"></a>
@@ -2722,7 +2722,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.07"></a>
@@ -2835,15 +2835,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-108 [research/competitive-advantage-creation/zero-based-economics/data/outputs/activity-register.md](../../research/competitive-advantage-creation/zero-based-economics/data/outputs/activity-register.md) (1 trace rows)
 - **Approved evidence:** 56 trace rows over 46 documents (6 high, 10 medium-high, 23 medium, 13 low-medium, 4 low), of which 23 are independent supporting documents (3 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-11.01.01.01 A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted (recommendation; medium; ceiling medium-high)
-  - DAF-11.01.01.02 The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment (recommendation; medium; ceiling medium)
-  - DAF-11.01.01.03 For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like (inference; low-medium; ceiling low)
-  - DAF-11.01.01.04 Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind (observation; medium; ceiling low)
-  - DAF-11.01.02.01 A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor (recommendation; low-medium; ceiling medium-high)
-  - DAF-11.01.02.02 Only an adopted standard would create a network effect (inference; low-medium; ceiling medium)
-  - DAF-11.01.02.03 The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant (observation; medium; ceiling medium)
-  - DAF-11.01.03.01 Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured (recommendation; medium; ceiling medium-high)
-  - DAF-11.01.04.01 A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies (recommendation; medium; ceiling medium-high)
+  - DAF-11.01.01.01 A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted (recommendation; medium; ceiling medium-high; governing R-MIS-074-F03)
+  - DAF-11.01.01.02 The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment (recommendation; medium; ceiling medium; governing R-ZBE-033-F01)
+  - DAF-11.01.01.03 For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like (inference; low-medium; ceiling low; governing R-MIS-150-F01)
+  - DAF-11.01.01.04 Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind (observation; medium; ceiling low; governing R-CAC-002-F01)
+  - DAF-11.01.02.01 A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor (recommendation; low-medium; ceiling medium-high; governing R-MIS-024-F04)
+  - DAF-11.01.02.02 Only an adopted standard would create a network effect (inference; low-medium; ceiling medium; governing R-CDP-014-F07)
+  - DAF-11.01.02.03 The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant (observation; medium; ceiling medium; governing R-CDP-014-F07)
+  - DAF-11.01.03.01 Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured (recommendation; medium; ceiling medium-high; governing R-MIS-116-F03)
+  - DAF-11.01.04.01 A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies (recommendation; medium; ceiling medium-high; governing R-MIS-039-F04)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02), [DAF-10.09](../../report/outline/parts/DAF-10.md#DAF-10.09)
 - **Required exhibits:** none
@@ -2854,7 +2854,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished; [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules; [GAP-027](research-gaps.md#GAP-027) (significant) Auditor acceptance of change-driven verification untested
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished; [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules; [GAP-027](research-gaps.md#GAP-027) (significant) Auditor acceptance of change-driven verification untested
 - **Review requirements:** Clarity reviewer; prospective institutional customer; DAF industry expert
 
 <a id="DAF-11.02"></a>
@@ -2881,10 +2881,10 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (1 trace rows)
 - **Approved evidence:** 56 trace rows over 43 documents (2 high, 6 medium-high, 33 medium, 12 low-medium, 3 low), of which 27 are independent supporting documents (6 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-11.02.01.01 Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate (inference; medium; ceiling medium-high)
-  - DAF-11.02.01.02 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel (estimate; low-medium; ceiling medium)
-  - DAF-11.02.02.01 Recent entrants relied on an established sponsor of record or services firm, or on a niche channel (observation; low-medium; ceiling medium-high)
-  - DAF-11.02.02.02 Challengers may relocate cost rather than remove it (hypothesis; low-medium; ceiling medium)
+  - DAF-11.02.01.01 Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate (inference; medium; ceiling medium-high; governing R-CDP-012-F01)
+  - DAF-11.02.01.02 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel (estimate; low-medium; ceiling medium; governing R-CAC-018-F01)
+  - DAF-11.02.02.01 Recent entrants relied on an established sponsor of record or services firm, or on a niche channel (observation; low-medium; ceiling medium-high; governing R-ROOT-018-F01)
+  - DAF-11.02.02.02 Challengers may relocate cost rather than remove it (hypothesis; low-medium; ceiling medium; governing R-ROOT-016-F05)
 - **Contradictory evidence:** [CON-041](../evidence/contradictory-evidence.md#CON-041) Number of plausible platform buyers (disclosed); [CON-042](../evidence/contradictory-evidence.md#CON-042) Number of sponsors holding $100m or more (disclosed)
 - **Dependencies:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../report/outline/parts/DAF-AP.md#DAF-07.05)
 - **Required exhibits:** none
@@ -2921,11 +2921,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-COM-017 [research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md](../../research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md) (2 trace rows)
 - **Approved evidence:** 92 trace rows over 68 documents (9 high, 3 medium-high, 29 medium, 29 low-medium, 22 low), of which 21 are independent supporting documents (10 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-11.03.01.01 Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution (inference; low-medium; ceiling medium-high)
-  - DAF-11.03.01.02 The research's own packages reach conflicting recommendations between advisory and administration (observation; low-medium; ceiling low-medium)
-  - DAF-11.03.01.03 An assessor paid by the vendors it rates would have an independence conflict (hypothesis; low-medium; ceiling medium)
-  - DAF-11.03.02.01 No buyer interview, tender or quoted price supporting any entry model was found in the research read (observation; low; ceiling medium-high)
-  - DAF-11.03.02.02 Ability to pay was at first read as willingness; the research corrected this (observation; low; ceiling low)
+  - DAF-11.03.01.01 Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution (inference; low-medium; ceiling medium-high; governing R-CDP-015-F06)
+  - DAF-11.03.01.02 The research's own packages reach conflicting recommendations between advisory and administration (observation; low-medium; ceiling low-medium; governing R-COM-036-F02)
+  - DAF-11.03.01.03 An assessor paid by the vendors it rates would have an independence conflict (hypothesis; low-medium; ceiling medium; governing R-COM-042-F04)
+  - DAF-11.03.02.01 No buyer interview, tender or quoted price supporting any entry model was found in the research read (observation; low; ceiling medium-high; governing R-COM-047-F10)
+  - DAF-11.03.02.02 Ability to pay was at first read as willingness; the research corrected this (observation; low; ceiling low; governing R-COM-035-F06)
 - **Contradictory evidence:** [CON-015](../evidence/contradictory-evidence.md#CON-015) Advisory or administration as the way in (disclosed)
 - **Dependencies:** [DAF-11.02](../../report/outline/parts/DAF-11.md#DAF-11.02)
 - **Required exhibits:** none
@@ -2962,9 +2962,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-FIS-003 [research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md](../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md) (1 trace rows)
 - **Approved evidence:** 16 trace rows over 12 documents (4 medium-high, 9 medium, 2 low-medium, 1 low), of which 6 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-11.05.01.01 Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates (recommendation; medium; ceiling medium-high)
-  - DAF-11.05.01.02 Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period (observation; medium; ceiling medium)
-  - DAF-11.05.01.03 Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history (observation; medium; ceiling medium-high)
+  - DAF-11.05.01.01 Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates (recommendation; medium; ceiling medium-high; governing R-CAD-011-F12)
+  - DAF-11.05.01.02 Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period (observation; medium; ceiling medium; governing R-MIS-183-F01)
+  - DAF-11.05.01.03 Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history (observation; medium; ceiling medium-high; governing R-FIS-003-F06)
   - DAF-11.05.01.04 A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read (observation; low-medium; ceiling low)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08), [DAF-06.03](../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04)
@@ -3062,7 +3062,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-12.03"></a>
@@ -3201,7 +3201,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-AP.03"></a>
 
 ## DAF-AP.03 — Validation history and corrections log
-- **Wave:** 1 · **Expected length:** 2,000 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 1 · **Expected length:** 2,000 words · **Status:** can be written independently
 - **Placement:** printed in DAF-AP
 - **Editorial objectives:** Record what was corrected, when and by what.
 - **Scope:** DAF-AP.03.01 Validation waves; DAF-AP.03.02 Superseded figures
@@ -3234,7 +3234,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-009](research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place; [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-009](research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.04"></a>
@@ -3273,7 +3273,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-006](research-gaps.md#GAP-006) (critical) Personal data: names of donors, private individuals, officers and employees remain in datasets and notes; no complete inventory exists; [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.05"></a>
@@ -3311,13 +3311,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-031](research-gaps.md#GAP-031) (critical) No legal review by counsel and no right of reply for statements about named organisations
+- **Outstanding research:** [GAP-031](research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.06"></a>
 
 ## DAF-AP.06 — Legal and regulatory reference
-- **Wave:** 1 · **Expected length:** 2,500 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 1 · **Expected length:** 2,500 words · **Status:** can be written independently
 - **Placement:** printed in DAF-AP
 - **Editorial objectives:** Provide reference tables.
 - **Scope:** DAF-AP.06.01 Federal and state tables; DAF-AP.06.02 Applicability map
@@ -3350,7 +3350,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (critical) Open legal questions without counsel's opinion; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Legal statements are the research's own desk readings; several legal questions are open; [GAP-034](research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.07"></a>
@@ -3510,14 +3510,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-AIN-102 [research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md](../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md) (3 trace rows)
 - **Approved evidence:** 252 trace rows over 139 documents (35 high, 22 medium-high, 79 medium, 55 low-medium, 57 low), of which 43 are independent supporting documents (37 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-11.04.01.01 The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents (observation; medium-high; ceiling medium-high)
-  - DAF-11.04.01.02 The 20 basis-point price is an owner assumption above some observed comparators (assumption; medium-high; ceiling medium)
-  - DAF-11.04.02.01 Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled (estimate; low; ceiling low-medium)
-  - DAF-11.04.02.02 Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital (estimate; low; ceiling medium)
-  - DAF-11.04.02.03 The cost models in the corpus disagree on core parameters and are not reconciled line by line (observation; low; ceiling medium)
-  - DAF-11.04.03.01 Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported (observation; medium-high; ceiling medium-high)
-  - DAF-11.04.03.02 The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review (observation; medium-high; ceiling low)
-  - DAF-11.04.04.01 In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve (inference; low; ceiling medium)
+  - DAF-11.04.01.01 The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents (observation; medium-high; ceiling medium-high; governing R-ZBE-034-F04)
+  - DAF-11.04.01.02 The 20 basis-point price is an owner assumption above some observed comparators (assumption; medium-high; ceiling medium; governing R-COM-002-F01)
+  - DAF-11.04.02.01 Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled (estimate; low; ceiling low-medium; governing R-COM-019-F01)
+  - DAF-11.04.02.02 Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital (estimate; low; ceiling medium; governing R-CAC-100-F01)
+  - DAF-11.04.02.03 The cost models in the corpus disagree on core parameters and are not reconciled line by line (observation; low; ceiling medium; governing R-CAC-107-F01)
+  - DAF-11.04.03.01 Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported (observation; medium-high; ceiling medium-high; governing R-AIN-095-F01)
+  - DAF-11.04.03.02 The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review (observation; medium-high; ceiling low; governing R-TEV-001-F02)
+  - DAF-11.04.04.01 In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve (inference; low; ceiling medium; governing R-AIN-055-F04)
 - **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (open); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved); [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open); [CON-037](../evidence/contradictory-evidence.md#CON-037) Mean account balance (disclosed)
 - **Dependencies:** [DAF-07.05](../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03)
 - **Required exhibits:** EXH-035 Modelled break-even by price (labelled model) (needs-research)
@@ -3535,7 +3535,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-AP.08"></a>
 
 ## DAF-AP.08 — Research process record
-- **Wave:** 1 · **Expected length:** 1,000 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
+- **Wave:** 1 · **Expected length:** 1,000 words · **Status:** can be written independently
 - **Placement:** printed in DAF-AP
 - **Editorial objectives:** Record the research governance and framework application.
 - **Scope:** DAF-AP.08.01 Framework application; DAF-AP.08.02 Process documents
@@ -3568,7 +3568,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (significant) All validation was performed by AI agents of one model family; no independent human or expert review has taken place
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.09"></a>
