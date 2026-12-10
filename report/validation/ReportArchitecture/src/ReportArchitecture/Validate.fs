@@ -21,6 +21,11 @@ let private contradictionStatuses = set [ "resolved"; "disclosed"; "open" ]
 let substantivePaths (m: Model) =
     m.Files |> Map.toList |> List.map fst |> List.filter (fun p -> p.EndsWith ".md" && not (p.StartsWith "report/"))
 
+/// True when the path is a tracked file or a directory that holds tracked files.
+let pathExists (m: Model) (p: string) =
+    let dir = p.TrimEnd('/') + "/"
+    m.Files.ContainsKey p || (p.Trim() <> "" && m.Files |> Map.exists (fun f _ -> f.StartsWith dir))
+
 let outlineRules (m: Model) =
     let ids = m.Outline |> List.map (fun o -> o.Id)
     let known = Set.ofList ids
@@ -52,7 +57,8 @@ let researchRules (m: Model) =
     let inventoried = m.Research |> List.map (fun r -> r.Path) |> Set.ofList
     let fids = m.Research |> List.collect (fun r -> r.Findings |> List.map (fun f -> f.Fid))
     let fidSet = Set.ofList fids
-    let exists p = m.Files.ContainsKey p
+    let exists = pathExists m
+    let researchIds = m.Research |> List.map (fun r -> r.Id) |> Set.ofList
 
     [ yield! duplicates (m.Research |> List.map (fun r -> r.Id)) |> List.map (err "RES-01" "duplicate research id %s")
       yield! duplicates (m.Research |> List.map (fun r -> r.Path)) |> List.map (err "RES-02" "document inventoried twice: %s")
@@ -71,7 +77,7 @@ let researchRules (m: Model) =
                   yield err "RES-09" "%s: line range %d-%d outside %s (%d lines)" f.Fid f.LineStart f.LineEnd r.Path lines
               if f.Heading <> "" && not (heads.Contains(f.Heading.Trim())) then
                   yield err "RES-10" "%s: heading not found in %s: %s" f.Fid r.Path f.Heading
-              if f.Restates <> "" && not (fidSet.Contains f.Restates) && not (exists f.Restates) then
+              if f.Restates <> "" && not (fidSet.Contains f.Restates) && not (researchIds.Contains f.Restates) && not (exists f.Restates) then
                   yield warn "RES-11" "%s: 'restates' target is neither a finding id nor a document: %s" f.Fid f.Restates
       yield!
           uniqueFindings m
@@ -104,7 +110,7 @@ let registerRules (m: Model) =
     let research = researchById m
     let findings = findingsById m
     let gapIds = m.Gaps |> List.map (fun g -> g.Id) |> Set.ofList
-    let resolves (r: string) = findings.ContainsKey r || research.ContainsKey r || m.Files.ContainsKey r
+    let resolves (r: string) = findings.ContainsKey r || research.ContainsKey r || pathExists m r
     let unknownOutline code owner ids = ids |> List.filter (outline.ContainsKey >> not) |> List.map (fun o -> err code "%s references unknown outline item %s" owner o)
 
     [ yield! duplicates (m.Exhibits |> List.map (fun e -> e.Id)) |> List.map (err "EXH-01" "duplicate exhibit id %s")
@@ -167,7 +173,7 @@ let linkRules (m: Model) (docs: Map<string, string>) =
               else
                   let file, anchor = match link.IndexOf '#' with | -1 -> link, "" | i -> link.Substring(0, i), link.Substring(i + 1)
                   let target = if file = "" then path else resolve path (System.Uri.UnescapeDataString file)
-                  if not (m.Files.ContainsKey target || docs.ContainsKey target) then
+                  if not (pathExists m target || docs.ContainsKey target) then
                       yield err "LNK-04" "%s: broken relative link %s" path link
                   elif anchor <> "" && docs.ContainsKey target && not (anchors[target].Contains anchor) then
                       yield err "LNK-05" "%s: missing anchor #%s in %s" path anchor target ]
