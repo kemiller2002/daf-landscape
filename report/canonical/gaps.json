@@ -1,0 +1,403 @@
+[
+ {
+  "id": "GAP-001",
+  "class": "critical",
+  "title": "No primary interviews with any market participant",
+  "outline_ids": [
+   "DAF-03.07.04",
+   "DAF-09.06.01",
+   "DAF-11.03.02",
+   "DAF-10.04",
+   "DAF-09.01.01"
+  ],
+  "existing_evidence": "Public documents, filings, published terms and web observation only; persona-based reasoning in two packages.",
+  "question": "Why do sponsors stay with or leave administrators, what do buyers value, and how do operations staff actually work?",
+  "investigation": "Structured interviews with at least: 6 sponsor operations leads across segments, 4 community-foundation CFOs, 4 advisers, 6 nonprofit development or finance staff, 3 vendor executives; win/loss interviews for the 44 recorded switch events.",
+  "disclosure": "This report draws on public documents only. No sponsor, vendor, adviser, donor or nonprofit was interviewed, so statements about motives, satisfaction and purchase decisions are inferences."
+ },
+ {
+  "id": "GAP-002",
+  "class": "critical",
+  "title": "No measured operating data: exception rates, handling times, review routing, error rates",
+  "outline_ids": [
+   "DAF-04.04.03",
+   "DAF-07.03.03",
+   "DAF-06.06.01",
+   "DAF-06.06.02",
+   "DAF-10.05",
+   "DAF-05.06.01",
+   "DAF-07.05.03"
+  ],
+  "existing_evidence": "A recipient-based review-need proxy from Schedule I; modelled minutes; field studies from other sectors; audited public-sector automation outcomes.",
+  "question": "What share of grants is routed to manual review, how long does each activity take, and what are error and override rates?",
+  "investigation": "Obtain operating data from at least two sponsors under confidentiality, or run a time-and-motion study; obtain nonprofit-side reconciliation time from a sample of finance teams.",
+  "disclosure": "No sponsor publishes, and this research did not obtain, measured exception rates or handling times. Every cost-to-serve and automation figure is modelled, and the 'review-need' share is a screen of recipients, not an observed rate."
+ },
+ {
+  "id": "GAP-003",
+  "class": "critical",
+  "title": "No executed contract, price list or second source for the largest inferred vendor relationships",
+  "outline_ids": [
+   "DAF-03.05.02",
+   "DAF-07.04.01",
+   "DAF-10.06",
+   "DAF-03.06.03",
+   "DAF-04.08.02"
+  ],
+  "existing_evidence": "Form 990 contractor lines, audited related-party notes for one sponsor, template agreements, DNS and hosting observation, vendor marketing.",
+  "question": "What do administrators actually charge, and is the largest national programme administered or only hosted by the largest administrator?",
+  "investigation": "Seek confirmation from the parties; request state-filed contracts and audit notes; examine FY2025 and FY2026 contractor schedules; obtain one executed agreement under confidentiality.",
+  "disclosure": "Vendor market shares are evidence-tiered floors. The largest single relationship in the estimate rests on hosting evidence alone, and no executed contract or price list was seen."
+ },
+ {
+  "id": "GAP-004",
+  "class": "critical",
+  "title": "All validation was performed by AI agents of one model family; no independent human or expert review",
+  "outline_ids": [
+   "DAF-AP.03.01",
+   "DAF-01.01.02",
+   "DAF-08.01",
+   "DAF-04.04.02"
+  ],
+  "existing_evidence": "Over fifty internal validation waves that re-read sources and recorded corrections; adversarial reviews by the same model family.",
+  "question": "Do the findings survive review by independent human experts in DAF operations, tax law and nonprofit accounting?",
+  "investigation": "Commission independent review: a tax-exempt-organisations lawyer for Parts 2, 8 and 10; a sponsor operations practitioner for Parts 4 to 6; an economist for Part 7; a statistician for the Schedule I analyses.",
+  "disclosure": "Research, validation and this editorial architecture were produced by AI systems of one model family. 'Validated' means re-checked by such a system against the cited source, not reviewed by an independent human expert."
+ },
+ {
+  "id": "GAP-005",
+  "class": "critical",
+  "title": "Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn",
+  "outline_ids": [
+   "DAF-AP.04.01",
+   "DAF-05.04.02",
+   "DAF-06.02.02"
+  ],
+  "existing_evidence": "Compliance notes in the research record lapses (robots.txt and site terms); some material was withdrawn; an owner decision of 2026-11-20 resolved part; one sponsor's Program Agreement clauses cited in dozens of files remain uncleared.",
+  "question": "Which cited material must be withdrawn, re-obtained by a permitted route or cleared by the owner before publication?",
+  "investigation": "Owner decision on each open item; re-obtain clauses by manual reading where terms allow; remove or replace findings that cannot be cleared; record the outcome in the compliance appendix.",
+  "disclosure": "Some source material was retrieved from websites whose access rules disallow automated retrieval. Material not cleared by the publication date is withdrawn and the affected findings are marked."
+ },
+ {
+  "id": "GAP-006",
+  "class": "critical",
+  "title": "Personal names remain in datasets and research notes proposed for exhibits",
+  "outline_ids": [
+   "DAF-AP.04.02",
+   "DAF-02.04.02",
+   "DAF-08.06.03"
+  ],
+  "existing_evidence": "Validators flagged individual donor names in a private-foundation-to-DAF flow file, in lobbying material and in URL slugs of a log; prospect notes name individuals.",
+  "question": "Which datasets and passages contain names of private individuals, and have they been redacted?",
+  "investigation": "Run a redaction pass over every dataset attached to an exhibit and every quoted passage; exclude prospect notes; record the pass in the compliance appendix.",
+  "disclosure": "Datasets underlying two exhibits contained names of private individuals at the research date; they are published only in redacted, aggregated form."
+ },
+ {
+  "id": "GAP-007",
+  "class": "significant",
+  "title": "FY2025 and FY2026 filings incomplete",
+  "outline_ids": [
+   "DAF-03.01.02",
+   "DAF-12.01.03",
+   "DAF-03.02.02"
+  ],
+  "existing_evidence": "Four largest sponsors' FY2025 figures; 26 of the top 50 not indexed at the research date.",
+  "question": "Do FY2025 totals confirm the corrected FY2024 picture, the concentration trend and post-2025 contribution behaviour?",
+  "investigation": "Re-run the league table and netting when FY2025 returns are indexed; repeat for FY2026.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-008",
+  "class": "significant",
+  "title": "Unresolved conflicts between filed figures",
+  "outline_ids": [
+   "DAF-02.04.02",
+   "DAF-05.05.01",
+   "DAF-03.03.02",
+   "DAF-AP.03.02"
+  ],
+  "existing_evidence": "Conflicting values recorded for a large sponsor-to-university grant, one sponsor's grant count, one sponsor's foreign-grant basis and the sponsor of record of a wealth-firm programme.",
+  "question": "Which value is correct in each recorded conflict?",
+  "investigation": "Re-read the filed XML and audited statements for each item; record the governing value in the superseded-figures register.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-009",
+  "class": "significant",
+  "title": "Correction lists not applied across the corpus",
+  "outline_ids": [
+   "DAF-AP.03.02",
+   "DAF-AP.03.01"
+  ],
+  "existing_evidence": "Validation documents list corrections that were never applied to all affected files; older documents carry superseded figures.",
+  "question": "Which documents still carry superseded figures that a writer could pick up?",
+  "investigation": "Writers cite governing findings from the finding register only; optionally apply the outstanding correction lists to the research corpus.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-010",
+  "class": "significant",
+  "title": "Pre-2021 history not researched",
+  "outline_ids": [
+   "DAF-02.02.01"
+  ],
+  "existing_evidence": "Owner scope rule set the research window at 2021 onward; only incidental history exists.",
+  "question": "What history is needed to explain present structure, and what are the primary sources?",
+  "investigation": "Short sourced history from statute, Treasury and JCT reports, and the standard literature.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-011",
+  "class": "significant",
+  "title": "Donor behaviour and demographics lack probability-sample evidence",
+  "outline_ids": [
+   "DAF-09.01.01",
+   "DAF-09.01.02",
+   "DAF-09.02.03"
+  ],
+  "existing_evidence": "Sponsor reports, convenience-sample surveys (some sponsor-funded), account-level payout from a research dataset.",
+  "question": "Who holds DAFs, why, and how do they behave over time?",
+  "investigation": "Locate academic account-level datasets; commission or license a probability survey; otherwise disclose.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-012",
+  "class": "significant",
+  "title": "Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced",
+  "outline_ids": [
+   "DAF-04.01",
+   "DAF-04.02.02",
+   "DAF-04.03.03",
+   "DAF-04.06.01"
+  ],
+  "existing_evidence": "Published sponsor terms and pages; one intake study from public documents; vendor lists.",
+  "question": "How do these lifecycle stages work in practice and what do they cost?",
+  "investigation": "Targeted desk research on sponsor guides and audit notes plus practitioner interviews (see GAP-001).",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-013",
+  "class": "significant",
+  "title": "Grant timing, void, reissue and fraud rates unpublished",
+  "outline_ids": [
+   "DAF-04.05.02",
+   "DAF-04.05.03",
+   "DAF-05.07.01"
+  ],
+  "existing_evidence": "Vendor-published timing study; void rates where itemised in filings; a handful of fraud disclosures.",
+  "question": "How long do grants take by rail, and how often do they fail?",
+  "investigation": "Request data from sponsors; analyse nonprofit bank-receipt data from a partner; otherwise disclose vendor provenance.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-014",
+  "class": "significant",
+  "title": "Recipient-side evidence is vendor-sourced",
+  "outline_ids": [
+   "DAF-05.03.01",
+   "DAF-05.06.01",
+   "DAF-10.03",
+   "DAF-05.01.03"
+  ],
+  "existing_evidence": "Studies published by a payments vendor and partners; filings-based matched sample.",
+  "question": "What do nonprofits experience and what does DAF revenue cost them to process?",
+  "investigation": "Neutral nonprofit survey or interviews; time study of reconciliation.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-015",
+  "class": "significant",
+  "title": "No buyer or demand evidence for any entry model",
+  "outline_ids": [
+   "DAF-11.03.02",
+   "DAF-11.04.02",
+   "DAF-09.06.02"
+  ],
+  "existing_evidence": "Spend medians, absence of tenders, modelled economics; the research itself corrected an ability-to-pay reading.",
+  "question": "Would any segment buy advisory, software or administration from a new provider, at what price?",
+  "investigation": "Buyer discovery interviews; pilot pricing conversations; treat all demand statements as hypotheses until then.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-016",
+  "class": "significant",
+  "title": "Open legal questions without counsel's opinion",
+  "outline_ids": [
+   "DAF-08.03.04",
+   "DAF-08.01.04",
+   "DAF-04.04.02",
+   "DAF-05.04.02",
+   "DAF-02.01.02"
+  ],
+  "existing_evidence": "Desk readings of statute, regulations and terms; a regulatory applicability map with points marked unconfirmed.",
+  "question": "Money-transmission status of shared infrastructure; earmarking and public support; classification of giving credits; enforceability of credential warranties; which controls are legally required.",
+  "investigation": "Obtain written counsel's review of the legal chapters and the applicability map.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-017",
+  "class": "significant",
+  "title": "Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable",
+  "outline_ids": [
+   "DAF-06.02.02",
+   "DAF-08.04.02",
+   "DAF-06.03.01"
+  ],
+  "existing_evidence": "Terms for about ten of the top twenty sponsors; one sponsor's 2026 documents inaccessible throughout.",
+  "question": "Do the unread terms change the findings on access restrictions, export and loss allocation?",
+  "investigation": "Manual reading of the remaining terms by a permitted route.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-018",
+  "class": "significant",
+  "title": "General ledgers and systems of record unknown for most community-foundation assets",
+  "outline_ids": [
+   "DAF-03.05.03",
+   "DAF-04.06.01"
+  ],
+  "existing_evidence": "Ledger identified for about a fifth of portal-layer assets.",
+  "question": "Which ledgers do large community foundations run?",
+  "investigation": "Job postings, audit notes, vendor case studies and direct enquiry.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-019",
+  "class": "significant",
+  "title": "Tail-cost estimates conflict and rest on few fee schedules",
+  "outline_ids": [
+   "DAF-03.04.02",
+   "DAF-09.03.01"
+  ],
+  "existing_evidence": "Two estimates of tail community-foundation cost on different bases; realised fees from a handful of schedules.",
+  "question": "What does DAF administration cost a small community foundation, on one stated basis?",
+  "investigation": "Reconcile the two estimates in one table; widen the fee-schedule sample.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-020",
+  "class": "significant",
+  "title": "Two venture cost models not reconciled line by line",
+  "outline_ids": [
+   "DAF-11.04.02",
+   "DAF-AP.07.02",
+   "DAF-07.05.02"
+  ],
+  "existing_evidence": "A platform-supplier cost model and a later zero-based model that states it governs; totals agree by offsetting errors.",
+  "question": "Which inputs differ and why?",
+  "investigation": "Line-by-line reconciliation, or cite only the governing model with ranges.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-021",
+  "class": "desirable",
+  "title": "Customer-acquisition cost unpublished in every segment",
+  "outline_ids": [
+   "DAF-07.02.04"
+  ],
+  "existing_evidence": "Advertising lines and indirect evidence.",
+  "question": "What does it cost to acquire an account?",
+  "investigation": "Interviews; analysis of digital-first sponsors' filings over time.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-022",
+  "class": "desirable",
+  "title": "Composition of large sponsor-to-sponsor transfer lines unknown",
+  "outline_ids": [
+   "DAF-02.04.02"
+  ],
+  "existing_evidence": "One line per recipient on Schedule I.",
+  "question": "How many transfers and of what kind lie behind each large line?",
+  "investigation": "Sponsor enquiry; FY2025 counterpart analysis.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-023",
+  "class": "desirable",
+  "title": "Vendor ownership and financial condition partly unknown",
+  "outline_ids": [
+   "DAF-03.06.01",
+   "DAF-03.06.02"
+  ],
+  "existing_evidence": "Lenders' public filings; one vendor's owner unconfirmed.",
+  "question": "Who owns each vendor and how is it financed?",
+  "investigation": "Corporate registry searches; direct enquiry.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-024",
+  "class": "desirable",
+  "title": "Seasonality evidence is dated",
+  "outline_ids": [
+   "DAF-04.05.04"
+  ],
+  "existing_evidence": "Press coverage from 2015 and sponsor statements.",
+  "question": "How concentrated is grant volume at year end today?",
+  "investigation": "Sponsor reports and interviews.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-025",
+  "class": "desirable",
+  "title": "Docket letters and one state unchecked",
+  "outline_ids": [
+   "DAF-08.01.02",
+   "DAF-08.03.01"
+  ],
+  "existing_evidence": "Docket index; 50 of 51 jurisdictions checked.",
+  "question": "What do the 2026 docket letters say, and does the remaining state have a DAF rule?",
+  "investigation": "Manual retrieval.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-026",
+  "class": "desirable",
+  "title": "Donor-feature matrix more than half unassessed",
+  "outline_ids": [
+   "DAF-09.01.03",
+   "DAF-03.08.02"
+  ],
+  "existing_evidence": "Public pages only.",
+  "question": "What do donors actually get at each sponsor?",
+  "investigation": "Authenticated walkthroughs with donor consent.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-027",
+  "class": "desirable",
+  "title": "Auditor acceptance of change-driven verification untested",
+  "outline_ids": [
+   "DAF-10.05",
+   "DAF-11.01.01"
+  ],
+  "existing_evidence": "Legal reading that periodic re-verification is policy.",
+  "question": "Would auditors accept change-driven monitoring?",
+  "investigation": "Enquiry of two audit firms with DAF sponsor clients.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-028",
+  "class": "optional",
+  "title": "International comparators covered briefly",
+  "outline_ids": [
+   "DAF-08.06.01"
+  ],
+  "existing_evidence": "Notes on Canada, Australia and the UK.",
+  "question": "What can be learned from other jurisdictions' experience of payout floors?",
+  "investigation": "Literature review.",
+  "disclosure": ""
+ },
+ {
+  "id": "GAP-029",
+  "class": "optional",
+  "title": "Missing education research files",
+  "outline_ids": [
+   "DAF-09.07.01"
+  ],
+  "existing_evidence": "Five documents linked from the education research do not exist in the repository.",
+  "question": "Were these documents written?",
+  "investigation": "Ask the owner; remove the links if not.",
+  "disclosure": ""
+ }
+]
