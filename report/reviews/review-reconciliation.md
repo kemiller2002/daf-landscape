@@ -4,6 +4,8 @@ Nine review perspectives examined the outline: the seven required by the assignm
 
 The reviewers and the lead editor are instances of the same model family. Their agreement is not independent verification, and the review does not close GAP-004 in the [research gap register](../planning/research-gaps.md). Each reviewer opened source documents and checked claims against cited lines: 245 source checks were logged across the four review files.
 
+> **Note of 2026-12-10.** Owner decisions of this date supersede the resolutions of RG-03, RG-04, RG-13, SK-07 and SK-10 so far as they made counsel review, right of reply, independent human review or operator clearance conditions of publication. The rows below are kept as the record of the review round. See the [assurance decision](../planning/assurance-decision.md). The items listed under "Not done, and why" (chapter relocations, the governing-finding field, evidence-strength tallies, the break-even exhibit) were carried out in the second round; see the [continuation notes](../CONTINUATION.md).
+
 ## Result
 
 - **Findings:** 146 (17 blocker, 66 major, 51 minor, 12 note).

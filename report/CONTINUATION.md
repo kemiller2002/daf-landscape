@@ -24,7 +24,7 @@ This file lets the work resume without conversation history. Update it at the en
 - `check` passes with 0 errors. Seventeen warnings remain and are intended: items that cite superseded documents alongside current ones, and two `restates` targets written as relative paths.
 - The outline was first authored through a scratch script; the JSON files in `canonical/outline/` are now the only source. Edit them directly.
 - Work the review round asked for that is not done: a "governing finding" field per argument; evidence-strength tallies that exclude restatements and internal-process documents; EXH-035 rebuilt from the three break-even models; the twelve open contradictions re-read at source. See `planning/production-roadmap.md`.
-- Decisions that belong to the repository owner: lifting the outreach bar for right of reply; access clearance (GAP-005); the personal-data inventory (GAP-006); counsel review; independent human review. No public edition before these.
+- Owner decisions of 2026-12-10: counsel review is not required for publication; independent human review is desirable, subject to owner confirmation; no outreach without explicit authorisation. Items still needing the owner: authorisation of any contact (right of reply, operator permission, security notice); a corrections contact; facts about how the report will be used; the release decision. See `planning/assurance-decision.md` and `planning/publication-readiness.md`.
 - Next editorial step: Stage 1 of the roadmap (Part 2), in parallel with the research that closes the critical gaps.
 
 ## How to resume

@@ -42,15 +42,15 @@ Part 12, then Part 1. Part 1 is assembled from Part 12's graded conclusions and 
 
 ## Stage 5: review
 
-Each part passes the seven review perspectives defined in the [independent review](../reviews/independent-review.md), with chapter-specific reviewers named in the production queue. Disagreements are recorded in the manner of the [review reconciliation](../reviews/review-reconciliation.md), not smoothed over. Independent human review (GAP-004) happens here for the public edition.
+Each part passes the seven review perspectives defined in the [independent review](../reviews/independent-review.md), with chapter-specific reviewers named in the production queue. Disagreements are recorded in the manner of the [review reconciliation](../reviews/review-reconciliation.md), not smoothed over. Independent human review (GAP-004) is desirable, subject to owner confirmation, and would happen here; it is not a condition of publication.
 
 ## Stage 6: assembly
 
-Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; legal review by counsel and right-of-reply round for the public edition; final validation run.
+Exhibits produced to the [visualization requirements](../exhibits/visualization-requirements.md); cross-references converted from outline identifiers; appendices generated from the registers where possible; publication risk register completed and the per-claim assurance procedure applied (see [publication assurance](publication-assurance.md)); any owner-authorised right of reply for claims carrying that disposition; final validation run.
 
 ## Research that runs alongside
 
-The significant and critical gaps that need new evidence (interviews, operating data, contracts, counsel's opinion, FY2025 filings) are independent of drafting and should start at once. Their results enter through the canonical inventory and trace files, so that a new finding reaches the chapter that needs it by the same route as existing ones.
+The significant and critical gaps that need new evidence (interviews, operating data, contracts, FY2025 filings) are independent of drafting and should start at once. Their results enter through the canonical inventory and trace files, so that a new finding reaches the chapter that needs it by the same route as existing ones.
 
 ## Keeping the architecture current
 
