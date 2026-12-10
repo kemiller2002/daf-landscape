@@ -85,15 +85,15 @@
  },
  {
   "outline_id": "DAF-AP.05.02.01",
-  "governing": "R-CAC-034-F02",
-  "governing_note": "Example, from a re-check within the research programme: one vendor received growth investments in July 2023 and October 2025, per public announcements.",
+  "governing": "R-ROOT-062-F03",
+  "governing_note": "Example of profile content: one vendor received investments on 2023-07-26 and a growth investment on 2025-10-28, per public announcements (ownership chronology).",
   "evidence_basis": "secondary-report",
   "would_change": "Executed contracts or vendor filings showing ownership, clients and terms first-hand."
  },
  {
   "outline_id": "DAF-AP.06.01.01",
   "governing": "R-AIN-043-F01",
-  "governing_note": "Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. Manager-tax cap per CON-045 is not in a traced finding.",
+  "governing_note": "Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. The $10,000 manager-tax cap is R-MIS-005-F01 (CON-045).",
   "evidence_basis": "desk-legal-reading",
   "would_change": "Counsel's review of the tables, or final section 4966 regulations."
  },

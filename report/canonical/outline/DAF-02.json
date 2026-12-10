@@ -134,7 +134,7 @@
    "Which products are reported as DAFs by choice rather than by necessity?"
   ],
   "arguments": [
-   "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
+   "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
    "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
    "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
    "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
@@ -154,10 +154,10 @@
  },
  {
   "id": "DAF-02.01.02.01",
-  "title": "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
+  "title": "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed"
+   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3"
   ],
   "arguments": [],
   "contradictory": "",
@@ -401,7 +401,7 @@
    "What explains contribution growth and volatility since 2021?"
   ],
   "arguments": [
-   "Contributions track market conditions and tax-law changes",
+   "One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only",
    "Part of reported growth is the same dollars circulating between sponsors",
    "From 2026 the non-itemiser deduction excludes gifts to DAFs",
    "A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type"
@@ -421,10 +421,10 @@
  },
  {
   "id": "DAF-02.02.02.01",
-  "title": "Contributions track market conditions and tax-law changes",
+  "title": "One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only",
   "purpose": "Establish, qualify or reject this observation within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Contributions track market conditions and tax-law changes"
+   "What evidence supports, qualifies or contradicts the claim: One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1375,7 +1375,7 @@
   ],
   "arguments": [
    "Administrative and advisory fees are charged mainly on assets",
-   "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
+   "Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1413,10 +1413,10 @@
  },
  {
   "id": "DAF-02.06.01.02",
-  "title": "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less",
+  "title": "Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced",
   "purpose": "Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
+   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced"
   ],
   "arguments": [],
   "contradictory": "",

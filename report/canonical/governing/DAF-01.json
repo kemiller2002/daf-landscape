@@ -1,29 +1,29 @@
 [
  {
   "outline_id": "DAF-01.01.01.01",
-  "governing": "R-MIS-202-F01",
-  "governing_note": "Governing finding of DAF-02.04.02.01: netting removes $8.03bn (central tier, FY2024) from corrected grants of $66.44bn, giving $58.41bn; published gross $64.60bn. Accounts: DAF-02.05.02.02 (3.31m corrected; 787,283 excluding three processors).",
+  "governing": "R-MIS-202-F02",
+  "governing_note": "Governing finding of DAF-02.05.03.02: FY2024 grants $58.41bn netted (central tier) against $66.44bn corrected gross; published gross $64.60bn (R-MIS-178-F01). Accounts 3.31m corrected, 787,283 without three processors (R-MIS-206-F02).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "FY2025 Form 990 Schedule D and Schedule I totals; sponsor-disclosed inter-sponsor transfers."
  },
  {
   "outline_id": "DAF-01.01.01.02",
-  "governing": "R-MIS-278-F07",
-  "governing_note": "Summarises DAF-10.03 and DAF-05.03.01: at the FY2024 top 20 sponsors ($250.63bn) the grant-letter default is full contact for 33.2% of assets, name only 17.2%, required choice 5.0%, undocumented 44.6%.",
+  "governing": "R-MIS-062-F01",
+  "governing_note": "Governing finding of DAF-05.03.01.01 and DAF-10.03.01.01: FY2024 top 20 ($250.63bn), full-contact default 33.2% of assets, withholding 17.2%, required choice 5.0%, undocumented 44.6% (20.9% no stated default, 23.7% not determinable).",
   "evidence_basis": "first-party-documentation",
   "would_change": "Reading the largest undetermined sponsor's terms (16.3% of the base); counts of grants arriving without donor identity."
  },
  {
   "outline_id": "DAF-01.01.01.03",
-  "governing": "",
-  "governing_note": "Summary of DAF-02.06.01.01, DAF-07.04.01 and DAF-10.07; their governing findings are not traced here. The one traced row (R-MIS-083-F02) qualifies: community-foundation cost follows whole-foundation size.",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-161-F01",
+  "governing_note": "Governing finding of DAF-02.06.01.01: large national sponsors charge administrative fees as tiered basis points on balances (60/30/20/15 bps at three). It covers the pricing clause only; the cost clause is a model premise (DAF-10.07).",
+  "evidence_basis": "first-party-documentation",
   "would_change": "A time study at one sponsor showing whether cost follows accounts, grants or assets."
  },
  {
   "outline_id": "DAF-01.01.01.04",
-  "governing": "R-MIS-245-F04",
-  "governing_note": "Governing finding of DAF-03.05.02.01: on the $327.87bn FY2024 panel, 19 sponsors holding $31.56bn (9.6%) name the vendor in their latest return; documented links 19.4%; one hosting-only sponsor 12.8%.",
+  "governing": "R-MIS-132-F07",
+  "governing_note": "Governing finding of DAF-03.05.02.01: 18 sponsors holding $30.18bn (9.2% of $327.87bn) name the vendor in their latest return; 19 sponsors, $31.56bn (9.6%) counting a merged sponsor's final return (R-MIS-277-F11). Link tiers: R-MIS-156-F03.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "An executed contract or vendor customer list; FY2025 Part VII-B lines."
  },
@@ -57,8 +57,8 @@
  },
  {
   "outline_id": "DAF-01.01.01.09",
-  "governing": "R-MIS-156-F04",
-  "governing_note": "Governing finding of DAF-03.02.01.02: published FY2024 panel, CR3 45.5% of $327.87bn. Top 50 at 83.1-85.5% (R-MIS-111-F02) and 81.9% of sponsors under $50m holding 2.84% (DAF-03.04.01.01) are separate findings.",
+  "governing": "R-MIS-178-F03",
+  "governing_note": "Governing finding of DAF-03.02.01.02: published FY2024 panel, three largest sponsors hold 45.5% of DAF assets (HHI 830). Top 50 at 83.1-85.5% is R-MIS-111-F02; 81.9% of sponsors under $50m holding 2.84% is R-MIS-112-F01.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "FY2025 Schedule D; the sponsor-level panel recomputed on corrected totals."
  },
@@ -78,8 +78,8 @@
  },
  {
   "outline_id": "DAF-01.01.02.02",
-  "governing": "R-CDP-002-F04",
-  "governing_note": "Summarises DAF-AP.03.01: research agents and adversarial reviewers are all the same model family, with no interviews, logins or outreach; re-checks are within the research programme.",
+  "governing": "R-TEV-001-F02",
+  "governing_note": "Governing finding of DAF-AP.03.01.01: all analytical passes were produced by one AI model family (role-separated self-critique, not independent validation); no human reviewer, auditor, counsel or sponsor reviewed any conclusion.",
   "evidence_basis": "editorial",
   "would_change": "A review of the findings by an independent human or domain expert."
  },

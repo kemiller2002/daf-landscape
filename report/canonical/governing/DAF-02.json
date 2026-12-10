@@ -16,7 +16,7 @@
  {
   "outline_id": "DAF-02.01.02.01",
   "governing": "R-MIS-203-F02",
-  "governing_note": "AOGF's FYE 2026-03 Form 990 moved 751,746 accounts and $935.7m of grants to the 'other funds' column, leaving 695 DAFs; a second processor states the same intent but has not yet changed its schedule.",
+  "governing_note": "One processor's FYE 2026-03 return moved 751,746 accounts and $935.7m of grants to the other-funds column, leaving 695 DAFs; a second states the intent, schedule unchanged. A third's count fell from 7,268 to 3 (R-MIS-216-F06).",
   "evidence_basis": "filed-document",
   "would_change": "The second processor's next filed Schedule D; any further processor reclassification or IRS guidance on point-of-donation accounts."
  },
@@ -57,8 +57,8 @@
  },
  {
   "outline_id": "DAF-02.02.01.01",
-  "governing": "R-MIS-006",
-  "governing_note": "Document-level trace only (no extracted finding; statute text not quoted): source table cites Pub. L. 109-280 (2006) as enacting sections 4966, 4967, 4958(c)(2), 4943(e) and 170(f)(18).",
+  "governing": "",
+  "governing_note": "No finding states the 2006 statutory framework: only two document-level rows (R-MIS-005, R-MIS-006 source tables citing Pub. L. 109-280) exist. Pre-2021 history was not researched (GAP-010).",
   "evidence_basis": "desk-legal-reading",
   "would_change": "Nothing short of legislative change; an extracted finding quoting Pub. L. 109-280 would firm up the trace."
  },
@@ -253,8 +253,8 @@
  },
  {
   "outline_id": "DAF-02.05.04.02",
-  "governing": "R-MIS-096-F01",
-  "governing_note": "Compiler's 2024 national study (111 voluntary programmes, 50,000+ accounts, 2020-22): median account three-year payout about 9% (15% excluding inactive accounts; mean 18%); denominator unstated.",
+  "governing": "R-MIS-161-F03",
+  "governing_note": "Compiler's voluntary sample (111 sponsor programmes): median account-level three-year payout 9% (15% for active accounts); about 22% of accounts made no grant. Sample of 50,000+ accounts and unstated denominator are in R-MIS-287-F04.",
   "evidence_basis": "secondary-report",
   "would_change": "Account-level data from a representative or mandatory sample with a stated denominator."
  },

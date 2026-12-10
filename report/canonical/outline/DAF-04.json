@@ -546,7 +546,7 @@
   ],
   "arguments": [
    "In-fund and wrap fees sit outside the sponsor's expense statement",
-   "One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above",
+   "One large sponsor publishes pool returns net of its administrative fee; over five years its asset-allocation pools are 0.58 to 0.76 points below their composite benchmarks, about that fee, and over one and three years mostly above",
    "Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme",
    "How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched"
   ],
@@ -586,10 +586,10 @@
  },
  {
   "id": "DAF-04.03.01.02",
-  "title": "One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above",
+  "title": "One large sponsor publishes pool returns net of its administrative fee; over five years its asset-allocation pools are 0.58 to 0.76 points below their composite benchmarks, about that fee, and over one and three years mostly above",
   "purpose": "Establish, qualify or reject this observation within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above"
+   "What evidence supports, qualifies or contradicts the claim: One large sponsor publishes pool returns net of its administrative fee; over five years its asset-allocation pools are 0.58 to 0.76 points below their composite benchmarks, about that fee, and over one and three years mostly above"
   ],
   "arguments": [],
   "contradictory": "",
@@ -743,7 +743,7 @@
    "What non-standard investment options exist?"
   ],
   "arguments": [
-   "Impact pools exist at a minority of sponsors with heterogeneous terms"
+   "Only two sponsors publish the size of impact-labelled DAF capital, together about 2.3% of market DAF assets; definitions differ and other large sponsors offer such pools without sizes"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -760,10 +760,10 @@
  },
  {
   "id": "DAF-04.03.03.01",
-  "title": "Impact pools exist at a minority of sponsors with heterogeneous terms",
+  "title": "Only two sponsors publish the size of impact-labelled DAF capital, together about 2.3% of market DAF assets; definitions differ and other large sponsors offer such pools without sizes",
   "purpose": "Establish, qualify or reject this observation within 'Impact and alternative pools', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Impact pools exist at a minority of sponsors with heterogeneous terms"
+   "What evidence supports, qualifies or contradicts the claim: Only two sponsors publish the size of impact-labelled DAF capital, together about 2.3% of market DAF assets; definitions differ and other large sponsors offer such pools without sizes"
   ],
   "arguments": [],
   "contradictory": "",
@@ -821,7 +821,7 @@
   ],
   "arguments": [
    "Approval combines eligibility checks, policy checks and release controls, described in a staged workflow",
-   "Approval cadence is published by few sponsors and stated inconsistently by one",
+   "One sponsor's programme circulars state approval cadence inconsistently (weekly in one, daily in another); five of the ten largest community foundations publish a cadence",
    "Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts"
   ],
   "contradictory": "",
@@ -860,10 +860,10 @@
  },
  {
   "id": "DAF-04.04.01.02",
-  "title": "Approval cadence is published by few sponsors and stated inconsistently by one",
+  "title": "One sponsor's programme circulars state approval cadence inconsistently (weekly in one, daily in another); five of the ten largest community foundations publish a cadence",
   "purpose": "Establish, qualify or reject this fact within 'The approval workflow', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Approval cadence is published by few sponsors and stated inconsistently by one"
+   "What evidence supports, qualifies or contradicts the claim: One sponsor's programme circulars state approval cadence inconsistently (weekly in one, daily in another); five of the ten largest community foundations publish a cadence"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1064,7 +1064,7 @@
   "arguments": [
    "On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000",
    "This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases",
-   "Identity defects, not eligibility law, drive most of the non-routine volume"
+   "By grant count the largest non-routine category is recipients not listed in Pub 78 (10% to 25% of grants), mostly churches and group subordinates; that identity defects rather than eligibility law drive the volume is the research's inference"
   ],
   "contradictory": "Earlier text carried a 2.5% to 3% share on a different basis; filing-based rates are biased toward large grants.",
   "strength": "medium",
@@ -1123,10 +1123,10 @@
  },
  {
   "id": "DAF-04.04.03.03",
-  "title": "Identity defects, not eligibility law, drive most of the non-routine volume",
+  "title": "By grant count the largest non-routine category is recipients not listed in Pub 78 (10% to 25% of grants), mostly churches and group subordinates; that identity defects rather than eligibility law drive the volume is the research's inference",
   "purpose": "Establish, qualify or reject this observation within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Identity defects, not eligibility law, drive most of the non-routine volume"
+   "What evidence supports, qualifies or contradicts the claim: By grant count the largest non-routine category is recipients not listed in Pub 78 (10% to 25% of grants), mostly churches and group subordinates; that identity defects rather than eligibility law drive the volume is the research's inference"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1136,7 +1136,7 @@
   "words": 350,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1449,7 +1449,7 @@
   "arguments": [
    "Where a rule is published the grant returns to the donor's fund after about 90 days",
    "No escheat treatment was found in the sponsor documents read",
-   "Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists"
+   "Among at least 34 of the 200 largest sponsors that itemise them (29 at the first scan), voided and refunded grants are a median 0.3% of grant dollars per disclosing return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals; n=70 returns); no count-based rate exists"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1508,15 +1508,15 @@
  },
  {
   "id": "DAF-04.05.03.03",
-  "title": "Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists",
+  "title": "Among at least 34 of the 200 largest sponsors that itemise them (29 at the first scan), voided and refunded grants are a median 0.3% of grant dollars per disclosing return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals; n=70 returns); no count-based rate exists",
   "purpose": "Establish, qualify or reject this estimate within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists"
+   "What evidence supports, qualifies or contradicts the claim: Among at least 34 of the 200 largest sponsors that itemise them (29 at the first scan), voided and refunded grants are a median 0.3% of grant dollars per disclosing return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals; n=70 returns); no count-based rate exists"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Dollars, not counts; includes refunds; single-issue charities' median is 1.5%. Disclosing sponsors hold 37.5% of the scanned group's DAF assets.",
+  "limitations": "Dollars, not counts; includes refunds; single-issue charities' median is 1.5%. Disclosing sponsors hold about 38% of the scanned group's DAF assets (37.5% at the first scan of 29). The count of disclosers is a floor.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -2058,7 +2058,7 @@
    "What happens to donors and grants during a platform change?"
   ],
   "arguments": [
-   "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
+   "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; all six required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
    "History carried over is negotiated and sometimes truncated to a few years"
   ],
   "contradictory": "",
@@ -2076,10 +2076,10 @@
  },
  {
   "id": "DAF-04.08.01.01",
-  "title": "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
+  "title": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; all six required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
   "purpose": "Establish, qualify or reject this fact within 'Cutovers observed', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed"
+   "What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; all six required credential resets; conversions without public notices, and failed or abandoned ones, are not observed"
   ],
   "arguments": [],
   "contradictory": "",
@@ -2125,7 +2125,7 @@
   ],
   "arguments": [
    "Public template terms give short post-termination access and paid export",
-   "Incumbents deliver deep history when paid to"
+   "Where sponsors negotiated for it, conversions carried over deeper history (7 and 26 years in two cases, against 2 years of self-service history in a third); not every receiving system was a DAF vendor's, and whether deeper history was priced is not evidenced"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -2163,10 +2163,10 @@
  },
  {
   "id": "DAF-04.08.02.02",
-  "title": "Incumbents deliver deep history when paid to",
+  "title": "Where sponsors negotiated for it, conversions carried over deeper history (7 and 26 years in two cases, against 2 years of self-service history in a third); not every receiving system was a DAF vendor's, and whether deeper history was priced is not evidenced",
   "purpose": "Establish, qualify or reject this observation within 'Exit terms', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Incumbents deliver deep history when paid to"
+   "What evidence supports, qualifies or contradicts the claim: Where sponsors negotiated for it, conversions carried over deeper history (7 and 26 years in two cases, against 2 years of self-service history in a third); not every receiving system was a DAF vendor's, and whether deeper history was priced is not evidenced"
   ],
   "arguments": [],
   "contradictory": "",

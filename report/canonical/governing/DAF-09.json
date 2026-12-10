@@ -36,8 +36,8 @@
  },
  {
   "outline_id": "DAF-09.01.03.02",
-  "governing": "R-MIS-044-F07",
-  "governing_note": "Three of the seven fully read top-10 sponsors carry a misstatement on 2026 tax pages (examples: a $655 against $2,450 arithmetic error; a deduction wrongly called inflation-adjusted).",
+  "governing": "R-MIS-043-F04",
+  "governing_note": "Of 42 classified findings on rank 11-25 sponsor tax pages: 18 correct, 13 outdated (pre-2026 law), 1 arithmetic error, the rest ambiguous. A second base of 58 audited statements carries the same counts (CON-035).",
   "evidence_basis": "web-observation",
   "would_change": "A re-read after sponsors update pages for 2026 law, or a correction published by a named sponsor."
  },
@@ -114,7 +114,7 @@
  {
   "outline_id": "DAF-09.03.01.01",
   "governing": "R-MIS-070-F02",
-  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only). The 81 bps fee (94% imputed) is R-MIS-057-F03; 61 bps is untraced.",
+  "governing_note": "Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only; 61 after removing investment fees, R-MIS-276-F08). The 81 bps fee (94% imputed) is R-MIS-057-F03.",
   "evidence_basis": "model-estimate",
   "would_change": "A time study or audited functional-cost allocation at one or more tail community foundations."
  },
@@ -148,10 +148,10 @@
  },
  {
   "outline_id": "DAF-09.05.01.01",
-  "governing": "R-MIS-040-F10",
-  "governing_note": "A workplace-giving processor's service terms name a foundation as its US giving vehicle; the foundation describes a micro-donation model whose donors give without ongoing advisory privileges.",
-  "evidence_basis": "first-party-documentation",
-  "would_change": "Governance documents showing the pass-through charities' boards are independent of the platform owners."
+  "governing": "R-MIS-198-F05",
+  "governing_note": "Five pass-through sponsors tied to giving-software owners made about $4.32bn of FY2024 DAF grants; three are affiliated with the platform owner and two are vendor-customer links (home statement DAF-03.03.05.01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Later returns after one sponsor's reclassification of point-of-donation accounts; ownership or control filings."
  },
  {
   "outline_id": "DAF-09.05.01.02",

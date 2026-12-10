@@ -27,7 +27,7 @@
 {"ref": "R-MIS-278-F09", "outline_id": "DAF-12.03.01.01", "relation": "context", "note": "Re-check records that direction on donor-contact defaults is open; trigger partly met."}
 {"ref": "R-MIS-136-F04", "outline_id": "DAF-12.04.01.01", "relation": "context", "note": "Example of a conclusion resting on desk reading that counsel should test."}
 {"ref": "R-MIS-203-F02", "outline_id": "DAF-10.02.02.03", "relation": "supports", "note": "One workplace intermediary reclassified point-of-donation accounts as not DAF without any rule change."}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.01.02.01", "relation": "supports", "note": "Periodic universal re-review is a hypothetical baseline, so the review-effort outcome is not observed."}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.01.02.01", "relation": "qualifies", "note": "Periodic universal re-review is a hypothetical baseline, so the review-effort outcome is not observed."}
 {"ref": "R-MIS-161-F02", "outline_id": "DAF-10.01.02.01", "relation": "supports", "note": "Payout effect on servicer revenue is an incentive, not a measured outcome."}
 {"ref": "R-MIS-211-F03", "outline_id": "DAF-12.03.01.01", "relation": "supports", "note": "No large sponsor lines out inter-sponsor grants; a published netted series would be an observable change."}
 {"ref": "R-MIS-236-F01", "outline_id": "DAF-12.03.01.01", "relation": "supports", "note": "No sponsor of eight publishes an outbound procedure; publication by a top-ten sponsor is an observable change."}
@@ -94,7 +94,7 @@
 {"ref": "R-CDP-030-F04", "outline_id": "DAF-10.04.02.03", "relation": "supports", "note": "Dated freezes of about 3.5 and 9 weeks at two community foundations."}
 {"ref": "R-MIS-236-F01", "outline_id": "DAF-10.04.03.02", "relation": "supports", "note": "No sponsor of eight publishes an outbound procedure or history-export right."}
 {"ref": "R-MIS-242-F08", "outline_id": "DAF-10.04.03.02", "relation": "supports", "note": "No outbound policy at 12 of 12 sponsors read."}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.03.02", "relation": "supports", "note": "Adversarial review: universal 180-day human review is a hypothetical baseline that typical sponsors do not perform."}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.03.02", "relation": "qualifies", "note": "Adversarial review: universal 180-day human review is a hypothetical baseline that typical sponsors do not perform."}
 {"ref": "R-MIS-132-F08", "outline_id": "DAF-10.06.02.04", "relation": "supports", "note": "985 of 1,512 sponsors list no Part VII-B contractor in any year."}
 {"ref": "R-MIS-083-F04", "outline_id": "DAF-10.06.02.04", "relation": "supports", "note": "Affiliate- and zero-staff sponsors report 84% less operating cost than own-staff sponsors at equal scale."}
 {"ref": "R-MIS-229-F05", "outline_id": "DAF-10.06.03.02", "relation": "supports", "note": "Absence from Part VII-B is uninformative for software and hosting."}

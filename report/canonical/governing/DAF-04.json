@@ -176,8 +176,8 @@
  },
  {
   "outline_id": "DAF-04.04.02.01",
-  "governing": "R-CAC-033-F03",
-  "governing_note": "Per CON-022: a 180-day human re-review is a hypothetical baseline typical sponsors do not perform; actual practice is unmeasured (reviewer judgement). The Rev. Proc. 2018-32 reading is R-CDP-005-F01.",
+  "governing": "R-CDP-005-F01",
+  "governing_note": "Research's desk reading, not legal advice: no IRS rule requires periodic re-review; reliance under Rev. Proc. 2018-32 turns on status at the time of each grant. Re-check practice is unmeasured (R-MIS-121-F08).",
   "evidence_basis": "desk-legal-reading",
   "would_change": "Counsel's reading of Rev. Proc. 2018-32; sponsors' documented re-check procedures."
  },
@@ -442,8 +442,8 @@
  },
  {
   "outline_id": "DAF-04.08.02.02",
-  "governing": "R-CDP-007-F04",
-  "governing_note": "Truncated history is a default rather than a limit: incumbents delivered 7 and 26 years of history where contracted (two cases, sponsor notices); whether this was priced is not evidenced.",
+  "governing": "R-CAD-011-F04",
+  "governing_note": "History carried over is negotiated: 2 years self-service at one sponsor, 7 at a second, 26 at a third (moving to a general accounting system); sponsor notices, one case study. Pricing not evidenced.",
   "evidence_basis": "first-party-documentation",
   "would_change": "Statements of work or invoices for history migration."
  }

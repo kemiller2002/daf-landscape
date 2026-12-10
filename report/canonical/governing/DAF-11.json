@@ -72,7 +72,7 @@
  {
   "outline_id": "DAF-11.02.01.02",
   "governing": "R-CAC-018-F01",
-  "governing_note": "In the corrected FY2024 panel 33 sponsors report at least 2,646 accounts (threshold from the party's revenue requirement); 17 or 10 plausible buyers per R-CAC-073-F01; about 160 hold $100m or more (CON-042).",
+  "governing_note": "Corrected FY2024 panel: 33 sponsors report at least 2,646 accounts (threshold from the party's revenue requirement); 17 or 10 plausible buyers per R-CAC-073-F01; 164 (R-CDP-013-F01) or 156 addressable (R-COM-048-F05) hold $100m or more (CON-042).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "Buyer interviews establishing which sponsors would consider a platform change, replacing the analyst's screen."
  },
@@ -198,7 +198,7 @@
  {
   "outline_id": "DAF-11.05.01.03",
   "governing": "R-FIS-003-F06",
-  "governing_note": "One 2026 cutover: blackout 23 March to 6 April, only 2024-2026 grant history carried over. The '4 days to about 9 weeks' range is in no finding traced to this item.",
+  "governing_note": "One 2026 cutover: blackout 23 March to 6 April, only 2024-2026 grant history carried over. Freezes of 4 days to about 9 weeks are R-CAD-011-F03 and R-CDP-030-F04.",
   "evidence_basis": "first-party-documentation",
   "would_change": "A full list of cutovers with freeze dates and history depth from vendors or sponsors."
  },

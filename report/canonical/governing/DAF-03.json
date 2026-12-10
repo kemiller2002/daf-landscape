@@ -9,7 +9,7 @@
  {
   "outline_id": "DAF-03.01.01.02",
   "governing": "R-MIS-202-F02",
-  "governing_note": "FY2024 grant growth +21.2% gross and +15.0% netted (FY2023: -1.4% gross, +3.2% netted, R-MIS-257-F02). Account growth 20.6%/32.1%/9.7% a year by basis comes from the source table (CON-036), not this finding.",
+  "governing_note": "FY2024 grant growth +21.2% gross and +15.0% netted (FY2023: -1.4% gross, +3.2% netted, R-MIS-257-F02). Account growth 20.6%, 32.1% and 9.7% a year by basis is R-MIS-209-F02 (CON-036).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "FY2025 Schedule D and Schedule I; a different netting tier; processors' account reclassification."
  },
@@ -36,8 +36,8 @@
  },
  {
   "outline_id": "DAF-03.02.01.02",
-  "governing": "R-MIS-156-F04",
-  "governing_note": "Published FY2024 panel (1,512 sponsors, $327.87bn): CR3 45.5%, CR4 52.2%, HHI 830. The 46.2% corrected CR3 (R-MIS-111-F03) and 39.4% affiliate-administered share (R-MIS-241-F02) sit in other findings.",
+  "governing": "R-MIS-178-F03",
+  "governing_note": "Published FY2024 panel, all rows: three largest sponsors hold 45.5% of DAF assets (HHI 830); $327.87bn total is R-MIS-178-F01. Corrected CR3 46.2% is R-MIS-111-F03; affiliate-administered 39.4% is R-MIS-241-F02.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "Sponsor-level panel recomputed on the corrected $323.27bn total; FY2025 Schedule D."
  },
@@ -177,7 +177,7 @@
  {
   "outline_id": "DAF-03.05.01.02",
   "governing": "R-MIS-218-F02",
-  "governing_note": "Scripted portal crawl, 2026-11-14: one vendor's suite at 361 community foundations (45.0% of 803; 75.1% of mapped) with 32.7% of their DAF assets ($21.61bn). Portal vendor, not ledger.",
+  "governing_note": "First pass, 2026-11-14: one vendor's suite at 361 community foundations (45.0% of 803) with 32.7% of their DAF assets. Closure pass: 373 (46.5%; 33.7%), 250 unmapped (R-MIS-189-F01, F02). Portal vendor, not ledger.",
   "evidence_basis": "web-observation",
   "would_change": "Vendor customer lists or contracts; ledger identification; the later closure pass (unmapped 31.1%)."
  },
@@ -190,8 +190,8 @@
  },
  {
   "outline_id": "DAF-03.05.02.01",
-  "governing": "R-MIS-245-F04",
-  "governing_note": "On the $327.87bn published FY2024 panel: 19 sponsors holding $31.56bn (9.6%) name the vendor in their latest return; any documented link 32.2% including one 12.8% hosting-only sponsor (19.4% without). Restating synthesis; CON-003.",
+  "governing": "R-MIS-132-F07",
+  "governing_note": "18 sponsors holding $30.18bn (9.2% of the $327.87bn panel) name the vendor in their latest return; 19 sponsors, $31.56bn (9.6%) counting a merged sponsor's final return (re-check R-MIS-277-F11). Link tiers 19.4% and 12.8%: R-MIS-156-F03; CON-003.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "An executed contract or vendor customer list; FY2025 Part VII-B lines of the largest clients."
  },
@@ -261,7 +261,7 @@
  {
   "outline_id": "DAF-03.06.02.02",
   "governing": "R-MIS-223-F08",
-  "governing_note": "One sponsor's recordkeeper is owned by a competing sponsor; continuity depends on a charity funding a loss-making subsidiary (analysis from filings; contract terms not public). The below-par debt leg is not traced here.",
+  "governing_note": "One sponsor's recordkeeper is owned by a competing sponsor; continuity depends on a charity funding a loss-making subsidiary (analysis from filings). The other platform's loans are carried at par in a lender's Q3-2026 filing (R-MIS-329-F01).",
   "evidence_basis": "filed-document",
   "would_change": "The vendors' own accounts; the recordkeeping contract's continuity and data-access terms."
  },

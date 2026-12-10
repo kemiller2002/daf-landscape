@@ -74,7 +74,7 @@
   ],
   "arguments": [
    "On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors",
-   "Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors"
+   "Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% when two further micro-account processors are excluded"
   ],
   "contradictory": "",
   "strength": "high",
@@ -112,10 +112,10 @@
  },
  {
   "id": "DAF-03.01.01.02",
-  "title": "Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors",
+  "title": "Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% when two further micro-account processors are excluded",
   "purpose": "Establish, qualify or reject this estimate within 'FY2021 to FY2024 on a consistent basis', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors"
+   "What evidence supports, qualifies or contradicts the claim: Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% when two further micro-account processors are excluded"
   ],
   "arguments": [],
   "contradictory": "",
@@ -183,7 +183,7 @@
    "What share of US giving passes through DAFs?"
   ],
   "arguments": [
-   "Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows"
+   "Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, the published un-netted figure adds about 1.6 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -200,15 +200,15 @@
  },
  {
   "id": "DAF-03.01.03.01",
-  "title": "Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows",
+  "title": "Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, the published un-netted figure adds about 1.6 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows",
   "purpose": "Establish, qualify or reject this estimate within 'DAFs within US giving', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows"
+   "What evidence supports, qualifies or contradicts the claim: Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, the published un-netted figure adds about 1.6 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "1.6 points compares the published gross (16.46%) with the corrected net (14.88%); on one corrected basis the gap is 2.05 points (16.93% less 14.88%). Source: direction-nonprofit-daf-benchmarks.md:148-175.",
+  "limitations": "The 1.6 points compares the published gross (about 16.5% of individual giving) with the corrected net (14.88%). A gap of about 2.1 points on a corrected-gross basis is arithmetic on two findings and appears in no source line or finding; it is not used. Source: direction-nonprofit-daf-benchmarks.md:148-175.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -322,7 +322,7 @@
    "Is the market concentrated, and is it becoming more so?"
   ],
   "arguments": [
-   "On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024",
+   "On the corrected league-table basis, asset concentration rose (five-sponsor share 51.0% to 56.9%) and gross grant concentration fell (53.6% to 46.6%) over FY2021 to FY2024",
    "The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5%"
   ],
   "contradictory": "Earlier repository text carried a CR3 of 58%, since corrected.",
@@ -340,10 +340,10 @@
  },
  {
   "id": "DAF-03.02.02.01",
-  "title": "On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024",
+  "title": "On the corrected league-table basis, asset concentration rose (five-sponsor share 51.0% to 56.9%) and gross grant concentration fell (53.6% to 46.6%) over FY2021 to FY2024",
   "purpose": "Establish, qualify or reject this fact within 'Concentration measures and trend', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024"
+   "What evidence supports, qualifies or contradicts the claim: On the corrected league-table basis, asset concentration rose (five-sponsor share 51.0% to 56.9%) and gross grant concentration fell (53.6% to 46.6%) over FY2021 to FY2024"
   ],
   "arguments": [],
   "contradictory": "",
@@ -388,7 +388,7 @@
    "Where is concentration higher than the sponsor table suggests?"
   ],
   "arguments": [
-   "Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators"
+   "Several large branded programmes share one vendor's hosting or portal build, and one front-end codebase serves 13 sites of one sponsor family; whether they share operations or a ledger is not established, and concentration at the vendor layer cannot be computed for want of denominators"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -405,10 +405,10 @@
  },
  {
   "id": "DAF-03.02.03.01",
-  "title": "Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators",
+  "title": "Several large branded programmes share one vendor's hosting or portal build, and one front-end codebase serves 13 sites of one sponsor family; whether they share operations or a ledger is not established, and concentration at the vendor layer cannot be computed for want of denominators",
   "purpose": "Establish, qualify or reject this inference within 'Concentration that the sponsor table does not show', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators"
+   "What evidence supports, qualifies or contradicts the claim: Several large branded programmes share one vendor's hosting or portal build, and one front-end codebase serves 13 sites of one sponsor family; whether they share operations or a ledger is not established, and concentration at the vendor layer cannot be computed for want of denominators"
   ],
   "arguments": [],
   "contradictory": "",
@@ -466,7 +466,7 @@
   ],
   "arguments": [
    "Affiliated nationals report few or no employees and pay affiliates for services",
-   "Their growth is tied to adviser distribution"
+   "Affiliated nationals grew accounts strongly in TY2021 to TY2024 while reporting little or no advertising; that the growth is tied to adviser distribution is inferred, not measured"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -504,10 +504,10 @@
  },
  {
   "id": "DAF-03.03.01.02",
-  "title": "Their growth is tied to adviser distribution",
+  "title": "Affiliated nationals grew accounts strongly in TY2021 to TY2024 while reporting little or no advertising; that the growth is tied to adviser distribution is inferred, not measured",
   "purpose": "Establish, qualify or reject this observation within 'Commercially affiliated national sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Their growth is tied to adviser distribution"
+   "What evidence supports, qualifies or contradicts the claim: Affiliated nationals grew accounts strongly in TY2021 to TY2024 while reporting little or no advertising; that the growth is tied to adviser distribution is inferred, not measured"
   ],
   "arguments": [],
   "contradictory": "",
@@ -597,8 +597,8 @@
    "How do community foundations differ in scale, payout and geography of grants?"
   ],
   "arguments": [
-   "Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors",
-   "The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand"
+   "Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); among the 22 largest, 60.0% of US grant dollars stay in-state (median 71.2%; lines mix DAF and discretionary grants) against 7.6% for 16 national sponsors",
+   "The median tail sponsor runs 24 DAF accounts (36 at tail community foundations); the median top-50 sponsor, of any type, runs 1,464"
   ],
   "contradictory": "The corpus carries three counts on three frames: 803 community foundations reporting donor-advised funds for FY2024 (the frame used here), 3,830 organisations coded as community foundations in the IRS master file, most of them very small or inactive, and a trade association's 'more than 900', which was not read at source.",
   "strength": "medium-high",
@@ -615,15 +615,15 @@
  },
  {
   "id": "DAF-03.03.03.01",
-  "title": "Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors",
+  "title": "Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); among the 22 largest, 60.0% of US grant dollars stay in-state (median 71.2%; lines mix DAF and discretionary grants) against 7.6% for 16 national sponsors",
   "purpose": "Establish, qualify or reject this fact within 'Community foundations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors"
+   "What evidence supports, qualifies or contradicts the claim: Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); among the 22 largest, 60.0% of US grant dollars stay in-state (median 71.2%; lines mix DAF and discretionary grants) against 7.6% for 16 national sponsors"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Two bases: all community-foundation grants (first pair) and DAF grant dollars only (second pair); never compare across them. Recipient address is not place of benefit; grants of $5,000 or less are omitted.",
+  "limitations": "Two samples: 96 of the 100 largest community foundations (first pair) and the 22 largest set against 16 national sponsors (second pair); never compare across them. Neither is limited to DAF grant dollars: community-foundation lines mix DAF and discretionary grants. Recipient address is not place of benefit; grants of $5,000 or less are omitted.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",
@@ -636,10 +636,10 @@
  },
  {
   "id": "DAF-03.03.03.02",
-  "title": "The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand",
+  "title": "The median tail sponsor runs 24 DAF accounts (36 at tail community foundations); the median top-50 sponsor, of any type, runs 1,464",
   "purpose": "Establish, qualify or reject this fact within 'Community foundations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand"
+   "What evidence supports, qualifies or contradicts the claim: The median tail sponsor runs 24 DAF accounts (36 at tail community foundations); the median top-50 sponsor, of any type, runs 1,464"
   ],
   "arguments": [],
   "contradictory": "",
@@ -888,7 +888,7 @@
    "Can small sponsors cover the cost of running DAFs from DAF fees?"
   ],
   "arguments": [
-   "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m",
+   "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from band medians of realised rates at 47 disclosing foundations, whose own total is the $3.2m floor",
    "Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule",
    "Median tail payout is lower than top-50 payout"
   ],
@@ -907,10 +907,10 @@
  },
  {
   "id": "DAF-03.04.02.01",
-  "title": "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m",
+  "title": "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from band medians of realised rates at 47 disclosing foundations, whose own total is the $3.2m floor",
   "purpose": "Establish, qualify or reject this estimate within 'Tail economics and payout', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m"
+   "What evidence supports, qualifies or contradicts the claim: Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from band medians of realised rates at 47 disclosing foundations, whose own total is the $3.2m floor"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1009,8 +1009,8 @@
    "Who supplies DAF administration and software, and to which segment?"
   ],
   "arguments": [
-   "The vendor market splits between full administration for national programmes and portal or ledger software for community foundations",
-   "By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal",
+   "Community foundations buy fund-accounting and portal software, concentrated on one suite, while the national programmes examined buy an integrated administration bundle",
+   "By donor portal detected on foundation websites in November 2026, Foundant's portal appears at 361 of 803 community foundations (45.0%; 32.7% of their DAF assets) on the first pass and 373 (46.5%; 33.7%) after a closure pass; foundations with no portal signal fell from 315 (39.2%) to 250 (31.1%)",
    "Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021"
   ],
   "contradictory": "Foundant client counts of '700+' and about 360 coexist.",
@@ -1028,10 +1028,10 @@
  },
  {
   "id": "DAF-03.05.01.01",
-  "title": "The vendor market splits between full administration for national programmes and portal or ledger software for community foundations",
+  "title": "Community foundations buy fund-accounting and portal software, concentrated on one suite, while the national programmes examined buy an integrated administration bundle",
   "purpose": "Establish, qualify or reject this observation within 'Administrators and platforms: who they are', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The vendor market splits between full administration for national programmes and portal or ledger software for community foundations"
+   "What evidence supports, qualifies or contradicts the claim: Community foundations buy fund-accounting and portal software, concentrated on one suite, while the national programmes examined buy an integrated administration bundle"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1049,15 +1049,15 @@
  },
  {
   "id": "DAF-03.05.01.02",
-  "title": "By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal",
+  "title": "By donor portal detected on foundation websites in November 2026, Foundant's portal appears at 361 of 803 community foundations (45.0%; 32.7% of their DAF assets) on the first pass and 373 (46.5%; 33.7%) after a closure pass; foundations with no portal signal fell from 315 (39.2%) to 250 (31.1%)",
   "purpose": "Establish, qualify or reject this fact within 'Administrators and platforms: who they are', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal"
+   "What evidence supports, qualifies or contradicts the claim: By donor portal detected on foundation websites in November 2026, Foundant's portal appears at 361 of 803 community foundations (45.0%; 32.7% of their DAF assets) on the first pass and 373 (46.5%; 33.7%) after a closure pass; foundations with no portal signal fell from 315 (39.2%) to 250 (31.1%)"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Portal vendor, not ledger; point in time 2026-11-14.",
+  "limitations": "Portal vendor, not ledger. Two passes: first map 2026-11-14 (361 of 803; 315 unmapped), closure pass 2026-11-15 (373; 250 unmapped); state which pass a figure comes from. Only high- and medium-evidence rows count towards shares.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1097,9 +1097,9 @@
    "How much of the market does the largest administrator actually serve?"
   ],
   "arguments": [
-   "Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
+   "Sponsors holding 9.2% of FY2024 DAF assets (9.6% counting a merged sponsor's final return) name the largest vendor as a top-five contractor in their latest return; 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
    "The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it",
-   "Vendor scale claims are mutually inconsistent and lack a denominator"
+   "Vendor scale claims measure different things and state no denominator"
   ],
   "contradictory": "The research's own estimates (27.8% and a 32.2% floor) use different tiers.",
   "strength": "medium",
@@ -1116,10 +1116,10 @@
  },
  {
   "id": "DAF-03.05.02.01",
-  "title": "Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
+  "title": "Sponsors holding 9.2% of FY2024 DAF assets (9.6% counting a merged sponsor's final return) name the largest vendor as a top-five contractor in their latest return; 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
   "purpose": "Establish, qualify or reject this estimate within 'Evidenced share against claimed share', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%"
+   "What evidence supports, qualifies or contradicts the claim: Sponsors holding 9.2% of FY2024 DAF assets (9.6% counting a merged sponsor's final return) name the largest vendor as a top-five contractor in their latest return; 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1158,10 +1158,10 @@
  },
  {
   "id": "DAF-03.05.02.03",
-  "title": "Vendor scale claims are mutually inconsistent and lack a denominator",
+  "title": "Vendor scale claims measure different things and state no denominator",
   "purpose": "Establish, qualify or reject this industry-claim within 'Evidenced share against claimed share', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Vendor scale claims are mutually inconsistent and lack a denominator"
+   "What evidence supports, qualifies or contradicts the claim: Vendor scale claims measure different things and state no denominator"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1326,7 +1326,7 @@
   "arguments": [
    "One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024",
    "Another vendor's owner could not be confirmed from the public documents read",
-   "Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence"
+   "Private-equity firms own both main administration platforms, each on its second or third owner; no public announcement was found of either owner routing its wealth platform's DAF business to its own vendor"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1385,10 +1385,10 @@
  },
  {
   "id": "DAF-03.06.01.03",
-  "title": "Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence",
+  "title": "Private-equity firms own both main administration platforms, each on its second or third owner; no public announcement was found of either owner routing its wealth platform's DAF business to its own vendor",
   "purpose": "Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence"
+   "What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; no public announcement was found of either owner routing its wealth platform's DAF business to its own vendor"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1413,7 +1413,7 @@
   ],
   "arguments": [
    "Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed",
-   "Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced",
+   "One alternative platform is owned by a competing sponsor whose return books losses from it; the other main platform's visible debt is carried at par; whether either fact affects continuity is not evidenced",
    "Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt"
   ],
   "contradictory": "",
@@ -1452,10 +1452,10 @@
  },
  {
   "id": "DAF-03.06.02.02",
-  "title": "Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced",
+  "title": "One alternative platform is owned by a competing sponsor whose return books losses from it; the other main platform's visible debt is carried at par; whether either fact affects continuity is not evidenced",
   "purpose": "Establish, qualify or reject this inference within 'Debt and financial stress', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced"
+   "What evidence supports, qualifies or contradicts the claim: One alternative platform is owned by a competing sponsor whose return books losses from it; the other main platform's visible debt is carried at par; whether either fact affects continuity is not evidenced"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1861,9 +1861,9 @@
    "What keeps incumbents in place?"
   ],
   "arguments": [
-   "Distribution and fee-sharing arrangements, not technology, are the binding barrier",
-   "Migration cost and audit continuity bind self-administered sponsors",
-   "Those who feel operating pain often do not control the purchase",
+   "Distribution and fee-sharing arrangements, rather than technology, may be the binding barrier: four lines of public evidence point that way, but no win/loss or switching-reason evidence exists for national, faith or adviser-distributed sponsors",
+   "Switching cost appears as client labour and consulting ($115,000 to $724,000 a year in four foundations' returns); that migration cost and audit continuity bind self-administered sponsors is a hypothesis resting on reviewer reasoning, with no public migration cost per account",
+   "On the research's reasoning, without buyer evidence, those who feel operating pain (donors, charities, operations staff) are not those who control the purchase",
    "On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants"
   ],
   "contradictory": "The two explanations cannot be separated without win/loss data.",
@@ -1881,10 +1881,10 @@
  },
  {
   "id": "DAF-03.07.04.01",
-  "title": "Distribution and fee-sharing arrangements, not technology, are the binding barrier",
+  "title": "Distribution and fee-sharing arrangements, rather than technology, may be the binding barrier: four lines of public evidence point that way, but no win/loss or switching-reason evidence exists for national, faith or adviser-distributed sponsors",
   "purpose": "Establish, qualify or reject this hypothesis within 'Why displacement is rare', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Distribution and fee-sharing arrangements, not technology, are the binding barrier"
+   "What evidence supports, qualifies or contradicts the claim: Distribution and fee-sharing arrangements, rather than technology, may be the binding barrier: four lines of public evidence point that way, but no win/loss or switching-reason evidence exists for national, faith or adviser-distributed sponsors"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1902,10 +1902,10 @@
  },
  {
   "id": "DAF-03.07.04.02",
-  "title": "Migration cost and audit continuity bind self-administered sponsors",
+  "title": "Switching cost appears as client labour and consulting ($115,000 to $724,000 a year in four foundations' returns); that migration cost and audit continuity bind self-administered sponsors is a hypothesis resting on reviewer reasoning, with no public migration cost per account",
   "purpose": "Establish, qualify or reject this hypothesis within 'Why displacement is rare', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Migration cost and audit continuity bind self-administered sponsors"
+   "What evidence supports, qualifies or contradicts the claim: Switching cost appears as client labour and consulting ($115,000 to $724,000 a year in four foundations' returns); that migration cost and audit continuity bind self-administered sponsors is a hypothesis resting on reviewer reasoning, with no public migration cost per account"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1923,10 +1923,10 @@
  },
  {
   "id": "DAF-03.07.04.03",
-  "title": "Those who feel operating pain often do not control the purchase",
+  "title": "On the research's reasoning, without buyer evidence, those who feel operating pain (donors, charities, operations staff) are not those who control the purchase",
   "purpose": "Establish, qualify or reject this observation within 'Why displacement is rare', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Those who feel operating pain often do not control the purchase"
+   "What evidence supports, qualifies or contradicts the claim: On the research's reasoning, without buyer evidence, those who feel operating pain (donors, charities, operations staff) are not those who control the purchase"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1936,7 +1936,7 @@
   "words": 120,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

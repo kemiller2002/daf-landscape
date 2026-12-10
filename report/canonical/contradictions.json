@@ -47,7 +47,7 @@
   "topic": "Largest administrator's share of DAF assets",
   "sides": [
    "Vendor's own claim of more than half of DAF assets",
-   "Named as a top-five contractor in latest returns by sponsors holding 9.6% of FY2024 assets",
+   "Named as a top-five contractor in latest returns by sponsors holding 9.2% of FY2024 assets (9.6% counting a merged sponsor's final return)",
    "Any documented technology or administration link: about 19.4%",
    "Hosting evidence only, one sponsor that says the platform is its own: a further 12.8%"
   ],
@@ -57,10 +57,12 @@
    "R-MIS-156-F03",
    "R-CDP-030-F01",
    "R-MIS-234-F08",
-   "R-MIS-245-F04"
+   "R-MIS-245-F04",
+   "R-MIS-132-F07",
+   "R-MIS-277-F11"
   ],
   "status": "disclosed",
-  "governing": "No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: disposition recorded in the publication risk register.",
+  "governing": "No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the filed tier is 9.2% (18 sponsors) on the primary harvest (R-MIS-132-F07) and 9.6% (19 sponsors) when a merged sponsor's final return is counted; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: disposition recorded in the publication risk register.",
   "outline_ids": [
    "DAF-03.05.02",
    "DAF-10.06"
@@ -306,10 +308,11 @@
    "R-MIS-070-F01",
    "R-MIS-068-F03",
    "R-MIS-318-F02",
-   "R-MIS-318-F03"
+   "R-MIS-318-F03",
+   "R-MIS-070-F02"
   ],
   "status": "disclosed",
-  "governing": "No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes the 203 to 323 basis-point range with the allocation rule named, and does not quote a point estimate.",
+  "governing": "No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes 205 and 285 basis points for the asset and grant rules on one sample (R-MIS-070-F02) and notes 203 to 323 on the fund-count sample (R-MIS-068-F03), with the rule named each time, and does not quote a point estimate.",
   "outline_ids": [
    "DAF-03.04.02",
    "DAF-09.03.01",
@@ -508,10 +511,11 @@
    "R-CDP-006-F05",
    "R-CDP-026",
    "R-COM-050-F04",
-   "R-CAC-033-F03"
+   "R-CAC-033-F03",
+   "R-MIS-153-F06"
   ],
   "status": "resolved",
-  "governing": "Both sides are commissioning-party material. R-CAC-033-F03 governs: the practice is not observed. No rule requires periodic re-review; how sponsors re-check is unmeasured (GAP-002).",
+  "governing": "Both sides are commissioning-party material. On the legal point the desk reading in R-CDP-005-F01 governs: no rule read requires periodic re-review, and reliance under Rev. Proc. 2018-32 turns on published status at the time of each grant (a research reading, not legal advice). That typical sponsors do not perform a 180-day re-review is a role-play reviewer's judgement (R-CAC-033-F03), not an observation; no sponsor publishes its review routing (R-MIS-153-F06), so practice is unmeasured (GAP-002).",
   "outline_ids": [
    "DAF-10.05.01.01",
    "DAF-10.08.01",
@@ -833,7 +837,7 @@
    "R-AIN-011-F02"
   ],
   "status": "disclosed",
-  "governing": "The cautious reading governs: applicability is not established and needs counsel.",
+  "governing": "The cautious reading governs: applicability is not established on the research's desk reading, which no lawyer has reviewed.",
   "outline_ids": [
    "DAF-AP.06.02.02",
    "DAF-04.04.02.03",
@@ -871,7 +875,8 @@
   ],
   "refs": [
    "R-MIS-209-F03",
-   "R-MIS-245-F01"
+   "R-MIS-245-F01",
+   "R-MIS-209-F02"
   ],
   "status": "resolved",
   "governing": "The source table governs (queue-batch36-metrics-rails.md:29): 9.7% with 0.79m accounts, 20.6% with 3.31m, 32.1% with 2.59m. Never pair a rate with another basis.",
@@ -1013,13 +1018,14 @@
   "topic": "Number of sponsors holding $100m or more",
   "sides": [
    "164 (R-CDP-013-F01)",
-   "156 in another package"
+   "156 addressable (non-captive) sponsors with $100m or more in another package (R-COM-048-F05)"
   ],
   "refs": [
-   "R-CDP-013-F01"
+   "R-CDP-013-F01",
+   "R-COM-048-F05"
   ],
   "status": "disclosed",
-  "governing": "Panel and year differ; write 'about 160' with the range.",
+  "governing": "The two counts are of different populations (all sponsors in three segments; addressable sponsors only) on different panels; write 'about 160' and name both.",
   "outline_ids": [
    "DAF-11.02.01.02"
   ],
@@ -1073,7 +1079,8 @@
   ],
   "refs": [
    "R-MIS-003-F05",
-   "R-MIS-291-F08"
+   "R-MIS-291-F08",
+   "R-MIS-005-F01"
   ],
   "status": "resolved",
   "governing": "The capped statement governs; confirm against the statute text when writing.",

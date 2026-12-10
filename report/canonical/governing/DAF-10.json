@@ -15,8 +15,8 @@
  },
  {
   "outline_id": "DAF-10.01.02.01",
-  "governing": "R-CAC-033-F03",
-  "governing_note": "Editorial selection; inference from: what sponsors do at review today has not been measured, so review effort is not an observed outcome (role-play re-check within the research programme).",
+  "governing": "R-MIS-153-F06",
+  "governing_note": "Editorial selection; inference from: no sponsor publishes how it routes grants, how many exceptions it handles or how long review takes, so review effort is not an observed outcome.",
   "evidence_basis": "editorial",
   "would_change": "Measured review effort or cost-against-price at one or more sponsors, which would let the two candidates be opened."
  },
@@ -36,8 +36,8 @@
  },
  {
   "outline_id": "DAF-10.02.01.01",
-  "governing": "R-MIS-214-F01",
-  "governing_note": "FY2024 aggregate payout 25.9% (corrected grants over prior-year assets); 22.8% excluding sponsor-to-sponsor transfers (range 22.2-23.2%). Account bases are in R-MIS-245-F01. $66.4bn and $58.4bn appear in no traced finding.",
+  "governing": "R-MIS-202-F02",
+  "governing_note": "FY2024 grants $58.41bn netted of sponsor-to-sponsor transfers against $66.44bn corrected gross; payout 25.9% gross, 22.8% netted. Transfer range $7.0bn-$9.4bn: R-MIS-202-F01, R-MIS-080-F06. Account bases: R-MIS-209-F02, R-MIS-245-F01.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "A transfer line reported by the largest sponsors, replacing the Schedule I matching estimate."
  },
@@ -72,7 +72,7 @@
  {
   "outline_id": "DAF-10.02.03.01",
   "governing": "R-MIS-018-F07",
-  "governing_note": "Inference from: the research recommends two reporting views, one counting and one dropping sponsor-to-sponsor grants. The 11% to 14% of gross FY2024 grants is in no traced finding.",
+  "governing_note": "Inference from: the research recommends two reporting views, one counting and one dropping sponsor-to-sponsor grants. The 11% to 14% is derived: $6.95bn-$9.42bn (R-MIS-202-F01) over $66.44bn corrected gross FY2024 grants.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "A compiler or large sponsor publishing a netted series; a proposal to change the return."
  },
@@ -134,15 +134,15 @@
  },
  {
   "outline_id": "DAF-10.03.03.02",
-  "governing": "R-MIS-278-F07",
-  "governing_note": "Inference from: at the FY2024 top 20, full-contact default is documented for 33.2% of assets, withholding 17.2%, required choice 5.0%, undocumented 44.6% (re-check within the research programme).",
+  "governing": "R-MIS-062-F01",
+  "governing_note": "Inference from: at the FY2024 top 20 ($250.63bn) full-contact default covers 33.2% of assets, withholding 17.2%, required choice or no stated default 25.9%, not determinable 23.7%; re-checked in R-MIS-278-F07.",
   "evidence_basis": "first-party-documentation",
   "would_change": "A count of grants arriving without donor identity from one or more sponsors or recipients."
  },
  {
   "outline_id": "DAF-10.04.01.01",
   "governing": "R-MIS-236-F01",
-  "governing_note": "None of eight sponsors reviewed publishes an outbound transfer procedure or a history-export right; the twelve-sponsor read is R-MIS-242-F08. Traced cutover freezes run two to about five weeks; '4 days', 'six' and 'twice' are untraced.",
+  "governing_note": "None of eight sponsors reviewed publishes an outbound transfer procedure or a history-export right; the twelve-sponsor read is R-MIS-242-F08. Freezes of 4 days to 9 weeks: R-CAD-011-F03, R-CDP-030-F04; two changes in two years: R-ROOT-046-F03.",
   "evidence_basis": "first-party-documentation",
   "would_change": "An executed programme circular with outbound terms, or a complete list of platform conversions with freeze dates."
  },
@@ -183,9 +183,9 @@
  },
  {
   "outline_id": "DAF-10.05.01.01",
-  "governing": "R-CAC-033-F03",
-  "governing_note": "Per CON-022: what sponsors do at review today has not been measured. Figures: examinations 0.12%-0.29% of e-filed returns a year, FY2021-25 (R-MIS-136-F01); 0.024% status change in one month (R-CAD-007-F01).",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-136-F01",
+  "governing_note": "The tax authority examined 666-1,383 exempt-organisation returns a year in FY2021-25, 0.12%-0.29% of e-filed returns. Status change of 0.024% in one month is R-CAD-007-F01; that review practice is unmeasured is R-MIS-153-F06.",
+  "evidence_basis": "statute-or-regulator",
   "would_change": "Measured review routing and re-check practice at several sponsors."
  },
  {
@@ -225,8 +225,8 @@
  },
  {
   "outline_id": "DAF-10.05.03.02",
-  "governing": "R-CAC-033-F03",
-  "governing_note": "Inference from: what sponsors do at review today (release-time checks plus incumbent vetting) has not been measured; source is a role-play re-check within the research programme.",
+  "governing": "R-MIS-153-F06",
+  "governing_note": "Inference from: no sponsor publishes how it routes grants, how many exceptions it handles or how long review takes, so the outcome is not observed; a role-play re-check (R-CAC-033-F03) says the same.",
   "evidence_basis": "editorial",
   "would_change": "Measured review routing and re-check practice at several sponsors."
  },
@@ -268,7 +268,7 @@
  {
   "outline_id": "DAF-10.06.03.01",
   "governing": "R-MIS-132-F08",
-  "governing_note": "Inference from: 985 of 1,512 panel sponsors list no Part VII-B contractor in any year. The $100,000 threshold is the form's own instruction, not in a traced finding.",
+  "governing_note": "Inference from: 985 of 1,512 panel sponsors list no Part VII-B contractor in any year. The top-five-over-$100,000 reporting rule is stated in R-MIS-234-F05.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "A proposal to change the return lines, or voluntary disclosure by several large sponsors."
  },
@@ -282,7 +282,7 @@
  {
   "outline_id": "DAF-10.07.01.01",
   "governing": "R-ROOT-026-F03",
-  "governing_note": "Observed: published schedules of 60-65 falling to 15-20 bps with $100-$250 annual minimums; at a $10,000 balance the minimums equal 1% and 2.5% a year. The $50m threshold is modelled and untraced.",
+  "governing_note": "Observed: published schedules of 60-65 falling to 15-20 bps with $100-$250 annual minimums; at a $10,000 balance the minimums equal 1% and 2.5% a year. The $50m threshold is a model output (R-COM-048-F05).",
   "evidence_basis": "first-party-documentation",
   "would_change": "Measured cost by account and grant at one or more sponsors."
  },
@@ -365,8 +365,8 @@
  },
  {
   "outline_id": "DAF-10.08.02.03",
-  "governing": "R-MIS-150-F03",
-  "governing_note": "Research classification, restating an earlier document: no open multi-sponsor grant-request standard exists; classed as a coordination gap no single sponsor has a financial reason to close.",
+  "governing": "R-MIS-101-F01",
+  "governing_note": "No open multi-sponsor grant-request standard was found: the one shared widget is closed, with three sponsors and no public specification. The coordination-gap classification is the research's own (R-MIS-150-F03, a restating synthesis).",
   "evidence_basis": "web-observation",
   "would_change": "A sponsor or rail publishing an open standard, or evidence a sponsor declined one for stated reasons."
  },

@@ -180,12 +180,12 @@
 {"ref": "R-CAC-032-F03", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Fixed renewal dates and notice windows turn a rival quote into a renewal concession; rests on one vendor's terms"}
 {"ref": "R-CAC-033-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation has 47 DAF accounts; median sponsor of any type 30.5"}
 {"ref": "R-CAC-033-F01", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Full modelled saving is about $7k a year for the median community foundation, $0.5-3.3k against an automated incumbent"}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Universal 180-day human review is a hypothetical baseline typical sponsors do not perform; actual practice unmeasured"}
-{"ref": "R-CAC-033-F03", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "What sponsors actually do (release-time checks plus incumbent vetting) has not been measured"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.01.01", "relation": "qualifies", "note": "Universal 180-day human review is a hypothetical baseline typical sponsors do not perform; actual practice unmeasured"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-04.04.02.01", "relation": "qualifies", "note": "What sponsors actually do (release-time checks plus incumbent vetting) has not been measured"}
 {"ref": "R-CAC-034-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "Panel of 1,480 sponsors with account counts: 25 at 5,300+ (15 national, 5 processors, 3 religious, 2 other)"}
 {"ref": "R-CAC-034-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation 47 accounts; only 2 community foundations in the 2,650-10,600 band"}
 {"ref": "R-CAC-034-F02", "outline_id": "DAF-03.06.01", "relation": "supports", "note": "Largest administrator took growth investments in July 2023 and October 2025; one acquisition price confirmed in a 10-K"}
-{"ref": "R-CAC-034-F02", "outline_id": "DAF-AP.05.02.01", "relation": "supports", "note": "Ownership events for vendor profile; one price ($157M) appears in secondary sources only"}
+{"ref": "R-CAC-034-F02", "outline_id": "DAF-AP.05.02.01", "relation": "qualifies", "note": "Ownership events for vendor profile; one price ($157M) appears in secondary sources only"}
 {"ref": "R-CAC-034-F03", "outline_id": "DAF-12.01.02.02", "relation": "context", "note": "Incumbents respond to entrants by acquisition (four cases); motives inferred"}
 {"ref": "R-CAC-035-F01", "outline_id": "DAF-09.06.02.02", "relation": "qualifies", "note": "Existing education/health sponsors average about 24 accounts; counts of institutions without a DAF measure organisations, not demand"}
 {"ref": "R-CAC-035-F02", "outline_id": "DAF-09.06.02.02", "relation": "context", "note": "Institution's own-programme cost omits legal documents, audit scope, custody, CRM integration and approval time; unmeasured"}

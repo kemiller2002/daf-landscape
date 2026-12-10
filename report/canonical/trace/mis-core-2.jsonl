@@ -205,7 +205,7 @@
 {"ref": "R-MIS-245-F10", "outline_id": "DAF-07.01.02.02", "relation": "contradicts", "note": "Three programmes publish an adviser-fee cap of 1.00%, against outline wording that none does"}
 {"ref": "R-MIS-245-F10", "outline_id": "DAF-07.02.01.01", "relation": "supports", "note": "Programme-service revenue is $0 at all 15 affiliated sponsors; donor cost sits in fund and adviser layers"}
 {"ref": "R-MIS-245-F11", "outline_id": "DAF-AP.03.02.01", "relation": "supports", "note": "Corrections table waves 14-21: grants, contributions, payout, growth, accounts, exit rate, two vendor counts"}
-{"ref": "R-MIS-245-F11", "outline_id": "DAF-03.01.01.02", "relation": "supports", "note": "FY2024 grant growth +21.2% gross becomes +15.0% netted; account growth 20.6% to 9.7% a year"}
+{"ref": "R-MIS-245-F11", "outline_id": "DAF-03.01.01.02", "relation": "context", "note": "FY2024 grant growth +21.2% gross becomes +15.0% netted; account growth 20.6% to 9.7% a year"}
 {"ref": "R-MIS-245-F11", "outline_id": "DAF-03.07.02.01", "relation": "supports", "note": "Governing central exit rate 0.89% a year, replacing 1.20%"}
 {"ref": "R-MIS-245-F11", "outline_id": "DAF-02.05.03.02", "relation": "supports", "note": "Grants $66.44bn to $58.41bn; contributions $92.77bn to $84.74bn after netting"}
 {"ref": "R-MIS-245-F12", "outline_id": "DAF-AP.03.02.01", "relation": "supports", "note": "Corrections table waves 22-30: international share, NPT FY2023 assets, donor export, Give Interactive assets, state mandates"}

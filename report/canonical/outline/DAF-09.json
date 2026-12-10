@@ -206,7 +206,7 @@
   ],
   "arguments": [
    "Feature availability varies and over half the comparison cells could not be assessed publicly",
-   "Sponsors' tax pages and calculators contain errors and lag 2026 law"
+   "Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -244,10 +244,10 @@
  },
  {
   "id": "DAF-09.01.03.02",
-  "title": "Sponsors' tax pages and calculators contain errors and lag 2026 law",
+  "title": "Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named",
   "purpose": "Establish, qualify or reject this observation within 'What donors are offered', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors' tax pages and calculators contain errors and lag 2026 law"
+   "What evidence supports, qualifies or contradicts the claim: Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named"
   ],
   "arguments": [],
   "contradictory": "",
@@ -301,7 +301,7 @@
   ],
   "arguments": [
    "Policies on adviser pay from charitable assets range from nothing to 200 basis points",
-   "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
+   "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
    "Advisers are becoming the investment layer of the largest sponsor while running competing programmes"
   ],
   "contradictory": "",
@@ -340,10 +340,10 @@
  },
  {
   "id": "DAF-09.02.01.02",
-  "title": "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
+  "title": "Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else",
   "purpose": "Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else"
+   "What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else"
   ],
   "arguments": [],
   "contradictory": "",
@@ -844,7 +844,7 @@
    "How do workplace programmes use DAFs?"
   ],
   "arguments": [
-   "Workplace giving runs through pass-through charities controlled by platform owners",
+   "Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links",
    "Matching policies treat DAF gifts inconsistently",
    "Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated"
   ],
@@ -863,10 +863,10 @@
  },
  {
   "id": "DAF-09.05.01.01",
-  "title": "Workplace giving runs through pass-through charities controlled by platform owners",
+  "title": "Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links",
   "purpose": "Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities controlled by platform owners"
+   "What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links"
   ],
   "arguments": [],
   "contradictory": "",
@@ -876,7 +876,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1230,7 +1230,7 @@
   "arguments": [
    "Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%",
    "Sponsor influence is structurally enabled, not demonstrated",
-   "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources"
+   "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1289,10 +1289,10 @@
  },
  {
   "id": "DAF-09.07.01.03",
-  "title": "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources",
+  "title": "No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch",
   "purpose": "Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources"
+   "What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch"
   ],
   "arguments": [],
   "contradictory": "",
