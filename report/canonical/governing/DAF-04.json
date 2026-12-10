@@ -1,0 +1,450 @@
+[
+ {
+  "outline_id": "DAF-04.01.01.01",
+  "governing": "R-MIS-098-F06",
+  "governing_note": "Community-foundation published terms: median opening minimum $10,000 (n=26; $15,000 on published schedules alone), median minimum annual fee $250 (n=24). National adviser-managed programmes publish $25k-$100k minimums (R-ROOT-006-F01).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Current terms for the half of the top twenty sponsors whose documents were not read."
+ },
+ {
+  "outline_id": "DAF-04.01.01.02",
+  "governing": "R-MIS-201-F08",
+  "governing_note": "The repeated '61% of clients initiate the philanthropic conversation against 6% of advisers' is 2018 survey data cited inside the compiler's 2026 adviser report, which one sponsor funded; it is not a 2026 finding.",
+  "evidence_basis": "secondary-report",
+  "would_change": "A current, independently funded and weighted survey of who initiates charitable planning."
+ },
+ {
+  "outline_id": "DAF-04.01.02.01",
+  "governing": "R-CAC-006-F01",
+  "governing_note": "IRC 4966(d)(1): a sponsoring organisation must be a section 170(c) organisation, not a governmental unit or private foundation, so financial firms cannot sponsor; the partner-route pattern is in R-COM-043-F05.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's confirmation of the exclusions; a census of wealth-firm programmes by sponsor route."
+ },
+ {
+  "outline_id": "DAF-04.01.02.02",
+  "governing": "R-ROOT-062-F01",
+  "governing_note": "One vendor's published June 2023 provider template: fees per work order, automatic one-year renewals unless 60 days' notice, 30 days to cure, return of customer materials on exit. Unsigned template.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An executed administration contract or work order."
+ },
+ {
+  "outline_id": "DAF-04.01.02.03",
+  "governing": "",
+  "governing_note": "Gap-only item with no traced finding: published sponsor-of-record terms have not been compared side by side and half the top twenty sponsors' terms were not read.",
+  "evidence_basis": "editorial",
+  "would_change": "Reading the unread half of the top-twenty sponsors' programme terms and tabulating them."
+ },
+ {
+  "outline_id": "DAF-04.02.01.01",
+  "governing": "R-FIS-003-F01",
+  "governing_note": "Two sponsors' published instructions (2026): assets go to one pooled receipt account and are then posted to the fund; three documented responses to unidentified receipts are in R-FIS-003-F02.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Intake procedures and unidentified-receipt counts from sponsors."
+ },
+ {
+  "outline_id": "DAF-04.02.01.02",
+  "governing": "R-FIS-003-F05",
+  "governing_note": "Bulk intake is documented at two community-foundation ledger vendors (CSV imports, from search snippets) and two bulk securities uploads at one vendor family's sponsors; none was found at the national sponsors read.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's own straight-through or exception rate; direct reads of the two snippet-only vendor documents."
+ },
+ {
+  "outline_id": "DAF-04.02.01.03",
+  "governing": "R-COM-050-F08",
+  "governing_note": "Research reading, not counsel's: paying a grant has no 31 December legal deadline; recording the completed-gift date and accepting contributions is time-critical. 57% of contributions against 32% of grants arrive in Q4 (R-MIS-096-F03, voluntary sample).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of completed-gift timing by transfer type; monthly contribution and grant series from sponsors."
+ },
+ {
+  "outline_id": "DAF-04.02.01.04",
+  "governing": "R-ZBE-007-F03",
+  "governing_note": "31 CFR 501 as summarised by the research: blocking and reject reports within 10 business days, an annual report by 30 September, 10-year records. Sponsor donor-screening practice was not researched.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "A direct read of 31 CFR 501.603-604 text; sponsors' sanctions procedures for contributions."
+ },
+ {
+  "outline_id": "DAF-04.02.02.01",
+  "governing": "R-MIS-114-F01",
+  "governing_note": "Non-cash intake splits into three rarely overlapping layers: nonprofit-side intake vendors (1.5-4% per gift or subscriptions), intermediary charities that receive, sell and regrant, and sponsor complex-asset desks (vendor and sponsor pages; returns).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Volume and timing data for complex-asset gifts by layer; none is public."
+ },
+ {
+  "outline_id": "DAF-04.02.02.02",
+  "governing": "R-AIN-037-F03",
+  "governing_note": "No non-cash asset processor (real estate, private equity, other illiquid) with a public API was found on the vendor pages read; absence of public evidence only.",
+  "evidence_basis": "web-observation",
+  "would_change": "A processor publishing API documentation, or inspection of the unpublished crypto-asset API."
+ },
+ {
+  "outline_id": "DAF-04.02.02.03",
+  "governing": "R-EDU-002-F01",
+  "governing_note": "Stated gap. The repository's own coverage matrix lists 19 inadequately researched topics, including section 4943(e) excess business holdings, closely held business gifts and sponsor duties on Forms 8283 and 8282.",
+  "evidence_basis": "editorial",
+  "would_change": "Research on excess business holdings, unrelated business income and Form 8283/8282 practice at sponsors."
+ },
+ {
+  "outline_id": "DAF-04.02.02.04",
+  "governing": "R-EDU-001-F02",
+  "governing_note": "Stated gap. The repository's self-rating of 57 topics marks 15 thin, including due diligence on contributed assets, valuation and appraisal, and asset liquidation.",
+  "evidence_basis": "editorial",
+  "would_change": "Sponsor gift-acceptance policies, indemnity terms and liquidation timelines for complex assets."
+ },
+ {
+  "outline_id": "DAF-04.02.03.01",
+  "governing": "R-ZBE-033-F01",
+  "governing_note": "IRC 170(f)(18)(B): the deduction requires an acknowledgment that the sponsor has 'exclusive legal control' of the contributed assets.",
+  "evidence_basis": "statute-or-regulator",
+  "would_change": "Legislative or regulatory change; an appellate ruling on strict against substantial compliance."
+ },
+ {
+  "outline_id": "DAF-04.03.01.01",
+  "governing": "R-ROOT-009-F01",
+  "governing_note": "One national sponsor's FY2025 audited statements (Note 7): the 0.60% base administrative fee is embedded in investment income and pool net asset value, and underlying fund expenses also reduce it.",
+  "evidence_basis": "filed-document",
+  "would_change": "Sponsors' disclosure of in-fund and wrap fees as separate lines."
+ },
+ {
+  "outline_id": "DAF-04.03.01.02",
+  "governing": "R-MIS-110-F03",
+  "governing_note": "The sponsor's own pool performance summary (2026-09-30): all seven asset-allocation pools trail benchmarks by 0.58 to 0.76 points over five years, consistent with an embedded administrative fee of about 0.60%.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Gross-of-fee pool returns from the sponsor; a fee attribution by the sponsor or its auditor."
+ },
+ {
+  "outline_id": "DAF-04.03.01.03",
+  "governing": "R-MIS-110-F01",
+  "governing_note": "Only 6 of the top-20 sponsors were found to publish pool returns against benchmarks; four sponsors' sites were not fetched, so 6 is a floor.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Reading the four unfetched sponsors' performance pages."
+ },
+ {
+  "outline_id": "DAF-04.03.01.04",
+  "governing": "R-EDU-001-F02",
+  "governing_note": "Stated gap. The repository's self-rating marks asset liquidation and custody among 15 thin topics; no finding covers liquidation, valuation frequency or trading cut-offs.",
+  "evidence_basis": "editorial",
+  "would_change": "Sponsor investment-operations procedures: liquidation timing, pool valuation frequency and trade cut-offs."
+ },
+ {
+  "outline_id": "DAF-04.03.02.01",
+  "governing": "R-MIS-211-F05",
+  "governing_note": "Audited statements: adviser-managed investments were $22.43bn of $52.65bn (42.6%, June 2023), $27.55bn of $61.51bn (44.8%, 2024) and $37.14bn of $79.23bn (46.9%, 2025).",
+  "evidence_basis": "filed-document",
+  "would_change": "FY2026 audited statements; an account-level split, which is not published."
+ },
+ {
+  "outline_id": "DAF-04.03.02.02",
+  "governing": "R-MIS-143-F02",
+  "governing_note": "One large sponsor publishes no adviser-managed share; Form 990 bounds are a 1.5% floor, 13.0% if all line 11f ($61.37m) is adviser fees at the 1.00% cap, and 48.9% at another sponsor's 26.5 bps.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The sponsor's audited investment note or a published adviser-managed balance."
+ },
+ {
+  "outline_id": "DAF-04.03.02.03",
+  "governing": "R-ROOT-011-F02",
+  "governing_note": "Public onboarding guides for two adviser-managed programmes document manual proof-of-funding upload or email and staff review before a grant is 'grant ready'; the separate liquidity clock is in R-ROOT-010-F04.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Measured handoff times; procedures at other adviser-managed programmes."
+ },
+ {
+  "outline_id": "DAF-04.03.03.01",
+  "governing": "R-MIS-123-F06",
+  "governing_note": "Only two sponsors publish impact-labelled DAF capital ($4.6bn self-defined, 2024; $2.90bn filed), together about 2.3% of market DAF assets; others offer ESG pools without sizes.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sponsors' pool-level balances and terms for impact options."
+ },
+ {
+  "outline_id": "DAF-04.04.01.01",
+  "governing": "R-ROOT-010-F01",
+  "governing_note": "Five sponsors' due-diligence policies: eligibility is not approval; a sponsor separately determines eligible recipient, permissible use, donor or private benefit, funding authority, liquidity and disbursement controls. Stages: R-ROOT-010-F05.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sponsors' internal approval procedures or control descriptions in an assurance report."
+ },
+ {
+  "outline_id": "DAF-04.04.01.02",
+  "governing": "R-ROOT-066-F01",
+  "governing_note": "One sponsor's 2024 programme circulars differ: one says trustees meet weekly to approve grants, another that recommendations are reviewed daily; five of the ten largest community foundations publish a cadence (R-MIS-185-F07).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Approval timestamps or a published cadence policy from each sponsor."
+ },
+ {
+  "outline_id": "DAF-04.04.01.03",
+  "governing": "R-ROOT-025-F02",
+  "governing_note": "Researcher taxonomy from sponsor policies: an unpaid grant falls into one of five classes (legal disqualification, incomplete documentation, discretionary hold, operational hold and a fifth); no counts.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Counts of unpaid or held grants by cause from any sponsor."
+ },
+ {
+  "outline_id": "DAF-04.04.02.01",
+  "governing": "R-CAC-033-F03",
+  "governing_note": "Per CON-022: a 180-day human re-review is a hypothetical baseline typical sponsors do not perform; actual practice is unmeasured (reviewer judgement). The Rev. Proc. 2018-32 reading is R-CDP-005-F01.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's reading of Rev. Proc. 2018-32; sponsors' documented re-check procedures."
+ },
+ {
+  "outline_id": "DAF-04.04.02.02",
+  "governing": "R-ZBE-033-F03",
+  "governing_note": "Desk reading: no statute, regulation or guidance found requires a human to sign off each grant, and none expressly allows approval by automated policy; the 2023 proposed regulations were unfinalised at May 2026.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Tax counsel's opinion; final section 4966 regulations; an auditor's acceptance of an automated control."
+ },
+ {
+  "outline_id": "DAF-04.04.02.03",
+  "governing": "R-AIN-043-F04",
+  "governing_note": "Desk reading: sixteen commonly assumed requirements do not legally apply to a sponsor. Its anti-money-laundering item is overridden by CON-034: applicability to a standalone sponsor is not established.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's answers to the twelve deferred questions, including anti-money-laundering programme applicability."
+ },
+ {
+  "outline_id": "DAF-04.04.02.04",
+  "governing": "R-CAC-011-F06",
+  "governing_note": "Desk reading of IRC 4966(c)(2)(A) and (d)(4): no statute requires a donor certification for supporting-organisation grants; avoiding a taxable distribution is the sponsor's duty. Commissioning-party material.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review; final regulations on supporting-organisation grants from DAFs."
+ },
+ {
+  "outline_id": "DAF-04.04.02.05",
+  "governing": "R-MIS-106-F05",
+  "governing_note": "Of 70 top-50 sponsor-years with foreign grants (FY2023-24), 41 describe equivalency determination and/or expenditure responsibility in Schedule F Part V, covering 94.7% of foreign dollars.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsors' own counts of equivalency determinations and expenditure-responsibility grants."
+ },
+ {
+  "outline_id": "DAF-04.04.02.06",
+  "governing": "R-MIS-044-F03",
+  "governing_note": "Of the top-15 sponsors, 2 follow Notice 2017-73 on pledges, 5 bar binding pledges and 8 are unknown (policy pages; several rows rest on search text only).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Direct reads of the eight unknown sponsors' pledge policies; counts of benefit-related declines."
+ },
+ {
+  "outline_id": "DAF-04.04.03.01",
+  "governing": "R-MIS-140-F05",
+  "governing_note": "Top-50 Schedule I, 608,610 lines and $92.72bn: core review-need union 7.76% of lines and 11.61% of dollars; broad union 24.79% and 19.85%. A screen of recipient type, not observed review (CON-046).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A sponsor's measured exception or manual-review rate per grant."
+ },
+ {
+  "outline_id": "DAF-04.04.03.02",
+  "governing": "R-MIS-153-F06",
+  "governing_note": "No sponsor publishes how it routes grants, how many exceptions it handles or how long review takes; the proxy bounds review need but cannot measure review.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A time study or routing log at one sponsor."
+ },
+ {
+  "outline_id": "DAF-04.04.03.03",
+  "governing": "R-MIS-134-F07",
+  "governing_note": "By grant count, recipients not listed in Pub 78 are 10-25% of grants, against recent rulings 4.6-5.7%, foreign 0.05-0.9% and fiscal sponsors 0.01-1.6% (ranges over allocation rules); the identity-defect reading is inferred.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Sponsors' exception logs by cause."
+ },
+ {
+  "outline_id": "DAF-04.04.04.01",
+  "governing": "R-AIN-096-F01",
+  "governing_note": "FY2023 Schedule I: 71.3% of grant lines and 77.2% of grant dollars from 48 top-50 sponsors went to a charity at least one other top-50 sponsor also funded; 40.1% of recipients were shared (R-AIN-096-F02).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Grant-level data including grants of $5,000 or less; DAF-only lines at community foundations."
+ },
+ {
+  "outline_id": "DAF-04.04.04.02",
+  "governing": "R-AIN-096-F03",
+  "governing_note": "Upper bound from FY2023 filings: a shared record would avoid 51.3% of sponsor-by-recipient verifications (133,763 recipients over 274,929 pairs); 10.0% for the second joiner on average in random order.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A legal view on reliance on another sponsor's determination; measured cost per verification."
+ },
+ {
+  "outline_id": "DAF-04.05.01.01",
+  "governing": "R-MIS-231-F02",
+  "governing_note": "The largest sponsor's 2026 Giving Report states 67% of its grants (more than 2 million) are distributed by electronic transfer; the dollar share is not published. Self-reported, by count.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Audited or third-party payment data by rail; the dollar share; any other sponsor's series."
+ },
+ {
+  "outline_id": "DAF-04.05.01.02",
+  "governing": "R-MIS-236-F08",
+  "governing_note": "Two national programmes are cheque-based by their own published terms (one with wire on request; its live site was unreadable, so its 2025-26 position is not determinable).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A direct read of the 2026 programme policies that could not be accessed."
+ },
+ {
+  "outline_id": "DAF-04.05.01.03",
+  "governing": "R-MIS-222-F01",
+  "governing_note": "At 2026-11-14 the sponsor's own pages say it 'does not currently require EFT enrollment' and mails cheques to never-enrolled nonprofits; no sponsor-hosted text with the reported 1 July 2026 date was found (CON-009).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor announcement of an effective date for electronic-only payment."
+ },
+ {
+  "outline_id": "DAF-04.05.01.04",
+  "governing": "R-MIS-221-F05",
+  "governing_note": "Community foundations documenting cheques for DAF grants: five hold about $14.1bn of FY2024 DAF assets and two more add $5.1bn; in the top 30, 7 document cheque for DAF grants.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Payment-rail shares by count and dollars from the foundations themselves."
+ },
+ {
+  "outline_id": "DAF-04.05.01.05",
+  "governing": "R-MIS-023-F07",
+  "governing_note": "Three shared rails sit behind top-10 sponsors' electronic grants: one carries two sponsors ($64.07bn, 28.8% of top-10 assets), another three ($23.40bn, 10.5%); two top-10 sponsors' pages were blocked.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Rail contracts or volume by provider; reads of the two blocked sponsors."
+ },
+ {
+  "outline_id": "DAF-04.05.02.01",
+  "governing": "R-MIS-209-F08",
+  "governing_note": "No sponsor publishes a service-level commitment or latency distribution by rail; of 28 collected turnaround statements only 5 are measured, all vendor figures.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's published or contractual turnaround commitment; timestamped grant data."
+ },
+ {
+  "outline_id": "DAF-04.05.02.02",
+  "governing": "R-MIS-231-F04",
+  "governing_note": "The only measured grant-timing distributions are vendor-published: one checkout vendor's one-nonprofit study (2,000+ gifts, 34 providers; cheques 7-162 days) and two sponsors' figures with unstated samples.",
+  "evidence_basis": "vendor-claim",
+  "would_change": "Timing data from sponsors or recipients on a stated sample, not published by a rail seller."
+ },
+ {
+  "outline_id": "DAF-04.05.03.01",
+  "governing": "R-MIS-200-F01",
+  "governing_note": "Where a void rule for uncashed grant cheques is published it is 90 days with funds returned to the donor's account (three sponsors); six named sponsors publish no window (documents read 2026-11-15).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Void policies at the sponsors that publish none."
+ },
+ {
+  "outline_id": "DAF-04.05.03.02",
+  "governing": "R-MIS-200-F02",
+  "governing_note": "None of 11 sponsors and rails states an escheat treatment for uncashed grant cheques; the word 'escheat' appears nowhere in the documents read (2026-11-15).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's unclaimed-property policy or a state ruling on voided grant cheques."
+ },
+ {
+  "outline_id": "DAF-04.05.03.03",
+  "governing": "R-MIS-186-F04",
+  "governing_note": "Where itemised (n=70 returns), void or refund items are a median 0.30% of grants paid per disclosing return (IQR 0.13-1.05%); excluding accrual reversals the maximum is 4.6%. Dollars, not counts.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Count-based void and reissue data by rail from any sponsor."
+ },
+ {
+  "outline_id": "DAF-04.05.04.01",
+  "governing": "R-COM-050-F08",
+  "governing_note": "Commissioning-party model document's legal reading, not counsel's: paying a grant has no 31 December legal deadline; recording the completed-gift date and accepting contributions is time-critical.",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "Counsel's review of year-end timing rules for contributions and grants."
+ },
+ {
+  "outline_id": "DAF-04.05.04.02",
+  "governing": "R-MIS-096-F03",
+  "governing_note": "Compiler's 2024 national study (voluntary sample, 111 programmes): 57% of contributions arrive in the fourth quarter against 32% of grants. Peak-load evidence is 2015 press used in a model (R-COM-050-F07).",
+  "evidence_basis": "secondary-report",
+  "would_change": "Monthly grant and contribution volumes and staffing data from sponsors."
+ },
+ {
+  "outline_id": "DAF-04.05.04.03",
+  "governing": "R-AIN-097-F07",
+  "governing_note": "Model output: deferring December work into January is the largest single human-cost lever, about 29% of specialist staff (roughly $1.4m a year at 100,000 accounts); donor acceptance untested.",
+  "evidence_basis": "model-estimate",
+  "would_change": "A sponsor trial of deferral with measured staffing and donor and recipient response."
+ },
+ {
+  "outline_id": "DAF-04.06.01.01",
+  "governing": "R-ROOT-066-F02",
+  "governing_note": "One vendor's product schedules document a centralised accounting system with general ledger, bank and broker reconciliation and daily unitisation; vendor documentation, not observed. Monthly manual reconciliation at one sponsor: R-FIS-003-F09.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A sponsor's reconciliation procedure or assurance-report control description."
+ },
+ {
+  "outline_id": "DAF-04.06.01.02",
+  "governing": "R-MIS-225-F05",
+  "governing_note": "Across 32 portal-layer community-foundation rows ($31.0bn), the ledger is named at high or medium confidence for 10 rows holding $6.60bn (21%); 14 rows ($5.6bn) have no evidence.",
+  "evidence_basis": "web-observation",
+  "would_change": "Foundations' disclosure of general-ledger vendor; audited IT notes."
+ },
+ {
+  "outline_id": "DAF-04.06.02.01",
+  "governing": "R-MIS-031-F08",
+  "governing_note": "Sponsors that do not itemise Schedule I account for $2.07bn of raw FY2024 DAF grants (two attachment filers at $1.04bn and $0.72bn, a third at $0.05bn); $2.60bn on a wider non-itemising set (R-MIS-038-F01).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "The attached schedules themselves; machine-readable filing by the attachment filers."
+ },
+ {
+  "outline_id": "DAF-04.06.02.02",
+  "governing": "R-MIS-058-F01",
+  "governing_note": "Of 4,633 testable sponsor-years (FY2021-24), 101 show a ratio break and 44 also keep contributions and grants consistent; 29 of the 44 fail a roll-forward test on Schedule D Part I.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "Amended returns or audited statements for the failing sponsor-years."
+ },
+ {
+  "outline_id": "DAF-04.06.03.01",
+  "governing": "R-MIS-026-F08",
+  "governing_note": "Every top-25 sponsor's FY2024 return says its statements are audited; statements were readable for 12, one posts a summary without notes, two provide audits on request, four post nothing (pages read 2026-11-19).",
+  "evidence_basis": "web-observation",
+  "would_change": "Requesting the audits; reads of the blocked hosts."
+ },
+ {
+  "outline_id": "DAF-04.06.03.02",
+  "governing": "R-ZBE-007-F02",
+  "governing_note": "Desk reading: two-person payment authorisation is not law but an auditor expectation, industry practice and contractual matter (UCC 4A-202); independent reconciliation is likewise an auditor expectation (COSO; AU-C 402).",
+  "evidence_basis": "desk-legal-reading",
+  "would_change": "An auditor's or counsel's statement of required controls for a sponsor."
+ },
+ {
+  "outline_id": "DAF-04.07.01.01",
+  "governing": "R-MIS-118-F07",
+  "governing_note": "On 2025-06-17 a stale configuration in an IRS data refresh at one platform deactivated about 108,000 nonprofits for about 30 hours (its status page); breach notices name parents and third-party vendors only (R-MIS-118-F06).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Incident logs from sponsors; breach notices naming a sponsor or recordkeeper."
+ },
+ {
+  "outline_id": "DAF-04.07.01.02",
+  "governing": "R-MIS-151-F04",
+  "governing_note": "Across 169 complaint or mixed records dated 2021+, grant delay (33) leads, ahead of UX/app (25) and discretion (20); the mix depends on venues harvested. 42 of 46 newer records concern five processors (R-MIS-151-F02).",
+  "evidence_basis": "web-observation",
+  "would_change": "Complaint data with denominators from sponsors or a regulator."
+ },
+ {
+  "outline_id": "DAF-04.07.01.03",
+  "governing": "R-MIS-095-F03",
+  "governing_note": "117 complaint or mixed records are coded fixable and 47 structural; all 5 critical-severity records are structural. Single-analyst coding of a convenience corpus.",
+  "evidence_basis": "web-observation",
+  "would_change": "A second coder; a representative complaint sample."
+ },
+ {
+  "outline_id": "DAF-04.07.02.01",
+  "governing": "R-MIS-124-F03",
+  "governing_note": "No readable top-20 sponsor publishes a quantified response-time promise, none shows a public live-chat channel, and 3 of 13 state phone hours (five or fewer public pages per sponsor).",
+  "evidence_basis": "web-observation",
+  "would_change": "Sponsor service agreements or published service standards."
+ },
+ {
+  "outline_id": "DAF-04.07.02.02",
+  "governing": "R-MIS-124-F02",
+  "governing_note": "Automated scan: 14 of 37 scanned pages had no automated WCAG failure; 7 pages at 4 sponsors had critical failures; colour contrast was the dominant failing rule (16 pages, 8 sponsors).",
+  "evidence_basis": "web-observation",
+  "would_change": "A manual accessibility audit against WCAG; sponsors' conformance statements."
+ },
+ {
+  "outline_id": "DAF-04.08.01.01",
+  "governing": "R-CAD-011-F03",
+  "governing_note": "Six sponsor migration notices: every cutover froze grant processing, from 4 days (planned) to about 5.5 weeks, and all required re-registration or credential reset; a 9-week freeze is in R-CDP-030-F04.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Conversions without public notices; vendor implementation records; failed or abandoned conversions."
+ },
+ {
+  "outline_id": "DAF-04.08.01.02",
+  "governing": "R-CAD-011-F04",
+  "governing_note": "History carried into the new system varied by case: 2 years self-service at one sponsor, 7 years at another, 26 years at a third (sponsor notices and one case study).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Migration statements of work showing history scope and price."
+ },
+ {
+  "outline_id": "DAF-04.08.02.01",
+  "governing": "R-CDP-030-F05",
+  "governing_note": "Public vendor templates: 15 days of access after termination at one platform; data deleted 10 business days after hosting ends with paid export at another. Templates, not signed contracts.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "An executed administration or platform contract's exit and export clauses."
+ },
+ {
+  "outline_id": "DAF-04.08.02.02",
+  "governing": "R-CDP-007-F04",
+  "governing_note": "Truncated history is a default rather than a limit: incumbents delivered 7 and 26 years of history where contracted (two cases, sponsor notices); whether this was priced is not evidenced.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Statements of work or invoices for history migration."
+ }
+]

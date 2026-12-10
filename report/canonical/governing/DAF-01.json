@@ -1,0 +1,142 @@
+[
+ {
+  "outline_id": "DAF-01.01.01.01",
+  "governing": "R-MIS-202-F01",
+  "governing_note": "Governing finding of DAF-02.04.02.01: netting removes $8.03bn (central tier, FY2024) from corrected grants of $66.44bn, giving $58.41bn; published gross $64.60bn. Accounts: DAF-02.05.02.02 (3.31m corrected; 787,283 excluding three processors).",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Form 990 Schedule D and Schedule I totals; sponsor-disclosed inter-sponsor transfers."
+ },
+ {
+  "outline_id": "DAF-01.01.01.02",
+  "governing": "R-MIS-278-F07",
+  "governing_note": "Summarises DAF-10.03 and DAF-05.03.01: at the FY2024 top 20 sponsors ($250.63bn) the grant-letter default is full contact for 33.2% of assets, name only 17.2%, required choice 5.0%, undocumented 44.6%.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Reading the largest undetermined sponsor's terms (16.3% of the base); counts of grants arriving without donor identity."
+ },
+ {
+  "outline_id": "DAF-01.01.01.03",
+  "governing": "",
+  "governing_note": "Summary of DAF-02.06.01.01, DAF-07.04.01 and DAF-10.07; their governing findings are not traced here. The one traced row (R-MIS-083-F02) qualifies: community-foundation cost follows whole-foundation size.",
+  "evidence_basis": "editorial",
+  "would_change": "A time study at one sponsor showing whether cost follows accounts, grants or assets."
+ },
+ {
+  "outline_id": "DAF-01.01.01.04",
+  "governing": "R-MIS-245-F04",
+  "governing_note": "Governing finding of DAF-03.05.02.01: on the $327.87bn FY2024 panel, 19 sponsors holding $31.56bn (9.6%) name the vendor in their latest return; documented links 19.4%; one hosting-only sponsor 12.8%.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "An executed contract or vendor customer list; FY2025 Part VII-B lines."
+ },
+ {
+  "outline_id": "DAF-01.01.01.05",
+  "governing": "R-MIS-098-F01",
+  "governing_note": "Summarises DAF-07.01.01: across 34 top-100 community foundations publishing a full fee schedule (43.0% of top-100 community-foundation DAF assets), median administrative fee 100 bps at $100k, 100 at $1m, 67 at $10m.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Fee schedules from the non-publishing majority; realised rather than list fees."
+ },
+ {
+  "outline_id": "DAF-01.01.01.06",
+  "governing": "R-CAD-011-F03",
+  "governing_note": "Governing finding of DAF-04.08.01.01: six sponsor migration notices; every cutover froze grant processing, from 4 days to about 5.5 weeks (about 9 weeks in R-CDP-030-F04).",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Conversions without public notices; vendor implementation records."
+ },
+ {
+  "outline_id": "DAF-01.01.01.07",
+  "governing": "R-MIS-236-F01",
+  "governing_note": "Summarises DAF-06.03.02 and DAF-04.08.02: no sponsor of eight reviewed publishes an outbound DAF-to-DAF transfer procedure or a history-export right; template exit terms are governed by R-CDP-030-F05.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Two unread programme circulars; an executed contract's exit terms."
+ },
+ {
+  "outline_id": "DAF-01.01.01.08",
+  "governing": "R-MIS-183-F01",
+  "governing_note": "Summarises DAF-06.04.01: none of 13 vendors publishes a scoped assurance report; five state a report type without public period or scope, three rest on marketing claims, five show no claim.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "Sight of any vendor's assurance report with period and scope."
+ },
+ {
+  "outline_id": "DAF-01.01.01.09",
+  "governing": "R-MIS-156-F04",
+  "governing_note": "Governing finding of DAF-03.02.01.02: published FY2024 panel, CR3 45.5% of $327.87bn. Top 50 at 83.1-85.5% (R-MIS-111-F02) and 81.9% of sponsors under $50m holding 2.84% (DAF-03.04.01.01) are separate findings.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "FY2025 Schedule D; the sponsor-level panel recomputed on corrected totals."
+ },
+ {
+  "outline_id": "DAF-01.01.01.10",
+  "governing": "R-MIS-140-F05",
+  "governing_note": "Governing finding of DAF-04.04.03.01: core review-need union 7.76% of top-50 Schedule I lines and 11.61% of dollars (608,610 lines, $92.72bn); a screen, not observed review.",
+  "evidence_basis": "computed-from-public-data",
+  "would_change": "A sponsor's measured exception or manual-review rate."
+ },
+ {
+  "outline_id": "DAF-01.01.02.01",
+  "governing": "R-AIN-001-F02",
+  "governing_note": "Summarises DAF-AP.03.01: all repository evidence is public-source; no vendor tests, sponsor interviews, executed contracts or sponsor operating data were obtained (restating synthesis of the research's own status record).",
+  "evidence_basis": "editorial",
+  "would_change": "Any interview, executed contract, operating dataset or product test added to the research."
+ },
+ {
+  "outline_id": "DAF-01.01.02.02",
+  "governing": "R-CDP-002-F04",
+  "governing_note": "Summarises DAF-AP.03.01: research agents and adversarial reviewers are all the same model family, with no interviews, logins or outreach; re-checks are within the research programme.",
+  "evidence_basis": "editorial",
+  "would_change": "A review of the findings by an independent human or domain expert."
+ },
+ {
+  "outline_id": "DAF-01.01.03.01",
+  "governing": "",
+  "governing_note": "Editorial: shares are counts of 'supports' rows from venture research packages in the traceability matrix (Part 11 82%, Part 7 49%), not a finding. Summarises DAF-11.04, DAF-07.05, DAF-10.05, DAF-10.07, DAF-06.06, DAF-04.04.02.",
+  "evidence_basis": "editorial",
+  "would_change": "Recomputing the shares from the trace at publication; adding non-venture evidence to the affected chapters."
+ },
+ {
+  "outline_id": "DAF-01.01.03.02",
+  "governing": "R-CAC-002-F01",
+  "governing_note": "Summarises DAF-11.01 (DAF-11.01.01.04): the commissioning party's decision record shows its owner approved twelve direction-only decisions on 2026-11-26, including partner-first entry and licensing before asset-based fees.",
+  "evidence_basis": "first-party-documentation",
+  "would_change": "A change to the ratified direction; review of question selection by a party with no commercial interest."
+ },
+ {
+  "outline_id": "DAF-01.02.01.01",
+  "governing": "",
+  "governing_note": "Navigation item: points sponsors and community foundations to DAF-04, DAF-07 and DAF-08.07.",
+  "evidence_basis": "editorial",
+  "would_change": "Not an evidential claim; changes only if the chapters it points to change."
+ },
+ {
+  "outline_id": "DAF-01.02.02.01",
+  "governing": "",
+  "governing_note": "Navigation item: points advisers, wealth firms and donors to DAF-07.01, DAF-06.03 and DAF-09.02.",
+  "evidence_basis": "editorial",
+  "would_change": "Not an evidential claim; changes only if the chapters it points to change."
+ },
+ {
+  "outline_id": "DAF-01.02.02.02",
+  "governing": "",
+  "governing_note": "Navigation item with a gap statement: published sponsor-of-record terms have not been compared side by side (see DAF-04.01.02.03, DAF-11.05.01.04); points to DAF-04.08.",
+  "evidence_basis": "editorial",
+  "would_change": "Reading the unread half of the top-twenty sponsors' programme terms."
+ },
+ {
+  "outline_id": "DAF-01.02.03.01",
+  "governing": "",
+  "governing_note": "Navigation item: points nonprofits and recipient-side platforms to DAF-05.03, DAF-05.04 and DAF-05.06.",
+  "evidence_basis": "editorial",
+  "would_change": "Not an evidential claim; changes only if the chapters it points to change."
+ },
+ {
+  "outline_id": "DAF-01.02.04.01",
+  "governing": "",
+  "governing_note": "Navigation item: points vendors, investors and entrants to DAF-03.05, DAF-03.07 and DAF-07.05 (the last mostly model output).",
+  "evidence_basis": "editorial",
+  "would_change": "Not an evidential claim; changes only if the chapters it points to change."
+ },
+ {
+  "outline_id": "DAF-01.02.05.01",
+  "governing": "",
+  "governing_note": "Navigation item: points regulators, researchers and journalists to DAF-02.05, DAF-08.02 and DAF-08.05.",
+  "evidence_basis": "editorial",
+  "would_change": "Not an evidential claim; changes only if the chapters it points to change."
+ }
+]
