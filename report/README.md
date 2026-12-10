@@ -16,6 +16,7 @@ The outline was built from the research at commit `d09da332d9d6ae49f395832d0a635
 | Know what is not known | [Research gaps](planning/research-gaps.md) |
 | See what reviewers found | [Review reconciliation](reviews/review-reconciliation.md) |
 | Decide whether and how to publish | [Publication readiness](planning/publication-readiness.md), [production roadmap](planning/production-roadmap.md) |
+| Owner decision and Stage 0 remediation | [Owner publication decision](editorial/owner-publication-decision-2026-12-10.md) |
 | Resume this work | [Continuation record](CONTINUATION.md) |
 
 ## Size
@@ -39,7 +40,7 @@ Current figures are always in the generated [coverage report](validation/coverag
 1. **No one outside the research programme has checked it.** The research, its validation, the outline and its reviews were all produced by AI agents of one model family. The reviews found real errors and they were corrected, but that is not independent verification (GAP-004).
 2. **The research was commissioned by a party exploring a DAF venture.** Research produced for that venture supplies about four-fifths of the supporting evidence in Part 11, half in Part 7 and a third in Parts 6 and 10. Those chapters say so, and figures from venture models are worded as model output. Chapter DAF-11.04 is a labelled case study; nothing outside it depends on it.
 3. **There are no interviews and no measured operating data.** How sponsors work day to day is inferred from published documents and filings (GAP-001, GAP-002). No product was tested (GAP-030).
-4. **Legal statements are desk readings.** No lawyer has reviewed them, and no named organisation has been given a right of reply (GAP-016, GAP-031).
+4. **Legal statements are desk readings.** No lawyer has reviewed them, and no named organisation has been given a right of reply (GAP-016, GAP-031). External counsel review is not required by the [owner decision](editorial/owner-publication-decision-2026-12-10.md); source-based legal and publication risk assessment remains required.
 5. **A public edition is conditional.** Access clearance and personal-data redaction are unresolved (GAP-005, GAP-006). The nine conditions are in [publication readiness](planning/publication-readiness.md).
 
 ## How the files fit together
