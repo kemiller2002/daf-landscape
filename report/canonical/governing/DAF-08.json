@@ -9,7 +9,7 @@
  {
   "outline_id": "DAF-08.01.01.02",
   "governing": "R-CAC-012-F05",
-  "governing_note": "Rev. Proc. 2026-8 (effective 2026-01-20) supersedes Rev. Proc. 80-27; transition ends 22 January 2027 (section 12.02(2)). The Rev. Proc. 2018-32 statement is in no traced finding.",
+  "governing_note": "Rev. Proc. 2026-8 (effective 2026-01-20) supersedes Rev. Proc. 80-27; transition ends 22 January 2027 (section 12.02(2)). Rev. Proc. 2018-32 gives no reliance for group subordinates (R-CAD-006-F02).",
   "evidence_basis": "statute-or-regulator",
   "would_change": "IRS modification of either revenue procedure."
  },
@@ -183,9 +183,9 @@
  },
  {
   "outline_id": "DAF-08.04.02.02",
-  "governing": "",
-  "governing_note": "Cross-reference: home item DAF-05.04.02.02. Closest traced finding: R-MIS-235-F02 (losses from shared credentials fall on the donor at every national sponsor checked).",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-207-F01",
+  "governing_note": "Cross-reference to DAF-05.04.02.02, same governing finding: three platforms' terms place loss from unauthorised use on the user; issued donations are irreversible; one caps liability at $1,000.",
+  "evidence_basis": "first-party-documentation",
   "would_change": "A sponsor reimbursing such a loss; a court ruling on these clauses."
  },
  {
@@ -204,9 +204,9 @@
  },
  {
   "outline_id": "DAF-08.05.01.01",
-  "governing": "",
-  "governing_note": "Cross-reference: home item DAF-02.03.03.02. Closest traced finding: R-MIS-026-F10 (one sponsor pays its administrator 98% of fee revenue, $19.2m of $19.6m, FY2024).",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-125-F01",
+  "governing_note": "Cross-reference to DAF-02.03.03.02, same governing finding: at 10 of 12 affiliated-commercial top-50 sponsors (TY2024) staff are employees of the parent or administrator under services agreements.",
+  "evidence_basis": "filed-document",
   "would_change": "Executed services agreements between sponsors and affiliates."
  },
  {
@@ -225,9 +225,9 @@
  },
  {
   "outline_id": "DAF-08.05.02.01",
-  "governing": "",
-  "governing_note": "Cross-reference: home item DAF-03.06.01.01. Closest traced finding: R-MIS-223-F01 (platform company 99% owned by a sponsor's trust on every Schedule R, CY2020-24).",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-223-F01",
+  "governing_note": "Cross-reference to DAF-03.06.01.01, same governing finding: the platform company is 99% owned by a sponsor's trust on every Schedule R, CY2020 to CY2024.",
+  "evidence_basis": "filed-document",
   "would_change": "The platform's client contracts and data-access terms."
  },
  {
@@ -282,7 +282,7 @@
  {
   "outline_id": "DAF-08.06.02.01",
   "governing": "R-MIS-120-F01",
-  "governing_note": "Two advocate-commissioned opt-in polls: 69% (2022) and 71% (2024) support a 10% payout. The traced probability-panel finding measures familiarity (11.4%), not opposition (R-MIS-120-F02).",
+  "governing_note": "Two advocate-commissioned opt-in polls: 69% (2022) and 71% (2024) support a 10% payout. The probability panel measured familiarity (11.4%), not support (R-MIS-120-F02). Synthesis-document finding.",
   "evidence_basis": "secondary-report",
   "would_change": "A probability survey that asks the payout question."
  },
@@ -337,9 +337,9 @@
  },
  {
   "outline_id": "DAF-08.07.02.02",
-  "governing": "",
-  "governing_note": "Cross-reference: home item DAF-04.08.01.01. Closest traced finding: R-CAD-011-F03 (six notices; holds from 4 days to about 5.5 weeks, not nine).",
-  "evidence_basis": "editorial",
+  "governing": "R-CAD-011-F03",
+  "governing_note": "Cross-reference to DAF-04.08.01.01, same governing finding: six notices, holds from 4 days to about 5.5 weeks, all with credential resets. About 9 weeks at one further foundation is R-CDP-030-F04.",
+  "evidence_basis": "first-party-documentation",
   "would_change": "Cutover records for conversions without public notices."
  },
  {
@@ -351,8 +351,8 @@
  },
  {
   "outline_id": "DAF-08.07.03.02",
-  "governing": "R-MIS-136-F05",
-  "governing_note": "Traced finding: detection probability bounded at about 0.1%-1% a year, computed from examination rates. The title's 0.12%-0.29% coverage is in R-MIS-136-F01, traced to DAF-08.02.01.01.",
+  "governing": "R-MIS-136-F01",
+  "governing_note": "IRS examined 666-1,383 Form 990/990-EZ/990-N returns a year, FY2021-25: 0.12%-0.29% of e-filed 990 and 990-EZ returns; all exempt organisations, not DAF sponsors; examinations are not random.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "Examination counts for DAF sponsors; a measure of sponsors' review effort."
  },

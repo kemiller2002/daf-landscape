@@ -101,6 +101,12 @@
 
 **Evidence base:** 12 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 0. Answers in brief, L29–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L29) (R-MIS-209-F02, estimate, medium-high) — FY2024 mean year-end balance per account: $97,680 on all corrected accounts (3.31m), $124,808 on the ongoing-advisory basis (2.59m), $410,174 excluding two workplace-giving sponsors (0.79m); corrected panel.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D totals and account counts; processors' filed account definitions.
+
 **Supporting research:**
 
 - R-MIS-132 [full-universe-990-harvest-and-corrected-totals.md](../../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md): [§ 5. Results: corrected DAFRC totals (P-990-01, P-990-02), L199–224](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L199-L224) (R-MIS-132-F01, supports, high); [§ 5. Results: corrected DAFRC totals (P-990-01, P-990-02), L251–255](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L251-L255) (R-MIS-132-F04, supports, high)
@@ -148,6 +154,12 @@
 **Claim class:** estimate. **Evidence strength:** high (1 high, 4 medium-high).
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1.2 Results [C], L69–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L69-L76) (R-MIS-202-F02, estimate, medium-high) — FY2024 grant growth +21.2% gross and +15.0% netted (FY2023: -1.4% gross, +3.2% netted, R-MIS-257-F02). Account growth 20.6%/32.1%/9.7% a year by basis comes from the source table (CON-036), not this finding.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D and Schedule I; a different netting tier; processors' account reclassification.
 
 **Supporting research:**
 
@@ -204,6 +216,12 @@
 **Claim class:** fact. **Evidence strength:** medium (6 high, 5 medium-high).
 
 **Evidence base:** 11 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4.3 FY2025 (covered filers only; not market concentration), L200–208](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L200-L208) (R-MIS-111-F08, direct-observation, medium-high) — Filed FY2025 year-end DAF assets: $85.48bn, $55.90bn, $47.35bn and $27.01bn at the four largest sponsors; 26 of the top 50 had not filed; later recovery raised coverage from 94 to 113 of 250 (R-MIS-202-F07).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Calendar-year filers' FY2025 returns, due through late 2026.
 
 **Supporting research:**
 
@@ -266,6 +284,12 @@
 **Claim class:** estimate. **Evidence strength:** medium (3 medium-high, 1 medium).
 
 **Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Headline, L50–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave25b-report.md#L50-L56) (R-MIS-265-F04, estimate, medium-high) — FY2024 netted DAF grants of $58.41bn equal 9.86% of CY2024 US total giving ($592.50bn) and 14.88% of individual giving; un-netted, 11.21% of total. Fiscal against calendar year; not true shares.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A giving series that separates DAF contributions from DAF grants on one year basis.
 
 **Supporting research:**
 
@@ -357,6 +381,12 @@
 
 **Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ Top-50 aggregates, L123–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L123-L130) (R-MIS-111-F02, direct-observation, high) — Top 50 sponsors hold 83.1-85.5% of DAF assets (corrected panel, FY2021-24); the largest holds 20.5-21.7% (R-MIS-111-F01). About 30% of FY2024 panel assets were imputed (R-MIS-178-F01).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 filed Schedule D values replacing imputed rows; affiliate-consolidated sponsor totals.
+
 **Supporting research:**
 
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ 0. Answers in brief, L23–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L23-L33) (R-MIS-111-F01, supports, high); [§ Top-50 aggregates, L123–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L123-L130) (R-MIS-111-F02, supports, high)
@@ -395,6 +425,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (4 high, 1 medium-high, 3 medium).
 
 **Evidence base:** 8 trace rows; 2 independent supporting documents (1 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Dependency and concentration figures, L107–107](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L107) (R-MIS-156-F04, direct-observation, high) — Published FY2024 panel (1,512 sponsors, $327.87bn): CR3 45.5%, CR4 52.2%, HHI 830. The 46.2% corrected CR3 (R-MIS-111-F03) and 39.4% affiliate-administered share (R-MIS-241-F02) sit in other findings.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Sponsor-level panel recomputed on the corrected $323.27bn total; FY2025 Schedule D.
 
 **Supporting research:**
 
@@ -462,6 +498,12 @@
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F04, direct-observation, high) — Corrected league-table basis, FY2021-24: grant CR5 fell from 53.6% to 46.6% (HHI 803 to 653) while asset CR5 rose from 51.0% to 56.9% (R-MIS-111-F03). Gross grants include DAF-to-DAF.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Concentration recomputed on netted grants and on one stated panel basis; FY2025 data.
+
 **Supporting research:**
 
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F03, supports, high); [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F04, supports, high); [§ 4.2 Gross vs netted grants and contributions (R5), L183–198](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L183-L198) (R-MIS-111-F06, method, medium-high)
@@ -485,6 +527,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high, 2 medium).
 
 **Evidence base:** 8 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4. Key quantitative findings (with caveats), L117–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L117-L121) (R-MIS-178-F03, direct-observation, medium-high) — FY2024, all panel rows including imputed values: CR1 20.2%, CR3 45.5%, CR5 55.8%, HHI 830 on sponsor DAF assets; nationals only CR3 63.2%, HHI 1,566.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Filed values replacing imputed FY2024 rows; consolidation of affiliated sponsors.
 
 **Supporting research:**
 
@@ -542,6 +590,12 @@
 **Claim class:** inference. **Evidence strength:** low-medium (2 high, 8 medium-high, 9 medium, 1 low).
 
 **Evidence base:** 20 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Shared-infrastructure findings, L143–149](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-dependency-concentration.md#L143-L149) (R-MIS-331-F02, direct-observation, medium-high) — One vendor's portal platform fronts sponsors it does not sponsor (three named programmes, live portals read 2026-11); ledger and administration scope per sponsor unverified. Concentration by layer is not computable (R-MIS-331-F06).
+
+**Evidence basis:** web-observation
+
+**Would change if:** Executed platform contracts, or vendor or sponsor statements of ledger and administration scope.
 
 **Supporting research:**
 
@@ -645,6 +699,12 @@
 
 **Evidence base:** 11 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, direct-observation, high) — Ten of the 12 affiliated-commercial sponsors in the top 50 report no paid top officer on their own TY2024 Form 990; staff are employees of the parent or administrator under services agreements.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Services agreements between sponsors and affiliates; FY2025 Part VII and Schedule O.
+
 **Supporting research:**
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, supports, high); [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F09, supports, high); [§ 3. Top 50: latest TY2024 return (top officer), L150–220](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L150-L220) (R-MIS-125-F11, qualifies, high)
@@ -686,6 +746,12 @@
 
 **Evidence base:** 4 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F08, direct-observation, medium-high) — Sponsors grew strongly on $0 or near-$0 of reported advertising over TY2021-24 (accounts +40%, +95%, +96% at three affiliated nationals); the tie to adviser distribution is inferred, not measured.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Account openings by referral source at any affiliated sponsor; adviser-channel share of contributions.
+
 **Supporting research:**
 
 - R-CDP-032 [trackF-notes.md](../../../research/competitive-displacement/data/evidence/trackF-notes.md): [§ 2. Who serves banks, CUs and trust companies today (the spe…, L48–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackF-notes.md#L48-L55) (R-CDP-032-F06, supports, medium)
@@ -718,7 +784,7 @@
 
 **Evidence base:** 28 trace rows; 15 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Contradictory and qualifying evidence:** The sponsor of record for the UBS programme is unreconciled. Registered: [CON-006](../../evidence/contradictory-evidence.md#CON-006) (open).
+**Contradictory and qualifying evidence:** The sponsor of record for the UBS programme is unreconciled. Registered: [CON-006](../../evidence/contradictory-evidence.md#CON-006) (disclosed).
 
 **Additional research required:** [GAP-008](../../planning/research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures
 
@@ -735,6 +801,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (7 high, 8 medium-high, 4 medium).
 
 **Evidence base:** 19 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Shared-infrastructure findings, L137–141](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-dependency-concentration.md#L137-L141) (R-MIS-331-F01, direct-observation, medium-high) — At least eleven wealth-distribution brands route clients to one independent sponsor of record and its vendor's portal (branded portals, programme guides and circulars re-read 2026-11-14).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Programme circulars or sponsorship agreements for each branded programme; resolution of one bank programme's sponsor (CON-006).
 
 **Supporting research:**
 
@@ -782,6 +854,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (5 high, 4 medium-high).
 
 **Evidence base:** 9 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. P-B29C-02 / P-99F-06: DAF-to-DAF flows, L234–264](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-panel-scans.md#L234-L264) (R-MIS-199-F09, direct-observation, medium-high) — NPT is the main net receiver of inter-sponsor flows: +$1.89bn over FY2023-24, including one $1.59bn Schedule I line in 2024; that a line is DAF money is inference.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule I lines; recipient-side disclosure of transfers received.
 
 **Supporting research:**
 
@@ -834,7 +912,7 @@
 - Rooted in Community (2026), Fig. 2
 - Systematic 1-in-3 sample of top-100 community foundations; sponsor pages
 
-**Contradictory and qualifying evidence:** The corpus carries three different counts of community foundations. Registered: [CON-024](../../evidence/contradictory-evidence.md#CON-024) (open).
+**Contradictory and qualifying evidence:** The corpus carries three counts on three frames: 803 community foundations reporting donor-advised funds for FY2024 (the frame used here), 3,830 organisations coded as community foundations in the IRS master file, most of them very small or inactive, and a trade association's 'more than 900', which was not read at source. Registered: [CON-024](../../evidence/contradictory-evidence.md#CON-024) (disclosed).
 
 **Additional research required:** none registered.
 
@@ -851,6 +929,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (1 high, 6 medium-high, 1 medium).
 
 **Evidence base:** 8 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 0. Headline answers, L16–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b42n21-02-cf-local-share-top100.md#L16-L18) (R-MIS-050-F01, direct-observation, medium-high) — 96 of the 100 largest community foundations (FY2023-24, $22.07bn of Schedule I lines): median own-state share of grant dollars 83.1%, pooled 65.3%. The 60.0%/71.2% against 7.6% comparison is R-MIS-108-F04 (22 foundations, 16 nationals).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Place-of-benefit rather than recipient-address data; DAF-only grant lines at community foundations.
 
 **Supporting research:**
 
@@ -889,6 +973,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (2 high, 2 medium-high, 2 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.3 Accounts and account size (FY2024; non-imputed, plausib…, L151–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L151-L161) (R-MIS-112-F05, direct-observation, high) — Corrected FY2024 panel: the median tail sponsor (under $50m) runs 24 DAF accounts (community foundations 36); the top-50 median is 1,464 accounts.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D counts; a top-50 community-foundation-only median, which the finding does not give.
 
 **Supporting research:**
 
@@ -971,6 +1061,12 @@
 
 **Evidence base:** 15 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 3.2 Platform families by FY2024 DAF assets, L117–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L117-L130) (R-MIS-198-F06, estimate, medium) — The $20.18bn faith-affiliated segment (186 sponsors, FY2024) shares no common platform: one captive build holds 27.1%, three vendors 14.8%, 9.7% and 5.1%; 14-18% unresolved. Portal is not ledger.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Sponsor or vendor confirmation of ledger and contract; resolution of the largest unassigned faith sponsor.
+
 **Supporting research:**
 
 - R-MIS-027 [b4026-06-01-faith-sponsors-outside-top50.md](../../../research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md): [§ 0. Answer in brief, L18–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md#L18-L25) (R-MIS-027-F02, context, medium-high); [§ 3. Limits, L158–158](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md#L158) (R-MIS-027-F06, supports, high); [§ 2.3 What happens to "nationals send about three-quarters" […, L150–154](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md#L150-L154) (R-MIS-027-F07, supports, medium-high)
@@ -1016,6 +1112,12 @@
 **Claim class:** observation. **Evidence strength:** low (1 medium-high, 1 medium).
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (1 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Part 1c: sponsor value model and archetypes, L77–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L77-L85) (R-COM-015-F06, direct-observation, medium) — Commissioning-party tabulation of the public panel: nine faith federations, median $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total (R-CAC-018-F02). Not segment research.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Segment research on federations and university- or hospital-hosted programmes.
 
 **Supporting research:**
 
@@ -1070,6 +1172,12 @@
 
 **Evidence base:** 14 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ Validation corrections (wave 19, 2026-11-15) — governing, L313–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L313-L323) (R-MIS-198-F05, estimate, medium) — Five pass-through sponsors tied to giving-software owners made about $4.32bn of FY2024 DAF grants on filed returns; two ties are vendor-customer links and one has been controlled by an unrelated nonprofit since 2024-06.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Later returns after one sponsor's reclassification of point-of-donation accounts; ownership or control filings.
+
 **Supporting research:**
 
 - R-CAC-009 [08-adjacent-financial-industries.md](../../../research/competitive-advantage-creation/08-adjacent-financial-industries.md): [§ 1. Screening table, L20–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/08-adjacent-financial-industries.md#L20-L24) (R-CAC-009-F03, context, medium)
@@ -1117,6 +1225,12 @@
 **Claim class:** fact. **Evidence strength:** high (7 high, 2 medium-high, 2 medium).
 
 **Evidence base:** 11 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4.1 Giving-platform sponsors (pass-through / workplace), L130–142](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L130-L142) (R-MIS-085-F10, direct-observation, high) — Filed Schedule D, CY2024: one processor reports 1,421,011 accounts with $1.95m of value; another 380,644 accounts with $97m at year end; a third 695 DAF accounts plus 751,746 other accounts.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Processors' definitions of an account; later Schedule D counts after reclassification.
 
 **Supporting research:**
 
@@ -1208,6 +1322,12 @@
 
 **Evidence base:** 10 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 2. Size and share (FY2024, corrected), L100–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L100-L117) (R-MIS-112-F01, direct-observation, high) — 1,240 of 1,514 FY2024 sponsors (81.9%) hold under $50m of DAF assets, together $9.18bn, 2.84% of corrected market assets.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D; inclusion of the 400-odd filers outside the compiler's panel.
+
 **Supporting research:**
 
 - R-MIS-112 [direction-long-tail-sponsors.md](../../../research/mission-2026-11-14/direction-long-tail-sponsors.md): [§ 2. Size and share (FY2024, corrected), L100–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L100-L117) (R-MIS-112-F01, supports, high); [§ 2. Size and share (FY2024, corrected), L100–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L100-L117) (R-MIS-112-F12, qualifies, medium-high)
@@ -1244,6 +1364,12 @@
 **Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high, 4 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Answer in brief, L36–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L40) (R-CAC-018-F01, direct-observation, medium-high) — Corrected FY2024 panel: 33 sponsors report at least 2,646 DAF accounts and 25 reach 5,291; thresholds are a commissioning-party screen.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 account counts; exclusion of donation processors, whose accounts are not comparable.
 
 **Supporting research:**
 
@@ -1315,6 +1441,12 @@
 
 **Evidence base:** 16 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 3.5 Realised-rate CF pool [C on the stated assumption], L171–201](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md#L171-L201) (R-MIS-057-F03, estimate, low-medium) — Realised-rate fee pool for tail community foundations: $49.4m central (81 bps on $6.10bn), range $38.5m-$61.5m; 94% is band-median imputation; floor from 47 disclosers $3.2m. Whole tail $49.4m-$74.3m (R-MIS-303-F02).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Fee revenue disclosed by more than 47 tail foundations; audited fee-income notes.
+
 **Supporting research:**
 
 - R-MIS-281 [validation-wave35a-report.md](../../../research/mission-2026-11-14/validation-wave35a-report.md): [§ Study 1 findings: tail fee pool, L38–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35a-report.md#L38-L43) (R-MIS-281-F02, supports, low-medium); [§ Study 1 findings: tail fee pool, L54–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35a-report.md#L54-L66) (R-MIS-281-F03, qualifies, low-medium); [§ Study 1 findings: tail fee pool, L52–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35a-report.md#L52) (R-MIS-281-F05, method, high)
@@ -1360,6 +1492,12 @@
 
 **Evidence base:** 13 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only; 61 after removing investment fees, R-MIS-276-F08). All allocations are inferences from Form 990 Part IX.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study or functional cost allocation at one tail community foundation.
+
 **Supporting research:**
 
 - R-MIS-276 [validation-wave33a-report.md](../../../research/mission-2026-11-14/validation-wave33a-report.md): [§ Study 2: Long-tail operating cost (P-B45N33-02), L86–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33a-report.md#L86-L92) (R-MIS-276-F06, supports, medium); [§ Study 2: Long-tail operating cost (P-B45N33-02), L99–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33a-report.md#L99-L103) (R-MIS-276-F07, qualifies, medium); [§ Study 2: Long-tail operating cost (P-B45N33-02), L94–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33a-report.md#L94-L97) (R-MIS-276-F08, qualifies, medium-high)
@@ -1403,6 +1541,12 @@
 **Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high).
 
 **Evidence base:** 6 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.4 Payout (grants ÷ prior-year assets), L163–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L163-L186) (R-MIS-112-F06, direct-observation, high) — FY2024 median payout: 11.7% for tail sponsors against 19.6% for the top 50; 26.8% of tail sponsors paid out under 5% (corrected panel).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** FY2025 Schedule D; separation of endowed or designated funds misreported as DAFs.
 
 **Supporting research:**
 
@@ -1500,6 +1644,12 @@
 
 **Evidence base:** 20 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 2.1 Community-foundation software vendors, L71–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L71-L96) (R-MIS-085-F04, inference, medium) — Community-foundation software centres on one fund-accounting suite (vendor-stated 700+ clients) with two rivals; national programmes buy an integrated administration bundle (R-ROOT-005-F03). No single finding states the split.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A vendor-by-sponsor census of contract scope (administration against software licence).
+
 **Supporting research:**
 
 - R-MIS-085 [breadth-community-faith-infrastructure-emerging.md](../../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md): [§ 1. Executive findings, L15–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L15-L19) (R-MIS-085-F01, context, medium); [§ 2.1 Community-foundation software vendors, L71–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L71-L96) (R-MIS-085-F04, supports, medium)
@@ -1546,6 +1696,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (12 medium-high, 12 medium).
 
 **Evidence base:** 24 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3. Vendor shares, L128–149](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-cf-vendor-map.md#L128-L149) (R-MIS-218-F02, direct-observation, medium-high) — Scripted portal crawl, 2026-11-14: one vendor's suite at 361 community foundations (45.0% of 803; 75.1% of mapped) with 32.7% of their DAF assets ($21.61bn). Portal vendor, not ledger.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Vendor customer lists or contracts; ledger identification; the later closure pass (unmapped 31.1%).
 
 **Supporting research:**
 
@@ -1596,6 +1752,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (1 medium-high, 3 medium, 1 low).
 
 **Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Headline answers, L28–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L28-L30) (R-MIS-225-F01, direct-observation, medium) — Eleven sponsors have a named Salesforce-centred ledger at high or medium confidence, holding $3.53bn of FY2024 DAF assets; five dated moves since 2021 are in R-MIS-225-F03 (dates partly inferred).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Sponsor confirmation of general ledger and go-live dates; audited IT disclosures.
 
 **Supporting research:**
 
@@ -1657,6 +1819,12 @@
 
 **Evidence base:** 28 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 0. Current A–G and top ten (governing, 2026-11-19), L28–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55) (R-MIS-245-F04, inference, medium) — On the $327.87bn published FY2024 panel: 19 sponsors holding $31.56bn (9.6%) name the vendor in their latest return; any documented link 32.2% including one 12.8% hosting-only sponsor (19.4% without). Restating synthesis; CON-003.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** An executed contract or vendor customer list; FY2025 Part VII-B lines of the largest clients.
+
 **Supporting research:**
 
 - R-MIS-270 [validation-wave3-report.md](../../../research/mission-2026-11-14/validation-wave3-report.md): [§ Ren share by evidence tier (DAFRC FY2024, denominator $327.…, L57–65](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave3-report.md#L57-L65) (R-MIS-270-F01, supports, medium); [§ Recommended wording for the synthesis, L72–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave3-report.md#L72) (R-MIS-270-F08, supports, medium)
@@ -1713,6 +1881,12 @@
 
 **Evidence base:** 40 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 1. P-QCAL-01: is Ren NPT's front end only, or also its ledg…, L36–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-dafgiving360-misc.md#L36-L62) (R-MIS-229-F01, inference, medium) — Convergent hosting evidence (portal name, a vendor status page, an API serving fund activity) ties the vendor to one sponsor (12.8% of FY2024 assets, R-MIS-157-F02); no contract, fee or sponsor document names it.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A sponsor or vendor document naming the relationship; a Part VII-B payee line; an executed contract.
+
 **Supporting research:**
 
 - R-MIS-094 [crtsh-resourcing-2026-11-19.md](../../../research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md): [§ 4. Recomputed counts (admissible evidence only), L157–163](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md#L157-L163) (R-MIS-094-F02, supports, medium-high); [§ 4. Recomputed counts (admissible evidence only), L174–174](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md#L174) (R-MIS-094-F05, qualifies, medium-high); [§ 6. Limits and open points, L316–327](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md#L316-L327) (R-MIS-094-F06, method, high)
@@ -1768,6 +1942,12 @@
 **Claim class:** industry-claim. **Evidence strength:** medium (2 high, 8 medium-high, 24 medium, 6 low-medium, 3 low).
 
 **Evidence base:** 44 trace rows; 19 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 5. Scale, adoption, and claims that cannot be fairly ranked, L98–98](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-tifin-chariot-deep-dive-2026-11-11.md#L98) (R-ROOT-070-F04, direct-observation, medium) — One vendor's own pages give $200bn+ assets and 150+ programmes, $175bn+ and 2.2m grants a year elsewhere, and 1.7m or 2m grants across snapshots; no denominator is stated.
+
+**Evidence basis:** vendor-claim
+
+**Would change if:** Audited or contract-evidenced client assets and grant counts with a stated denominator.
 
 **Supporting research:**
 
@@ -1856,6 +2036,12 @@
 
 **Evidence base:** 14 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 4. P-B30C-02: the GL behind Foundation Cloud tenants, L140–152](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-ren-npact-gl.md#L140-L152) (R-MIS-194-F07, estimate, medium) — Across 15 tenants of one fund portal ($2.46bn DAF assets), 52.5% of assets sit over another vendor's ledger, 37.0% over it with product inferred, 10.4% have no ledger evidence, none on the portal vendor's.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Sponsor confirmation of general ledger; Part VII-B payee lines for the unresolved tenants.
+
 **Supporting research:**
 
 - R-MIS-187 [queue-batch29-fit-ledgers.md](../../../research/mission-2026-11-14/queue-batch29-fit-ledgers.md): [§ 1. P-B28-01: who else runs NPact FIT, L49–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch29-fit-ledgers.md#L49-L100) (R-MIS-187-F01, supports, medium); [§ 4.1 Sponsors with the combination, L172–180](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch29-fit-ledgers.md#L172-L180) (R-MIS-187-F04, supports, medium)
@@ -1898,6 +2084,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (2 medium-high, 11 medium, 1 low).
 
 **Evidence base:** 14 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3. P-LDG-03: GL at the five largest Salesforce-portal CFs, L136–150](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L136-L150) (R-MIS-225-F05, direct-observation, medium) — Across 32 portal-layer community-foundation rows ($31.0bn), the ledger is named at high or medium confidence for 10 rows holding $6.60bn (21%); 14 rows ($5.6bn) have no evidence.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Sponsor disclosure of general-ledger vendor at the largest portal-layer foundations.
 
 **Supporting research:**
 
@@ -1966,6 +2158,12 @@
 
 **Evidence base:** 32 trace rows; 11 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Summary, L9–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L9-L12) (R-CAD-008-F01, inference, medium-high) — 'Networked partners' are three structurally different things: partner-account rails, pass-through intermediary charities, and a third category, read from vendor terms and documentation.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed vendor agreements; ownership and revenue data for checkout, processor and data vendors.
+
 **Supporting research:**
 
 - R-CAD-008 [07-payment-network-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md): [§ Summary, L9–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L9-L12) (R-CAD-008-F01, supports, medium-high); [§ 2.1 Partner-account rails (usable as sponsor's agent), L84–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L84-L94) (R-CAD-008-F04, context, medium); [§ Summary, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L22) (R-CAD-008-F08, context, medium); [§ Adversarial review response, L227–236](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L227-L236) (R-CAD-008-F09, supports, medium)
@@ -2015,7 +2213,7 @@
 
 **Estimated length:** 1,800 words.
 
-**Contradictory and qualifying evidence:**  Registered: [CON-030](../../evidence/contradictory-evidence.md#CON-030) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-030](../../evidence/contradictory-evidence.md#CON-030) (resolved).
 
 **Research limitations:** Credit evidence comes from lenders' public filings, not from the vendors.
 
@@ -2090,6 +2288,12 @@
 
 **Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 5. Ownership: The Signatry and Give Interactive (Q4), L119–133](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-give-interactive-displacement.md#L119-L133) (R-MIS-223-F01, established-fact, high) — Schedule R, CY2020-24: the vendor is 99% owned by one sponsor's trust; the trust's Form 990-T books partnership losses of $494,509 (CY2023) and $2,718,246 (CY2024).
+
+**Evidence basis:** filed-document
+
+**Would change if:** The vendor's own financial statements; the CY2025 Schedule R and 990-T; identity of the 1% holder.
+
 **Supporting research:**
 
 - R-MIS-166 [private-equity-daf-ecosystem-map.md](../../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md): [§ 3.1 DAF platforms and administration, L81–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L81-L82) (R-MIS-166-F03, supports, medium-high)
@@ -2124,6 +2328,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (5 high, 1 medium-high, 2 medium, 1 low-medium, 2 low).
 
 **Evidence base:** 11 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. P-ADV-04: who owns NPact (Fusion Laboratories LLC) today?, L152–170](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L152-L170) (R-MIS-225-F06, inference, low) — No public evidence shows a sale or recapitalisation after the vendor's 2022 purchase of two products for about $6.4m; the 2026 owner is unconfirmed (low confidence; state registries not reachable).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A state registry read or the vendor's own ownership statement.
 
 **Supporting research:**
 
@@ -2163,6 +2373,12 @@
 **Claim class:** inference. **Evidence strength:** medium (5 medium-high, 1 medium).
 
 **Evidence base:** 6 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Investor-level view and portfolio adjacency, L170–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L170-L186) (R-MIS-166-F02, inference, medium) — Neither private-equity owner has routed its wealth platform's DAF business to its own DAF vendor, on public partnership announcements only (labelled inference); both platforms are on a second or third owner since 2020 (R-MIS-131-F02).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Distribution agreements between each owner's wealth platform and DAF vendors.
 
 **Supporting research:**
 
@@ -2244,6 +2460,12 @@
 
 **Evidence base:** 10 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ P-PE-02: lenders, L28–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L28-L43) (R-MIS-232-F02, established-fact, high) — Lenders' SEC filings: 2021 unitranche maturing 9/2027, marked below par in 2022-23, amended in 2023 with an 8.00% payment-in-kind incremental loan, exited in 2025; a 2032 facility is most likely its refinancing.
+
+**Evidence basis:** filed-document
+
+**Would change if:** A lender filing or borrower statement naming the 2032 facility's borrower.
+
 **Supporting research:**
 
 - R-MIS-329 [validation-wave8-report.md](../../../research/mission-2026-11-14/validation-wave8-report.md): [§ Verdicts, L13–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave8-report.md#L13-L14) (R-MIS-329-F02, supports, high); [§ Key finding: the Bonterra 2025 marks are prior-year compara…, L29–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave8-report.md#L29-L33) (R-MIS-329-F03, supports, high)
@@ -2282,6 +2504,12 @@
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 5.2 Implications for Vanguard Charitable (inference unless …, L152–163](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-give-interactive-displacement.md#L152-L163) (R-MIS-223-F08, inference, medium) — One sponsor's recordkeeper is owned by a competing sponsor; continuity depends on a charity funding a loss-making subsidiary (analysis from filings; contract terms not public). The below-par debt leg is not traced here.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The vendors' own accounts; the recordkeeping contract's continuity and data-access terms.
+
 **Supporting research:**
 
 - R-MIS-329 [validation-wave8-report.md](../../../research/mission-2026-11-14/validation-wave8-report.md): [§ Verdicts, L12–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave8-report.md#L12) (R-MIS-329-F01, qualifies, high); [§ Verdicts, L16–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave8-report.md#L16-L17) (R-MIS-329-F04, supports, high)
@@ -2316,6 +2544,12 @@
 **Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high, 1 medium).
 
 **Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ P-PE-02: lenders, L55–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L55-L58) (R-MIS-232-F04, established-fact, high) — One vendor shows the only current below-97 mark outside the stressed facility: its largest 2031 tranches at 96.1% at 2026-09-30 (lender 10-Q); eight vendors have no lender in BDC filings (R-MIS-232-F05).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Private-fund or bank-club loan data, which public lender filings do not cover.
 
 **Supporting research:**
 
@@ -2375,6 +2609,12 @@
 
 **Evidence base:** 25 trace rows; 12 independent supporting documents (2 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ Verified descriptive changes, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L26-L33) (R-ROOT-005-F02, established-fact, high) — Audited statements, Note 9: the sponsor pays its administrator a share of administrative fees from individual fundholder accounts, 95% in FY2020-22 and 98% from FY2023; FY2024 fee income $19,617,095.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The administrative services agreement itself; FY2025 audited statements.
+
 **Supporting research:**
 
 - R-ROOT-005 [audited-revenue-and-client-cohorts-2026-11-11.md](../../../research/audited-revenue-and-client-cohorts-2026-11-11.md): [§ 1. Audited Ren service fee evidence: 2020–2024, L12–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L12-L30) (R-ROOT-005-F01, supports, high); [§ Verified descriptive changes, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L26-L33) (R-ROOT-005-F02, supports, high)
@@ -2423,6 +2663,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (7 high, 5 medium-high, 5 medium, 1 low-medium).
 
 **Evidence base:** 18 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 1.2 Named Ren receipts in sponsor 990s (the floor), L44–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md#L44-L59) (R-MIS-212-F01, direct-observation, medium-high) — Form 990 Part VII-B lines naming the vendor across 1,512 panel sponsors total $44.98m for TY2024 from 18 sponsors (floor on named receipts); three relationships are 85.8% (R-MIS-212-F02).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** The vendor's own revenue; TY2025 Part VII-B lines; payments below the reporting threshold.
 
 **Supporting research:**
 
@@ -2522,7 +2768,7 @@
 - DAFRC panel first appearances matched to IRS BMF ruling dates
 - validation wave 1 item V1-09; Charityvest TY2024 Form 990
 
-**Contradictory and qualifying evidence:** One sizeable fund was excluded from the entrant cohort by an inconsistently applied rule. Registered: [CON-023](../../evidence/contradictory-evidence.md#CON-023) (open).
+**Contradictory and qualifying evidence:** One sizeable fund was excluded from the entrant cohort by an inconsistently applied rule. Registered: [CON-023](../../evidence/contradictory-evidence.md#CON-023) (disclosed).
 
 - R-ROOT-075-F03 (qualifies): Validation (2026-11-14): Charityvest's 2025 figures ($265.5M contributions, $119.2M grants, 48,744 grants, $224.6M AUM) are self-reported and not comparable with its Form 990 (TY2024 990 contributions $111.9M versus a company-reported 2024 baseline of $99.2M;…
 
@@ -2541,6 +2787,12 @@
 **Claim class:** observation. **Evidence strength:** medium (4 high, 4 medium-high, 9 medium, 7 low-medium).
 
 **Evidence base:** 24 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Bottom line, L16–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-startup-cohort.md#L16-L31) (R-MIS-158-F01, direct-observation, low-medium) — Of 18 DAF and DAF-adjacent entrants of 2021-26, at 2026-11-19: 10 active, 1 acquired, 1 pivoted, 6 unknown, none with a documented shutdown; survival 66.7%-100%.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Status confirmation for the six unknown entrants; a full entrant census with a survivor denominator.
 
 **Supporting research:**
 
@@ -2593,6 +2845,12 @@
 
 **Evidence base:** 12 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ Validation correction (2026-11-14, independent validation w…, L119–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/sponsor-governance-and-fee-transparency-2026-11-11.md#L119) (R-ROOT-074-F01, established-fact, high) — TY2024 Form 990: a $653,137 platform fee with no payee named; Schedule O says the president is compensated by a foundation-services firm ($163,944 via its subsidiary). Payee is not stated (CON-023).
+
+**Evidence basis:** filed-document
+
+**Would change if:** The services agreement or a return naming the payee of the platform fee.
+
 **Supporting research:**
 
 - R-ROOT-018 [charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md](../../../research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md): [§ 1. Financial evidence and the missing exact payee, L16–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md#L16-L28) (R-ROOT-018-F03, qualifies, medium-high); [§ 7. Boundaries, L117–123](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md#L117-L123) (R-ROOT-018-F04, qualifies, medium-high); [§ 5. Time-series evidence: what can actually be compared, L94–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md#L94-L103) (R-ROOT-018-F05, qualifies, medium)
@@ -2639,6 +2897,12 @@
 **Claim class:** observation. **Evidence strength:** medium (2 medium-high).
 
 **Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Entries, L82–98](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L82-L98) (R-MIS-244-F07, direct-observation, medium-high) — Of 253 first appearances in the panel in FY2020-24, 201 are long-exempt organisations new to the panel; only 38 were ruled exempt within a year of entry (about 0.5% of the at-risk base a year).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A full-population Schedule D series independent of the compiler's panel coverage.
 
 **Supporting research:**
 
@@ -2694,6 +2958,12 @@
 
 **Evidence base:** 19 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 1.3 Exit-rate bounds net of reporting gaps [C], L94–123](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-panel-scans.md#L94-L123) (R-MIS-199-F03, estimate, medium-high) — Re-testing 100 exit candidates lowers the central annual exit rate from 1.20% to 0.91% and the upper bound from 1.48% to 0.99% (5,746 sponsor-years, FY2020-23 exits); lower bound 0.19% (R-MIS-244-F01).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Resolution of the twenty undetermined sponsors; FY2024-25 exits, which are right-censored.
+
 **Supporting research:**
 
 - R-MIS-244 [sponsor-mortality-analysis.md](../../../research/mission-2026-11-14/sponsor-mortality-analysis.md): [§ 1. Bottom line, L12–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L12-L21) (R-MIS-244-F01, qualifies, medium-high); [§ 1. Bottom line, L7–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L7-L11) (R-MIS-244-F02, method, medium-high); [§ 4.2 Count-weighted versus asset-weighted, L112–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L112-L121) (R-MIS-244-F03, context, medium-high)
@@ -2746,6 +3016,12 @@
 
 **Evidence base:** 7 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 5.1 Timeline from filings [X], L160–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-pass-through-channels.md#L160-L169) (R-MIS-203-F07, established-fact, high) — Filed returns 2020-23: a sponsor with $1.43bn and seven DAFs saw its public-support ratio fall to 13.15% in 2022, transferred $1.319bn to two sponsors (93% in kind), then filed a final private-foundation return.
+
+**Evidence basis:** filed-document
+
+**Would change if:** A statement of reasons from the sponsor or its adviser; none is public.
+
 **Supporting research:**
 
 - R-MIS-203 [queue-batch34-pass-through-channels.md](../../../research/mission-2026-11-14/queue-batch34-pass-through-channels.md): [§ 5.1 Timeline from filings [X], L160–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-pass-through-channels.md#L160-L169) (R-MIS-203-F07, supports, high); [§ 5.2 Why it ended, L171–182](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-pass-through-channels.md#L171-L182) (R-MIS-203-F08, supports, medium)
@@ -2783,6 +3059,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (9 high, 3 medium-high, 3 medium).
 
 **Evidence base:** 15 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 5. What happens to donor assets on exit, L138–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L138-L151) (R-MIS-244-F04, direct-observation, medium-high) — All 11 ceased sponsors filed a final Form 990 with Schedule N naming recipient charities; donor assets moved to another charity in every documented case (two differ in recipient type).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Final returns of exits not yet documented; exits where no Schedule N was filed.
 
 **Supporting research:**
 
@@ -2866,6 +3148,12 @@
 
 **Evidence base:** 33 trace rows; 11 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ What the switch record says, L131–140](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L131-L140) (R-CDP-030-F06, direct-observation, medium) — About 30 platform-level institutional switches found for 2015-26, almost all at community foundations and faith or single-issue sponsors (44-event log from public notices); destination pattern in R-CDP-007-F01.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A complete switch census including national sponsors; vendor win/loss records.
+
 **Supporting research:**
 
 - R-MIS-216 [queue-bdc-coverage-migrations-goodstack.md](../../../research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md): [§ 3.2 Results (event rows), L162–177](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md#L162-L177) (R-MIS-216-F03, supports, medium-high); [§ 1. Key findings, L50–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md#L50-L53) (R-MIS-216-F04, supports, medium); [§ 3.3 Reading [I], L183–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md#L183-L186) (R-MIS-216-F05, method, medium)
@@ -2918,6 +3206,12 @@
 **Claim class:** observation. **Evidence strength:** medium (2 high, 11 medium-high, 9 medium, 3 low-medium).
 
 **Evidence base:** 25 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. The switch record (2015-2026), L10–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L10) (R-CDP-008-F01, direct-observation, medium) — Public-evidence census: of 57 sponsors on the vendor's platform, 6 left in 2023-26, being 5 of 28 community foundations and 1 of 26 national or faith sponsors.
+
+**Evidence basis:** web-observation
+
+**Would change if:** The vendor's client roster by year; confirmation of the unobserved ledger change at one national sponsor.
 
 **Supporting research:**
 
@@ -2974,6 +3268,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 4 medium, 1 low-medium).
 
 **Evidence base:** 6 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 2. What would cause an institutional customer to leave Ren?…, L20–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L20-L25) (R-CDP-008-F04, direct-observation, medium) — 24 of 44 switch records state no reason; stated reasons were found in three cases (need for an integrated platform); price and exit terms were not observed as stated reasons.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Interviews with switching sponsors or procurement records; none exists in the research.
 
 **Supporting research:**
 
@@ -3041,6 +3341,12 @@
 
 **Evidence base:** 17 trace rows; 8 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Answer, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/11-institutional-distribution.md#L5-L14) (R-CDP-012-F01, hypothesis, medium) — Four lines of public evidence (fee entanglement with distributors, distributors adding providers, locked channels, switchers choosing broad incumbents) point to distribution as the primary barrier; medium confidence, no win/loss data.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Win/loss or switching-reason evidence for national, faith or adviser-distributed sponsors.
+
 **Supporting research:**
 
 - R-CDP-007 [06-competitive-displacement.md](../../../research/competitive-displacement/06-competitive-displacement.md): [§ 6. Conclusion, L70–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/06-competitive-displacement.md#L70) (R-CDP-007-F02, supports, medium); [§ 4. Why an institution keeps an inferior product, L50–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/06-competitive-displacement.md#L50-L58) (R-CDP-007-F03, supports, medium)
@@ -3093,6 +3399,12 @@
 
 **Evidence base:** 12 trace rows; 6 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 3. Price and professional-services evidence, L105–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L105-L128) (R-CAD-011-F06, established-fact, high) — Switching cost shows up as client labour and consulting: 2022 implementation fees of several thousand to over $20,000, against Part VII-B consultant lines of $115k-$724k a year at four foundations.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Migration cost per account at any sponsor; a self-administered sponsor's own account of why it did not switch.
+
 **Supporting research:**
 
 - R-CAC-045 [REV3-professional-services-operator.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-professional-services-operator.md): [§ Challenges, L29–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-professional-services-operator.md#L29-L37) (R-CAC-045-F02, supports, low); [§ Challenges, L11–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-professional-services-operator.md#L11-L19) (R-CAC-045-F03, context, low-medium)
@@ -3137,6 +3449,12 @@
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 4. Who decides, who feels the pain, L42–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L42-L44) (R-CDP-008-F05, inference, medium) — The research's unsourced reasoning: those who experience documented pain (donors, charities, operations staff) are not those who control the purchase (sponsor executive and board, or the wealth firm).
+
+**Evidence basis:** editorial
+
+**Would change if:** Buyer interviews or procurement records showing who decides and on what criteria.
+
 **Supporting research:**
 
 - R-CDP-008 [07-institutional-switching-incentives.md](../../../research/competitive-displacement/07-institutional-switching-incentives.md): [§ 4. Who decides, who feels the pain, L42–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L42-L44) (R-CDP-008-F05, supports, medium)
@@ -3154,6 +3472,12 @@
 **Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 1 medium, 1 low-medium, 1 low).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Is Unbound viable when incumbents respond rationally?, L96–102](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L96-L102) (R-CAC-014-F09, inference, low-medium) — Commissioning-party model reasoning: a rational incumbent concedes price at the contested renewal, extends contracts and bundles; acquisition is the modal documented exit for six startups (R-MIS-130-F02, acquirer releases).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Contract end dates and renewal terms at sponsors; any observed incumbent response to an entrant's quote.
 
 **Supporting research:**
 
@@ -3236,6 +3560,12 @@
 
 **Evidence base:** 13 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 1. The switch record (2015-2026), L12–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L12) (R-CDP-008-F03, direct-observation, medium) — Two public cases: one adviser platform kept its existing sponsor-run fund and added a second provider (2026); another stayed on its vendor through an acquisition.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A census of adviser platforms by number of DAF providers over time.
+
 **Supporting research:**
 
 - R-MIS-131 [firms-interested-in-daf-organizations.md](../../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md): [§ 1. Summary, L26–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/firms-interested-in-daf-organizations.md#L26-L29) (R-MIS-131-F03, supports, medium-high); [§ 1. Summary, L21–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/firms-interested-in-daf-organizations.md#L21-L24) (R-MIS-131-F06, supports, medium)
@@ -3279,6 +3609,12 @@
 **Claim class:** fact. **Evidence strength:** medium (4 high, 2 medium-high, 1 medium).
 
 **Evidence base:** 7 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 0. Headline answers, L21–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0702-b4531-national-990-reads.md#L21-L22) (R-MIS-143-F04, established-fact, high) — Form 990 Part VII-B, FY2021-25: one sponsor paid a wealth firm $5.93m, $7.85m and $11.76m and another $3.41m; a second sponsor paid a consulting arm $1.67m-$2.92m every year. Purpose not stated.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The service agreements behind the payee lines; Schedule O descriptions of the services.
 
 **Supporting research:**
 
@@ -3352,6 +3688,12 @@
 
 **Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 2.2 New rows (2025–26 announcements from the repo's newer d…, L119–140](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L119-L140) (R-MIS-154-F03, direct-observation, medium) — Of 57 tracked 2021-26 product announcements, 25 delivered on public evidence, 14 partial, 16 no public evidence yet, 2 contradicted (first-party pages read 2026-11-19).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Hands-on product tests or customer confirmation of delivery.
+
 **Supporting research:**
 
 - R-MIS-154 [gap19-fee-and-delivery-refresh.md](../../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md): [§ 2.2 New rows (2025–26 announcements from the repo's newer d…, L119–140](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L119-L140) (R-MIS-154-F03, supports, medium); [§ 2.2 New rows (2025–26 announcements from the repo's newer d…, L119–137](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L119-L137) (R-MIS-154-F05, context, medium)
@@ -3380,6 +3722,12 @@
 **Claim class:** observation. **Evidence strength:** medium (3 high, 1 medium-high, 7 medium).
 
 **Evidence base:** 11 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 5. Limitations, L231–236](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-feature-census.md#L231-L236) (R-MIS-103-F05, direct-observation, high) — 267 of 476 sponsor-feature cells could not be assessed because no readable public page covered them; six sponsor sites could not be read at all.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Authenticated portal access or product demonstrations at the unassessed sponsors.
 
 **Supporting research:**
 
@@ -3448,6 +3796,12 @@
 
 **Evidence base:** 20 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 4.2 What the per-grant view changes, L159–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L159-L162) (R-MIS-144-F04, inference, low-medium) — One processor has only an upper bound of 2.32 complaints per 10,000 grants a year; per-dollar (processor about 13 times worse) and per-account (largest sponsor worse) rankings bracket it.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Complaint counts with matched grant, account and dollar denominators from one venue.
+
 **Supporting research:**
 
 - R-MIS-144 [g1913-02-grant-count-denominators.md](../../../research/mission-2026-11-14/g1913-02-grant-count-denominators.md): [§ 3. Results: grant counts, L89–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L89-L110) (R-MIS-144-F01, method, medium-high); [§ 1. Summary, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L21) (R-MIS-144-F02, qualifies, medium); [§ 4.1 Entities with at least one record, L136–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L136-L153) (R-MIS-144-F03, supports, medium); [§ 4.2 What the per-grant view changes, L159–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L159-L162) (R-MIS-144-F04, supports, low-medium) …+1 more
@@ -3488,6 +3842,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (2 high, 6 medium, 1 low-medium).
 
 **Evidence base:** 9 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3.1 Published timing by clock, L99–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L99-L113) (R-MIS-231-F03, direct-observation, high) — No sponsor publishes a grant-timing service-level commitment; each gives 'generally' or 'typically' ranges on different clocks (four national sponsors' pages fetched 2026-11-14).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor agreement or programme circular with a binding turnaround commitment.
 
 **Supporting research:**
 

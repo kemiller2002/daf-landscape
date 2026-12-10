@@ -70,7 +70,7 @@
 
 **Expected findings and arguments:**
 
-- Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals
+- Large national and faith sponsors have built or bought their own platforms, and one affiliate-administered national programme runs on an administrator-built codebase; no finding traced here shows what smaller sponsors use
 - One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified
 
 **Evidence strength:** medium (8 high, 10 medium-high, 11 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -81,17 +81,23 @@
 
 <a id="DAF-06.01.01.01"></a>
 
-#### DAF-06.01.01.01 — Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals
+#### DAF-06.01.01.01 — Large national and faith sponsors have built or bought their own platforms, and one affiliate-administered national programme runs on an administrator-built codebase; no finding traced here shows what smaller sponsors use
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Layers and build-or-buy', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals
+- What evidence supports, qualifies or contradicts the claim: Large national and faith sponsors have built or bought their own platforms, and one affiliate-administered national programme runs on an administrator-built codebase; no finding traced here shows what smaller sponsors use
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 2 medium-high, 4 medium).
 
 **Evidence base:** 9 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. The switch record (2015-2026), L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L11) (R-CDP-008-F08, direct-observation, medium) — Large national or faith sponsors have built or bought their own platforms (public announcements). No traced finding states that smaller sponsors buy packaged portals.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A census of portals at sponsors below the top 50.
 
 **Supporting research:**
 
@@ -120,6 +126,8 @@
 - R-MIS-175-F05 (qualifies): NCF pays Stellar (Ren) $2.50m for software/consulting (FY2024 Form 990 Part VII-B), so NCF's "sponsor-built" platform may partly be Ren.
 - R-MIS-218-F03 (qualifies): Among the 10 community foundations with $1bn+ in DAF assets, none runs Ren iPhi, Foundation Cloud or akoyaGO as donor portal: Salesforce 3, GiftingNetwork 2, Foundant 2, and one each donor-portal.org, SmartSimple and unidentified. The largest CFs build on gen…
 
+**Research limitations:** From public announcements, page inspection and returns. The ten largest community foundations build on general-purpose platforms rather than packaged portals; sponsors below that size are not covered by the traced findings.
+
 <a id="DAF-06.01.01.02"></a>
 
 #### DAF-06.01.01.02 — One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified
@@ -133,6 +141,12 @@
 **Claim class:** observation. **Evidence strength:** medium (5 high, 8 medium-high, 7 medium).
 
 **Evidence base:** 20 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Answers at a glance, L34–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md#L34-L44) (R-MIS-184-F01, direct-observation, high) — Two wealth-firm programmes run on one vendor's portals (hosts, stylesheet, vendor mailboxes, identical terms); one return lists the vendor at $14.93m (CY2024). Shared codebase, ledger or operations not verified.
+
+**Evidence basis:** web-observation
+
+**Would change if:** An executed contract or vendor confirmation of architecture.
 
 **Supporting research:**
 
@@ -209,6 +223,8 @@
 - FY2024 Form 990 Part IX extract
 - GiveClear 2024 Form 990 [G08]; RCF audit [G05]
 
+**Contradictory and qualifying evidence:**  Registered: [CON-030](../../evidence/contradictory-evidence.md#CON-030) (resolved).
+
 **Research limitations:** 'Outside services' lines include audit and legal.
 
 **Recommended exhibits:** EXH-032 Cost and technology spend by sponsor size (bar chart)
@@ -228,6 +244,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (11 high, 4 medium-high, 1 medium).
 
 **Evidence base:** 16 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 5.1 Observed prices sponsors pay platform vendors (TY2024 F…, L170–197](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-closeout-checks.md#L170-L197) (R-MIS-213-F01, direct-observation, medium-high) — TY2024 Form 990 Part VII-B (top-five contractors over $100,000): core-platform payments of $118k-$498k a year across 18 sponsor relationships, median about $218k.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Executed platform contracts; payments below the $100,000 reporting floor.
 
 **Supporting research:**
 
@@ -271,6 +293,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (5 high, 2 medium-high, 3 medium).
 
 **Evidence base:** 10 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Bottom line, L16–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L16-L20) (R-MIS-243-F04, direct-observation, high) — FY2024 Part IX line 14, positive values only: median community-foundation IT spend $17k under $10m of DAF assets, rising to $1.28m at $1-10bn. Blank-as-zero series: $81 (R-COM-037-F02, n=796).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** IT spend from audited statements; confirmation that blank lines mean zero.
 
 **Supporting research:**
 
@@ -338,6 +366,12 @@
 
 **Evidence base:** 27 trace rows; 14 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ (h) Evidence gaps and quality notes, L194–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L194-L205) (R-COM-047-F10, direct-observation, medium-high) — Search log: no executed DAF servicing contract, minimum, implementation fee or termination price is public; no procurement record or board minute disclosing a contract price was found.
+
+**Evidence basis:** web-observation
+
+**Would change if:** An executed administration contract or a public tender.
+
 **Supporting research:**
 
 - R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ 0. Bottom line, L22–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L22-L30) (R-COM-037-F01, supports, medium); [§ 5. Unsuccessful searches and dead ends, L324–347](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L324-L347) (R-COM-037-F09, supports, medium-high)
@@ -387,6 +421,12 @@
 **Claim class:** inference. **Evidence strength:** medium (3 medium).
 
 **Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Outcome C1 (EDF-1): no public market for independent DAF as…, L146–163](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md#L146-L163) (R-COM-029-F07, inference, medium) — Research inference: no public request for proposals for DAF administration software appeared in 2024-26 and no analyst covers the platforms; selection runs through migrations and referral. Cause not established.
+
+**Evidence basis:** editorial
+
+**Would change if:** Buyer interviews or procurement records showing how vendors were chosen.
 
 **Supporting research:**
 
@@ -446,7 +486,7 @@
 
 **Evidence strength:** medium (3 high, 12 medium-high, 20 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Evidence base:** 37 trace rows; 11 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 36 trace rows; 11 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -485,7 +525,13 @@
 
 **Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium-high, 10 medium).
 
-**Evidence base:** 15 trace rows; 4 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 14 trace rows; 4 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3. Scores by category, L74–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md#L74-L90) (R-AIN-037-F02, direct-observation, medium) — Three large custodians publish no readable API reference (documentation gated behind relationship or login); daily files and batch are the documented integration path. Pages read November 2026.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Access to the gated integrator documentation.
 
 **Supporting research:**
 
@@ -534,6 +580,12 @@
 
 **Evidence base:** 7 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 4. P-CON-04: Live DAFpay providers and third-party grant in…, L143–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L143-L153) (R-MIS-231-F06, direct-observation, medium-high) — No sponsor is publicly documented as live on the checkout vendor's provider-side API (vendor docs v2026-04-01; changelog 2026-05-08; help centre).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor or vendor announcement naming a live provider integration.
+
 **Supporting research:**
 
 - R-MIS-231 [queue-payment-rails-cluster.md](../../../research/mission-2026-11-14/queue-payment-rails-cluster.md): [§ 4. P-CON-04: Live DAFpay providers and third-party grant in…, L143–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L143-L153) (R-MIS-231-F06, supports, medium-high); [§ 4.2 Named "integrated" providers come from integrators, not…, L155–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L155-L179) (R-MIS-231-F07, supports, medium)
@@ -573,6 +625,12 @@
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 1. P-B31B-03: named DAF feeds in adviser portfolio and repo…, L42–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md#L42-L53) (R-MIS-195-F01, direct-observation, medium-high) — One sponsor has a named feed in a public adviser-system directory (one entry among 406 portfolio feeds; none among about 110 partners elsewhere). Custodian feed codes: R-MIS-208-F04.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Directory updates; sponsors' private feed agreements.
+
 **Supporting research:**
 
 - R-MIS-193 [queue-batch31-filings-feeds.md](../../../research/mission-2026-11-14/queue-batch31-filings-feeds.md): [§ 3. P-B30A-01: does any aggregator sync Fidelity Charitable …, L166–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-filings-feeds.md#L166-L187) (R-MIS-193-F05, qualifies, medium-high); [§ 4. P-QA3-03: adviser and donor data feeds at GS PF, MS GIFT…, L191–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-filings-feeds.md#L191-L205) (R-MIS-193-F06, context, medium-high)
@@ -603,8 +661,8 @@
 
 **Expected findings and arguments:**
 
-- At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
-- No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
+- Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
+- No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route
 - Contract bans can be overridden by order form
 
 **Evidence strength:** medium (10 high, 9 medium-high, 8 medium). **Publication readiness:** blocked. **Estimated length:** 600 words. **Scope:** independent-industry.
@@ -628,17 +686,23 @@
 
 <a id="DAF-06.02.02.01"></a>
 
-#### DAF-06.02.02.01 — At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
+#### DAF-06.02.02.01 — Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
+- What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
 
 **Claim class:** observation. **Evidence strength:** medium (4 high, 4 medium-high, 2 medium).
 
 **Evidence base:** 10 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. P-TRM-05: top-20 terms census (detail in `sponsor-terms-…, L117–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-escheat-terms.md#L117-L148) (R-MIS-201-F04, direct-observation, high) — Six of the top 20 sponsors (about $84bn, FY2024) contractually limit automated or third-party access; four of the top 10 (R-MIS-235-F01). A re-check records at least one document read for 18 of 20.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Terms for sponsors unread or read only on old text.
 
 **Supporting research:**
 
@@ -668,21 +732,27 @@
 - R-MIS-235-F01 (qualifies): Four top-10 sponsors now have written limits on automated or third-party access: NCF's Program Agreement (2025-09-17) prohibits credential sharing, scraping and any third-party service acting for users; Vanguard Charitable's User Agreement (May 2025) bars any…
 - R-MIS-246-F01 (qualifies): Headline structural claims lean on inference or vendor statements: Ren's technology footprint (about half of it NPT, on hosting evidence only — iPhi login redirect, shared Ren load balancer, Ren-hosted status page; no NPT contract or 990 payee line), Give Int…
 
-**Research limitations:** Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register.
+**Research limitations:** Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed.
 
 <a id="DAF-06.02.02.02"></a>
 
-#### DAF-06.02.02.02 — No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
+#### DAF-06.02.02.02 — No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read
+- What evidence supports, qualifies or contradicts the claim: No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route
 
 **Claim class:** observation. **Evidence strength:** medium (5 high, 1 medium-high, 5 medium).
 
 **Evidence base:** 11 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1.1 What each route admits, L48–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-access-owners-faith.md#L48-L73) (R-MIS-204-F01, direct-observation, high) — No top-20 sponsor document read names a software service as an appointable party; delegated access appoints a person or at most an advisory firm, with their own credentials.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor's terms or form admitting a software agent.
 
 **Supporting research:**
 
@@ -729,6 +799,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 1 medium).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 5. P-CON-02: Have other vendors copied NPact §2.4?, L183–221](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L183-L221) (R-MIS-231-F08, established-fact, high) — One vendor's public standard terms expressly ban third-party products from initiating grants; this and other vendors' restrictions can be overridden by an order form or statement of work. Public templates only.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed order forms.
 
 **Supporting research:**
 
@@ -782,6 +858,12 @@
 
 **Evidence base:** 9 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 1.2 Daffy: who holds a key and what it can do, L58–83](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md#L58-L83) (R-MIS-205-F01, direct-observation, high) — Eight third-party wrappers expose one digital sponsor's money-moving API; at least five document a write action; each stores the donor's key; no key scopes, expiry or spend limit are documented (read 2026-11-15).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A product test; the sponsor's statement of undocumented controls.
+
 **Supporting research:**
 
 - R-MIS-205 [queue-batch35-agents-analysts-rails.md](../../../research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md): [§ 1.2 Daffy: who holds a key and what it can do, L58–83](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md#L58-L83) (R-MIS-205-F01, supports, high); [§ 1.2 Daffy: who holds a key and what it can do, L78–83](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md#L78-L83) (R-MIS-205-F02, supports, medium-high)
@@ -821,6 +903,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 high, 3 medium-high, 2 medium).
 
 **Evidence base:** 6 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Validation corrections (wave 21, 2026-11-15) — governing, L266–273](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L266-L273) (R-MIS-207-F03, direct-observation, medium-high) — One platform documents a registered OAuth client validated before production, or a separate partner key; its published scopes are data scopes only and none narrows grant submission.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A product test of client registration and scopes.
 
 **Supporting research:**
 
@@ -916,6 +1004,12 @@
 
 **Evidence base:** 21 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 7. P-B33B-01: GivingPoint donor Excel export, L146–155](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-vendors-ledgers-portals.md#L146-L155) (R-MIS-215-F05, direct-observation, medium-high) — One national sponsor's tutorial (dated 2026-03) documents donor-side Excel export of grant activity, issued grants and contributions; the same export code appears in another programme's bundles, not confirmed enabled.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A logged-in product test at the top-ten sponsors.
+
 **Supporting research:**
 
 - R-MIS-200 [queue-batch33-voids-exports-rails.md](../../../research/mission-2026-11-14/queue-batch33-voids-exports-rails.md): [§ 3. P-BNK-03: export on Ren DFX sponsor portals, L109–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-voids-exports-rails.md#L109-L117) (R-MIS-200-F06, supports, medium-high); [§ 4.3 By-product: GivingPoint ships donor Excel export in code, L145–154](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-voids-exports-rails.md#L145-L154) (R-MIS-200-F08, context, medium)
@@ -970,6 +1064,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 5 medium).
 
 **Evidence base:** 6 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ F2. DAF migrations need things the tools do not supply, L23–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/migration-integration-tooling/01-findings.md#L23-L29) (R-COM-039-F03, direct-observation, medium) — No public export schema exists for five named DAF platforms; no top-10 sponsor offers a donor-facing machine-readable export beyond grants paid (repository platform audit).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Vendor export documentation released under contract.
 
 **Supporting research:**
 
@@ -1042,6 +1142,12 @@
 
 **Evidence base:** 10 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, established-fact, high) — None of eight sponsors reviewed publishes an outbound DAF-to-DAF transfer procedure or a history-export right (programme documents).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Sponsors' internal transfer procedures; documents of sponsors not reviewed.
+
 **Supporting research:**
 
 - R-CAD-012 [11-cross-industry-migration-research.md](../../../research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md): [§ 5.0 What ACATS and CASS have that DAF migration lacks, L116–126](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L116-L126) (R-CAD-012-F02, supports, high)
@@ -1085,6 +1191,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (3 high, 1 medium-high, 2 medium).
 
 **Evidence base:** 6 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3. P-QA3-02: published outbound, closing and history terms, L97–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L97) (R-MIS-236-F06, established-fact, high) — One sponsor's FY2022 Schedule I (amended return) shows $271.4m of noncash transfers to another sponsor; published terms are silent on in-kind transfers.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Sponsor transfer policies; counts of in-kind transfers across sponsors.
 
 **Supporting research:**
 
@@ -1147,6 +1259,12 @@
 
 **Evidence base:** 10 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 5.0 What ACATS and CASS have that DAF migration lacks, L116–126](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L116-L126) (R-CAD-012-F02, inference, high) — No rule obliges a platform vendor or sponsor to export on any clock; there is no central utility or standard format; sponsor-to-sponsor transfers are discretionary grants. Comparators: R-CAD-012-F01.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** A regulation, industry rule or contract standard imposing a transfer clock.
+
 **Supporting research:**
 
 - R-CAD-012 [11-cross-industry-migration-research.md](../../../research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md): [§ Summary, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L9) (R-CAD-012-F01, supports, high); [§ 5.0 What ACATS and CASS have that DAF migration lacks, L116–126](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L116-L126) (R-CAD-012-F02, supports, high); [§ Summary, L14–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L14-L18) (R-CAD-012-F07, context, high)
@@ -1183,6 +1301,12 @@
 **Claim class:** inference. **Evidence strength:** medium (2 high, 10 medium).
 
 **Evidence base:** 12 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Q-N04: Do sponsor–vendor contracts give sponsors API access…, L13–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md#L13-L43) (R-MIS-220-F01, direct-observation, medium) — Public vendor contract templates give sponsors ownership of their data but no API right or right to connect a third-party layer; live access requires vendor consent.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed contracts; a measured breakdown of one migration's cost.
 
 **Supporting research:**
 
@@ -1224,6 +1348,12 @@
 **Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium).
 
 **Evidence base:** 4 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Summary, L14–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L14-L18) (R-CAD-012-F07, established-fact, high) — Regulatory analogues read: retirement-plan blackout notice (29 CFR 2520.101-3), successor W-2 procedure (Rev. Proc. 2004-53), health-record export (45 CFR 170.315(b)(10)). None caps exit fees.
+
+**Evidence basis:** statute-or-regulator
+
+**Would change if:** A DAF-specific rule or model contract clause on transition.
 
 **Supporting research:**
 
@@ -1319,6 +1449,12 @@
 
 **Evidence base:** 27 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 1.2 Results, L60–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (R-MIS-183-F01, direct-observation, medium-high) — None of 13 vendors publishes a scoped SOC report: five state a SOC 2 Type 2 without period or scope, three rest on marketing claims, five show no claim (pages read 2026-11-14).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A SOC report obtained on request.
+
 **Supporting research:**
 
 - R-MIS-183 [queue-assurance-everyorg-givinga-monitoring.md](../../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md): [§ 1.2 Results, L60–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (R-MIS-183-F01, supports, medium-high); [§ 1.2 Results, L74–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L74) (R-MIS-183-F02, supports, medium-high); [§ 1.3 Implications, L82–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L82-L92) (R-MIS-183-F03, supports, medium)
@@ -1369,6 +1505,12 @@
 
 **Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ Validation correction (2026-11-14, independent validation w…, L72–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/soc2-assessment-2026-11-11.md#L72) (R-ROOT-073-F02, direct-observation, medium-high) — The Type II and Type I statements sit in the administrator's own boilerplate within sponsor-hosted joint releases; they are claims about the administrator, not sponsor attestations. Report type unknown (CON-010).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** The sponsor's own assurance report or statement.
+
 **Supporting research:**
 
 - R-DOC-007 [assurance-methodology.md](../../../docs/assurance-methodology.md): [§ Source ranking, L34–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/assurance-methodology.md#L34-L38) (R-DOC-007-F03, supports, medium-high)
@@ -1397,20 +1539,20 @@
 
 - A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
 - Interagency third-party-risk guidance was proposed in 2026
-- No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
+- No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations
 - Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits
 - State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors
 - Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives
 
 **Evidence strength:** low-medium (4 high, 8 medium-high, 3 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
-**Evidence base:** 15 trace rows; 7 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 15 trace rows; 8 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
 - R-MIS-118 [direction-patents-security.md](../../../research/mission-2026-11-14/direction-patents-security.md): [§ 3.2 Blackbaud: the reference enforcement case [F], L154–167](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-patents-security.md#L154-L167) (R-MIS-118-F05, context, high)
 
-**Contradictory and qualifying evidence:**  Registered: [CON-047](../../evidence/contradictory-evidence.md#CON-047) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-047](../../evidence/contradictory-evidence.md#CON-047) (resolved), [CON-048](../../evidence/contradictory-evidence.md#CON-048) (resolved).
 
 **Research limitations:** Applicability to sponsors is indirect, through bank and broker affiliates. Provenance: more than half the supporting rows come from research packages built for the commissioning party. Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016).
 
@@ -1429,6 +1571,12 @@
 **Claim class:** observation. **Evidence strength:** low-medium (1 medium-high).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Regulation and policy relevant to AI in screening and ve…, L143–159](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L143-L159) (R-AIN-061-F05, established-fact, medium-high) — US interagency model-risk guidance was replaced on 2026-04-17 (OCC Bulletin 2026-13) and places generative and agentic AI outside its scope; it binds banks, not charities.
+
+**Evidence basis:** statute-or-regulator
+
+**Would change if:** The second agency's primary text; guidance addressed to charities.
 
 **Supporting research:**
 
@@ -1452,12 +1600,18 @@
 
 **Claim class:** fact. **Evidence strength:** medium (1 high, 2 medium-high, 1 medium).
 
-**Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 5. Regulatory reference is stale (P3-CHL-REV1025, medium, f…, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L31) (R-CAC-031-F01, established-fact, medium-high) — OCC, Federal Reserve, FDIC and NCUA announced proposed third-party risk guidance on 2026-09-11; published 2026-09-15 at 91 FR 58536; comments due 2026-11-16. Both dates re-read at source on 2026-12-10.
+
+**Evidence basis:** statute-or-regulator
+
+**Would change if:** Final guidance text.
 
 **Supporting research:**
 
 - R-AIN-061 [landscape-and-evidence.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md): [§ 4. Regulation and policy relevant to AI in screening and ve…, L143–159](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L143-L159) (R-AIN-061-F05, context, medium-high)
-- R-CAC-006 [05-untapped-institutional-markets.md](../../../research/competitive-advantage-creation/05-untapped-institutional-markets.md): [§ 6. Regulatory context relevant to new programmes, L223–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L223-L228) (R-CAC-006-F11, qualifies, medium)
+- R-CAC-006 [05-untapped-institutional-markets.md](../../../research/competitive-advantage-creation/05-untapped-institutional-markets.md): [§ 6. Regulatory context relevant to new programmes, L223–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L223-L228) (R-CAC-006-F11, supports, medium)
 - R-CAC-031 [REV1-bank-procurement-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md): [§ 5. Regulatory reference is stale (P3-CHL-REV1025, medium, f…, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L31) (R-CAC-031-F01, supports, medium-high)
 - R-CDP-031 [trackD-notes.md](../../../research/competitive-displacement/data/evidence/trackD-notes.md): [§ Core banking: exit cost is real money, and it is priced, L26–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackD-notes.md#L26-L27) (R-CDP-031-F02, context, high)
 
@@ -1468,23 +1622,27 @@
 - Federal Register; Federal Reserve
 - OCC 2023-17 / FIL-29-2023 / SR 23-4
 
-**Contradictory and qualifying evidence:** 
-
-- R-CAC-006-F11 (qualifies): Regulatory context: 4966 regulations (88 FR 77922) remain proposed (adviser-as-donor-advisor and fund-definition points open); OBBBA from 2026 excludes DAF gifts from the new non-itemizer deduction and adds a 0.5% of AGI floor for itemizers; on 2026-09-15 the…
+**Research limitations:** The agencies announced the proposal on 11 September 2026 and it was published in the Federal Register on 15 September 2026 (91 FR 58536; comments due 16 November 2026); the two dates in the research are both correct (CON-048). A proposal only; the final text is unknown.
 
 <a id="DAF-06.04.02.03"></a>
 
-#### DAF-06.04.02.03 — No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
+#### DAF-06.04.02.03 — No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute
+- What evidence supports, qualifies or contradicts the claim: No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations
 
 **Claim class:** inference. **Evidence strength:** low-medium (2 medium-high).
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F06, direct-observation, medium-high) — Desk reading (Federal Register check 2026-11-20): no federal AI statute governs sponsor decisions; one state's automated-decision law, effective 2027-01-01, likely does not reach grants to organisations. Status disputed (CON-047).
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** The state statute text; counsel's opinion.
 
 **Supporting research:**
 
@@ -1511,6 +1669,12 @@
 **Claim class:** inference. **Evidence strength:** low (1 medium-high, 1 medium).
 
 **Evidence base:** 2 trace rows; 1 independent supporting documents (1 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Legal basis and confirmations, L83–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/13-pre-contract-migration-assessment.md#L83-L92) (R-CAD-014-F03, inference, medium) — Desk reading in one commissioning-party document: the federal safeguards rule probably does not bind a 501(c)(3) sponsor directly; six states' privacy laws cover nonprofits.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's analysis of each rule for sponsor, affiliate and vendor.
 
 **Supporting research:**
 
@@ -1540,6 +1704,12 @@
 
 **Evidence base:** 4 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ B.2 Results [P/C], L226–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md#L226-L228) (R-MIS-015-F06, direct-observation, medium-high) — No breach-register entry in Massachusetts (13,760 rows, 2021-2026) or Vermont (570 rows; 2,463 archived titles) names a charitable or DAF entity. Vendor-case penalties sum to $59.25m (R-MIS-118-F05).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Breach notices describing affected systems; other states' registers.
+
 **Supporting research:**
 
 - R-MIS-015 [b39n1-03-b39n2-02-lobbying-and-breaches.md](../../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md): [§ B.2 Results [P/C], L226–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md#L226-L228) (R-MIS-015-F06, supports, medium-high); [§ B.2 Results [P/C], L222–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md#L222-L228) (R-MIS-015-F13, supports, medium-high)
@@ -1567,6 +1737,12 @@
 **Claim class:** observation. **Evidence strength:** gap (1 medium).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. What incumbents already provide (public evidence), L56–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/07-architectural-competitive-advantages.md#L56) (R-CAC-008-F03, industry-reported-claim, medium) — One ledger vendor's trust page states daily backups, a 24-hour recovery point and an 8-hour recovery time. Vendor's own claim; continuity elsewhere was not researched.
+
+**Evidence basis:** vendor-claim
+
+**Would change if:** Sponsor or vendor continuity plans and test results.
 
 **Supporting research:**
 
@@ -1657,6 +1833,12 @@
 
 **Evidence base:** 19 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 1. Findings in brief, L48–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L48-L51) (R-MIS-097-F02, direct-observation, medium) — Vendor documents: two products can move DAF money through AI, both donor-side with sponsor approval downstream; of 30 products catalogued none completes a money-moving action without documented approval (R-MIS-097-F01). None tested.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Product tests; sponsor approval logs.
+
 **Supporting research:**
 
 - R-MIS-097 [direction-ai-product-census.md](../../../research/mission-2026-11-14/direction-ai-product-census.md): [§ 1. Findings in brief, L34–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L34-L47) (R-MIS-097-F01, supports, medium); [§ 1. Findings in brief, L48–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L48-L51) (R-MIS-097-F02, supports, medium); [§ 1. Findings in brief, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L57-L61) (R-MIS-097-F04, context, medium); [§ 1. Findings in brief, L62–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L62-L67) (R-MIS-097-F05, context, medium)
@@ -1708,6 +1890,12 @@
 **Claim class:** observation. **Evidence strength:** medium (2 medium-high, 16 medium, 3 low-medium).
 
 **Evidence base:** 21 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Findings in brief, L52–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-ai-product-census.md#L52-L56) (R-MIS-097-F03, direct-observation, medium) — Public pages of the large platforms and sponsors show no generative or agentic AI in approval or money movement; one sponsor's assistant is site search (pages read November 2026).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Vendor or sponsor disclosure of AI in production workflows.
 
 **Supporting research:**
 
@@ -1764,6 +1952,12 @@
 **Claim class:** observation. **Evidence strength:** medium (10 medium, 4 low-medium).
 
 **Evidence base:** 14 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 2. Results, L37–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-coverage-20-entities.md#L37) (R-MIS-149-F01, direct-observation, medium) — Among the 13 of 20 entities whose first-party pages could be read (page reads and sitemap term scans, 2026-11-19), none documents AI in grant approval, eligibility or money movement.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Readable pages for the other seven; internal process documents.
 
 **Supporting research:**
 
@@ -1842,6 +2036,12 @@
 
 **Evidence base:** 4 trace rows; 3 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 2.2 Evidence table (summary; full rows in the CSV) [F], L77–99](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L77-L99) (R-MIS-148-F01, established-fact, high) — Published field studies: customer-support AI about 9-15% per case; general tool users about 3-5.4% of work hours. None is from DAF operations.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** A field study in grant or charity-eligibility operations.
+
 **Supporting research:**
 
 - R-CDP-011 [10-zero-touch-administration-economics.md](../../../research/competitive-displacement/10-zero-touch-administration-economics.md): [§ 7. The economist's check on AI productivity claims, L94–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L94-L97) (R-CDP-011-F07, supports, low-medium)
@@ -1868,6 +2068,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (5 high, 1 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.1 Conventional automation, L226–236](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L226-L236) (R-MIS-133-F04, established-fact, high) — Federal inspector-general audits: one found 1,015 hours saved, 7% of the estimate (2023); the other found 9 of 10 sampled bots off estimate. Hours are expected or user-reported.
+
+**Evidence basis:** statute-or-regulator
+
+**Would change if:** An audit measuring hours directly; an audit of automation in a grant-making organisation.
 
 **Supporting research:**
 
@@ -1901,6 +2107,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 6 medium).
 
 **Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Bottom line, L28–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L28-L32) (R-AIN-061-F01, industry-reported-claim, medium) — A Federal Reserve staff paper reports language models cutting sanctions-matching false positives 92% and raising detection 11% against fuzzy matching; no evidence comes from charity populations.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** An accuracy study on charity names or Form 990 extraction.
 
 **Supporting research:**
 
@@ -1963,6 +2175,12 @@
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 3. Experiment V1: recipient resolution on public Schedule I…, L90–99](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L90-L99) (R-AIN-060-F01, direct-observation, medium-high) — On 18,222 labelled FY2023 Schedule I lines a deterministic cascade resolves 77.0% of names to the filed EIN at 99.3% precision (82.0% at 99.05% with a fuzzy step).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A labelled sample of lines without a filed identifier.
+
 **Supporting research:**
 
 - R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 3. Experiment V1: recipient resolution on public Schedule I…, L90–99](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L90-L99) (R-AIN-060-F01, supports, medium-high); [§ 3. Experiment V1: recipient resolution on public Schedule I…, L101–114](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L101-L114) (R-AIN-060-F02, qualifies, medium-high); [§ 3. Experiment V1: recipient resolution on public Schedule I…, L68–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L68-L72) (R-AIN-060-F08, method, low-medium)
@@ -1990,6 +2208,12 @@
 **Claim class:** estimate. **Evidence strength:** low (7 medium, 1 low-medium, 11 low).
 
 **Evidence base:** 19 trace rows; 11 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, estimate, low) — Model output: of about $194 saved per account-year, deterministic workflow gives about $124, exception-only design $39, prevention $20 and AI on residual exceptions $11 (about 6%).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured handling minutes before and after each change at one sponsor.
 
 **Supporting research:**
 
@@ -2091,6 +2315,12 @@
 
 **Evidence base:** 13 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 7. P-AGA-02: does any DAF contract define an AI agent as a …, L207–221](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-dafgiving360-misc.md#L207-L221) (R-MIS-229-F09, direct-observation, medium-high) — No public DAF contract read (a member agreement, a set of terms, one vendor's nonprofit terms and provider addendum; 2026-11-14) defines an AI agent as a role.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Updated terms adding an agent clause; executed contracts.
+
 **Supporting research:**
 
 - R-MIS-180 [queue-agentic-controls-and-sponsor-audits.md](../../../research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md): [§ P-QA3-05 / P-ASR-05: What controls govern agent- or third-p…, L13–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L13-L24) (R-MIS-180-F01, supports, medium-high); [§ P-QA3-05 / P-ASR-05: What controls govern agent- or third-p…, L28–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L28-L30) (R-MIS-180-F03, supports, medium-high); [§ P-QA3-05 / P-ASR-05: What controls govern agent- or third-p…, L33–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L33-L39) (R-MIS-180-F06, supports, medium-high)
@@ -2134,6 +2364,12 @@
 **Claim class:** hypothesis. **Evidence strength:** medium (1 medium, 2 low-medium).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.1 DAF-specific mechanisms worth emphasizing, L76–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L76) (R-MIS-005-F06, hypothesis, low-medium) — Open question, addressed in no source found: whether an AI agent acting on a donor's token could be a 'person appointed by a donor' under section 4966(d)(2).
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** IRS guidance, final regulations or counsel's opinion.
 
 **Supporting research:**
 
@@ -2198,6 +2434,12 @@
 
 **Evidence base:** 14 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 2.2 Classification (summary; full rows in the CSV), L31–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L31-L57) (R-MIS-181-F01, direct-observation, medium) — Of 21 agentic philanthropy products classified (2024-2026): 5 announced, 8 demonstrated, 8 deployed, 0 with independent outcome evidence; none touches sponsor approval (R-MIS-181-F02).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** An independent evaluation of any product.
+
 **Supporting research:**
 
 - R-MIS-181 [queue-agentic-products-dafpay-fees.md](../../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md): [§ 2.2 Classification (summary; full rows in the CSV), L31–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L31-L57) (R-MIS-181-F01, supports, medium); [§ 2.4 Does anything touch DAF grant recommendation or sponsor…, L72–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L72-L78) (R-MIS-181-F02, supports, medium); [§ Validation corrections (wave 8, 2026-11-14) — governing, L236–239](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L236-L239) (R-MIS-181-F03, context, low-medium)
@@ -2239,6 +2481,12 @@
 **Claim class:** observation. **Evidence strength:** low-medium (1 high, 3 medium-high, 9 medium, 1 low-medium).
 
 **Evidence base:** 14 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. P-QA1-03: what do Louise's controls enforce?, L128–143](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L128-L143) (R-MIS-207-F07, direct-observation, high) — No public document (launch release 2025-10-27; 36 help articles) states a limit, confirmation step or audit field for the assistant; only the sponsor's later review is documented.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A product test or vendor disclosure of controls.
 
 **Supporting research:**
 
@@ -2306,6 +2554,12 @@
 
 **Evidence base:** 9 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 2. Control-gap matrix (summary), L87–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L87-L93) (R-MIS-180-F02, established-fact, medium-high) — Liability for an erroneous or unauthorised agent action falls on the donor, user or customer in every public contract read (four operators); none mentions an AI agent in its liability clause.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A contract, insurance policy or assurance report allocating agent-error loss elsewhere.
+
 **Supporting research:**
 
 - R-MIS-180 [queue-agentic-controls-and-sponsor-audits.md](../../../research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md): [§ 2. Control-gap matrix (summary), L87–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L87-L93) (R-MIS-180-F02, supports, medium-high); [§ P-QA3-01: What do sponsors' posted audited statements show?, L56–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md#L56-L66) (R-MIS-180-F08, supports, high)
@@ -2343,6 +2597,12 @@
 **Claim class:** observation. **Evidence strength:** low-medium (1 medium-high, 1 medium).
 
 **Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 6. P-CON-07: Foundant CommunitySuite API and Foundation Sou…, L167–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L167-L179) (R-MIS-207-F09, direct-observation, medium) — One ledger product accepts a donor-consented grant recommendation from an outside app with staff review kept ('cannot move money'); vendor article and product brief.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A product test; published API terms.
 
 **Supporting research:**
 

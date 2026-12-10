@@ -600,7 +600,7 @@
    "Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors",
    "The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand"
   ],
-  "contradictory": "The corpus carries three different counts of community foundations.",
+  "contradictory": "The corpus carries three counts on three frames: 803 community foundations reporting donor-advised funds for FY2024 (the frame used here), 3,830 organisations coded as community foundations in the IRS master file, most of them very small or inactive, and a trade association's 'more than 900', which was not read at source.",
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],

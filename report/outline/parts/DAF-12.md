@@ -82,6 +82,12 @@
 
 **Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 2.2 Later guidance checked, L100–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L100-L113) (R-MIS-044-F08, established-fact, high) — As of November 2026 no final section 4966 regulations have been issued; the 2023 proposal remains proposed and the regulations part has no section 53.4966 or 53.4967.
+
+**Evidence basis:** statute-or-regulator
+
+**Would change if:** Final regulations, a withdrawal notice, or a changed item in the next priority guidance plan.
+
 **Supporting research:**
 
 - R-MIS-119 [direction-policy-lobbying-obbba.md](../../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md): [§ 1.5 Status as of 2026-11-15 [F], L108–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L108-L116) (R-MIS-119-F01, supports, high); [§ 1.4 Main positions by issue, L94–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L94-L106) (R-MIS-119-F09, supports, low)
@@ -140,6 +146,12 @@
 
 **Evidence base:** 4 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F03, direct-observation, high) — Inference from: FY2024 asset concentration CR5 56.9% (51.0% in FY2021), HHI 853 (734). The adviser-managed share (40.4% to 46.9%, 2022-25, one sponsor) is in R-MIS-143-F01, not traced here.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A fall in the adviser-managed share or in CR5 in the next two filing years.
+
 **Supporting research:**
 
 - R-CDP-012 [11-institutional-distribution.md](../../../research/competitive-displacement/11-institutional-distribution.md): [§ Answer, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/11-institutional-distribution.md#L11) (R-CDP-012-F03, supports, medium)
@@ -172,6 +184,12 @@
 **Claim class:** hypothesis. **Evidence strength:** low-medium (1 high, 6 medium-high, 6 medium, 4 low-medium, 1 low).
 
 **Evidence base:** 18 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1. Response catalogue with public precedent, L20–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L20-L21) (R-CAC-014-F02, established-fact, medium-high) — Inference from: consolidation is the dominant precedent in DAF and philanthropy software, with acquisitions recorded in 2021, 2023, 2024 and 2025. Vendor financial condition is partly unknown.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** Audited vendor financials, or an announced sale, refinancing or lapse of an assurance report.
 
 **Supporting research:**
 
@@ -243,6 +261,12 @@
 
 **Evidence base:** 6 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Validation corrections (wave 21, 2026-11-15) — governing, L266–273](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L266-L273) (R-MIS-207-F03, direct-observation, medium-high) — Observed: one sponsor documents delegated access through a registered OAuth client or partner key, with data scopes only. The draft grant-record schema has no adopter (R-MIS-024-F04).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor or vendor adopting scoped delegated access or the grant-record standard.
+
 **Supporting research:**
 
 - R-CDP-014 [13-compounding-competitive-advantages.md](../../../research/competitive-displacement/13-compounding-competitive-advantages.md): [§ 4. What would make an advantage compound for real, L46–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L46-L48) (R-CDP-014-F07, supports, medium)
@@ -281,6 +305,12 @@
 **Claim class:** hypothesis. **Evidence strength:** low (1 high, 3 medium, 2 low-medium).
 
 **Evidence base:** 6 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.2 Evidence of 2025 bunching or timing shifts, L195–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L195-L211) (R-MIS-119-F08, industry-reported-claim, low-medium) — Evidence of acceleration into 2025 is narrative only: the largest sponsor's accounts grew 13.4% to 246,006 'as some donors took advantage of strategies like bunching' (sponsor's own statement).
+
+**Evidence basis:** vendor-claim
+
+**Would change if:** FY2026 contribution lines in sponsors' returns, or monthly contribution data from a large sponsor.
 
 **Supporting research:**
 
@@ -366,6 +396,12 @@
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** none — Summary of home items DAF-03.02.01 and DAF-03.04.01. The one traced finding (R-MIS-241-F02) gives the four largest at 52.2%, not the title's 45%, 83-86% or four-in-five.
+
+**Evidence basis:** editorial
+
+**Would change if:** A change in the home items' figures, for example FY2025 panel totals.
+
 **Supporting research:**
 
 - R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 3. Reproduced calculations, L145–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L145-L148) (R-MIS-241-F02, supports, high)
@@ -392,6 +428,12 @@
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** none — Summary of home chapter DAF-07.01.01 (CON-043: 34 schedules, 43.0%); figures match R-MIS-098-F01 (100 bps at $100k, 67 bps at $10m).
+
+**Evidence basis:** editorial
+
+**Would change if:** Fee schedules from the remaining top-100 community foundations, which publish none.
+
 **Supporting research:**
 
 - R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, supports, high)
@@ -415,6 +457,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high).
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** none — Summary of home item DAF-10.04.01.01; the range is in R-CAD-011-F03 (4 days to about 5.5 weeks, six notices) and R-CDP-030-F04 (about 9 weeks).
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete list of platform conversions, including those without public donor notices.
 
 **Supporting research:**
 
@@ -442,6 +490,12 @@
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** none — Summary of home item DAF-10.04.01.01 (R-MIS-242-F08 twelve sponsors; R-MIS-236-F01 eight sponsors).
+
+**Evidence basis:** editorial
+
+**Would change if:** An executed programme circular or guideline with outbound-transfer or export terms.
+
 **Supporting research:**
 
 - R-MIS-236 [queue-state-filings-transfer-terms.md](../../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md): [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, supports, high)
@@ -467,6 +521,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** none — Summary of home item DAF-11.05.01.02 (R-MIS-183-F01, 13 vendors).
+
+**Evidence basis:** editorial
+
+**Would change if:** Reading the vendors' reports under non-disclosure terms.
 
 **Supporting research:**
 
@@ -517,6 +577,12 @@
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** none — Summary of home items DAF-10.02.01.01, DAF-02.05.02 and DAF-02.05.03. $66bn and $58bn are in R-MIS-245-F11, not traced here; 787,283 accounts without processors is R-MIS-206-F02.
+
+**Evidence basis:** editorial
+
+**Would change if:** Sponsor-reported transfer totals, or a compiler's netted series.
+
 **Supporting research:**
 
 - R-MIS-206 [queue-batch35-panel-screens.md](../../../research/mission-2026-11-14/queue-batch35-panel-screens.md): [§ 2.3 Effect on market totals [C], L93–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-panel-screens.md#L93-L108) (R-MIS-206-F02, supports, high)
@@ -545,6 +611,12 @@
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** none — Summary of home item DAF-10.03.01.01 (44.6% undocumented, of which 20.9% no stated default and 23.7% not determinable; 5.0% required choice).
+
+**Evidence basis:** editorial
+
+**Would change if:** Reading the undetermined sponsors' grant-letter terms.
+
 **Supporting research:**
 
 - R-MIS-278 [validation-wave34a-report.md](../../../research/mission-2026-11-14/validation-wave34a-report.md): [§ 2. Donor-information defaults, L139–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34a-report.md#L139-L148) (R-MIS-278-F07, supports, medium-high)
@@ -565,6 +637,12 @@
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** none — Summary of home chapters DAF-10.06 and DAF-03.05.02 under CON-003: three evidence tiers on the $327.87bn FY2024 panel; the hosting-only tier is not confirmed.
+
+**Evidence basis:** editorial
+
+**Would change if:** A contract, filing or sponsor statement naming or denying the vendor for the hosting-only tier.
+
 **Supporting research:**
 
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L28–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55) (R-MIS-245-F04, supports, medium)
@@ -584,6 +662,12 @@
 **Claim class:** estimate. **Evidence strength:** medium (2 medium-high).
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** none — Summary of home chapter DAF-04.04.03 under CON-046: 7.4%-7.8% of lines and 11.0%-11.6% of dollars (R-MIS-153-F01, R-MIS-140-F05); a recipient-type screen.
+
+**Evidence basis:** editorial
+
+**Would change if:** A measured exception rate from one or more sponsors' review queues.
 
 **Supporting research:**
 
@@ -630,6 +714,12 @@
 **Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 1 low-medium).
 
 **Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Summary of home items DAF-10.05, DAF-10.07, DAF-11.03.02 and DAF-06.06; each open question rests on models or no evidence.
+
+**Evidence basis:** editorial
+
+**Would change if:** Measured review routing, cost by account and grant, buyer interviews, or a supervised pilot.
 
 **Supporting research:**
 
@@ -701,6 +791,12 @@
 
 **Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** none — Summary of the control points and signals in DAF-10.02.03.01, DAF-10.04.03.01, DAF-10.05.03.02 and DAF-12.01.01.01; the conditions are the lead editor's.
+
+**Evidence basis:** editorial
+
+**Would change if:** Any of the four named conditions being observed.
+
 **Supporting research:**
 
 - R-MIS-211 [queue-batch37-filing-questions.md](../../../research/mission-2026-11-14/queue-batch37-filing-questions.md): [§ 2. P-STF-03: are DAF-to-DAF grants reported separately?, L84–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-filing-questions.md#L84-L103) (R-MIS-211-F03, supports, high)
@@ -765,6 +861,12 @@
 **Claim class:** recommendation. **Evidence strength:** medium (1 high, 1 medium-high, 1 medium).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** none — Summary of the critical gaps (GAP-001, GAP-002, GAP-004, GAP-016) stated at DAF-09.06.01.02, DAF-10.05.03.02, DAF-AP.03.01.01 and DAF-AP.06.02.01.
+
+**Evidence basis:** editorial
+
+**Would change if:** Owner authorisation of outreach, or any of the four kinds of evidence being obtained.
 
 **Supporting research:**
 

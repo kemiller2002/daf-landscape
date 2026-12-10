@@ -50,7 +50,7 @@
 {"ref": "R-CAD-006-F01", "outline_id": "DAF-05.02.04.02", "relation": "supports", "note": "36,932 normalised names shared by 235,926 organisations; 102,050 shared street+ZIP keys; counts de-duplicated after review"}
 {"ref": "R-CAD-006-F01", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "Hard identity cases are a large share of the c3 population, independent of eligibility law"}
 {"ref": "R-CAD-006-F02", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "Rev. Proc. 2018-32 reliance does not apply to group-exemption subordinates regardless of BMF listing; central organisation determines inclusion"}
-{"ref": "R-CAD-006-F02", "outline_id": "DAF-08.01.01.02", "relation": "context", "note": "Reliance covers only official or recognised popular name (s6.01, s6.03)"}
+{"ref": "R-CAD-006-F02", "outline_id": "DAF-08.01.01.02", "relation": "supports", "note": "Reliance covers only official or recognised popular name (s6.01, s6.03)"}
 {"ref": "R-CAD-006-F03", "outline_id": "DAF-05.02.04.02", "relation": "context", "note": "EIN is permanent to its entity but a post-merger corporation needs a new one: strong but not sufficient identity key"}
 {"ref": "R-CAD-006-F04", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "293,661 church-coded BMF rows, 125,381 not in Pub 78; 14,772 religious-name recipient EINs ($1.35bn) in no IRS file"}
 {"ref": "R-CAD-006-F05", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "Reliance keys on public posting date; grants before posting by unaware grantors stay protected (s4.02)"}
@@ -161,7 +161,7 @@
 {"ref": "R-CAD-023-F02", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Unrefuted hypothesis: no public evidence of a sponsor choosing or leaving a vendor over charity network or onboarding"}
 {"ref": "R-CAD-023-F02", "outline_id": "DAF-10.04.02.02", "relation": "context", "note": "No win/loss evidence either way"}
 {"ref": "R-CAD-023-F03", "outline_id": "DAF-07.04.01.03", "relation": "supports", "note": "MS GIFT FY2024 Form 990: $14,930,249 to RenPSG on 21,800 DAFs and $9.11B of assets"}
-{"ref": "R-CAD-023-F03", "outline_id": "DAF-07.02.02.02", "relation": "contradicts", "note": "At MS GIFT the administrator payment ($14.93M) exceeds the adviser payment to Morgan Stanley ($4.24M)"}
+{"ref": "R-CAD-023-F03", "outline_id": "DAF-07.02.02.02", "relation": "supports", "note": "At MS GIFT the administrator payment ($14.93M) exceeds the adviser payment to Morgan Stanley ($4.24M)"}
 {"ref": "R-CAD-023-F03", "outline_id": "DAF-09.02.01.02", "relation": "supports", "note": "Morgan Stanley received $4,237,948 as investment adviser to its GIFT programme"}
 {"ref": "R-CAD-023-F04", "outline_id": "DAF-03.07.03.02", "relation": "supports", "note": "1 of 26 national, faith or affinity sponsors left iPhi in 2023-26; none went to a new entrant"}
 {"ref": "R-CAD-023-F05", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "NPact: direct login only, paid export, deletion after 10 business days; Foundant returns data 'as stored'"}

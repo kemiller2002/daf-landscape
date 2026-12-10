@@ -88,6 +88,12 @@
 
 **Evidence base:** 38 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** [§ Evidence hierarchy, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/methodology.md#L9-L17) (R-DOC-015-F01, direct-observation, high) — Research protocol: evidence is graded A (statute, regulator, IRS data, court record) to E (directory, social post, anecdote; discovery only); unit of analysis is the legal entity.
+
+**Evidence basis:** editorial
+
+**Would change if:** Use of non-public sources (interviews, contracts, logged-in products) or a changed grading rule.
+
 **Supporting research:**
 
 - R-CAD-002 [01-research-methodology.md](../../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md): [§ Summary, L7–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md#L7-L9) (R-CAD-002-F01, method, high); [§ 3. Evidence classes, L43–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md#L43-L62) (R-CAD-002-F02, method, high)
@@ -163,6 +169,12 @@
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ Research queue proposals, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/mission-2026-11-14/queue-proposals-README.md#L16) (R-DAT-001-F01, direct-observation, medium) — Owner direction of 2026-11-14: research targets the current market (2021 onward); questions depending mainly on earlier history are marked deprioritised and not scheduled.
+
+**Evidence basis:** editorial
+
+**Would change if:** A decision to research pre-2021 history.
+
 **Supporting research:**
 
 - R-DAT-001 [queue-proposals-README.md](../../../data/mission-2026-11-14/queue-proposals-README.md): [§ Research queue proposals, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/mission-2026-11-14/queue-proposals-README.md#L16) (R-DAT-001-F01, supports, medium)
@@ -188,6 +200,12 @@
 **Claim class:** observation. **Evidence strength:** high (1 medium).
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 4. Prioritization method, L79–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L79-L85) (R-MIS-001-F04, direct-observation, medium) — Research plan: tasks were ranked by a score multiplying importance, chance of changing a conclusion, evidence gap, commercial impact and source availability, divided by effort.
+
+**Evidence basis:** editorial
+
+**Would change if:** A re-ranking of tasks without the commercial-impact term, showing which topics were under-researched.
 
 **Supporting research:**
 
@@ -248,6 +266,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
 
 **Evidence base:** 28 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 1. Summary, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L9-L17) (R-MIS-156-F01, direct-observation, medium-high) — Example from a re-check within the research programme: the relationship graph has 1,051 edges between 893 nodes, with status counts (958 confirmed, 47 inferred and others).
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete provenance and defect audit of every exhibit dataset.
 
 **Supporting research:**
 
@@ -315,6 +339,12 @@
 **Claim class:** observation. **Evidence strength:** medium (7 high, 1 medium).
 
 **Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Results, L9–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L9-L16) (R-MIS-241-F08, direct-observation, high) — A re-check within the research programme reproduced the datasets script byte-identically (1,372 rows, 0 recompute mismatches).
+
+**Evidence basis:** editorial
+
+**Would change if:** A reproduction by a party outside the research programme, from raw filings.
 
 **Supporting research:**
 
@@ -402,6 +432,12 @@
 
 **Evidence base:** 89 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** [§ 5. Independence statement, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/00-program-charter.md#L62) (R-TEV-001-F02, direct-observation, high) — Research protocol statement: all analytical passes were produced by one AI model family; no human reviewer, auditor, counsel or sponsor reviewed the work.
+
+**Evidence basis:** editorial
+
+**Would change if:** A review by a human expert, auditor or counsel with no role in the research.
+
 **Supporting research:**
 
 - R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 2. Summary verdict table, L36–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L36-L90) (R-AIN-094-F01, context, medium-high)
@@ -450,6 +486,12 @@
 **Claim class:** observation. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
 
 **Evidence base:** 21 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 4. Proposed Find/Replace corrections (not applied), L159–184](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L159-L184) (R-MIS-154-F09, direct-observation, medium-high) — One research document proposes, but does not apply, corrections to the main report and three other notes (for example a delivery table moving from 15/10/12 to 17/11/9).
+
+**Evidence basis:** editorial
+
+**Would change if:** A sweep applying every listed correction to all affected documents.
 
 **Supporting research:**
 
@@ -513,6 +555,12 @@
 **Claim class:** observation. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
 
 **Evidence base:** 175 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ (c) Material corrections to earlier headline numbers, L494–523](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L494-L523) (R-MIS-245-F11, direct-observation, medium-high) — Material corrections table (waves 14-21), for example FY2024 grants $66.44bn gross to $58.41bn netted and payout 25.9% to 22.8%; it governs over earlier text.
+
+**Evidence basis:** editorial
+
+**Would change if:** Adding the account-growth basis correction (CON-036) and any later superseded figures to the register.
 
 **Supporting research:**
 
@@ -602,6 +650,12 @@
 
 **Evidence base:** 28 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 3. Limits and process notes, L76–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L76-L78) (R-MIS-048-F07, direct-observation, high) — 74 lines in 37 repository files cite one host whose robots rules disallow all agents, read on 2026-11-14 with no robots check logged. The 2026-11-20 owner decision is R-MIS-084-F05.
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete audit of fetches against each host's robots rules and terms, and removal from repository history.
+
 **Supporting research:**
 
 - R-MIS-048 [b4222-02-01-01-foundant-docs-ncf-donate.md](../../../research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md): [§ 3. Limits and process notes, L77–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L77-L78) (R-MIS-048-F04, supports, medium-high); [§ 3. Limits and process notes, L76–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L76-L78) (R-MIS-048-F07, supports, high)
@@ -647,6 +701,12 @@
 
 **Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** [§ 3. Findings: P-GAP19-14 (50-state check), L85–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave32b-report.md#L85) (R-MIS-275-F10, direct-observation, high) — A re-check within the research programme found a research script sent a user-agent disclosing the project name to an outside service; the 403 finding is R-MIS-279-F10.
+
+**Evidence basis:** editorial
+
+**Would change if:** A log review of every script's requests and user-agent strings.
+
 **Supporting research:**
 
 - R-MIS-275 [validation-wave32b-report.md](../../../research/mission-2026-11-14/validation-wave32b-report.md): [§ 3. Findings: P-GAP19-14 (50-state check), L85–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave32b-report.md#L85) (R-MIS-275-F10, supports, high)
@@ -689,6 +749,12 @@
 **Claim class:** observation. **Evidence strength:** high (2 high, 1 low-medium).
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Findings, L89–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave49b-report.md#L89-L93) (R-MIS-320-F07, direct-observation, high) — A re-check within the research programme flagged that one flow dataset retains individual donor names in about 176 rows; it was not edited.
+
+**Evidence basis:** editorial
+
+**Would change if:** A complete inventory of personal data in the repository and a recorded decision on each class.
 
 **Supporting research:**
 
@@ -758,6 +824,12 @@
 
 **Evidence base:** 20 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ Validation correction (2026-11-14, independent validation w…, L53–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/goldman-sachs-two-daf-programs-2026-11-11.md#L53) (R-ROOT-045-F01, established-fact, high) — Example profile figure: one sponsor's tax-year 2024 Schedule D Part I reports 4,134 DAFs, $5.83bn contributions, $3.07bn grants and $12.64bn year-end value, matched to the IRS e-file.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Later returns or audits, or sponsor terms that were not read.
+
 **Supporting research:**
 
 - R-MIS-144 [g1913-02-grant-count-denominators.md](../../../research/mission-2026-11-14/g1913-02-grant-count-denominators.md): [§ 3. Results: grant counts, L89–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L89-L110) (R-MIS-144-F01, supports, medium-high); [§ 4.3 Zero-record upper bounds and the average-grant check, L167–184](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L167-L184) (R-MIS-144-F07, context, medium)
@@ -824,6 +896,12 @@
 **Claim class:** fact. **Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low).
 
 **Evidence base:** 16 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, established-fact, medium-high) — Example, from a re-check within the research programme: one vendor received growth investments in July 2023 and October 2025, per public announcements.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** Executed contracts or vendor filings showing ownership, clients and terms first-hand.
 
 **Supporting research:**
 
@@ -908,6 +986,12 @@
 
 **Evidence base:** 10 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, inference, medium-high) — Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. Manager-tax cap per CON-045 is not in a traced finding.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's review of the tables, or final section 4966 regulations.
+
 **Supporting research:**
 
 - R-MIS-159 [gap19-state-law-50-state-check.md](../../../research/mission-2026-11-14/gap19-state-law-50-state-check.md): [§ 1. Headline answer, L17–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L17-L18) (R-MIS-159-F03, supports, medium); [§ 4. Findings, L122–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L122-L125) (R-MIS-159-F04, supports, medium-high); [§ 4. Findings, L126–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L126-L128) (R-MIS-159-F05, context, medium)
@@ -969,6 +1053,12 @@
 
 **Evidence base:** 16 trace rows; 9 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, inference, medium-high) — Commissioning-programme desk map: sixteen commonly assumed requirements are classed as not legally applying to a sponsor. Not reviewed by counsel; its anti-money-laundering entry is overridden by CON-034.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's opinion on the twelve deferred questions.
+
 **Supporting research:**
 
 - R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, supports, medium-high)
@@ -1016,6 +1106,12 @@
 **Claim class:** inference. **Evidence strength:** medium (1 medium-high, 3 medium).
 
 **Evidence base:** 4 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 2. Regulatory and standards baseline, L43–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43) (R-MIS-005-F04, direct-observation, medium) — Per CON-034 the cautious reading governs: whether a standalone sponsor is subject to anti-money-laundering programme requirements was not established; sanctions obligations apply regardless.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's opinion or regulator guidance on whether a standalone sponsor is a covered financial institution.
 
 **Supporting research:**
 
@@ -1091,6 +1187,12 @@
 
 **Evidence base:** 24 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 5. What changes in earlier conclusions, L308–313](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L308-L313) (R-MIS-133-F10, inference, medium) — Model document: an earlier error-rate anchor is withdrawn and a prior range widened from 0.21-0.49 to 0.20-0.80 on back-of-envelope reasoning.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured error and detection rates from a sponsor's review process.
+
 **Supporting research:**
 
 - R-MIS-003 [ai-economics-replacement-analysis.md](../../../research/mission-2026-11-14/ai-economics-replacement-analysis.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L14) (R-MIS-003-F01, method, medium); [§ 1. Executive findings, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L16) (R-MIS-003-F03, context, low); [§ Red-team corrections (wave 2A, 2026-11-14) — governing, L244–248](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L244-L248) (R-MIS-003-F04, method, medium)
@@ -1133,13 +1235,13 @@
 **Expected findings and arguments:**
 
 - No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
-- The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+- The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Evidence strength:** medium (6 high, 7 medium-high, 27 medium, 9 low-medium, 21 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
 
 **Evidence base:** 73 trace rows; 6 independent supporting documents (5 Echelon-commercial); strength ceiling medium.
 
-**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (disclosed).
 
 **Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
 
@@ -1156,6 +1258,12 @@
 **Claim class:** observation. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
 
 **Evidence base:** 69 trace rows; 2 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ What changed relative to Phase II, L34–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/00-answers.md#L34-L43) (R-CAC-093-F08, estimate, medium) — Model comparison: the rebuilt zero-based figures are lower than the earlier package's for administration fixed cost ($0.94m against $2.5m+) and variable cost per account ($64 against $147). Unreconciled (CON-027).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation of the three models.
 
 **Supporting research:**
 
@@ -1195,17 +1303,23 @@
 
 <a id="DAF-AP.07.02.02"></a>
 
-#### DAF-AP.07.02.02 — The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+#### DAF-AP.07.02.02 — The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
+- What evidence supports, qualifies or contradicts the claim: The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 1 low-medium, 2 low).
 
 **Evidence base:** 4 trace rows; 4 independent supporting documents (3 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 9. Volume parameters (contradictions), L89–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L89-L94) (R-CAC-107-F01, direct-observation, medium-high) — Grants per account-year are 7.1, 8, 9 or 10 across the corpus's own models; 183 and 260 minutes and the 6% share are in R-CAC-011-F01, R-COM-050-F01 and R-CDP-011-F04. '50.7' and 'about half' are untraced.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study at one sponsor giving handling minutes and grants per account.
 
 **Supporting research:**
 
@@ -1258,6 +1372,12 @@
 **Claim class:** observation. **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low).
 
 **Evidence base:** 46 trace rows; 3 independent supporting documents (3 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ Financial and staffing models, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L14) (R-AIN-045-F01, direct-observation, high) — Of the enterprise model's 30 parameters, 7 are sourced from repository evidence and 23 are assumptions; no measured time-and-motion, break-cost or contact-volume data exists.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured operating data from one or more sponsors to replace the assumed parameters.
 
 **Supporting research:**
 
@@ -1359,6 +1479,12 @@
 
 **Evidence base:** 17 trace rows; 7 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 1. Bottom line, L28–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L28-L37) (R-MIS-148-F04, estimate, low-medium) — Model output: median AI gross value $445k a year at a large national (p25-p75 $145k-$1.06m); routing $1.06m-$1.36m (R-MIS-134-F01); $44k at an escaped-error cost of 20 units (R-MIS-134-F02).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured review minutes, auto-close share and error cost at a large sponsor.
+
 **Supporting research:**
 
 - R-MIS-272 [validation-wave31a-report.md](../../../research/mission-2026-11-14/validation-wave31a-report.md): [§ Headline, L39–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L39-L43) (R-MIS-272-F03, supports, medium); [§ Headline, L71–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31a-report.md#L71-L74) (R-MIS-272-F04, qualifies, medium)
@@ -1410,6 +1536,12 @@
 **Claim class:** assumption. **Evidence strength:** low (2 high, 4 medium-high, 13 medium, 8 low-medium, 15 low).
 
 **Evidence base:** 42 trace rows; 20 independent supporting documents (7 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, estimate, low) — The routing pool turns on two unmeasured numbers: escaped-error cost ($44k at 20 handling units, $0 at 50) and auto-close share ($328k at 10%). Re-check: R-MIS-246-F02.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study and an error-cost record at one sponsor.
 
 **Supporting research:**
 
@@ -1484,6 +1616,12 @@
 
 **Evidence base:** 26 trace rows; 7 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L30–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L30-L53) (R-MIS-134-F01, estimate, low-medium) — Model output: routing raises the large-national AI pool from $445k to $1.06m-$1.36m a year but changes the most likely winner in none of 15 processes at any archetype.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured savings from redesign, automation and AI in the same process.
+
 **Supporting research:**
 
 - R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 2. What vetting actually consists of, L49–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L49-L62) (R-AIN-060-F06, supports, medium-high); [§ 1. Bottom line, L38–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L38-L47) (R-AIN-060-F07, qualifies, medium)
@@ -1537,6 +1675,12 @@
 **Claim class:** observation. **Evidence strength:** low (1 high, 2 medium-high, 12 medium, 5 low-medium, 7 low).
 
 **Evidence base:** 27 trace rows; 6 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, estimate, low) — Model sweep: at a 10% auto-close share the routing pool ($328k) falls below assistance. The recall-equals-human-catch result appears only in a re-check (R-AIN-094-F03).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An audit of realised against claimed auto-close share; measured AI recall against human catch.
 
 **Supporting research:**
 
@@ -1610,6 +1754,12 @@
 
 **Evidence base:** 43 trace rows; 19 independent supporting documents (8 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 12. Obligations that require an accountable human decision, L188–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L188-L207) (R-AIN-043-F03, inference, medium) — Desk reading: twelve decision classes need an accountable human, including grant approval or approval of the auto-approve policy, equivalency determinations, return signatures and sanctions true-match decisions.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** Counsel's review of the decision list.
+
 **Supporting research:**
 
 - R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14) (R-MIS-005-F01, supports, medium-high); [§ 3. Failure modes, L49–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L49-L70) (R-MIS-005-F02, context, low-medium); [§ 6. Does AI reduce, redistribute or create risk overall?, L154–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L154-L161) (R-MIS-005-F10, context, medium)
@@ -1662,6 +1812,12 @@
 
 **Evidence base:** 15 trace rows; 8 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 7. How this updates the AI-economics cost assumptions, L239–251](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L239-L251) (R-MIS-243-F07, inference, medium) — The model's assumed fixed AI project cost ($150k-$750k) is 1.3-45 times the median annual IT line of 742 community foundations; its labour pool is 3-8% of observed cost per grant at the largest sponsors.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Actual AI project costs and vendor prices at a mid-size sponsor.
+
 **Supporting research:**
 
 - R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 1. Bottom line, L34–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L34-L38) (R-MIS-004-F03, supports, low-medium); [§ 4.4 Fixed-cost hurdle against observed IT budgets (`fixed_c…, L171–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L171-L187) (R-MIS-004-F04, supports, medium); [§ 4.5 Shared vendor AI platform (`record_type=platform`, `pla…, L188–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L188-L211) (R-MIS-004-F05, supports, low-medium)
@@ -1701,6 +1857,12 @@
 **Claim class:** inference. **Evidence strength:** medium (2 low-medium, 4 low).
 
 **Evidence base:** 6 trace rows; 3 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, inference, low-medium) — Design argument in a commissioning-party requirements document: with 33 of 81 decision types left human, authority concentrates in whoever sets thresholds, match cut-offs and tool scopes. Not observed.
+
+**Evidence basis:** editorial
+
+**Would change if:** Observation of rule-change governance at an automated sponsor.
 
 **Supporting research:**
 
@@ -1788,6 +1950,12 @@
 
 **Evidence base:** 24 trace rows; 12 independent supporting documents (10 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, estimate, medium-high) — Measured part: community-foundation cost follows total assets (elasticity 0.78); DAF terms fall to 0.03. That cost follows accounts and grants is a model premise (R-COM-051-F03), not measured.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Activity-based costing at one administrator.
+
 **Supporting research:**
 
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high); [§ 3.2 Levels by size band, FY2024 (medians; FY2024 corrected …, L190–193](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L190-L193) (R-MIS-083-F06, supports, medium-high); [§ 3.5 Grants processed per employee, FY2024 (stated counts) […, L255–276](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L255-L276) (R-MIS-083-F07, context, medium)
@@ -1840,6 +2008,12 @@
 
 **Evidence base:** 8 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Distribution of accounts and balances, L96–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (R-COM-048-F02, direct-observation, medium-high) — Sponsors averaging under $10k per account hold 61% of reported DAF accounts and 0.1% of assets (Schedule D account counts and values).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Reclassification of processor accounts on later returns.
+
 **Supporting research:**
 
 - R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Distribution of accounts and balances, L96–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (R-COM-048-F02, supports, medium-high)
@@ -1874,6 +2048,12 @@
 **Claim class:** estimate. **Evidence strength:** low (6 medium, 4 low-medium, 11 low).
 
 **Evidence base:** 21 trace rows; 12 independent supporting documents (12 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 6. Conditions under which the numbers fail, L63–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/15-capital-and-break-even-reassessment.md#L63-L69) (R-CDP-016-F06, estimate, low) — Model output: basis-point-priced administration fails at average balances near about $141k and at fees of 10 bps or less. The filing-derived means ($97,680; $124,808) are in no traced finding.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An operator's actual cost per account; the mean-balance finding traced to this item.
 
 **Supporting research:**
 
@@ -1923,7 +2103,7 @@
 **Expected findings and arguments:**
 
 - In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
-- Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+- Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
 
 **Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
 
@@ -1950,6 +2130,12 @@
 **Claim class:** inference. **Evidence strength:** low (3 high, 27 medium, 24 low-medium, 6 low).
 
 **Evidence base:** 60 trace rows; 25 independent supporting documents (13 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, estimate, low-medium) — Model output: labour at 50.7 minutes is about $55 of $877 revenue per account-year; break-even moves only from $0.98bn to $0.92bn at zero human minutes; fixed control and engineering cost sets the floor.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** An operator's audited fixed-cost base.
 
 **Supporting research:**
 
@@ -1995,17 +2181,23 @@
 
 <a id="DAF-07.05.02.02"></a>
 
-#### DAF-07.05.02.02 — Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+#### DAF-07.05.02.02 — Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+- What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 3 low-medium, 17 low).
 
 **Evidence base:** 24 trace rows; 6 independent supporting documents (6 Echelon-commercial); strength ceiling low-medium.
+
+**Governing finding:** [§ Designs evaluated, L24–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30) (R-COM-012-F04, estimate, low) — One model: break-even at 20 bps, five sponsors, $250k balance, $1.05bn-$2.03bn by design. No model governs (CON-014, CON-027); the $0.33bn model is traced only as contradicting.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A line-by-line reconciliation of the models; an operator's actual costs.
 
 **Supporting research:**
 
@@ -2092,6 +2284,12 @@
 
 **Evidence base:** 41 trace rows; 20 independent supporting documents (12 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 3. Where the saving comes from, L46–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (R-CDP-011-F04, estimate, low) — Model output: AI on residual exceptions is about $11 of about $194 saved per account-year (about 6%); another model has AI alone cutting 260 minutes to 124 (R-COM-050-F01). Order-dependent.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured minutes under each change applied in a fixed order.
+
 **Supporting research:**
 
 - R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Summary, L9–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L9-L22) (R-COM-007-F01, supports, low); [§ Summary, L28–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L28) (R-COM-007-F06, qualifies, low); [§ Part 2: Work elimination, L108–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L108-L119) (R-COM-007-F07, supports, low)
@@ -2148,6 +2346,12 @@
 
 **Evidence base:** 19 trace rows; 9 independent supporting documents (5 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Summary, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L24-L25) (R-COM-007-F02, estimate, low-medium) — Model output: zero human minutes lowers break-even assets only from $0.98bn to $0.92bn. That incumbents would keep the saving as margin is analyst expectation (R-COM-018-F02).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Observed incumbent price changes after automation.
+
 **Supporting research:**
 
 - R-CDP-010 [09-event-level-operating-model.md](../../../research/competitive-displacement/09-event-level-operating-model.md): [§ 4. Where the cost concentrates, L73–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L73) (R-CDP-010-F03, supports, low); [§ 5. Successful versus failed events, L77–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L77) (R-CDP-010-F05, context, low); [§ 3. Expertise, controls and external costs, L58–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/09-event-level-operating-model.md#L58-L60) (R-CDP-010-F06, supports, low-medium)
@@ -2197,6 +2401,12 @@
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 5 low-medium, 12 low).
 
 **Evidence base:** 21 trace rows; 10 independent supporting documents (7 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Conventional administrators (repository benchmarks), L38–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/20-competitive-comparison.md#L38) (R-ZBE-021-F03, estimate, low) — CON-016: the comparison re-check governs: the model 'does not suggest an order-of-magnitude AI-native cost advantage over a well-run incumbent'; modelled gap about $11-71 per account-year (R-CAC-014-F05).
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A measured incumbent cost per account.
 
 **Supporting research:**
 
@@ -2248,6 +2458,12 @@
 **Claim class:** estimate. **Evidence strength:** low (2 medium, 1 low).
 
 **Evidence base:** 3 trace rows; 2 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, estimate, low) — Model output: licensing moves about 53 residual minutes to the sponsor at 1.4x (about 74 minutes); system cost $197 against $167 per account under full administration.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** Measured sponsor-side minutes under a licence.
 
 **Supporting research:**
 
@@ -2436,7 +2652,7 @@
 
 **Expected findings and arguments:**
 
-- Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+- Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 - Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
 - The cost models in the corpus disagree on core parameters and are not reconciled line by line
 
@@ -2452,13 +2668,13 @@
 
 <a id="DAF-11.04.02.01"></a>
 
-#### DAF-11.04.02.01 — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+#### DAF-11.04.02.01 — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+- What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 4 low-medium, 24 low).
 
@@ -2860,6 +3076,12 @@
 
 **Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** [§ Structural constraint vs historical habit (the mission's in…, L54–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/clarity-edf-application-guide.md#L54-L60) (R-MIS-087-F01, direct-observation, medium) — Research plan: the structural-or-habit test classes a behaviour as structural when a legal or financial origin holds it in place. The commit identifiers and seven claim states are in no traced finding.
+
+**Evidence basis:** editorial
+
+**Would change if:** Adding the framework repositories' version records to the inventory.
+
 **Supporting research:**
 
 - R-ROOT-036 [decision-intelligence-architecture-2026.md](../../../research/decision-intelligence-architecture-2026.md): [§ 2. The candidate analytical pipeline, L52–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/decision-intelligence-architecture-2026.md#L52-L60) (R-ROOT-036-F02, method, medium); [§ 6. Build sequence: thin application, not a new framework or…, L116–118](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/decision-intelligence-architecture-2026.md#L116-L118) (R-ROOT-036-F03, context, low)
@@ -2922,6 +3144,12 @@
 
 **Evidence base:** 36 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
+**Governing finding:** [L5–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/research-ledger.md#L5-L18) (R-CAC-092-F01, direct-observation, medium) — Example process document: one phase of work was done on one day (2026-11-26) by parallel AI agents, with 130 first-round challenges recorded.
+
+**Evidence basis:** editorial
+
+**Would change if:** A change to the disposition of process documents.
+
 **Supporting research:**
 
 - R-CAC-002 [01-approved-strategic-baseline.md](../../../research/competitive-advantage-creation/01-approved-strategic-baseline.md): [§ 1. Approved decisions (owner, 2026-11-26), L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L7-L24) (R-CAC-002-F01, context, medium); [§ 2. Later owner decisions (2026-11-26), L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L26-L35) (R-CAC-002-F02, context, medium)
@@ -2964,6 +3192,12 @@
 **Claim class:** observation. **Evidence strength:** high (3 medium-high, 6 medium).
 
 **Evidence base:** 9 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 0. Summary, L13–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quadrant-v11-rescore.md#L13-L18) (R-MIS-176-F02, inference, medium) — Four of five material position changes between scoring versions came from rule changes or the handling of unknowns, not new facts; 30 of 42 providers kept their quadrant (R-MIS-176-F01).
+
+**Evidence basis:** editorial
+
+**Would change if:** A scoring rubric validated against outcomes, or scorers outside the research programme.
 
 **Supporting research:**
 
@@ -3025,6 +3259,12 @@
 **Claim class:** observation. **Evidence strength:** medium-high (1 medium).
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** none — Navigation item with no traced finding: a glossary; terms follow the editorial standards' terminology table. No home item.
+
+**Evidence basis:** editorial
+
+**Would change if:** A change to the editorial standards' terminology table.
 
 **Supporting research:**
 

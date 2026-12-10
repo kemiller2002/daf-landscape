@@ -44,20 +44,20 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-156 [research/mission-2026-11-14/gap19-graph-consolidation.md](../../research/mission-2026-11-14/gap19-graph-consolidation.md) (1 trace rows)
 - **Approved evidence:** 19 trace rows over 17 documents (10 high, 7 medium-high, 2 medium), of which 8 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-01.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-01.01.01.01 Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors (estimate; low-medium; ceiling medium)
-  - DAF-01.01.01.02 Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets; recipients face identity and data gaps as well as payment-method cost (inference; low-medium; ceiling low)
+  - DAF-01.01.01.01 Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors (estimate; low-medium; ceiling medium; governing R-MIS-202-F01)
+  - DAF-01.01.01.02 Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets; recipients face identity and data gaps as well as payment-method cost (inference; low-medium; ceiling low; governing R-MIS-278-F07)
   - DAF-01.01.01.03 Administration is priced mainly on assets; that cost follows accounts and grants is a premise of models built for the commissioning party, with the cost side unmeasured: an open hypothesis, not a finding (hypothesis; low; ceiling low)
-  - DAF-01.01.01.04 Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns (estimate; low-medium; ceiling low)
-  - DAF-01.01.01.05 Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance (observation; high; ceiling medium)
-  - DAF-01.01.01.06 All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years (observation; medium-high; ceiling medium-high)
-  - DAF-01.01.01.07 None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right; public template terms give short post-termination access and paid export (observation; medium; ceiling medium)
-  - DAF-01.01.01.08 None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope (observation; medium; ceiling medium)
-  - DAF-01.01.01.09 On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3% (observation; medium-high; ceiling medium)
-  - DAF-01.01.01.10 About 8% of Schedule I recipient lines and 12% of dollars at top-50 sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, and what review sponsors actually perform is unmeasured (estimate; medium; ceiling medium)
-  - DAF-01.01.02.01 No interview, executed contract, measured operating data, product test or authenticated system access informs the report (observation; high; ceiling low)
-  - DAF-01.01.02.02 Checks described as validation were re-runs by agents of one model family, re-checked within the research programme; no independent human or expert reviewed the findings (observation; high; ceiling low)
+  - DAF-01.01.01.04 Sponsors holding 9.6% of FY2024 DAF assets name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns (estimate; low-medium; ceiling low; governing R-MIS-245-F04)
+  - DAF-01.01.01.05 Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance (observation; high; ceiling medium; governing R-MIS-098-F01)
+  - DAF-01.01.01.06 All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years (observation; medium-high; ceiling medium-high; governing R-CAD-011-F03)
+  - DAF-01.01.01.07 None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right; public template terms give short post-termination access and paid export (observation; medium; ceiling medium; governing R-MIS-236-F01)
+  - DAF-01.01.01.08 None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope (observation; medium; ceiling medium; governing R-MIS-183-F01)
+  - DAF-01.01.01.09 On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3% (observation; medium-high; ceiling medium; governing R-MIS-156-F04)
+  - DAF-01.01.01.10 About 8% of Schedule I recipient lines and 12% of dollars at top-50 sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, and what review sponsors actually perform is unmeasured (estimate; medium; ceiling medium; governing R-MIS-140-F05)
+  - DAF-01.01.02.01 No interview, executed contract, measured operating data, product test or authenticated system access informs the report (observation; high; ceiling low; governing R-AIN-001-F02)
+  - DAF-01.01.02.02 Checks described as validation were re-runs by agents of one model family, re-checked within the research programme; no independent human or expert reviewed the findings (observation; high; ceiling low; governing R-CDP-002-F04)
   - DAF-01.01.03.01 The research was commissioned by a party exploring a DAF venture; research produced for that venture supplies about four-fifths of the supporting evidence in Part 11, half in Part 7, a third in Parts 6 and 10 and a quarter in Parts 4, 5 and 9 (observation; low; ceiling low)
-  - DAF-01.01.03.02 Question selection, not only conclusions, reflects that interest; several options discussed in Part 11 coincide with the commissioning party's approved product direction (observation; medium; ceiling low)
+  - DAF-01.01.03.02 Question selection, not only conclusions, reflects that interest; several options discussed in Part 11 coincide with the commissioning party's approved product direction (observation; medium; ceiling low; governing R-CAC-002-F01)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04), [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-02.06](../../report/outline/parts/DAF-07.md#DAF-02.06), [DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02), [DAF-03.04](../../report/outline/parts/DAF-03.md#DAF-03.04), [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04), [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08), [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-06.03](../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04), [DAF-06.06](../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04), [DAF-07.05](../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-11.01](../../report/outline/parts/DAF-11.md#DAF-11.01), [DAF-11.04](../../report/outline/parts/DAF-AP.md#DAF-11.04), [DAF-12.02](../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-AP.03](../../report/outline/parts/DAF-AP.md#DAF-AP.03), [DAF-AP.04](../../report/outline/parts/DAF-AP.md#DAF-AP.04)
 - **Required exhibits:** EXH-041 How each kind of claim is evidenced (ready)
@@ -127,14 +127,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-256 [research/mission-2026-11-14/validation-wave18-report.md](../../research/mission-2026-11-14/validation-wave18-report.md) (2 trace rows)
 - **Approved evidence:** 81 trace rows over 58 documents (41 high, 19 medium-high, 20 medium, 1 low-medium), of which 31 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.01.01.01 A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only (fact; high; ceiling medium-high)
-  - DAF-02.01.01.02 Exclusive legal control and fund-manager liability are statutory; on the research's desk reading, not reviewed by counsel, many operating controls rest on auditor expectation or sponsor policy rather than statute (inference; medium-high; ceiling medium-high)
-  - DAF-02.01.02.01 Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed (observation; medium-high; ceiling high)
-  - DAF-02.01.02.02 On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance (inference; low-medium; ceiling medium-high)
-  - DAF-02.01.02.03 Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors (observation; medium-high; ceiling medium-high)
-  - DAF-02.01.02.04 Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host (observation; medium-high; ceiling medium)
-  - DAF-02.01.03.01 Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings (fact; medium-high; ceiling medium-high)
-  - DAF-02.01.03.02 This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard (observation; medium-high; ceiling medium)
+  - DAF-02.01.01.01 A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only (fact; high; ceiling medium-high; governing R-ZBE-033-F01)
+  - DAF-02.01.01.02 Exclusive legal control and fund-manager liability are statutory; on the research's desk reading, not reviewed by counsel, many operating controls rest on auditor expectation or sponsor policy rather than statute (inference; medium-high; ceiling medium-high; governing R-ZBE-007-F01)
+  - DAF-02.01.02.01 Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed (observation; medium-high; ceiling high; governing R-MIS-203-F02)
+  - DAF-02.01.02.02 On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance (inference; low-medium; ceiling medium-high; governing R-MIS-196-F04)
+  - DAF-02.01.02.03 Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors (observation; medium-high; ceiling medium-high; governing R-MIS-197-F08)
+  - DAF-02.01.02.04 Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host (observation; medium-high; ceiling medium; governing R-MIS-079-F06)
+  - DAF-02.01.03.01 Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings (fact; medium-high; ceiling medium-high; governing R-MIS-040-F02)
+  - DAF-02.01.03.02 This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard (observation; medium-high; ceiling medium; governing R-DOC-009-F01)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -171,12 +171,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-188 [research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md](../../research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md) (1 trace rows)
 - **Approved evidence:** 46 trace rows over 31 documents (13 high, 14 medium-high, 14 medium, 3 low-medium), of which 18 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.02.01.01 The modern statutory framework dates from the Pension Protection Act of 2006 (fact; low; ceiling low)
-  - DAF-02.02.01.02 In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research (observation; low; ceiling medium)
-  - DAF-02.02.02.01 Contributions track market conditions and tax-law changes (observation; medium; ceiling medium-high)
-  - DAF-02.02.02.02 Part of reported growth is the same dollars circulating between sponsors (inference; medium; ceiling high)
-  - DAF-02.02.02.03 From 2026 the non-itemiser deduction excludes gifts to DAFs (fact; medium; ceiling high)
-  - DAF-02.02.02.04 A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type (fact; medium; ceiling medium-high)
+  - DAF-02.02.01.01 The modern statutory framework dates from the Pension Protection Act of 2006 (fact; low; ceiling low; governing R-MIS-006)
+  - DAF-02.02.01.02 In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research (observation; low; ceiling medium; governing R-MIS-178-F04)
+  - DAF-02.02.02.01 Contributions track market conditions and tax-law changes (observation; medium; ceiling medium-high; governing R-MIS-188-F07)
+  - DAF-02.02.02.02 Part of reported growth is the same dollars circulating between sponsors (inference; medium; ceiling high; governing R-MIS-123-F01)
+  - DAF-02.02.02.03 From 2026 the non-itemiser deduction excludes gifts to DAFs (fact; medium; ceiling high; governing R-MIS-119-F07)
+  - DAF-02.02.02.04 A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type (fact; medium; ceiling medium-high; governing R-ROOT-038-F02)
 - **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed)
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -213,12 +213,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-203 [research/mission-2026-11-14/queue-batch34-pass-through-channels.md](../../research/mission-2026-11-14/queue-batch34-pass-through-channels.md) (1 trace rows)
 - **Approved evidence:** 76 trace rows over 65 documents (34 high, 28 medium-high, 13 medium, 1 low-medium), of which 38 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.03.01.01 The roles are separable and are bought separately by large sponsors (observation; medium-high; ceiling medium-high)
-  - DAF-02.03.01.02 The brand a donor sees is often not the sponsor of record (observation; medium-high; ceiling medium-high)
-  - DAF-02.03.02.01 Segment membership changes the meaning of account, payout and cost figures (observation; medium-high; ceiling medium-high)
-  - DAF-02.03.02.02 Segment definitions differ between analyses in the research and must be fixed once (observation; medium-high; ceiling medium-high)
-  - DAF-02.03.03.01 Whether a vendor appears in a sponsor's return is the filer's choice (observation; medium-high; ceiling high)
-  - DAF-02.03.03.02 Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost (observation; medium-high; ceiling high)
+  - DAF-02.03.01.01 The roles are separable and are bought separately by large sponsors (observation; medium-high; ceiling medium-high; governing R-MIS-238-F06)
+  - DAF-02.03.01.02 The brand a donor sees is often not the sponsor of record (observation; medium-high; ceiling medium-high; governing R-MIS-331-F01)
+  - DAF-02.03.02.01 Segment membership changes the meaning of account, payout and cost figures (observation; medium-high; ceiling medium-high; governing R-MIS-214-F02)
+  - DAF-02.03.02.02 Segment definitions differ between analyses in the research and must be fixed once (observation; medium-high; ceiling medium-high; governing R-MIS-127-F12)
+  - DAF-02.03.03.01 Whether a vendor appears in a sponsor's return is the filer's choice (observation; medium-high; ceiling high; governing R-MIS-230-F04)
+  - DAF-02.03.03.02 Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost (observation; medium-high; ceiling high; governing R-MIS-125-F01)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** EXH-001 The nine roles and who fills them (ready-with-caveats)
@@ -255,14 +255,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-257 [research/mission-2026-11-14/validation-wave19-report.md](../../research/mission-2026-11-14/validation-wave19-report.md) (3 trace rows)
 - **Approved evidence:** 111 trace rows over 63 documents (49 high, 43 medium-high, 17 medium, 1 low), of which 28 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.04.01.01 A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation (fact; medium-high; ceiling medium)
-  - DAF-02.04.01.02 Intake is pooled receipt followed by attribution to a fund (observation; medium-high; ceiling medium)
-  - DAF-02.04.02.01 Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions (estimate; medium-high; ceiling high)
-  - DAF-02.04.02.02 Transfers are large and lumpy, and a single filing line can conceal many transfers (observation; medium-high; ceiling high)
-  - DAF-02.04.02.03 Private foundations pay material sums into DAF sponsors (observation; medium-high; ceiling medium)
-  - DAF-02.04.03.01 Net grants are diffuse across recipients, with education the largest sector (observation; medium-high; ceiling high)
-  - DAF-02.04.03.02 A small share goes abroad directly (observation; medium-high; ceiling high)
-- **Contradictory evidence:** [CON-005](../evidence/contradictory-evidence.md#CON-005) Fidelity Charitable grant to Johns Hopkins, FY2024 (open); [CON-018](../evidence/contradictory-evidence.md#CON-018) Inter-sponsor transfers by community foundations (disclosed)
+  - DAF-02.04.01.01 A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation (fact; medium-high; ceiling medium; governing R-ROOT-038-F02)
+  - DAF-02.04.01.02 Intake is pooled receipt followed by attribution to a fund (observation; medium-high; ceiling medium; governing R-FIS-003-F01)
+  - DAF-02.04.02.01 Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions (estimate; medium-high; ceiling high; governing R-MIS-202-F01)
+  - DAF-02.04.02.02 Transfers are large and lumpy, and a single filing line can conceal many transfers (observation; medium-high; ceiling high; governing R-MIS-236-F03)
+  - DAF-02.04.02.03 Private foundations pay material sums into DAF sponsors (observation; medium-high; ceiling medium; governing R-MIS-071-F01)
+  - DAF-02.04.03.01 Net grants are diffuse across recipients, with education the largest sector (observation; medium-high; ceiling high; governing R-MIS-123-F03)
+  - DAF-02.04.03.02 A small share goes abroad directly (observation; medium-high; ceiling high; governing R-MIS-106-F01)
+- **Contradictory evidence:** [CON-005](../evidence/contradictory-evidence.md#CON-005) Fidelity Charitable grant to Johns Hopkins, FY2024 (disclosed); [CON-018](../evidence/contradictory-evidence.md#CON-018) Inter-sponsor transfers by community foundations (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
 - **Required exhibits:** EXH-002 How a dollar moves, and where it circulates (ready-with-caveats)
 - **Acceptance criteria:**
@@ -298,17 +298,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-214 [research/mission-2026-11-14/queue-batch38-data-followups.md](../../research/mission-2026-11-14/queue-batch38-data-followups.md) (4 trace rows)
 - **Approved evidence:** 209 trace rows over 92 documents (99 high, 76 medium-high, 32 medium), of which 38 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.05.01.01 Sponsor counts depend on which Form 990 field is used (fact; high; ceiling high)
-  - DAF-02.05.01.02 The DAFRC dataset contains imputations and coding choices that have been corrected in the research (fact; high; ceiling high)
-  - DAF-02.05.01.03 Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced (observation; medium; ceiling medium)
-  - DAF-02.05.02.01 A small number of micro-account processors hold most reported accounts and a negligible share of assets (fact; high; ceiling high)
-  - DAF-02.05.02.02 Corrected counts range from about 3.3 million to under 1 million depending on what is excluded (estimate; high; ceiling high)
-  - DAF-02.05.03.01 Corrected FY2024 assets are about $323bn against a published $328bn (fact; high; ceiling high)
-  - DAF-02.05.03.02 Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction (estimate; high; ceiling high)
-  - DAF-02.05.03.03 One large self-reported filer is unaudited and excluded from market totals (fact; high; ceiling high)
-  - DAF-02.05.04.01 The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely (fact; high; ceiling high)
-  - DAF-02.05.04.02 In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate (industry-claim; medium; ceiling medium)
-  - DAF-02.05.04.03 Every payout figure in this report is stated with its definition, numerator, denominator and year (observation; high; ceiling medium-high)
+  - DAF-02.05.01.01 Sponsor counts depend on which Form 990 field is used (fact; high; ceiling high; governing R-MIS-132-F09)
+  - DAF-02.05.01.02 The DAFRC dataset contains imputations and coding choices that have been corrected in the research (fact; high; ceiling high; governing R-MIS-332-F06)
+  - DAF-02.05.01.03 Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced (observation; medium; ceiling medium; governing R-ROOT-052-F02)
+  - DAF-02.05.02.01 A small number of micro-account processors hold most reported accounts and a negligible share of assets (fact; high; ceiling high; governing R-MIS-242-F03)
+  - DAF-02.05.02.02 Corrected counts range from about 3.3 million to under 1 million depending on what is excluded (estimate; high; ceiling high; governing R-MIS-206-F02)
+  - DAF-02.05.03.01 Corrected FY2024 assets are about $323bn against a published $328bn (fact; high; ceiling high; governing R-MIS-132-F01)
+  - DAF-02.05.03.02 Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction (estimate; high; ceiling high; governing R-MIS-202-F02)
+  - DAF-02.05.03.03 One large self-reported filer is unaudited and excluded from market totals (fact; high; ceiling high; governing R-MIS-243-F10)
+  - DAF-02.05.04.01 The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely (fact; high; ceiling high; governing R-MIS-214-F01)
+  - DAF-02.05.04.02 In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate (industry-claim; medium; ceiling medium; governing R-MIS-096-F01)
+  - DAF-02.05.04.03 Every payout figure in this report is stated with its definition, numerator, denominator and year (observation; high; ceiling medium-high; governing R-MIS-263-F07)
 - **Contradictory evidence:** [CON-001](../evidence/contradictory-evidence.md#CON-001) FY2024 payout rate (resolved); [CON-002](../evidence/contradictory-evidence.md#CON-002) Number of DAF accounts (resolved); [CON-026](../evidence/contradictory-evidence.md#CON-026) Gross FY2024 DAF grants (disclosed); [CON-036](../evidence/contradictory-evidence.md#CON-036) Account growth rate and the account basis it belongs to (resolved); [CON-037](../evidence/contradictory-evidence.md#CON-037) Mean account balance (disclosed)
 - **Dependencies:** none
 - **Required exhibits:** EXH-003 Accounts: three counts of the same market (ready); EXH-004 Three payout rates (ready); EXH-005 Market totals, published against corrected and netted (ready)
@@ -346,10 +346,10 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-301 [research/mission-2026-11-14/validation-wave41b-report.md](../../research/mission-2026-11-14/validation-wave41b-report.md) (1 trace rows)
 - **Approved evidence:** 32 trace rows over 26 documents (10 high, 18 medium-high, 4 medium), of which 6 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.01.01.01 On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors (observation; high; ceiling high)
-  - DAF-03.01.01.02 Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors (estimate; high; ceiling medium)
-  - DAF-03.01.02.01 FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns (fact; medium; ceiling high)
-  - DAF-03.01.03.01 Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows (estimate; medium; ceiling low)
+  - DAF-03.01.01.01 On a consistent FY2021 to FY2024 basis, corrected totals differ from the published series; the FY2024 mean balance per account is $97,680 on all corrected accounts, $124,808 on the ongoing-advisory basis and $410,174 excluding two workplace-giving sponsors (observation; high; ceiling high; governing R-MIS-209-F02)
+  - DAF-03.01.01.02 Netted grant growth was 15.0% in FY2024 against 21.2% gross, but higher than gross in FY2023; corrected account growth FY2021 to FY2024 is 20.6% a year on all accounts, 32.1% on the ongoing-advisory basis and 9.7% excluding two workplace-giving sponsors (estimate; high; ceiling medium; governing R-MIS-202-F02)
+  - DAF-03.01.02.01 FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns (fact; medium; ceiling high; governing R-MIS-111-F08)
+  - DAF-03.01.03.01 Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, un-netted figures add about 1.6 to 2.1 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows (estimate; medium; ceiling low; governing R-MIS-265-F04)
 - **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed); [CON-026](../evidence/contradictory-evidence.md#CON-026) Gross FY2024 DAF grants (disclosed); [CON-029](../evidence/contradictory-evidence.md#CON-029) Share of assets held by the three in-house national sponsors (resolved)
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05)
 - **Required exhibits:** EXH-005 Market totals, published against corrected and netted (ready); EXH-007 FY2025 filings: filed and pending (needs-research)
@@ -386,11 +386,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-304 [research/mission-2026-11-14/validation-wave42b-report.md](../../research/mission-2026-11-14/validation-wave42b-report.md) (1 trace rows)
 - **Approved evidence:** 52 trace rows over 29 documents (16 high, 20 medium-high, 15 medium, 1 low), of which 11 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.02.01.01 The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed (observation; medium-high; ceiling high)
-  - DAF-03.02.01.02 The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4% (observation; medium-high; ceiling medium)
-  - DAF-03.02.02.01 On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024 (observation; medium-high; ceiling medium)
-  - DAF-03.02.02.02 The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5% (observation; medium-high; ceiling high)
-  - DAF-03.02.03.01 Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators (inference; low-medium; ceiling medium-high)
+  - DAF-03.02.01.01 The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed (observation; medium-high; ceiling high; governing R-MIS-111-F02)
+  - DAF-03.02.01.02 The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4% (observation; medium-high; ceiling medium; governing R-MIS-156-F04)
+  - DAF-03.02.02.01 On the published panel, asset concentration rose and grant concentration fell over FY2021 to FY2024 (observation; medium-high; ceiling medium; governing R-MIS-111-F04)
+  - DAF-03.02.02.02 The Herfindahl index is about 830 on the published FY2024 panel, low by antitrust convention, despite a three-sponsor share of 45.5% (observation; medium-high; ceiling high; governing R-MIS-178-F03)
+  - DAF-03.02.03.01 Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators (inference; low-medium; ceiling medium-high; governing R-MIS-331-F02)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.01](../../report/outline/parts/DAF-03.md#DAF-03.01)
 - **Required exhibits:** EXH-006 League table and concentration (ready)
@@ -427,17 +427,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-327 [research/mission-2026-11-14/validation-wave6-report.md](../../research/mission-2026-11-14/validation-wave6-report.md) (2 trace rows)
 - **Approved evidence:** 111 trace rows over 84 documents (45 high, 34 medium-high, 30 medium, 2 low-medium), of which 48 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.03.01.01 Affiliated nationals report few or no employees and pay affiliates for services (fact; medium-high; ceiling high)
-  - DAF-03.03.01.02 Their growth is tied to adviser distribution (observation; medium-high; ceiling medium-high)
-  - DAF-03.03.02.01 Independent nationals act as sponsor of record for many branded programmes (fact; medium-high; ceiling medium-high)
-  - DAF-03.03.02.02 NPT is the main net receiver of inter-sponsor transfers (observation; medium-high; ceiling medium-high)
-  - DAF-03.03.03.01 Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors (observation; medium-high; ceiling high)
-  - DAF-03.03.03.02 The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand (observation; medium-high; ceiling medium)
-  - DAF-03.03.04.01 Faith-based sponsors show distinct platform choices and ownership links to vendors (observation; medium; ceiling high)
-  - DAF-03.03.04.02 Jewish federations and communal funds, and university- and hospital-hosted programmes, appear in the data but were not researched as segments: nine faith federations in one tabulation have a median of about $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total (observation; low; ceiling medium)
-  - DAF-03.03.05.01 Five pass-through charities tied to giving-software platforms made about $4.3bn of FY2024 DAF grants on filed returns; three are affiliated with the platform owner, two are vendor-customer links, and one of those has been controlled by an unrelated nonprofit since 2024 (observation; medium-high; ceiling high)
-  - DAF-03.03.05.02 Their accounts are numerous and near-empty (fact; high; ceiling high)
-- **Contradictory evidence:** [CON-006](../evidence/contradictory-evidence.md#CON-006) Sponsor of record of the UBS programme (open); [CON-024](../evidence/contradictory-evidence.md#CON-024) Count of community foundations (open)
+  - DAF-03.03.01.01 Affiliated nationals report few or no employees and pay affiliates for services (fact; medium-high; ceiling high; governing R-MIS-125-F01)
+  - DAF-03.03.01.02 Their growth is tied to adviser distribution (observation; medium-high; ceiling medium-high; governing R-MIS-127-F08)
+  - DAF-03.03.02.01 Independent nationals act as sponsor of record for many branded programmes (fact; medium-high; ceiling medium-high; governing R-MIS-331-F01)
+  - DAF-03.03.02.02 NPT is the main net receiver of inter-sponsor transfers (observation; medium-high; ceiling medium-high; governing R-MIS-199-F09)
+  - DAF-03.03.03.01 Among 96 of the 100 largest community foundations the median keeps 83.1% of all grant dollars in-state (65.3% pooled); on DAF grant dollars only, community foundations keep 60.0% (median 71.2%) against 7.6% for national sponsors (observation; medium-high; ceiling high; governing R-MIS-050-F01)
+  - DAF-03.03.03.02 The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand (observation; medium-high; ceiling medium; governing R-MIS-112-F05)
+  - DAF-03.03.04.01 Faith-based sponsors show distinct platform choices and ownership links to vendors (observation; medium; ceiling high; governing R-MIS-198-F06)
+  - DAF-03.03.04.02 Jewish federations and communal funds, and university- and hospital-hosted programmes, appear in the data but were not researched as segments: nine faith federations in one tabulation have a median of about $647m and 1,045 accounts; 134 university and hospital sponsors hold 2,882 accounts in total (observation; low; ceiling medium; governing R-COM-015-F06)
+  - DAF-03.03.05.01 Five pass-through charities tied to giving-software platforms made about $4.3bn of FY2024 DAF grants on filed returns; three are affiliated with the platform owner, two are vendor-customer links, and one of those has been controlled by an unrelated nonprofit since 2024 (observation; medium-high; ceiling high; governing R-MIS-198-F05)
+  - DAF-03.03.05.02 Their accounts are numerous and near-empty (fact; high; ceiling high; governing R-MIS-085-F10)
+- **Contradictory evidence:** [CON-006](../evidence/contradictory-evidence.md#CON-006) Sponsor of record of the UBS programme (disclosed); [CON-024](../evidence/contradictory-evidence.md#CON-024) Count of community foundations (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -473,11 +473,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (1 trace rows)
 - **Approved evidence:** 55 trace rows over 31 documents (13 high, 9 medium-high, 21 medium, 8 low-medium, 3 low), of which 8 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.04.01.01 About four in five sponsors hold under $50m and together under 3% of assets (observation; high; ceiling high)
-  - DAF-03.04.01.02 In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more (observation; high; ceiling medium)
-  - DAF-03.04.02.01 Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m (estimate; low-medium; ceiling high)
-  - DAF-03.04.02.02 Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule (estimate; low-medium; ceiling medium)
-  - DAF-03.04.02.03 Median tail payout is lower than top-50 payout (observation; medium; ceiling high)
+  - DAF-03.04.01.01 About four in five sponsors hold under $50m and together under 3% of assets (observation; high; ceiling high; governing R-MIS-112-F01)
+  - DAF-03.04.01.02 In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more (observation; high; ceiling medium; governing R-CAC-018-F01)
+  - DAF-03.04.02.01 Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m (estimate; low-medium; ceiling high; governing R-MIS-057-F03)
+  - DAF-03.04.02.02 Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81; whether the tail loses money on DAFs depends on the allocation rule (estimate; low-medium; ceiling medium; governing R-MIS-070-F02)
+  - DAF-03.04.02.03 Median tail payout is lower than top-50 payout (observation; medium; ceiling high; governing R-MIS-112-F06)
 - **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed)
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
 - **Required exhibits:** EXH-008 The long tail against the top fifty (ready)
@@ -514,15 +514,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-157 [research/mission-2026-11-14/gap19-second-source-pass.md](../../research/mission-2026-11-14/gap19-second-source-pass.md) (4 trace rows)
 - **Approved evidence:** 228 trace rows over 114 documents (25 high, 60 medium-high, 125 medium, 11 low-medium, 6 low), of which 58 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.05.01.01 The vendor market splits between full administration for national programmes and portal or ledger software for community foundations (observation; medium-high; ceiling high)
-  - DAF-03.05.01.02 By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal (observation; medium-high; ceiling high)
-  - DAF-03.05.01.03 Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021 (observation; medium-high; ceiling medium)
-  - DAF-03.05.02.01 Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60% (estimate; medium; ceiling high)
-  - DAF-03.05.02.02 The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it (observation; medium; ceiling high)
-  - DAF-03.05.02.03 Vendor scale claims are mutually inconsistent and lack a denominator (industry-claim; medium; ceiling medium-high)
-  - DAF-03.05.03.01 Tenants of one portal product run another vendor's ledger in almost every case where the ledger can be identified (observation; medium-high; ceiling medium)
-  - DAF-03.05.03.02 The ledger is unknown for most portal-layer assets (observation; medium-high; ceiling medium-high)
-  - DAF-03.05.04.01 Checkout, processor and charity-data vendors form a separate layer with different owners and incentives (observation; medium; ceiling medium-high)
+  - DAF-03.05.01.01 The vendor market splits between full administration for national programmes and portal or ledger software for community foundations (observation; medium-high; ceiling high; governing R-MIS-085-F04)
+  - DAF-03.05.01.02 By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal (observation; medium-high; ceiling high; governing R-MIS-218-F02)
+  - DAF-03.05.01.03 Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021 (observation; medium-high; ceiling medium; governing R-MIS-225-F01)
+  - DAF-03.05.02.01 Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60% (estimate; medium; ceiling high; governing R-MIS-245-F04)
+  - DAF-03.05.02.02 The largest single relationship, 12.8% of FY2024 assets, rests on DNS records, a login redirect, published JavaScript and a status page; no document from that sponsor names the vendor and its return shows no payment to it (observation; medium; ceiling high; governing R-MIS-229-F01)
+  - DAF-03.05.02.03 Vendor scale claims are mutually inconsistent and lack a denominator (industry-claim; medium; ceiling medium-high; governing R-ROOT-070-F04)
+  - DAF-03.05.03.01 Tenants of one portal product run another vendor's ledger in almost every case where the ledger can be identified (observation; medium-high; ceiling medium; governing R-MIS-194-F07)
+  - DAF-03.05.03.02 The ledger is unknown for most portal-layer assets (observation; medium-high; ceiling medium-high; governing R-MIS-225-F05)
+  - DAF-03.05.04.01 Checkout, processor and charity-data vendors form a separate layer with different owners and incentives (observation; medium; ceiling medium-high; governing R-CAD-008-F01)
 - **Contradictory evidence:** [CON-003](../evidence/contradictory-evidence.md#CON-003) Largest administrator's share of DAF assets (disclosed); [CON-011](../evidence/contradictory-evidence.md#CON-011) Foundant client count (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
 - **Required exhibits:** EXH-009 Largest administrator: claimed against evidenced share (ready-with-caveats); EXH-010 Community-foundation portals and ledgers (ready-with-caveats)
@@ -560,15 +560,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-198 [research/mission-2026-11-14/queue-batch33-market-structure.md](../../research/mission-2026-11-14/queue-batch33-market-structure.md) (2 trace rows)
 - **Approved evidence:** 110 trace rows over 60 documents (50 high, 39 medium-high, 17 medium, 2 low-medium, 2 low), of which 28 are independent supporting documents (2 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.06.01.01 One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024 (fact; medium-high; ceiling medium-high)
-  - DAF-03.06.01.02 Another vendor's owner could not be confirmed from the public documents read (observation; medium-high; ceiling medium)
-  - DAF-03.06.01.03 Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence (inference; medium; ceiling medium-high)
-  - DAF-03.06.02.01 Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed (observation; medium; ceiling medium-high)
-  - DAF-03.06.02.02 Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced (inference; low-medium; ceiling medium)
-  - DAF-03.06.02.03 Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt (observation; medium; ceiling medium-high)
-  - DAF-03.06.03.01 A related sponsor passes nearly all individual-fundholder administrative fees to its administrator (fact; medium-high; ceiling high)
-  - DAF-03.06.03.02 Payments named in sponsors' returns put the largest vendor's revenue at $45m or more in tax year 2024, from 18 sponsors, with 85.8% from three relationships; contractors outside a sponsor's top five or paid under $100,000 are not reportable (observation; medium-high; ceiling high)
-- **Contradictory evidence:** [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (open)
+  - DAF-03.06.01.01 One platform vendor is 99% owned by a sponsor that competes with its customers (Schedule R, 2020 to 2024); the owner's Form 990-T books partnership losses from it of $0.5m in 2023 and $2.7m in 2024 (fact; medium-high; ceiling medium-high; governing R-MIS-223-F01)
+  - DAF-03.06.01.02 Another vendor's owner could not be confirmed from the public documents read (observation; medium-high; ceiling medium; governing R-MIS-225-F06)
+  - DAF-03.06.01.03 Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence (inference; medium; ceiling medium-high; governing R-MIS-166-F02)
+  - DAF-03.06.02.01 Lenders' filings show a payment-in-kind tranche added to one vendor's 2027 facility in 2023 and marks below par in 2022 to 2023; that facility was repaid in 2025, and a 2032 facility in the same name is most likely its refinancing, but the borrower is not confirmed (observation; medium; ceiling medium-high; governing R-MIS-232-F02)
+  - DAF-03.06.02.02 Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced (inference; low-medium; ceiling medium; governing R-MIS-223-F08)
+  - DAF-03.06.02.03 Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt (observation; medium; ceiling medium-high; governing R-MIS-232-F04)
+  - DAF-03.06.03.01 A related sponsor passes nearly all individual-fundholder administrative fees to its administrator (fact; medium-high; ceiling high; governing R-ROOT-005-F02)
+  - DAF-03.06.03.02 Payments named in sponsors' returns put the largest vendor's revenue at $45m or more in tax year 2024, from 18 sponsors, with 85.8% from three relationships; contractors outside a sponsor's top five or paid under $100,000 are not reportable (observation; medium-high; ceiling high; governing R-MIS-212-F01)
+- **Contradictory evidence:** [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (resolved)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required exhibits:** EXH-042 Who owns the platforms (ready-with-caveats)
 - **Acceptance criteria:**
@@ -604,20 +604,20 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-196 [research/mission-2026-11-14/queue-batch32-filing-reconciliations.md](../../research/mission-2026-11-14/queue-batch32-filing-reconciliations.md) (3 trace rows)
 - **Approved evidence:** 185 trace rows over 100 documents (35 high, 54 medium-high, 74 medium, 17 low-medium, 5 low), of which 42 are independent supporting documents (4 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.07.01.01 Tracked entrants show no documented shutdown, with several of unknown status (observation; medium; ceiling medium-high)
-  - DAF-03.07.01.02 One fintech sponsor's return books a $653,137 platform fee with no payee named and lists no contractor over $100,000; its Schedule O says management is delegated to a foundation-services firm that compensates its president (observation; medium; ceiling high)
-  - DAF-03.07.01.03 Much apparent sponsor entry is a data-coverage effect (observation; medium; ceiling medium)
-  - DAF-03.07.02.01 Estimates of the annual sponsor exit rate run from about 0.2% to about 1.5% by count depending on the test; about 0.9% is the central corrected figure (estimate; medium-high; ceiling high)
-  - DAF-03.07.02.02 The largest recorded exit: a sponsor with seven accounts transferred $1.32bn to other sponsors in 2022; its public-support ratio for that year was 13%; it then filed as a private foundation and dissolved; it gave no public reason (observation; medium-high; ceiling medium-high)
-  - DAF-03.07.02.03 Balances moved to other sponsors on exit (fact; medium-high; ceiling high)
-  - DAF-03.07.03.01 Portal switching is concentrated among community and faith foundations and mostly toward one vendor; ledger moves go to general-purpose platforms (fact; medium; ceiling medium-high)
-  - DAF-03.07.03.02 In 2023 to 2026, 1 of 26 national, faith or affinity sponsors on the largest vendor's platform left it; one independent national moved onto it in 2026; one adviser programme changed sponsor and platform; one top-three national has an unobserved ledger change in progress; none changed staffed administrator (observation; medium; ceiling medium-high)
-  - DAF-03.07.03.03 Most switch records state no reason (observation; medium; ceiling medium-high)
-  - DAF-03.07.04.01 Distribution and fee-sharing arrangements, not technology, are the binding barrier (hypothesis; low-medium; ceiling medium-high)
-  - DAF-03.07.04.02 Migration cost and audit continuity bind self-administered sponsors (hypothesis; low-medium; ceiling medium-high)
-  - DAF-03.07.04.03 Those who feel operating pain often do not control the purchase (observation; low-medium; ceiling medium)
-  - DAF-03.07.04.04 On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants (hypothesis; low; ceiling medium)
-- **Contradictory evidence:** [CON-004](../evidence/contradictory-evidence.md#CON-004) Sponsor exit rate (disclosed); [CON-023](../evidence/contradictory-evidence.md#CON-023) Charityvest payments to a vendor (open)
+  - DAF-03.07.01.01 Tracked entrants show no documented shutdown, with several of unknown status (observation; medium; ceiling medium-high; governing R-MIS-158-F01)
+  - DAF-03.07.01.02 One fintech sponsor's return books a $653,137 platform fee with no payee named and lists no contractor over $100,000; its Schedule O says management is delegated to a foundation-services firm that compensates its president (observation; medium; ceiling high; governing R-ROOT-074-F01)
+  - DAF-03.07.01.03 Much apparent sponsor entry is a data-coverage effect (observation; medium; ceiling medium; governing R-MIS-244-F07)
+  - DAF-03.07.02.01 Estimates of the annual sponsor exit rate run from about 0.2% to about 1.5% by count depending on the test; about 0.9% is the central corrected figure (estimate; medium-high; ceiling high; governing R-MIS-199-F03)
+  - DAF-03.07.02.02 The largest recorded exit: a sponsor with seven accounts transferred $1.32bn to other sponsors in 2022; its public-support ratio for that year was 13%; it then filed as a private foundation and dissolved; it gave no public reason (observation; medium-high; ceiling medium-high; governing R-MIS-203-F07)
+  - DAF-03.07.02.03 Balances moved to other sponsors on exit (fact; medium-high; ceiling high; governing R-MIS-244-F04)
+  - DAF-03.07.03.01 Portal switching is concentrated among community and faith foundations and mostly toward one vendor; ledger moves go to general-purpose platforms (fact; medium; ceiling medium-high; governing R-CDP-030-F06)
+  - DAF-03.07.03.02 In 2023 to 2026, 1 of 26 national, faith or affinity sponsors on the largest vendor's platform left it; one independent national moved onto it in 2026; one adviser programme changed sponsor and platform; one top-three national has an unobserved ledger change in progress; none changed staffed administrator (observation; medium; ceiling medium-high; governing R-CDP-008-F01)
+  - DAF-03.07.03.03 Most switch records state no reason (observation; medium; ceiling medium-high; governing R-CDP-008-F04)
+  - DAF-03.07.04.01 Distribution and fee-sharing arrangements, not technology, are the binding barrier (hypothesis; low-medium; ceiling medium-high; governing R-CDP-012-F01)
+  - DAF-03.07.04.02 Migration cost and audit continuity bind self-administered sponsors (hypothesis; low-medium; ceiling medium-high; governing R-CAD-011-F06)
+  - DAF-03.07.04.03 Those who feel operating pain often do not control the purchase (observation; low-medium; ceiling medium; governing R-CDP-008-F05)
+  - DAF-03.07.04.04 On contract-cycle reasoning in a model built for the commissioning party, few sponsors would reconsider their platform in any one year; incumbents would be expected to answer with renewal concessions; acquisition is the observed exit for DAF-technology entrants (hypothesis; low; ceiling medium; governing R-CAC-014-F09)
+- **Contradictory evidence:** [CON-004](../evidence/contradictory-evidence.md#CON-004) Sponsor exit rate (disclosed); [CON-023](../evidence/contradictory-evidence.md#CON-023) Charityvest payments to a vendor (disclosed)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required exhibits:** EXH-011 Platform switches 2015-2026 (ready-with-caveats); EXH-012 Sponsor exits and their recorded reasons (ready-with-caveats)
 - **Acceptance criteria:**
@@ -653,12 +653,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-151 [research/mission-2026-11-14/gap19-complaints-with-denominators.md](../../research/mission-2026-11-14/gap19-complaints-with-denominators.md) (2 trace rows)
 - **Approved evidence:** 68 trace rows over 48 documents (13 high, 12 medium-high, 34 medium, 6 low-medium, 3 low), of which 26 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.08`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-03.08.01.01 Adviser channels add providers rather than replace them (observation; medium; ceiling medium-high)
-  - DAF-03.08.01.02 Some sponsors' returns list wealth firms among their five highest-paid contractors, at between about $1m and $12m a year; the returns do not say whether this pays for investment advice on adviser-managed accounts or for anything else (fact; medium; ceiling medium-high)
-  - DAF-03.08.02.01 Of 57 tracked product announcements from 2021 to 2026, 25 could be confirmed as delivered from public pages, 14 in part, 16 showed no public evidence yet and 2 were contradicted; missing evidence is not non-delivery (observation; medium; ceiling medium-high)
-  - DAF-03.08.02.02 Much of the donor-feature matrix could not be assessed from public sources (observation; medium; ceiling medium)
-  - DAF-03.08.03.01 Rankings from complaint data flip with the denominator chosen (observation; medium-high; ceiling medium)
-  - DAF-03.08.03.02 No binding service standard was found in the sponsor documents read; a few sponsors publish indicative turnaround times (observation; medium-high; ceiling medium-high)
+  - DAF-03.08.01.01 Adviser channels add providers rather than replace them (observation; medium; ceiling medium-high; governing R-CDP-008-F03)
+  - DAF-03.08.01.02 Some sponsors' returns list wealth firms among their five highest-paid contractors, at between about $1m and $12m a year; the returns do not say whether this pays for investment advice on adviser-managed accounts or for anything else (fact; medium; ceiling medium-high; governing R-MIS-143-F04)
+  - DAF-03.08.02.01 Of 57 tracked product announcements from 2021 to 2026, 25 could be confirmed as delivered from public pages, 14 in part, 16 showed no public evidence yet and 2 were contradicted; missing evidence is not non-delivery (observation; medium; ceiling medium-high; governing R-MIS-154-F03)
+  - DAF-03.08.02.02 Much of the donor-feature matrix could not be assessed from public sources (observation; medium; ceiling medium; governing R-MIS-103-F05)
+  - DAF-03.08.03.01 Rankings from complaint data flip with the denominator chosen (observation; medium-high; ceiling medium; governing R-MIS-144-F04)
+  - DAF-03.08.03.02 No binding service standard was found in the sponsor documents read; a few sponsors publish indicative turnaround times (observation; medium-high; ceiling medium-high; governing R-MIS-231-F03)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03), [DAF-09.02](../../report/outline/parts/DAF-09.md#DAF-09.02)
 - **Required exhibits:** EXH-013 Announced against delivered (ready)
@@ -695,10 +695,10 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-088 [research/mission-2026-11-14/competitive-history-timelines.md](../../research/mission-2026-11-14/competitive-history-timelines.md) (1 trace rows)
 - **Approved evidence:** 52 trace rows over 46 documents (9 high, 24 medium-high, 18 medium, 1 low-medium), of which 31 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.01.01.01 Published minimums and opening terms vary by sponsor segment (fact; low-medium; ceiling high)
-  - DAF-04.01.01.02 Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys (industry-claim; low-medium; ceiling medium-high)
-  - DAF-04.01.02.01 A financial firm cannot itself be a sponsoring organisation: it forms an affiliated public charity or uses a partner sponsor; sub-scale wealth firms mostly take the partner route under their own brand (observation; medium; ceiling medium-high)
-  - DAF-04.01.02.02 Published template contracts show what a programme sponsor commits to (observation; medium; ceiling medium-high)
+  - DAF-04.01.01.01 Published minimums and opening terms vary by sponsor segment (fact; low-medium; ceiling high; governing R-MIS-098-F06)
+  - DAF-04.01.01.02 Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys (industry-claim; low-medium; ceiling medium-high; governing R-MIS-201-F08)
+  - DAF-04.01.02.01 A financial firm cannot itself be a sponsoring organisation: it forms an affiliated public charity or uses a partner sponsor; sub-scale wealth firms mostly take the partner route under their own brand (observation; medium; ceiling medium-high; governing R-CAC-006-F01)
+  - DAF-04.01.02.02 Published template contracts show what a programme sponsor commits to (observation; medium; ceiling medium-high; governing R-ROOT-062-F01)
   - DAF-04.01.02.03 Published terms of sponsor-of-record programmes (fees, minimums, adviser-fee policy, donor-data default, export and transfer-out) have not been compared side by side; half the top twenty sponsors' terms were not read (observation; gap; ceiling gap)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
@@ -736,16 +736,16 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (2 trace rows)
 - **Approved evidence:** 67 trace rows over 44 documents (18 high, 14 medium-high, 27 medium, 6 low-medium, 2 low), of which 20 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.02.01.01 Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts (observation; medium; ceiling medium-high)
-  - DAF-04.02.01.02 No intake exception or straight-through rate was found in any sponsor document read; four vendor or sponsor documents describe structured bulk intake (two ledger vendors' file imports, two bulk securities uploads; two known only from search snippets); none was found at a national sponsor (observation; medium; ceiling medium-high)
-  - DAF-04.02.01.03 On the research's reading, the time-critical December task is dating and accepting contributions, which fixes the donor's deduction year, not paying grants: 57% of contributions arrive in the fourth quarter against 32% of grants in the compiler's voluntary sample (inference; low-medium; ceiling medium)
-  - DAF-04.02.01.04 Sanctions rules reach contributions as well as grants: blocking and reject reports are due within ten business days, with an annual report and ten-year records; how sponsors screen donors and handle a blocked contribution was not researched (inference; low-medium; ceiling medium)
-  - DAF-04.02.02.01 Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams (observation; low-medium; ceiling medium-high)
-  - DAF-04.02.02.02 No public API documentation was found for any real-estate, private-equity or other illiquid-asset processor read; one crypto-asset processor's API is reported in press as used by partners but has no public reference and was not inspected (observation; low-medium; ceiling medium)
-  - DAF-04.02.02.03 The legal constraints on holding contributed business interests (excess business holdings, unrelated business income on pass-through interests) and the appraisal and Form 8283 and 8282 duties are not researched; the repository's own gap analysis lists them among its weakest areas (observation; gap; ceiling medium)
-  - DAF-04.02.02.04 How sponsors accept, appraise and liquidate complex assets, the indemnity and liquidation terms they require, and who bears the cost are known only from published pages describing intermediaries, manual pre-approval and appraisal (observation; gap; ceiling medium)
-  - DAF-04.02.03.01 Section 170(f)(18) requires specific acknowledgment wording on exclusive legal control (fact; medium-high; ceiling medium-high)
-- **Contradictory evidence:** [CON-032](../evidence/contradictory-evidence.md#CON-032) Number of intake workflows catalogued (open)
+  - DAF-04.02.01.01 Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts (observation; medium; ceiling medium-high; governing R-FIS-003-F01)
+  - DAF-04.02.01.02 No intake exception or straight-through rate was found in any sponsor document read; four vendor or sponsor documents describe structured bulk intake (two ledger vendors' file imports, two bulk securities uploads; two known only from search snippets); none was found at a national sponsor (observation; medium; ceiling medium-high; governing R-FIS-003-F05)
+  - DAF-04.02.01.03 On the research's reading, the time-critical December task is dating and accepting contributions, which fixes the donor's deduction year, not paying grants: 57% of contributions arrive in the fourth quarter against 32% of grants in the compiler's voluntary sample (inference; low-medium; ceiling medium; governing R-COM-050-F08)
+  - DAF-04.02.01.04 Sanctions rules reach contributions as well as grants: blocking and reject reports are due within ten business days, with an annual report and ten-year records; how sponsors screen donors and handle a blocked contribution was not researched (inference; low-medium; ceiling medium; governing R-ZBE-007-F03)
+  - DAF-04.02.02.01 Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams (observation; low-medium; ceiling medium-high; governing R-MIS-114-F01)
+  - DAF-04.02.02.02 No public API documentation was found for any real-estate, private-equity or other illiquid-asset processor read; one crypto-asset processor's API is reported in press as used by partners but has no public reference and was not inspected (observation; low-medium; ceiling medium; governing R-AIN-037-F03)
+  - DAF-04.02.02.03 The legal constraints on holding contributed business interests (excess business holdings, unrelated business income on pass-through interests) and the appraisal and Form 8283 and 8282 duties are not researched; the repository's own gap analysis lists them among its weakest areas (observation; gap; ceiling medium; governing R-EDU-002-F01)
+  - DAF-04.02.02.04 How sponsors accept, appraise and liquidate complex assets, the indemnity and liquidation terms they require, and who bears the cost are known only from published pages describing intermediaries, manual pre-approval and appraisal (observation; gap; ceiling medium; governing R-EDU-001-F02)
+  - DAF-04.02.03.01 Section 170(f)(18) requires specific acknowledgment wording on exclusive legal control (fact; medium-high; ceiling medium-high; governing R-ZBE-033-F01)
+- **Contradictory evidence:** [CON-032](../evidence/contradictory-evidence.md#CON-032) Number of intake workflows catalogued (resolved)
 - **Dependencies:** [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -781,14 +781,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-ROOT-011 [research/batch-2b-ren-tifin-chariot-charity-vetting-infrastructure-2026-11-12.md](../../research/batch-2b-ren-tifin-chariot-charity-vetting-infrastructure-2026-11-12.md) (2 trace rows)
 - **Approved evidence:** 62 trace rows over 33 documents (16 high, 21 medium-high, 21 medium, 4 low-medium), of which 16 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.03.01.01 In-fund and wrap fees sit outside the sponsor's expense statement (fact; medium; ceiling high)
-  - DAF-04.03.01.02 One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above (inference; low-medium; ceiling medium)
-  - DAF-04.03.01.03 Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme (observation; medium; ceiling medium)
-  - DAF-04.03.01.04 How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched (observation; gap; ceiling medium)
-  - DAF-04.03.02.01 At the largest sponsor nearly half of investments are adviser-managed and the share is rising (fact; medium-high; ceiling medium-high)
-  - DAF-04.03.02.02 At another large sponsor the share is known only within a wide bound (estimate; medium-high; ceiling medium-high)
-  - DAF-04.03.02.03 Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock (observation; medium-high; ceiling medium)
-  - DAF-04.03.03.01 Impact pools exist at a minority of sponsors with heterogeneous terms (observation; low-medium; ceiling high)
+  - DAF-04.03.01.01 In-fund and wrap fees sit outside the sponsor's expense statement (fact; medium; ceiling high; governing R-ROOT-009-F01)
+  - DAF-04.03.01.02 One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above (inference; low-medium; ceiling medium; governing R-MIS-110-F03)
+  - DAF-04.03.01.03 Six of the top twenty sponsors publish pool returns against benchmarks; this is a floor, re-checked within the research programme (observation; medium; ceiling medium; governing R-MIS-110-F01)
+  - DAF-04.03.01.04 How contributed securities are liquidated, how often pools are valued, and trading cut-offs, which together set the earliest date a grant can be paid, are not researched (observation; gap; ceiling medium; governing R-EDU-001-F02)
+  - DAF-04.03.02.01 At the largest sponsor nearly half of investments are adviser-managed and the share is rising (fact; medium-high; ceiling medium-high; governing R-MIS-211-F05)
+  - DAF-04.03.02.02 At another large sponsor the share is known only within a wide bound (estimate; medium-high; ceiling medium-high; governing R-MIS-143-F02)
+  - DAF-04.03.02.03 Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock (observation; medium-high; ceiling medium; governing R-ROOT-011-F02)
+  - DAF-04.03.03.01 Impact pools exist at a minority of sponsors with heterogeneous terms (observation; low-medium; ceiling high; governing R-MIS-123-F06)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** EXH-038 Adviser-managed share of the largest sponsor's investments (ready)
@@ -825,20 +825,20 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-121 [research/mission-2026-11-14/direction-recipient-compliance-screen.md](../../research/mission-2026-11-14/direction-recipient-compliance-screen.md) (4 trace rows)
 - **Approved evidence:** 188 trace rows over 99 documents (15 high, 60 medium-high, 93 medium, 12 low-medium, 8 low), of which 44 are independent supporting documents (6 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.04.01.01 Approval combines eligibility checks, policy checks and release controls, described in a staged workflow (observation; medium; ceiling medium-high)
-  - DAF-04.04.01.02 Approval cadence is published by few sponsors and stated inconsistently by one (observation; medium; ceiling medium-high)
-  - DAF-04.04.01.03 Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts (inference; medium; ceiling medium)
-  - DAF-04.04.02.01 No rule read requires periodic re-review of a previously approved recipient: on the research's desk reading, reliance turns on published status at the time of each grant; how sponsors actually re-check recipients is unmeasured (inference; low-medium; ceiling high)
-  - DAF-04.04.02.02 On a desk reading by the commissioning programme, no statute, regulation or guidance read requires two-person release, independent reconciliation or per-grant human sign-off, and none expressly permits automated approval; these controls bind in practice until an auditor accepts an alternative, which is untested (inference; low-medium; ceiling medium-high)
-  - DAF-04.04.02.03 On the same desk reading, sixteen commonly assumed requirements do not apply to a sponsor; twelve questions were deferred to counsel, and whether bank anti-money-laundering programme rules reach a standalone sponsor was not established (inference; low-medium; ceiling medium-high)
-  - DAF-04.04.02.04 Grants to supporting organisations need a judgement the public files do not settle: the statute excludes disqualified supporting organisations from the safe harbour and imposes expenditure responsibility; donor certification is practice drawn from notices and proposed rules, and the duty stays with the sponsor (inference; low-medium; ceiling medium)
-  - DAF-04.04.02.05 Foreign and non-charity grantees need an equivalency determination or expenditure responsibility: 41 of 70 top-50 sponsor-years with foreign grants describe one or both, covering 94.7% of foreign dollars; material counts of non-equivalent recipients appear at one community foundation, not at nationals (observation; medium; ceiling high)
-  - DAF-04.04.02.06 More-than-incidental donor benefit (tickets, pledges, split gifts) is judged grant by grant and is not seen by the recipient-based review screen; on pledges, 5 of the top 15 sponsors bar binding pledges, 2 follow the 2017 notice and 8 are unknown (observation; low-medium; ceiling medium)
-  - DAF-04.04.03.01 On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000 (estimate; medium; ceiling medium-high)
-  - DAF-04.04.03.02 This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases (observation; medium; ceiling high)
-  - DAF-04.04.03.03 Identity defects, not eligibility law, drive most of the non-routine volume (observation; medium; ceiling high)
-  - DAF-04.04.04.01 Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared (observation; medium-high; ceiling medium-high)
-  - DAF-04.04.04.02 If every determination were reusable across sponsors, a shared record would avoid at most 51% of first-time recipient reviews among 48 top-50 sponsors, and 10% if sponsors join in random order; whether one sponsor may rely on another's determination is unverified and the saving per reuse is unmeasured (estimate; low-medium; ceiling medium-high)
+  - DAF-04.04.01.01 Approval combines eligibility checks, policy checks and release controls, described in a staged workflow (observation; medium; ceiling medium-high; governing R-ROOT-010-F01)
+  - DAF-04.04.01.02 Approval cadence is published by few sponsors and stated inconsistently by one (observation; medium; ceiling medium-high; governing R-ROOT-066-F01)
+  - DAF-04.04.01.03 Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts (inference; medium; ceiling medium; governing R-ROOT-025-F02)
+  - DAF-04.04.02.01 No rule read requires periodic re-review of a previously approved recipient: on the research's desk reading, reliance turns on published status at the time of each grant; how sponsors actually re-check recipients is unmeasured (inference; low-medium; ceiling high; governing R-CAC-033-F03)
+  - DAF-04.04.02.02 On a desk reading by the commissioning programme, no statute, regulation or guidance read requires two-person release, independent reconciliation or per-grant human sign-off, and none expressly permits automated approval; these controls bind in practice until an auditor accepts an alternative, which is untested (inference; low-medium; ceiling medium-high; governing R-ZBE-033-F03)
+  - DAF-04.04.02.03 On the same desk reading, sixteen commonly assumed requirements do not apply to a sponsor; twelve questions were deferred to counsel, and whether bank anti-money-laundering programme rules reach a standalone sponsor was not established (inference; low-medium; ceiling medium-high; governing R-AIN-043-F04)
+  - DAF-04.04.02.04 Grants to supporting organisations need a judgement the public files do not settle: the statute excludes disqualified supporting organisations from the safe harbour and imposes expenditure responsibility; donor certification is practice drawn from notices and proposed rules, and the duty stays with the sponsor (inference; low-medium; ceiling medium; governing R-CAC-011-F06)
+  - DAF-04.04.02.05 Foreign and non-charity grantees need an equivalency determination or expenditure responsibility: 41 of 70 top-50 sponsor-years with foreign grants describe one or both, covering 94.7% of foreign dollars; material counts of non-equivalent recipients appear at one community foundation, not at nationals (observation; medium; ceiling high; governing R-MIS-106-F05)
+  - DAF-04.04.02.06 More-than-incidental donor benefit (tickets, pledges, split gifts) is judged grant by grant and is not seen by the recipient-based review screen; on pledges, 5 of the top 15 sponsors bar binding pledges, 2 follow the 2017 notice and 8 are unknown (observation; low-medium; ceiling medium; governing R-MIS-044-F03)
+  - DAF-04.04.03.01 On top-50 filings about 8% of Schedule I recipient lines and 12% of dollars go to recipient types that plausibly need non-routine review (25% and 20% on a broad definition); converted to grants the proxy is about 3% to 9%; lines cover only recipients paid over $5,000 (estimate; medium; ceiling medium-high; governing R-MIS-140-F05)
+  - DAF-04.04.03.02 This is a screen of recipients, not an observation of review; no routing or handling time was found in any sponsor document read, and the screen does not see donor-benefit cases (observation; medium; ceiling high; governing R-MIS-153-F06)
+  - DAF-04.04.03.03 Identity defects, not eligibility law, drive most of the non-routine volume (observation; medium; ceiling high; governing R-MIS-134-F07)
+  - DAF-04.04.04.01 Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared (observation; medium-high; ceiling medium-high; governing R-AIN-096-F01)
+  - DAF-04.04.04.02 If every determination were reusable across sponsors, a shared record would avoid at most 51% of first-time recipient reviews among 48 top-50 sponsors, and 10% if sponsors join in random order; whether one sponsor may rely on another's determination is unverified and the saving per reuse is unmeasured (estimate; low-medium; ceiling medium-high; governing R-AIN-096-F03)
 - **Contradictory evidence:** [CON-017](../evidence/contradictory-evidence.md#CON-017) Share of grants needing non-routine review (disclosed); [CON-022](../evidence/contradictory-evidence.md#CON-022) Is the 180-day re-verification cycle an industry practice? (resolved); [CON-034](../evidence/contradictory-evidence.md#CON-034) Whether anti-money-laundering programme rules apply to a standalone sponsor (disclosed); [CON-046](../evidence/contradictory-evidence.md#CON-046) Share of grants needing non-routine review: second rate in use (disclosed)
 - **Dependencies:** [DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01)
 - **Required exhibits:** EXH-014 Review-need screen by category (ready-with-caveats)
@@ -876,20 +876,20 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (3 trace rows)
 - **Approved evidence:** 139 trace rows over 74 documents (27 high, 34 medium-high, 63 medium, 9 low-medium, 6 low), of which 33 are independent supporting documents (5 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.05.01.01 The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists (industry-claim; medium; ceiling medium-high)
-  - DAF-04.05.01.02 Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable (observation; medium; ceiling medium-high)
-  - DAF-04.05.01.03 The announced move to electronic-only payment at the largest sponsor is not in force (observation; medium-high; ceiling medium-high)
-  - DAF-04.05.01.04 Community foundations holding a large block of DAF assets document cheque payment (observation; medium-high; ceiling medium)
-  - DAF-04.05.01.05 A small number of providers supply electronic grant payment to sponsors (observation; medium-high; ceiling medium-high)
-  - DAF-04.05.02.01 No binding or measured timing commitment was found in the sponsor documents read; several sponsors publish indicative turnaround times (observation; low-medium; ceiling medium-high)
-  - DAF-04.05.02.02 Measured timing data are published by the seller of a competing rail (industry-claim; low-medium; ceiling medium-high)
-  - DAF-04.05.03.01 Where a rule is published the grant returns to the donor's fund after about 90 days (fact; medium; ceiling medium-high)
-  - DAF-04.05.03.02 No escheat treatment was found in the sponsor documents read (observation; medium; ceiling medium-high)
-  - DAF-04.05.03.03 Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists (estimate; medium; ceiling medium)
-  - DAF-04.05.04.01 On the research's reading, not counsel's, no legal deadline requires a grant to be paid by 31 December; what is time-critical at year-end is dating completed gifts and accepting contributions (inference; low-medium; ceiling low-medium)
-  - DAF-04.05.04.02 Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage (observation; low-medium; ceiling low)
-  - DAF-04.05.04.03 In one model built for the commissioning party, moving December grant execution into January is the largest staffing lever (about 29% of peak specialist staff at 100,000 accounts); acceptance is untested, the delay falls on recipients, and a second model does not list it (estimate; low; ceiling medium)
-- **Contradictory evidence:** [CON-008](../evidence/contradictory-evidence.md#CON-008) Vanguard Charitable FY2024 grant count (open); [CON-009](../evidence/contradictory-evidence.md#CON-009) Is electronic-only grant payment in force at the largest sponsor? (resolved)
+  - DAF-04.05.01.01 The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists (industry-claim; medium; ceiling medium-high; governing R-MIS-231-F02)
+  - DAF-04.05.01.02 Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable (observation; medium; ceiling medium-high; governing R-MIS-236-F08)
+  - DAF-04.05.01.03 The announced move to electronic-only payment at the largest sponsor is not in force (observation; medium-high; ceiling medium-high; governing R-MIS-222-F01)
+  - DAF-04.05.01.04 Community foundations holding a large block of DAF assets document cheque payment (observation; medium-high; ceiling medium; governing R-MIS-221-F05)
+  - DAF-04.05.01.05 A small number of providers supply electronic grant payment to sponsors (observation; medium-high; ceiling medium-high; governing R-MIS-023-F07)
+  - DAF-04.05.02.01 No binding or measured timing commitment was found in the sponsor documents read; several sponsors publish indicative turnaround times (observation; low-medium; ceiling medium-high; governing R-MIS-209-F08)
+  - DAF-04.05.02.02 Measured timing data are published by the seller of a competing rail (industry-claim; low-medium; ceiling medium-high; governing R-MIS-231-F04)
+  - DAF-04.05.03.01 Where a rule is published the grant returns to the donor's fund after about 90 days (fact; medium; ceiling medium-high; governing R-MIS-200-F01)
+  - DAF-04.05.03.02 No escheat treatment was found in the sponsor documents read (observation; medium; ceiling medium-high; governing R-MIS-200-F02)
+  - DAF-04.05.03.03 Among the 29 of 200 sponsors that disclose them, voided and refunded grants are a median 0.3% of grant dollars per return (interquartile range 0.1% to 1.1%; up to 4.6% excluding accrual reversals); no count-based rate exists (estimate; medium; ceiling medium; governing R-MIS-186-F04)
+  - DAF-04.05.04.01 On the research's reading, not counsel's, no legal deadline requires a grant to be paid by 31 December; what is time-critical at year-end is dating completed gifts and accepting contributions (inference; low-medium; ceiling low-medium; governing R-COM-050-F08)
+  - DAF-04.05.04.02 Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage (observation; low-medium; ceiling low; governing R-MIS-096-F03)
+  - DAF-04.05.04.03 In one model built for the commissioning party, moving December grant execution into January is the largest staffing lever (about 29% of peak specialist staff at 100,000 accounts); acceptance is untested, the delay falls on recipients, and a second model does not list it (estimate; low; ceiling medium; governing R-AIN-097-F07)
+- **Contradictory evidence:** [CON-008](../evidence/contradictory-evidence.md#CON-008) Vanguard Charitable FY2024 grant count (resolved); [CON-009](../evidence/contradictory-evidence.md#CON-009) Is electronic-only grant payment in force at the largest sponsor? (resolved)
 - **Dependencies:** [DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08), [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
 - **Required exhibits:** EXH-015 Grant payment rules by sponsor (ready-with-caveats)
 - **Acceptance criteria:**
@@ -925,12 +925,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-042 [research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md](../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md) (2 trace rows)
 - **Approved evidence:** 118 trace rows over 87 documents (49 high, 32 medium-high, 28 medium, 5 low-medium, 3 low), of which 44 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.06.01.01 Fund accounting requires reconciling pooled cash and investments to individual fund balances (observation; low-medium; ceiling medium-high)
-  - DAF-04.06.01.02 General ledgers at many large community foundations could not be identified from public sources (observation; low-medium; ceiling medium)
-  - DAF-04.06.02.01 Attachment-only Schedule I filings hid about $1.8bn to $2.6bn of grants from machine reading in FY2024, depending on which sponsors are included, and about $1.4bn in FY2023 (observation; medium-high; ceiling medium-high)
-  - DAF-04.06.02.02 Some filings fail their own roll-forward or contain apparent filer errors (fact; medium-high; ceiling high)
-  - DAF-04.06.03.01 No published audit notes were found for several large sponsors (observation; medium; ceiling medium-high)
-  - DAF-04.06.03.02 Audit expectations shape controls more than statute does (observation; medium; ceiling medium)
+  - DAF-04.06.01.01 Fund accounting requires reconciling pooled cash and investments to individual fund balances (observation; low-medium; ceiling medium-high; governing R-ROOT-066-F02)
+  - DAF-04.06.01.02 General ledgers at many large community foundations could not be identified from public sources (observation; low-medium; ceiling medium; governing R-MIS-225-F05)
+  - DAF-04.06.02.01 Attachment-only Schedule I filings hid about $1.8bn to $2.6bn of grants from machine reading in FY2024, depending on which sponsors are included, and about $1.4bn in FY2023 (observation; medium-high; ceiling medium-high; governing R-MIS-031-F08)
+  - DAF-04.06.02.02 Some filings fail their own roll-forward or contain apparent filer errors (fact; medium-high; ceiling high; governing R-MIS-058-F01)
+  - DAF-04.06.03.01 No published audit notes were found for several large sponsors (observation; medium; ceiling medium-high; governing R-MIS-026-F08)
+  - DAF-04.06.03.02 Audit expectations shape controls more than statute does (observation; medium; ceiling medium; governing R-ZBE-007-F02)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -967,11 +967,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-251 [research/mission-2026-11-14/validation-wave13-report.md](../../research/mission-2026-11-14/validation-wave13-report.md) (1 trace rows)
 - **Approved evidence:** 40 trace rows over 22 documents (6 high, 5 medium-high, 20 medium, 6 low-medium, 3 low), of which 9 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.07.01.01 Recorded failures stem from deterministic data plumbing and third-party vendors (observation; medium; ceiling medium-high)
-  - DAF-04.07.01.02 Grant delay is the largest category in the complaint records collected (33 of 169); the concentration of recent records on five processors reflects a search targeted at those processors (observation; medium; ceiling medium)
-  - DAF-04.07.01.03 Most complaint records concern fixable service matters, but the most serious are structural (observation; medium; ceiling medium)
-  - DAF-04.07.02.01 Published service levels are rare in the sponsor documents read (observation; low-medium; ceiling medium-high)
-  - DAF-04.07.02.02 Automated accessibility scans find defects on sponsor sites; results are reported as counts by segment, not by named site, and an automated scan does not establish non-compliance (observation; low-medium; ceiling medium)
+  - DAF-04.07.01.01 Recorded failures stem from deterministic data plumbing and third-party vendors (observation; medium; ceiling medium-high; governing R-MIS-118-F07)
+  - DAF-04.07.01.02 Grant delay is the largest category in the complaint records collected (33 of 169); the concentration of recent records on five processors reflects a search targeted at those processors (observation; medium; ceiling medium; governing R-MIS-151-F04)
+  - DAF-04.07.01.03 Most complaint records concern fixable service matters, but the most serious are structural (observation; medium; ceiling medium; governing R-MIS-095-F03)
+  - DAF-04.07.02.01 Published service levels are rare in the sponsor documents read (observation; low-medium; ceiling medium-high; governing R-MIS-124-F03)
+  - DAF-04.07.02.02 Automated accessibility scans find defects on sponsor sites; results are reported as counts by segment, not by named site, and an automated scan does not establish non-compliance (observation; low-medium; ceiling medium; governing R-MIS-124-F02)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08), [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05)
 - **Required exhibits:** none
@@ -1008,10 +1008,10 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-ROOT-048 [research/migration-runbook-2026.md](../../research/migration-runbook-2026.md) (1 trace rows)
 - **Approved evidence:** 52 trace rows over 36 documents (4 high, 27 medium-high, 17 medium, 3 low-medium, 1 low), of which 22 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.08`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-04.08.01.01 All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed (observation; medium-high; ceiling medium-high)
-  - DAF-04.08.01.02 History carried over is negotiated and sometimes truncated to a few years (fact; medium-high; ceiling medium-high)
-  - DAF-04.08.02.01 Public template terms give short post-termination access and paid export (fact; medium; ceiling medium-high)
-  - DAF-04.08.02.02 Incumbents deliver deep history when paid to (observation; medium; ceiling medium-high)
+  - DAF-04.08.01.01 All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed (observation; medium-high; ceiling medium-high; governing R-CAD-011-F03)
+  - DAF-04.08.01.02 History carried over is negotiated and sometimes truncated to a few years (fact; medium-high; ceiling medium-high; governing R-CAD-011-F04)
+  - DAF-04.08.02.01 Public template terms give short post-termination access and paid export (fact; medium; ceiling medium-high; governing R-CDP-030-F05)
+  - DAF-04.08.02.02 Incumbents deliver deep history when paid to (observation; medium; ceiling medium-high; governing R-CDP-007-F04)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07)
 - **Required exhibits:** EXH-016 Cutovers: freeze, history and exit terms (ready-with-caveats)
@@ -1048,14 +1048,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-082 [research/mission-2026-11-14/b51-03-grant-size-distribution.md](../../research/mission-2026-11-14/b51-03-grant-size-distribution.md) (5 trace rows)
 - **Approved evidence:** 156 trace rows over 52 documents (41 high, 66 medium-high, 44 medium, 5 low-medium), of which 17 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.01.01.01 Education leads; sector-share trends differ by sponsor panel and period and are stated with both (observation; medium-high; ceiling high)
-  - DAF-05.01.01.02 Recipient concentration is falling (observation; medium-high; ceiling medium)
-  - DAF-05.01.01.03 Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000 (fact; medium-high; ceiling medium-high)
-  - DAF-05.01.01.04 Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants (observation; medium-high; ceiling medium)
-  - DAF-05.01.02.01 Five states receive half of dollars (observation; medium-high; ceiling medium)
-  - DAF-05.01.02.02 Community foundations keep most dollars in-state on both median and pooled measures (observation; medium-high; ceiling high)
-  - DAF-05.01.03.01 In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower (estimate; medium; ceiling medium-high)
-  - DAF-05.01.03.02 Higher recipient-side figures come from a payments vendor's study (industry-claim; medium; ceiling medium-high)
+  - DAF-05.01.01.01 Education leads; sector-share trends differ by sponsor panel and period and are stated with both (observation; medium-high; ceiling high; governing R-MIS-123-F02)
+  - DAF-05.01.01.02 Recipient concentration is falling (observation; medium-high; ceiling medium; governing R-MIS-081-F01)
+  - DAF-05.01.01.03 Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000 (fact; medium-high; ceiling medium-high; governing R-MIS-082-F01)
+  - DAF-05.01.01.04 Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants (observation; medium-high; ceiling medium; governing R-MIS-122-F01)
+  - DAF-05.01.02.01 Five states receive half of dollars (observation; medium-high; ceiling medium; governing R-MIS-108-F01)
+  - DAF-05.01.02.02 Community foundations keep most dollars in-state on both median and pooled measures (observation; medium-high; ceiling high; governing R-MIS-050-F06)
+  - DAF-05.01.03.01 In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower (estimate; medium; ceiling medium-high; governing R-MIS-032-F01)
+  - DAF-05.01.03.02 Higher recipient-side figures come from a payments vendor's study (industry-claim; medium; ceiling medium-high; governing R-MIS-030-F05)
 - **Contradictory evidence:** [CON-012](../evidence/contradictory-evidence.md#CON-012) DAF share at recipients: vendor study against filings (disclosed); [CON-020](../evidence/contradictory-evidence.md#CON-020) Do DAF grants over-index to political causes? (disclosed)
 - **Dependencies:** [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04), [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
 - **Required exhibits:** EXH-017 Where net grants go by sector (ready-with-caveats); EXH-018 DAF share of recipient revenue (ready-with-caveats)
@@ -1081,7 +1081,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-035 [research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md](../../research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md) (11 trace rows)
   - R-MIS-055 [research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md](../../research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md) (10 trace rows)
   - R-CAC-012 [research/competitive-advantage-creation/11-continuous-charity-intelligence.md](../../research/competitive-advantage-creation/11-continuous-charity-intelligence.md) (9 trace rows)
-  - R-CAD-005 [research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md](../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md) (8 trace rows)
+  - R-CAD-005 [research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md](../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md) (9 trace rows)
   - R-MIS-037 [research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md](../../research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md) (8 trace rows)
   - R-ZBE-032 [research/zero-based-operational-economics/data/evidence/beneficium-public-data-notes.md](../../research/zero-based-operational-economics/data/evidence/beneficium-public-data-notes.md) (7 trace rows)
   - R-MIS-036 [research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md](../../research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md) (7 trace rows)
@@ -1090,22 +1090,22 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAD-006 [research/competitive-advantage/charity-network-and-onboarding/05-charity-registry-design.md](../../research/competitive-advantage/charity-network-and-onboarding/05-charity-registry-design.md) (6 trace rows)
   - R-MIS-121 [research/mission-2026-11-14/direction-recipient-compliance-screen.md](../../research/mission-2026-11-14/direction-recipient-compliance-screen.md) (6 trace rows)
   - R-MIS-099 [research/mission-2026-11-14/direction-charity-ratings-integrations.md](../../research/mission-2026-11-14/direction-charity-ratings-integrations.md) (6 trace rows)
-- **Approved evidence:** 196 trace rows over 64 documents (54 high, 73 medium-high, 56 medium, 13 low-medium), of which 41 are independent supporting documents (5 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 198 trace rows over 64 documents (56 high, 73 medium-high, 56 medium, 13 low-medium), of which 41 are independent supporting documents (5 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.02.01.01 No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list (observation; high; ceiling high)
-  - DAF-05.02.01.02 Status facts are public; control, equivalency and state registration are not (fact; high; ceiling high)
-  - DAF-05.02.01.03 Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not (observation; high; ceiling medium)
-  - DAF-05.02.02.01 Incumbent directories sit inside the same public universe of about two million records (fact; medium-high; ceiling medium-high)
-  - DAF-05.02.02.02 No candidate data asset creates a network effect; only an adopted standard would (inference; medium-high; ceiling medium-high)
-  - DAF-05.02.02.03 About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations (observation; medium-high; ceiling medium-high)
-  - DAF-05.02.02.04 No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits (observation; medium-high; ceiling medium)
-  - DAF-05.02.03.01 In the one month compared (June to July 2026), 405 of 236,750 changed records, 0.024% of all 501(c)(3) records, changed an eligibility-relevant field, about 90 of them adversely; one month is not a seasonal profile, and about 70% of revocations post in an August batch (observation; medium; ceiling medium-high)
-  - DAF-05.02.03.02 Grants to already-revoked recipients are a negligible share of dollars (observation; high; ceiling high)
-  - DAF-05.02.03.03 Revocation batches arrive in spikes (observation; high; ceiling high)
-  - DAF-05.02.04.01 Billions of dollars sit on lines with identifiers found in no IRS master file or left blank (observation; high; ceiling high)
-  - DAF-05.02.04.02 About a quarter of recipient names are hard to resolve deterministically (observation; high; ceiling medium-high)
-  - DAF-05.02.04.03 One in three 'recently ruled' grantees is not a new organisation (observation; high; ceiling medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-05.02.01.01 No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list (observation; high; ceiling high; governing R-CAD-005-F02)
+  - DAF-05.02.01.02 Status facts are public; control, equivalency and state registration are not (fact; high; ceiling high; governing R-CDP-003-F01)
+  - DAF-05.02.01.03 Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not (observation; high; ceiling medium; governing R-MIS-140-F06)
+  - DAF-05.02.02.01 Incumbent directories sit inside the same public universe of about two million records (fact; medium-high; ceiling medium-high; governing R-CAD-004-F01)
+  - DAF-05.02.02.02 No candidate data asset creates a network effect; only an adopted standard would (inference; medium-high; ceiling medium-high; governing R-CDP-014-F07)
+  - DAF-05.02.02.03 About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations (observation; medium-high; ceiling medium-high; governing R-MIS-037-F04)
+  - DAF-05.02.02.04 No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits (observation; medium-high; ceiling medium; governing R-MIS-055-F01)
+  - DAF-05.02.03.01 In the one month compared (June to July 2026), 405 of 236,750 changed records, 0.024% of all 501(c)(3) records, changed an eligibility-relevant field, about 90 of them adversely; one month is not a seasonal profile, and about 70% of revocations post in an August batch (observation; medium; ceiling high; governing R-CAD-007-F01)
+  - DAF-05.02.03.02 Grants to already-revoked recipients are a negligible share of dollars (observation; high; ceiling high; governing R-MIS-121-F01)
+  - DAF-05.02.03.03 Revocation batches arrive in spikes (observation; high; ceiling high; governing R-CAD-005-F04)
+  - DAF-05.02.04.01 Billions of dollars sit on lines with identifiers found in no IRS master file or left blank (observation; high; ceiling high; governing R-MIS-035-F01)
+  - DAF-05.02.04.02 About a quarter of recipient names are hard to resolve deterministically (observation; high; ceiling medium-high; governing R-AIN-060-F02)
+  - DAF-05.02.04.03 One in three 'recently ruled' grantees is not a new organisation (observation; high; ceiling medium; governing R-MIS-140-F03)
+- **Contradictory evidence:** [CON-033](../evidence/contradictory-evidence.md#CON-033) Whether a data provider's terms bar use of its data in AI systems (resolved)
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
 - **Required exhibits:** EXH-019 Charity data sources and what each lacks (ready); EXH-020 Identity defects on grant records (ready-with-caveats)
 - **Acceptance criteria:**
@@ -1141,13 +1141,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-278 [research/mission-2026-11-14/validation-wave34a-report.md](../../research/mission-2026-11-14/validation-wave34a-report.md) (3 trace rows)
 - **Approved evidence:** 122 trace rows over 54 documents (19 high, 46 medium-high, 52 medium, 4 low-medium, 1 low), of which 20 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.03.01.01 By assets, the documented default at the top 20 sponsors is full donor contact for 33.2%, name or fund name only for 17.2% and a required choice for 5.0%; for 44.6% no default could be documented, in part because terms were not read (observation; medium; ceiling medium-high)
-  - DAF-05.03.01.02 Vendor-run surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF; the vendors concerned sell donor-identification products (industry-claim; low-medium; ceiling medium)
-  - DAF-05.03.01.03 Fund-name-only remittance is a sponsor default, not a legal requirement (observation; medium; ceiling medium)
-  - DAF-05.03.01.04 Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered (fact; medium; ceiling medium)
-  - DAF-05.03.02.01 Anonymity does not carry end to end on the checkout rail (fact; medium; ceiling medium-high)
-  - DAF-05.03.03.01 No open multi-sponsor grant-request standard was found; the two public DAF grant interfaces use incompatible conventions for the same fields (observation; medium-high; ceiling medium-high)
-  - DAF-05.03.03.02 Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN (observation; medium-high; ceiling medium-high)
+  - DAF-05.03.01.01 By assets, the documented default at the top 20 sponsors is full donor contact for 33.2%, name or fund name only for 17.2% and a required choice for 5.0%; for 44.6% no default could be documented, in part because terms were not read (observation; medium; ceiling medium-high; governing R-MIS-062-F01)
+  - DAF-05.03.01.02 Vendor-run surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF; the vendors concerned sell donor-identification products (industry-claim; low-medium; ceiling medium; governing R-MIS-117-F03)
+  - DAF-05.03.01.03 Fund-name-only remittance is a sponsor default, not a legal requirement (observation; medium; ceiling medium; governing R-MIS-059-F02)
+  - DAF-05.03.01.04 Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered (fact; medium; ceiling medium; governing R-MIS-025-F02)
+  - DAF-05.03.02.01 Anonymity does not carry end to end on the checkout rail (fact; medium; ceiling medium-high; governing R-MIS-208-F01)
+  - DAF-05.03.03.01 No open multi-sponsor grant-request standard was found; the two public DAF grant interfaces use incompatible conventions for the same fields (observation; medium-high; ceiling medium-high; governing R-MIS-101-F01)
+  - DAF-05.03.03.02 Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN (observation; medium-high; ceiling medium-high; governing R-MIS-116-F01)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01)
 - **Required exhibits:** EXH-021 What reaches the charity, by rail (ready-with-caveats); EXH-022 DAF options on charities' donate pages (ready-with-caveats)
@@ -1182,18 +1182,18 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAD-008 [research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md) (2 trace rows)
   - R-MIS-117 [research/mission-2026-11-14/direction-nonprofit-side-experience.md](../../research/mission-2026-11-14/direction-nonprofit-side-experience.md) (2 trace rows)
   - R-MIS-213 [research/mission-2026-11-14/queue-batch38-closeout-checks.md](../../research/mission-2026-11-14/queue-batch38-closeout-checks.md) (2 trace rows)
-- **Approved evidence:** 88 trace rows over 53 documents (27 high, 24 medium-high, 33 medium, 4 low-medium), of which 28 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 89 trace rows over 53 documents (27 high, 24 medium-high, 33 medium, 5 low-medium), of which 28 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.04.01.01 The rail operates on donor credentials rather than sponsor APIs (fact; medium; ceiling medium-high)
-  - DAF-05.04.01.02 At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled (estimate; medium; ceiling medium-high)
-  - DAF-05.04.01.03 The vendor's fee-free usage share and electronic share are self-reported (industry-claim; medium; ceiling medium-high)
-  - DAF-05.04.02.01 Several top sponsors' terms bar credential sharing or automated access (observation; medium; ceiling medium-high)
-  - DAF-05.04.02.02 Loss falls on the donor everywhere checked, and the intermediary's liability is capped (fact; medium; ceiling medium-high)
-  - DAF-05.04.02.03 Two sponsors' agreements bar giving credentials to third-party grant services, while the checkout vendor's default flow passes donor credentials under a donor warranty of authority; whether credentials are still passed, a manual flow is used or a private agreement exists cannot be told from public evidence (inference; low-medium; ceiling medium-high)
-  - DAF-05.04.03.01 Processor delays follow written policy: thresholds, batching, long void windows and redirection (fact; medium-high; ceiling medium-high)
-  - DAF-05.04.03.02 Processors charge fees that sponsors do not (fact; medium-high; ceiling medium-high)
-  - DAF-05.04.03.03 In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors (inference; medium-high; ceiling medium)
-- **Contradictory evidence:** [CON-021](../evidence/contradictory-evidence.md#CON-021) Checkout vendor's handling of donor credentials (disclosed); [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (open)
+  - DAF-05.04.01.01 The rail operates on donor credentials rather than sponsor APIs (fact; medium; ceiling medium-high; governing R-MIS-231-F06)
+  - DAF-05.04.01.02 At default list prices the rail costs a charity about the same as card ($29 against $29.30 per $1,000), and more than card on the five platforms with a quantified comparison when the donor does not cover fees; a modelled all-in cost of about $32 rests on assumed staff time (estimate; medium; ceiling medium-high; governing R-MIS-181-F05)
+  - DAF-05.04.01.03 The vendor's fee-free usage share and electronic share are self-reported (industry-claim; medium; ceiling medium-high; governing R-MIS-213-F06)
+  - DAF-05.04.02.01 Several top sponsors' terms bar credential sharing or automated access (observation; medium; ceiling medium-high; governing R-MIS-201-F04)
+  - DAF-05.04.02.02 Loss falls on the donor everywhere checked, and the intermediary's liability is capped (fact; medium; ceiling medium-high; governing R-MIS-207-F01)
+  - DAF-05.04.02.03 Two sponsors' agreements bar giving credentials to third-party grant services, while the checkout vendor's default flow passes donor credentials under a donor warranty of authority; whether credentials are still passed, a manual flow is used or a private agreement exists cannot be told from public evidence (inference; low-medium; ceiling medium-high; governing R-MIS-182-F06)
+  - DAF-05.04.03.01 Processor delays follow written policy: thresholds, batching, long void windows and redirection (fact; medium-high; ceiling medium-high; governing R-MIS-145-F01)
+  - DAF-05.04.03.02 Processors charge fees that sponsors do not (fact; medium-high; ceiling medium-high; governing R-MIS-228-F01)
+  - DAF-05.04.03.03 In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors (inference; medium-high; ceiling medium; governing R-MIS-229-F08)
+- **Contradictory evidence:** [CON-021](../evidence/contradictory-evidence.md#CON-021) Checkout vendor's handling of donor credentials (disclosed)
 - **Dependencies:** [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05), [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03)
 - **Required exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (ready-with-caveats); EXH-024 Processor against sponsor disbursement rules (ready); EXH-025 Sponsor terms on credentials, automation and export (needs-research)
 - **Acceptance criteria:**
@@ -1229,15 +1229,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-285 [research/mission-2026-11-14/validation-wave36b-report.md](../../research/mission-2026-11-14/validation-wave36b-report.md) (3 trace rows)
 - **Approved evidence:** 129 trace rows over 64 documents (30 high, 47 medium-high, 45 medium, 6 low-medium, 1 low), of which 28 are independent supporting documents (2 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.05.01.01 Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced (estimate; medium; ceiling high)
-  - DAF-05.05.01.02 Sponsors' reported legal method and their filings do not always agree (observation; medium; ceiling medium)
-  - DAF-05.05.02.01 Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead (fact; medium-high; ceiling high)
-  - DAF-05.05.02.02 Projects are filed under host identifiers (observation; medium-high; ceiling medium-high)
-  - DAF-05.05.03.01 Fuzzy screening of 149,950 recipient names against the sanctions list produced 218 to 2,106 alerts depending on the threshold, of which one deterministic rule removes 81% to 84%; no alert was adjudicated and recall on transliterated names is untested (observation; medium; ceiling medium-high)
-  - DAF-05.05.03.02 No public sanctions penalty from 2021 to 2026 names a charity or donor platform; the search covered civil penalties in that window only and is not a base rate (observation; medium-high; ceiling medium-high)
-  - DAF-05.05.03.03 Screening against one sanctions list omits other free consolidated lists; whether those lists are legally relevant to grants is open (observation; low-medium; ceiling medium)
-  - DAF-05.05.03.04 The harm documented in the literature read is loss of banking access for nonprofits working abroad, in one 2017 bank survey; no evidence either way was found for DAF sponsors (observation; low; ceiling medium)
-- **Contradictory evidence:** [CON-007](../evidence/contradictory-evidence.md#CON-007) NPT foreign grants (open); [CON-033](../evidence/contradictory-evidence.md#CON-033) Whether a data provider's terms bar use of its data in AI systems (resolved)
+  - DAF-05.05.01.01 Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced (estimate; medium; ceiling high; governing R-MIS-018-F04)
+  - DAF-05.05.01.02 At one national sponsor the filed answer on grants to related organisations and the routing of some foreign grants through its disregarded UK entity do not obviously agree; the findings concern that sponsor only (observation; medium; ceiling medium; governing R-MIS-143-F06)
+  - DAF-05.05.02.01 Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead (fact; medium-high; ceiling high; governing R-MIS-035-F02)
+  - DAF-05.05.02.02 Projects are filed under host identifiers (observation; medium-high; ceiling medium-high; governing R-MIS-141-F01)
+  - DAF-05.05.03.01 Fuzzy screening of 149,950 recipient names against the sanctions list produced 218 to 2,106 alerts depending on the threshold, of which one deterministic rule removes 81% to 84%; no alert was adjudicated and recall on transliterated names is untested (observation; medium; ceiling medium-high; governing R-AIN-060-F04)
+  - DAF-05.05.03.02 No public sanctions penalty from 2021 to 2026 names a charity or donor platform; the search covered civil penalties in that window only and is not a base rate (observation; medium-high; ceiling medium-high; governing R-MIS-136-F06)
+  - DAF-05.05.03.03 Screening against one sanctions list omits other free consolidated lists; whether those lists are legally relevant to grants is open (observation; low-medium; ceiling medium; governing R-CDP-003-F03)
+  - DAF-05.05.03.04 The harm documented in the literature read is loss of banking access for nonprofits working abroad, in one 2017 bank survey; no evidence either way was found for DAF sponsors (observation; low; ceiling medium; governing R-AIN-061-F06)
+- **Contradictory evidence:** [CON-007](../evidence/contradictory-evidence.md#CON-007) NPT foreign grants (disclosed)
 - **Dependencies:** [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1273,11 +1273,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-AIN-097 [research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md](../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md) (1 trace rows)
 - **Approved evidence:** 54 trace rows over 30 documents (7 high, 16 medium-high, 22 medium, 5 low-medium, 4 low), of which 21 are independent supporting documents (2 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.06.01.01 Staff reconciliation time is the main recipient-side cost and is unmeasured (assumption; low-medium; ceiling medium)
-  - DAF-05.06.01.02 Cost per $1,000 received differs by rail (estimate; low-medium; ceiling medium)
-  - DAF-05.06.02.01 Enrolment to receive electronic payment is a real constraint on moving off cheques (observation; medium; ceiling medium-high)
-  - DAF-05.06.02.02 Some routes require a portal registration to be paid (observation; medium; ceiling medium-high)
-  - DAF-05.06.02.03 Sponsors and recipients apply inconsistent rules on pledges and donor benefits (observation; medium; ceiling medium-high)
+  - DAF-05.06.01.01 Staff reconciliation time is a recipient-side cost that no finding measures; that it is the main cost, ahead of fees, is an assumption (assumption; low-medium; ceiling medium; governing R-ROOT-032-F03)
+  - DAF-05.06.01.02 Cost per $1,000 received differs by rail (estimate; low-medium; ceiling medium; governing R-MIS-224-F06)
+  - DAF-05.06.02.01 Enrolment to receive electronic payment is a real constraint on moving off cheques (observation; medium; ceiling medium-high; governing R-MIS-228-F02)
+  - DAF-05.06.02.02 Some routes require a portal registration to be paid (observation; medium; ceiling medium-high; governing R-CAD-008-F03)
+  - DAF-05.06.02.03 Sponsors and recipients apply inconsistent rules on pledges and donor benefits (observation; medium; ceiling medium-high; governing R-MIS-044-F03)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
 - **Required exhibits:** none
@@ -1300,7 +1300,7 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07)
 - **Required reading (most-cited research for this chapter):**
-  - R-MIS-074 [research/mission-2026-11-14/b49-04-fraud-diversion-controls.md](../../research/mission-2026-11-14/b49-04-fraud-diversion-controls.md) (7 trace rows)
+  - R-MIS-074 [research/mission-2026-11-14/b49-04-fraud-diversion-controls.md](../../research/mission-2026-11-14/b49-04-fraud-diversion-controls.md) (8 trace rows)
   - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (7 trace rows)
   - R-MIS-233 [research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md](../../research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md) (4 trace rows)
   - R-MIS-210 [research/mission-2026-11-14/queue-batch37-controls-education.md](../../research/mission-2026-11-14/queue-batch37-controls-education.md) (3 trace rows)
@@ -1312,15 +1312,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (2 trace rows)
   - R-FIS-007 [research/file-ingestion-and-straight-through-processing/06-DELIVERY-MECHANISMS.md](../../research/file-ingestion-and-straight-through-processing/06-DELIVERY-MECHANISMS.md) (1 trace rows)
   - R-MIS-002 [research/mission-2026-11-14/FINAL-STATUS.md](../../research/mission-2026-11-14/FINAL-STATUS.md) (1 trace rows)
-- **Approved evidence:** 48 trace rows over 25 documents (13 high, 10 medium-high, 24 medium, 1 low-medium), of which 12 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 49 trace rows over 25 documents (13 high, 11 medium-high, 24 medium, 1 low-medium), of which 12 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-05.07.01.01 The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor (observation; low-medium; ceiling medium-high)
-  - DAF-05.07.01.02 Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector (observation; medium; ceiling medium-high)
-  - DAF-05.07.01.03 Cheque fraud is a large reported category across the banking system (fact; medium; ceiling medium-high)
-  - DAF-05.07.01.04 No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority (observation; medium; ceiling medium-high)
-  - DAF-05.07.02.01 A fundraising platform's bankruptcy, outside the DAF chain, left more than $29m scheduled as owed to about 3,200 nonprofits; the figure is press-reported from the creditor schedule, and no failed DAF administrator was verified (industry-claim; low-medium; ceiling medium-high)
-  - DAF-05.07.02.02 In adjacent fundraising and grantmaking, the largest recorded loss found came from an operator's insolvency with commingled funds, not from external fraud; neither kind of loss was found at a DAF sponsor (inference; low-medium; ceiling medium-high)
-  - DAF-05.07.03.01 From 2026, originators and their service providers must monitor for fraud under network rules (fact; medium-high; ceiling medium-high)
+  - DAF-05.07.01.01 The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor (observation; low-medium; ceiling medium-high; governing R-CAD-010-F01)
+  - DAF-05.07.01.02 Seven of 5,272 returns filed by 1,512 sponsors (FY2022 to FY2025) disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector (observation; medium; ceiling medium-high; governing R-MIS-233-F04)
+  - DAF-05.07.01.03 Cheque fraud is a large reported category across the banking system (fact; medium; ceiling medium-high; governing R-CAD-010-F03)
+  - DAF-05.07.01.04 No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; sponsor-published charity-side checks were found for two sponsors (29.8% of assets); absence of publication is not absence of control, and no verification method proves both account ownership and authority (observation; medium; ceiling medium-high; governing R-MIS-074-F03)
+  - DAF-05.07.02.01 A fundraising platform's bankruptcy, outside the DAF chain, left more than $29m scheduled as owed to about 3,200 nonprofits; the figure is press-reported from the creditor schedule, and no failed DAF administrator was verified (industry-claim; low-medium; ceiling medium-high; governing R-MIS-233-F08)
+  - DAF-05.07.02.02 In adjacent fundraising and grantmaking, the largest recorded loss found came from an operator's insolvency with commingled funds, not from external fraud; neither kind of loss was found at a DAF sponsor (inference; low-medium; ceiling medium-high; governing R-MIS-233-F09)
+  - DAF-05.07.03.01 From 2026, originators and their service providers must monitor for fraud under network rules (fact; medium-high; ceiling medium-high; governing R-CAD-008-F06)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05)
 - **Required exhibits:** none
@@ -1357,13 +1357,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-ROOT-005 [research/audited-revenue-and-client-cohorts-2026-11-11.md](../../research/audited-revenue-and-client-cohorts-2026-11-11.md) (2 trace rows)
 - **Approved evidence:** 91 trace rows over 69 documents (26 high, 29 medium-high, 33 medium, 3 low-medium), of which 36 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.01.01.01 Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals (observation; medium; ceiling medium-high)
-  - DAF-06.01.01.02 One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified (observation; medium; ceiling medium-high)
-  - DAF-06.01.02.01 Core-platform payments visible in returns ran from $118,000 to $498,000 a year at 18 sponsors (median $218,000); contracts under $100,000 are not reportable, so the lower bound is not a price floor (observation; medium-high; ceiling high)
-  - DAF-06.01.02.02 Community-foundation IT spend rises steeply with DAF assets; two published median series differ, most in the smallest band ($81 with blank returns counted as zero, $17,000 on positive values only), so the treatment of blank returns is stated with each figure (observation; medium-high; ceiling medium-high)
-  - DAF-06.01.03.01 No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates (observation; medium; ceiling high)
-  - DAF-06.01.03.02 The absence may indicate relationship selling or weak demand; the evidence cannot say which (inference; medium; ceiling medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-06.01.01.01 Large national and faith sponsors have built or bought their own platforms, and one affiliate-administered national programme runs on an administrator-built codebase; no finding traced here shows what smaller sponsors use (observation; medium; ceiling medium-high; governing R-CDP-008-F08)
+  - DAF-06.01.01.02 One vendor's platform family is documented at several branded national programmes; for the largest of them the evidence is hosting only, and whether the programmes share a codebase, ledger or operations is unverified (observation; medium; ceiling medium-high; governing R-MIS-184-F01)
+  - DAF-06.01.02.01 Core-platform payments visible in returns ran from $118,000 to $498,000 a year at 18 sponsors (median $218,000); contracts under $100,000 are not reportable, so the lower bound is not a price floor (observation; medium-high; ceiling high; governing R-MIS-213-F01)
+  - DAF-06.01.02.02 Community-foundation IT spend rises steeply with DAF assets; two published median series differ, most in the smallest band ($81 with blank returns counted as zero, $17,000 on positive values only), so the treatment of blank returns is stated with each figure (observation; medium-high; ceiling medium-high; governing R-MIS-243-F04)
+  - DAF-06.01.03.01 No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates (observation; medium; ceiling high; governing R-COM-047-F10)
+  - DAF-06.01.03.02 The absence may indicate relationship selling or weak demand; the evidence cannot say which (inference; medium; ceiling medium-high; governing R-COM-029-F07)
+- **Contradictory evidence:** [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (resolved)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required exhibits:** EXH-032 Cost and technology spend by sponsor size (ready-with-caveats)
 - **Acceptance criteria:**
@@ -1386,8 +1386,8 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Outline detail:** [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
 - **Required reading (most-cited research for this chapter):**
   - R-MIS-193 [research/mission-2026-11-14/queue-batch31-filings-feeds.md](../../research/mission-2026-11-14/queue-batch31-filings-feeds.md) (5 trace rows)
-  - R-AIN-037 [research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md](../../research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md) (5 trace rows)
   - R-MIS-220 [research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md](../../research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md) (4 trace rows)
+  - R-AIN-037 [research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md](../../research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md) (4 trace rows)
   - R-MIS-176 [research/mission-2026-11-14/quadrant-v11-rescore.md](../../research/mission-2026-11-14/quadrant-v11-rescore.md) (3 trace rows)
   - R-MIS-172 [research/mission-2026-11-14/quadrant-A3-A4-blind-rationale.md](../../research/mission-2026-11-14/quadrant-A3-A4-blind-rationale.md) (3 trace rows)
   - R-MIS-231 [research/mission-2026-11-14/queue-payment-rails-cluster.md](../../research/mission-2026-11-14/queue-payment-rails-cluster.md) (3 trace rows)
@@ -1397,16 +1397,16 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-207 [research/mission-2026-11-14/queue-batch36-agent-terms-controls.md](../../research/mission-2026-11-14/queue-batch36-agent-terms-controls.md) (3 trace rows)
   - R-MIS-205 [research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md](../../research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md) (3 trace rows)
   - R-MIS-195 [research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md](../../research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md) (2 trace rows)
-- **Approved evidence:** 79 trace rows over 45 documents (16 high, 30 medium-high, 31 medium, 1 low-medium), of which 18 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 78 trace rows over 45 documents (16 high, 30 medium-high, 31 medium, 1 low-medium), of which 18 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.02.01.01 The three large custodians publish no open API reference: documentation is gated to approved integrators, one custodian states that files and APIs exist behind agreements, and daily files are the documented path (observation; medium; ceiling medium-high)
-  - DAF-06.02.01.02 No sponsor was found named as live on the checkout vendor's provider API in the documents read (observation; medium; ceiling medium-high)
-  - DAF-06.02.01.03 One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none (observation; medium; ceiling medium)
-  - DAF-06.02.02.01 At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read (observation; medium; ceiling medium)
-  - DAF-06.02.02.02 No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read (observation; medium; ceiling medium-high)
-  - DAF-06.02.02.03 Contract bans can be overridden by order form (observation; medium; ceiling medium)
-  - DAF-06.02.03.01 At one digital sponsor, eight third-party wrappers expose its money-moving API and store the donor's key; its documentation describes no key scopes, expiry or spend limit; this is capability read from public documents, not observed use, and the sponsor built or endorses two of the routes (observation; medium; ceiling medium-high)
-  - DAF-06.02.03.02 One platform requires registered clients, showing scoped access is a design choice (observation; medium; ceiling medium-high)
+  - DAF-06.02.01.01 The three large custodians publish no open API reference: documentation is gated to approved integrators, one custodian states that files and APIs exist behind agreements, and daily files are the documented path (observation; medium; ceiling medium-high; governing R-AIN-037-F02)
+  - DAF-06.02.01.02 No sponsor was found named as live on the checkout vendor's provider API in the documents read (observation; medium; ceiling medium-high; governing R-MIS-231-F06)
+  - DAF-06.02.01.03 One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none (observation; medium; ceiling medium; governing R-MIS-195-F01)
+  - DAF-06.02.02.01 Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text (observation; medium; ceiling medium; governing R-MIS-201-F04)
+  - DAF-06.02.02.02 No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route (observation; medium; ceiling medium-high; governing R-MIS-204-F01)
+  - DAF-06.02.02.03 Contract bans can be overridden by order form (observation; medium; ceiling medium; governing R-MIS-231-F08)
+  - DAF-06.02.03.01 At one digital sponsor, eight third-party wrappers expose its money-moving API and store the donor's key; its documentation describes no key scopes, expiry or spend limit; this is capability read from public documents, not observed use, and the sponsor built or endorses two of the routes (observation; medium; ceiling medium-high; governing R-MIS-205-F01)
+  - DAF-06.02.03.02 One platform requires registered clients, showing scoped access is a design choice (observation; medium; ceiling medium-high; governing R-MIS-207-F03)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01)
 - **Required exhibits:** EXH-025 Sponsor terms on credentials, automation and export (needs-research); EXH-029 Routes by which software can act on a DAF (ready-with-caveats)
@@ -1443,13 +1443,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-AIN-065 [research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/cross-industry-transfers.md](../../research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/cross-industry-transfers.md) (2 trace rows)
 - **Approved evidence:** 75 trace rows over 44 documents (17 high, 20 medium-high, 38 medium), of which 24 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.03.01.01 One national sponsor's tutorial (March 2026) and one bank programme's portal document a donor spreadsheet export; no machine-readable export was found in the documents of the other top-ten sponsors read; export code elsewhere on the first platform is not confirmed as enabled (observation; medium; ceiling medium-high)
-  - DAF-06.03.01.02 No public export schema was found for the main platforms (observation; medium; ceiling high)
-  - DAF-06.03.02.01 None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right (observation; medium-high; ceiling medium-high)
-  - DAF-06.03.02.02 Cash-only transfer is convention; in-kind transfers occur (observation; medium-high; ceiling medium-high)
-  - DAF-06.03.03.01 Where switching became routine in other industries there was a standard, a guarantee and a clock, and a rule-maker compelled the releasing party; no DAF rule obliges a sponsor or vendor to release on any clock (observation; medium; ceiling medium-high)
-  - DAF-06.03.03.02 Switching cost is set by governance and contract rather than by difficulty of copying data (inference; medium; ceiling medium-high)
-  - DAF-06.03.03.03 Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists (observation; medium; ceiling medium-high)
+  - DAF-06.03.01.01 One national sponsor's tutorial (March 2026) and one bank programme's portal document a donor spreadsheet export; no machine-readable export was found in the documents of the other top-ten sponsors read; export code elsewhere on the first platform is not confirmed as enabled (observation; medium; ceiling medium-high; governing R-MIS-215-F05)
+  - DAF-06.03.01.02 No public export schema was found for the main platforms (observation; medium; ceiling high; governing R-COM-039-F03)
+  - DAF-06.03.02.01 None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right (observation; medium-high; ceiling medium-high; governing R-MIS-236-F01)
+  - DAF-06.03.02.02 Cash-only transfer is convention; in-kind transfers occur (observation; medium-high; ceiling medium-high; governing R-MIS-236-F06)
+  - DAF-06.03.03.01 Where switching became routine in other industries there was a standard, a guarantee and a clock, and a rule-maker compelled the releasing party; no DAF rule obliges a sponsor or vendor to release on any clock (observation; medium; ceiling medium-high; governing R-CAD-012-F02)
+  - DAF-06.03.03.02 Switching cost is set by governance and contract rather than by difficulty of copying data (inference; medium; ceiling medium-high; governing R-MIS-220-F01)
+  - DAF-06.03.03.03 Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists (observation; medium; ceiling medium-high; governing R-CAD-012-F07)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08)
 - **Required exhibits:** EXH-026 Portability terms (ready-with-caveats)
@@ -1484,17 +1484,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (2 trace rows)
   - R-MIS-015 [research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md](../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md) (2 trace rows)
   - R-TEV-025 [research/theoretical-enterprise-validation/18-executive/executive-findings.md](../../research/theoretical-enterprise-validation/18-executive/executive-findings.md) (1 trace rows)
-- **Approved evidence:** 51 trace rows over 34 documents (6 high, 19 medium-high, 25 medium, 1 low-medium), of which 16 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 51 trace rows over 34 documents (6 high, 19 medium-high, 25 medium, 1 low-medium), of which 17 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.04.01.01 None of 13 vendors read publishes a scoped assurance report: five state a SOC 2 Type 2 without public period or scope, three rest on marketing claims and five show no claim; such reports are usually released on request, so non-publication is not evidence that none exists (observation; medium; ceiling medium-high)
-  - DAF-06.04.01.02 Assurance statements at a sponsor are its administrator's boilerplate (observation; medium; ceiling medium)
-  - DAF-06.04.02.01 A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors (observation; low-medium; ceiling medium)
-  - DAF-06.04.02.02 Interagency third-party-risk guidance was proposed in 2026 (fact; medium; ceiling low)
-  - DAF-06.04.02.03 No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute (inference; low-medium; ceiling medium-high)
-  - DAF-06.04.02.04 Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits (inference; low; ceiling medium)
-  - DAF-06.04.02.05 State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors (observation; medium; ceiling medium-high)
-  - DAF-06.04.02.06 Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives (observation; gap; ceiling medium)
-- **Contradictory evidence:** [CON-010](../evidence/contradictory-evidence.md#CON-010) An administrator's assurance report type (disclosed); [CON-047](../evidence/contradictory-evidence.md#CON-047) Status of one state's AI statute (open)
+  - DAF-06.04.01.01 None of 13 vendors read publishes a scoped assurance report: five state a SOC 2 Type 2 without public period or scope, three rest on marketing claims and five show no claim; such reports are usually released on request, so non-publication is not evidence that none exists (observation; medium; ceiling medium-high; governing R-MIS-183-F01)
+  - DAF-06.04.01.02 Assurance statements at a sponsor are its administrator's boilerplate (observation; medium; ceiling medium; governing R-ROOT-073-F02)
+  - DAF-06.04.02.01 A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors (observation; low-medium; ceiling medium; governing R-AIN-061-F05)
+  - DAF-06.04.02.02 Interagency third-party-risk guidance was proposed in 2026 (fact; medium; ceiling medium; governing R-CAC-031-F01)
+  - DAF-06.04.02.03 No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations (inference; low-medium; ceiling medium-high; governing R-AIN-043-F06)
+  - DAF-06.04.02.04 Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits (inference; low; ceiling medium; governing R-CAD-014-F03)
+  - DAF-06.04.02.05 State breach registers name parent firms and vendors, never a DAF sponsor, so whether DAF donor data were involved in any breach cannot be seen; one 2020 vendor ransomware case led to more than $59m of penalties and set a control baseline for nonprofit-data vendors (observation; medium; ceiling medium-high; governing R-MIS-015-F06)
+  - DAF-06.04.02.06 Business-continuity and recovery arrangements at sponsors and vendors were not researched; one ledger vendor publishes recovery objectives (observation; gap; ceiling medium; governing R-CAC-008-F03)
+- **Contradictory evidence:** [CON-010](../evidence/contradictory-evidence.md#CON-010) An administrator's assurance report type (disclosed); [CON-047](../evidence/contradictory-evidence.md#CON-047) Status of one state's AI statute (resolved); [CON-048](../evidence/contradictory-evidence.md#CON-048) Date of the proposed interagency third-party risk guidance (resolved)
 - **Dependencies:** [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1530,14 +1530,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (3 trace rows)
 - **Approved evidence:** 100 trace rows over 54 documents (7 high, 10 medium-high, 59 medium, 13 low-medium, 11 low), of which 25 are independent supporting documents (2 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.05.01.01 Of thirty AI products described in vendor documents (none tested), two are described as initiating DAF grant recommendations, and both leave approval with the sponsor; one giving product outside the DAF chain exposes payment initiation to an agent without a sponsor step (observation; medium; ceiling medium)
-  - DAF-06.05.01.02 No large platform's public documents describe generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products (observation; medium; ceiling medium-high)
-  - DAF-06.05.01.03 No readable sponsor document describes AI in approval or money movement (observation; medium; ceiling medium-high)
-  - DAF-06.05.02.01 Field studies show single-digit to low-teens time savings (fact; medium-high; ceiling medium-high)
-  - DAF-06.05.02.02 Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured (fact; medium-high; ceiling medium)
-  - DAF-06.05.02.03 Outside evidence for AI in vetting is confined to sanctions matching on other data (observation; medium-high; ceiling medium)
-  - DAF-06.05.03.01 Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample (observation; medium-high; ceiling medium)
-  - DAF-06.05.03.02 In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration (estimate; low; ceiling medium-high)
+  - DAF-06.05.01.01 Of thirty AI products described in vendor documents (none tested), two are described as initiating DAF grant recommendations, and both leave approval with the sponsor; one giving product outside the DAF chain exposes payment initiation to an agent without a sponsor step (observation; medium; ceiling medium; governing R-MIS-097-F02)
+  - DAF-06.05.01.02 No large platform's public documents describe generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products (observation; medium; ceiling medium-high; governing R-MIS-097-F03)
+  - DAF-06.05.01.03 No readable sponsor document describes AI in approval or money movement (observation; medium; ceiling medium-high; governing R-MIS-149-F01)
+  - DAF-06.05.02.01 Field studies show single-digit to low-teens time savings (fact; medium-high; ceiling medium-high; governing R-MIS-148-F01)
+  - DAF-06.05.02.02 Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured (fact; medium-high; ceiling medium; governing R-MIS-133-F04)
+  - DAF-06.05.02.03 Outside evidence for AI in vetting is confined to sanctions matching on other data (observation; medium-high; ceiling medium; governing R-AIN-061-F01)
+  - DAF-06.05.03.01 Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample (observation; medium-high; ceiling medium; governing R-AIN-060-F01)
+  - DAF-06.05.03.02 In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration (estimate; low; ceiling medium-high; governing R-CDP-011-F04)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
 - **Required exhibits:** EXH-027 AI products that touch DAFs (ready-with-caveats); EXH-028 Field evidence on AI time savings and realised automation savings (ready)
@@ -1574,12 +1574,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-183 [research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md](../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md) (1 trace rows)
 - **Approved evidence:** 56 trace rows over 31 documents (8 high, 14 medium-high, 29 medium, 5 low-medium), of which 15 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.07.01.01 No contract examined defines an AI agent as a role (observation; medium; ceiling medium-high)
-  - DAF-06.07.01.02 Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open (hypothesis; medium; ceiling medium)
-  - DAF-06.07.02.01 No independent outcome evidence was found for any agentic giving product read, and none is documented as touching sponsor approval (observation; low-medium; ceiling medium)
-  - DAF-06.07.02.02 For one agentic giving product, no limit, confirmation or audit control was found in its public documentation; controls were not tested and the vendor was not asked (observation; low-medium; ceiling medium-high)
-  - DAF-06.07.03.01 Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error (inference; low-medium; ceiling medium-high)
-  - DAF-06.07.03.02 A donor-consented, recommendation-only write with staff review already exists in ledger software (observation; low-medium; ceiling medium)
+  - DAF-06.07.01.01 No contract examined defines an AI agent as a role (observation; medium; ceiling medium-high; governing R-MIS-229-F09)
+  - DAF-06.07.01.02 Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open (hypothesis; medium; ceiling medium; governing R-MIS-005-F06)
+  - DAF-06.07.02.01 No independent outcome evidence was found for any agentic giving product read, and none is documented as touching sponsor approval (observation; low-medium; ceiling medium; governing R-MIS-181-F01)
+  - DAF-06.07.02.02 For one agentic giving product, no limit, confirmation or audit control was found in its public documentation; controls were not tested and the vendor was not asked (observation; low-medium; ceiling medium-high; governing R-MIS-207-F07)
+  - DAF-06.07.03.01 Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error (inference; low-medium; ceiling medium-high; governing R-MIS-180-F02)
+  - DAF-06.07.03.02 A donor-consented, recommendation-only write with staff review already exists in ledger software (observation; low-medium; ceiling medium; governing R-MIS-207-F09)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
 - **Required exhibits:** EXH-027 AI products that touch DAFs (ready-with-caveats); EXH-029 Routes by which software can act on a DAF (ready-with-caveats)
@@ -1616,12 +1616,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (3 trace rows)
 - **Approved evidence:** 99 trace rows over 57 documents (26 high, 29 medium-high, 39 medium, 4 low-medium, 1 low), of which 24 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-07.01.01.01 Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance (fact; high; ceiling medium-high)
-  - DAF-07.01.01.02 Community-foundation fee medians did not change over the tracking period (observation; high; ceiling medium)
-  - DAF-07.01.02.01 At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's (estimate; medium; ceiling medium-high)
-  - DAF-07.01.02.02 Few sponsors publish a numeric cap on adviser fees; where one is published it is 1% (fact; medium; ceiling medium)
-  - DAF-07.01.02.03 Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF (estimate; medium; ceiling medium-high)
-  - DAF-07.01.03.01 Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis (fact; medium-high; ceiling medium-high)
+  - DAF-07.01.01.01 Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance (fact; high; ceiling medium-high; governing R-MIS-098-F01)
+  - DAF-07.01.01.02 Community-foundation fee medians did not change over the tracking period (observation; high; ceiling medium; governing R-MIS-154-F01)
+  - DAF-07.01.02.01 At a $250,000 balance, illustrative self-directed all-in cost runs from 0.26% to 2.13% a year across sponsors; the source flags both end-points as not like-for-like (an assumed flow at the low end, a private-asset pool at the high end) and the pool choice is the author's (estimate; medium; ceiling medium-high; governing R-MIS-182-F01)
+  - DAF-07.01.02.02 Few sponsors publish a numeric cap on adviser fees; where one is published it is 1% (fact; medium; ceiling medium; governing R-MIS-179-F01)
+  - DAF-07.01.02.03 Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF (estimate; medium; ceiling medium-high; governing R-MIS-192-F02)
+  - DAF-07.01.03.01 Realised administrative yield is well below the first-tier schedule rate; effective rates are comparable only across the three sponsors whose fee line is on an asset basis (fact; medium-high; ceiling medium-high; governing R-MIS-026-F05)
 - **Contradictory evidence:** [CON-043](../evidence/contradictory-evidence.md#CON-043) Coverage of community-foundation fee schedules (resolved)
 - **Dependencies:** [DAF-02.06](../../report/outline/parts/DAF-07.md#DAF-02.06)
 - **Required exhibits:** EXH-030 Administrative fees by balance and segment (ready-with-caveats); EXH-031 The all-in cost stack (ready-with-caveats)
@@ -1656,17 +1656,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (3 trace rows)
   - R-MIS-269 [research/mission-2026-11-14/validation-wave29-report.md](../../research/mission-2026-11-14/validation-wave29-report.md) (3 trace rows)
   - R-ROOT-009 [research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md](../../research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md) (3 trace rows)
-- **Approved evidence:** 108 trace rows over 41 documents (54 high, 35 medium-high, 16 medium, 3 low-medium), of which 23 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 110 trace rows over 42 documents (55 high, 36 medium-high, 16 medium, 3 low-medium), of which 24 are independent supporting documents (1 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-07.02.01.01 DAF fee income is not separately visible on the return (fact; medium-high; ceiling high)
-  - DAF-07.02.01.02 Most affiliated sponsors report no paid top officer; affiliate pay never appears (fact; medium-high; ceiling high)
-  - DAF-07.02.01.03 Cost benchmarks that compare affiliated nationals with community foundations are biased (inference; medium-high; ceiling high)
-  - DAF-07.02.02.01 Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points (fact; medium-high; ceiling high)
-  - DAF-07.02.02.02 At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included (observation; medium-high; ceiling medium-high)
-  - DAF-07.02.03.01 Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress (observation; medium; ceiling medium-high)
-  - DAF-07.02.03.02 Months of cover vary from years to negative (observation; medium; ceiling medium)
-  - DAF-07.02.04.01 Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it (observation; medium; ceiling medium)
-  - DAF-07.02.04.02 Digital-first sponsors route acquisition cost through other lines (observation; medium; ceiling medium)
+  - DAF-07.02.01.01 DAF fee income is not separately visible on the return (fact; medium-high; ceiling high; governing R-MIS-126-F04)
+  - DAF-07.02.01.02 Most affiliated sponsors report no paid top officer; affiliate pay never appears (fact; medium-high; ceiling high; governing R-MIS-125-F01)
+  - DAF-07.02.01.03 Cost benchmarks that compare affiliated nationals with community foundations are biased (inference; medium-high; ceiling high; governing R-ROOT-009-F01)
+  - DAF-07.02.02.01 Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points (fact; medium-high; ceiling high; governing R-MIS-125-F07)
+  - DAF-07.02.02.02 At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included (observation; medium-high; ceiling high; governing R-MIS-332-F02)
+  - DAF-07.02.03.01 Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress (observation; medium; ceiling medium-high; governing R-MIS-126-F01)
+  - DAF-07.02.03.02 Months of cover vary from years to negative (observation; medium; ceiling medium; governing R-MIS-126-F09)
+  - DAF-07.02.04.01 Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it (observation; medium; ceiling medium; governing R-MIS-127-F02)
+  - DAF-07.02.04.02 Digital-first sponsors route acquisition cost through other lines (observation; medium; ceiling medium; governing R-MIS-127-F09)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
 - **Required exhibits:** none
@@ -1701,16 +1701,16 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-070 [research/mission-2026-11-14/b45n33-long-tail-operating-cost.md](../../research/mission-2026-11-14/b45n33-long-tail-operating-cost.md) (2 trace rows)
   - R-MIS-197 [research/mission-2026-11-14/queue-batch32-infund-costs.md](../../research/mission-2026-11-14/queue-batch32-infund-costs.md) (2 trace rows)
   - R-MIS-268 [research/mission-2026-11-14/validation-wave28-report.md](../../research/mission-2026-11-14/validation-wave28-report.md) (2 trace rows)
-- **Approved evidence:** 110 trace rows over 67 documents (20 high, 30 medium-high, 45 medium, 6 low-medium, 8 low), of which 34 are independent supporting documents (9 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 109 trace rows over 67 documents (20 high, 30 medium-high, 45 medium, 6 low-medium, 8 low), of which 34 are independent supporting documents (9 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-07.03.01.01 On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors (estimate; medium; ceiling high)
-  - DAF-07.03.01.02 Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book (estimate; medium; ceiling high)
-  - DAF-07.03.01.03 Nationals that run in-house show operating cost in the low tens of basis points (fact; medium; ceiling high)
-  - DAF-07.03.01.04 Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced (estimate; medium; ceiling medium)
-  - DAF-07.03.02.01 Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees (fact; medium; ceiling high)
-  - DAF-07.03.02.02 Loaded labour rates differ by sponsor size, which changes any automation case (estimate; medium; ceiling medium-high)
-  - DAF-07.03.03.01 No time study of any DAF activity was found in the research read; every model minute in the research is an assumption (observation; high; ceiling medium-high)
-- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed); [CON-028](../evidence/contradictory-evidence.md#CON-028) Community-foundation IT spend in the smallest band (resolved); [CON-031](../evidence/contradictory-evidence.md#CON-031) Cost per grant (disclosed); [CON-038](../evidence/contradictory-evidence.md#CON-038) Scale elasticity of sponsor operating cost and community-foundation IT-spend medians (disclosed); [CON-040](../evidence/contradictory-evidence.md#CON-040) Modelled conventional handling minutes per account-year (open)
+  - DAF-07.03.01.01 On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors (estimate; medium; ceiling high; governing R-MIS-125-F03)
+  - DAF-07.03.01.02 Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book (estimate; medium; ceiling high; governing R-MIS-324-F06)
+  - DAF-07.03.01.03 Nationals that run in-house show operating cost in the low tens of basis points (fact; medium; ceiling high; governing R-COM-047-F05)
+  - DAF-07.03.01.04 Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced (estimate; medium; ceiling medium; governing R-MIS-243-F01)
+  - DAF-07.03.02.01 Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees (fact; medium; ceiling high; governing R-MIS-083-F04)
+  - DAF-07.03.02.02 Loaded labour rates differ by sponsor size, which changes any automation case (estimate; medium; ceiling medium-high; governing R-MIS-232-F06)
+  - DAF-07.03.03.01 No time study of any DAF activity was found in the research read; every model minute in the research is an assumption (observation; high; ceiling medium-high; governing R-ROOT-028-F01)
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed); [CON-028](../evidence/contradictory-evidence.md#CON-028) Community-foundation IT spend in the smallest band (resolved); [CON-031](../evidence/contradictory-evidence.md#CON-031) Cost per grant (disclosed); [CON-038](../evidence/contradictory-evidence.md#CON-038) Scale elasticity of sponsor operating cost and community-foundation IT-spend medians (disclosed); [CON-040](../evidence/contradictory-evidence.md#CON-040) Modelled conventional handling minutes per account-year (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02)
 - **Required exhibits:** EXH-032 Cost and technology spend by sponsor size (ready-with-caveats)
 - **Acceptance criteria:**
@@ -1734,6 +1734,7 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Required reading (most-cited research for this chapter):**
   - R-COM-047 [research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md](../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md) (5 trace rows)
   - R-CAD-021 [research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md](../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md) (3 trace rows)
+  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (3 trace rows)
   - R-ZBE-018 [research/zero-based-operational-economics/17-revenue-models.md](../../research/zero-based-operational-economics/17-revenue-models.md) (3 trace rows)
   - R-MIS-332 [research/mission-2026-11-14/vendor-footprint-990-harvest.md](../../research/mission-2026-11-14/vendor-footprint-990-harvest.md) (3 trace rows)
   - R-MIS-203 [research/mission-2026-11-14/queue-batch34-pass-through-channels.md](../../research/mission-2026-11-14/queue-batch34-pass-through-channels.md) (3 trace rows)
@@ -1742,17 +1743,16 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-005 [research/competitive-advantage-creation/04-low-cost-commercial-validation.md](../../research/competitive-advantage-creation/04-low-cost-commercial-validation.md) (2 trace rows)
   - R-CAC-093 [research/competitive-advantage-creation/zero-based-economics/00-answers.md](../../research/competitive-advantage-creation/zero-based-economics/00-answers.md) (2 trace rows)
   - R-CAD-023 [research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md](../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md) (2 trace rows)
-  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (2 trace rows)
   - R-MIS-238 [research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md](../../research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md) (2 trace rows)
-- **Approved evidence:** 80 trace rows over 51 documents (30 high, 25 medium-high, 22 medium, 3 low-medium), of which 23 are independent supporting documents (3 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 81 trace rows over 51 documents (30 high, 26 medium-high, 22 medium, 3 low-medium), of which 24 are independent supporting documents (4 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-07.04.01.01 Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points (estimate; medium; ceiling high)
-  - DAF-07.04.01.02 On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base (estimate; low-medium; ceiling high)
-  - DAF-07.04.01.03 Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m (fact; medium-high; ceiling high)
-  - DAF-07.04.02.01 Software-only licences are observed at single-digit basis points; the apparent price floor rests on few observations (estimate; medium; ceiling medium-high)
-  - DAF-07.04.02.02 Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums (fact; medium; ceiling medium-high)
-  - DAF-07.04.03.01 One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before (fact; medium-high; ceiling high)
-  - DAF-07.04.03.02 Processor take is a far higher share of grants than sponsor-side administration cost (estimate; medium-high; ceiling medium-high)
+  - DAF-07.04.01.01 Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points (estimate; medium; ceiling high; governing R-COM-047-F01)
+  - DAF-07.04.01.02 On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base (estimate; low-medium; ceiling high; governing R-COM-047-F01)
+  - DAF-07.04.01.03 Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m (fact; medium-high; ceiling high; governing R-MIS-332-F02)
+  - DAF-07.04.02.01 Software-only licences are observed at single-digit basis points; the apparent price floor rests on few observations (estimate; medium; ceiling medium-high; governing R-COM-047-F04)
+  - DAF-07.04.02.02 Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums (fact; medium; ceiling medium-high; governing R-COM-041-F01)
+  - DAF-07.04.03.01 One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before (fact; medium-high; ceiling high; governing R-MIS-233-F01)
+  - DAF-07.04.03.02 Processor take is a far higher share of grants than sponsor-side administration cost (estimate; medium-high; ceiling medium-high; governing R-MIS-233-F02)
 - **Contradictory evidence:** [CON-044](../evidence/contradictory-evidence.md#CON-044) Price band for staffed administration (resolved)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required exhibits:** EXH-033 Observed prices for administration and software (ready-with-caveats)
@@ -1789,10 +1789,10 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-126 [research/mission-2026-11-14/direction-sponsor-financial-resilience.md](../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md) (1 trace rows)
 - **Approved evidence:** 34 trace rows over 27 documents (7 high, 10 medium-high, 15 medium, 2 low-medium), of which 15 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-02.06.01.01 Administrative and advisory fees are charged mainly on assets (observation; medium; ceiling high)
-  - DAF-02.06.01.02 Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less (inference; medium; ceiling low)
-  - DAF-02.06.02.01 Sponsors do not charge recipients; processors and checkout intermediaries do (fact; medium-high; ceiling medium-high)
-  - DAF-02.06.02.02 Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open (inference; low-medium; ceiling medium)
+  - DAF-02.06.01.01 Administrative and advisory fees are charged mainly on assets (observation; medium; ceiling high; governing R-MIS-161-F01)
+  - DAF-02.06.01.02 Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less (inference; medium; ceiling low; governing R-MIS-161-F02)
+  - DAF-02.06.02.01 Sponsors do not charge recipients; processors and checkout intermediaries do (fact; medium-high; ceiling medium-high; governing R-MIS-228-F01)
+  - DAF-02.06.02.02 Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open (inference; low-medium; ceiling medium; governing R-MIS-181-F08)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04), [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
 - **Required exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (ready-with-caveats)
@@ -1827,15 +1827,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-033 [research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md](../../research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md) (3 trace rows)
   - R-MIS-312 [research/mission-2026-11-14/validation-wave45b-report.md](../../research/mission-2026-11-14/validation-wave45b-report.md) (3 trace rows)
   - R-CAC-012 [research/competitive-advantage-creation/11-continuous-charity-intelligence.md](../../research/competitive-advantage-creation/11-continuous-charity-intelligence.md) (2 trace rows)
-- **Approved evidence:** 93 trace rows over 53 documents (42 high, 32 medium-high, 18 medium, 1 low-medium), of which 25 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 93 trace rows over 53 documents (42 high, 32 medium-high, 18 medium, 1 low-medium), of which 26 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.01.01.01 Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement (fact; high; ceiling medium-high)
-  - DAF-08.01.01.02 Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged (fact; medium-high; ceiling medium)
-  - DAF-08.01.01.03 Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face (observation; medium; ceiling medium-high)
-  - DAF-08.01.02.01 The 2023 proposed regulations are neither final nor withdrawn (fact; medium-high; ceiling high)
-  - DAF-08.01.02.02 As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read (industry-claim; medium; ceiling high)
-  - DAF-08.01.03.01 The 2026 deduction parameters are stated in the primary text read, including exclusion of DAF gifts from the non-itemiser deduction (fact; high; ceiling high)
-  - DAF-08.01.04.01 Whether DAF grants escape the 2% limit turns on an unresolved earmarking question (observation; medium; ceiling medium)
+  - DAF-08.01.01.01 Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement (fact; high; ceiling medium-high; governing R-MIS-138-F02)
+  - DAF-08.01.01.02 Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates (fact; medium-high; ceiling medium-high; governing R-CAC-012-F05)
+  - DAF-08.01.01.03 Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face (observation; medium; ceiling medium-high; governing R-MIS-188-F06)
+  - DAF-08.01.02.01 The 2023 proposed regulations are neither final nor withdrawn (fact; medium-high; ceiling high; governing R-MIS-242-F01)
+  - DAF-08.01.02.02 As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read (industry-claim; medium; ceiling high; governing R-MIS-242-F02)
+  - DAF-08.01.03.01 The 2026 deduction parameters are stated in the primary text read, including exclusion of DAF gifts from the non-itemiser deduction (fact; high; ceiling high; governing R-MIS-119-F07)
+  - DAF-08.01.04.01 Whether DAF grants escape the 2% limit turns on an unresolved earmarking question (observation; medium; ceiling medium; governing R-MIS-033-F05)
 - **Contradictory evidence:** [CON-045](../evidence/contradictory-evidence.md#CON-045) Manager tax under section 4967 (resolved)
 - **Dependencies:** [DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01)
 - **Required exhibits:** none
@@ -1872,12 +1872,12 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-138 [research/mission-2026-11-14/g0403-04-escaped-error-cost.md](../../research/mission-2026-11-14/g0403-04-escaped-error-cost.md) (1 trace rows)
 - **Approved evidence:** 26 trace rows over 12 documents (11 high, 8 medium-high, 4 medium, 3 low-medium), of which 4 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.02.01.01 Examination coverage of exempt returns is a fraction of 1% a year (fact; high; ceiling medium)
-  - DAF-08.02.01.02 A handful of returns a year report sponsor-level excise tax, in small amounts (fact; high; ceiling medium-high)
-  - DAF-08.02.01.03 No donor-level penalty count was found in the IRS data read (observation; high; ceiling medium)
-  - DAF-08.02.02.01 No OFAC civil penalty or finding of violation from 2021 to 2026 to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read) (observation; medium-high; ceiling medium-high)
-  - DAF-08.02.02.02 The exposure is a low-probability, high-severity tail (inference; medium-high; ceiling medium-high)
-  - DAF-08.02.02.03 Donor-side sanctions duties apply to sponsors: blocking and rejection reports are due within ten business days; no sponsor procedure for screening contributions was read (observation; low-medium; ceiling medium)
+  - DAF-08.02.01.01 Examination coverage of exempt returns is a fraction of 1% a year (fact; high; ceiling medium; governing R-MIS-136-F01)
+  - DAF-08.02.01.02 A handful of returns a year report sponsor-level excise tax, in small amounts (fact; high; ceiling medium-high; governing R-MIS-136-F02)
+  - DAF-08.02.01.03 No donor-level penalty count was found in the IRS data read (observation; high; ceiling medium; governing R-MIS-136-F03)
+  - DAF-08.02.02.01 No OFAC civil penalty or finding of violation from 2021 to 2026 to date names a charity, foundation, DAF sponsor or donor platform (87 release rows read) (observation; medium-high; ceiling medium-high; governing R-MIS-136-F06)
+  - DAF-08.02.02.02 The exposure is a low-probability, high-severity tail (inference; medium-high; ceiling medium-high; governing R-AIN-061-F07)
+  - DAF-08.02.02.03 Donor-side sanctions duties apply to sponsors: blocking and rejection reports are due within ten business days; no sponsor procedure for screening contributions was read (observation; low-medium; ceiling medium; governing R-ZBE-007-F03)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.05](../../report/outline/parts/DAF-05.md#DAF-05.05), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** EXH-036 Enforcement intensity (ready)
@@ -1914,15 +1914,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-042 [research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md) (2 trace rows)
 - **Approved evidence:** 71 trace rows over 31 documents (21 high, 15 medium-high, 31 medium, 3 low-medium, 1 low), of which 14 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.03.01.01 No general state payout, reporting or donor-intent mandate on DAF sponsors was found in 50 of 51 jurisdictions for 2021–2026 (one unchecked); a few narrow instruments in four states touch DAFs (observation; medium-high; ceiling medium-high)
-  - DAF-08.03.01.02 A reported state DAF reporting law and form were not found in the sources checked (observation; medium-high; ceiling medium)
-  - DAF-08.03.01.03 States touch DAFs through tax credits and disclosure rather than mandates (observation; medium-high; ceiling medium)
-  - DAF-08.03.02.01 California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance (inference; medium; ceiling medium-high)
-  - DAF-08.03.02.02 State platform and disclosure law is the nearer regulatory exposure for new products (inference; medium; ceiling medium-high)
-  - DAF-08.03.02.03 State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read (observation; low-medium; ceiling medium-high)
-  - DAF-08.03.03.01 No enforcement history on escheat of grant cheques was found (observation; medium; ceiling medium)
-  - DAF-08.03.03.02 The 90-day void matches a model-statute defence but is not a legal requirement (observation; medium; ceiling medium)
-  - DAF-08.03.04.01 Whether a provider that takes custody of several sponsors' grant funds is a money transmitter is untested; the source finds instruction-only and licensed-partner designs outside the question; no counsel opinion exists (hypothesis; low; ceiling medium-high)
+  - DAF-08.03.01.01 No general state payout, reporting or donor-intent mandate on DAF sponsors was found in 50 of 51 jurisdictions for 2021–2026 (one unchecked); a few narrow instruments in four states touch DAFs (observation; medium-high; ceiling medium-high; governing R-MIS-159-F01)
+  - DAF-08.03.01.02 A reported state DAF reporting law and form were not found in the sources checked (observation; medium-high; ceiling medium; governing R-MIS-128-F01)
+  - DAF-08.03.01.03 States touch DAFs through tax credits and disclosure rather than mandates (observation; medium-high; ceiling medium; governing R-MIS-128-F06)
+  - DAF-08.03.02.01 California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance (inference; medium; ceiling medium-high; governing R-MIS-128-F02)
+  - DAF-08.03.02.02 State platform and disclosure law is the nearer regulatory exposure for new products (inference; medium; ceiling medium-high; governing R-MIS-191-F02)
+  - DAF-08.03.02.03 State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read (observation; low-medium; ceiling medium-high; governing R-MIS-244-F09)
+  - DAF-08.03.03.01 No enforcement history on escheat of grant cheques was found (observation; medium; ceiling medium; governing R-MIS-201-F03)
+  - DAF-08.03.03.02 The 90-day void matches a model-statute defence but is not a legal requirement (observation; medium; ceiling medium; governing R-MIS-201-F01)
+  - DAF-08.03.04.01 Whether a provider that takes custody of several sponsors' grant funds is a money transmitter is untested; the source finds instruction-only and licensed-partner designs outside the question; no counsel opinion exists (hypothesis; low; ceiling medium-high; governing R-AIN-043-F05)
 - **Contradictory evidence:** [CON-034](../evidence/contradictory-evidence.md#CON-034) Whether anti-money-laundering programme rules apply to a standalone sponsor (disclosed)
 - **Dependencies:** [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** EXH-037 State instruments affecting DAFs (ready-with-caveats)
@@ -1959,13 +1959,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-162 [research/mission-2026-11-14/monitoring-sweep-2026-11-19.md](../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md) (1 trace rows)
 - **Approved evidence:** 46 trace rows over 27 documents (18 high, 18 medium-high, 10 medium), of which 14 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.04.01.01 No donor win was found in seven matters decided or pending since 2021; the search was not an exhaustive docket search and did not cover state trial courts (observation; medium-high; ceiling medium-high)
-  - DAF-08.04.01.02 The leading fee case is limited to disclosed, agreed fees (fact; medium-high; ceiling medium)
-  - DAF-08.04.01.03 One donor-standing case was pending at the research date (fact; medium-high; ceiling medium-high)
-  - DAF-08.04.02.01 Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export (fact; medium; ceiling medium-high)
-  - DAF-08.04.02.02 Loss from unauthorised access is placed on the donor (fact; medium; ceiling medium-high)
-  - DAF-08.04.02.03 Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead (fact; medium; ceiling medium-high)
-  - DAF-08.04.02.04 After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read (observation; medium; ceiling medium)
+  - DAF-08.04.01.01 No donor win was found in seven matters decided or pending since 2021; the search was not an exhaustive docket search and did not cover state trial courts (observation; medium-high; ceiling medium-high; governing R-MIS-076-F01)
+  - DAF-08.04.01.02 The leading fee case is limited to disclosed, agreed fees (fact; medium-high; ceiling medium; governing R-MIS-076-F02)
+  - DAF-08.04.01.03 One donor-standing case was pending at the research date (fact; medium-high; ceiling medium-high; governing R-MIS-188-F01)
+  - DAF-08.04.02.01 Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export (fact; medium; ceiling medium-high; governing R-MIS-235-F05)
+  - DAF-08.04.02.02 Loss from unauthorised access is placed on the donor (fact; medium; ceiling medium-high; governing R-MIS-207-F01)
+  - DAF-08.04.02.03 Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead (fact; medium; ceiling medium-high; governing R-MIS-073-F01)
+  - DAF-08.04.02.04 After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read (observation; medium; ceiling medium; governing R-MIS-161-F07)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** none
@@ -2034,6 +2034,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-075 [research/mission-2026-11-14/b49-05-sponsor-governance-quality.md](../../research/mission-2026-11-14/b49-05-sponsor-governance-quality.md) (7 trace rows)
   - R-ROOT-074 [research/sponsor-governance-and-fee-transparency-2026-11-11.md](../../research/sponsor-governance-and-fee-transparency-2026-11-11.md) (4 trace rows)
   - R-ROOT-061 [research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md](../../research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md) (3 trace rows)
+  - R-MIS-125 [research/mission-2026-11-14/direction-sponsor-executive-compensation.md](../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md) (2 trace rows)
   - R-MIS-042 [research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md](../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md) (2 trace rows)
   - R-COM-017 [research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md](../../research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md) (2 trace rows)
   - R-MIS-223 [research/mission-2026-11-14/queue-give-interactive-displacement.md](../../research/mission-2026-11-14/queue-give-interactive-displacement.md) (2 trace rows)
@@ -2042,18 +2043,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-258 [research/mission-2026-11-14/validation-wave20-report.md](../../research/mission-2026-11-14/validation-wave20-report.md) (2 trace rows)
   - R-MIS-206 [research/mission-2026-11-14/queue-batch35-panel-screens.md](../../research/mission-2026-11-14/queue-batch35-panel-screens.md) (2 trace rows)
   - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (1 trace rows)
-  - R-MIS-126 [research/mission-2026-11-14/direction-sponsor-financial-resilience.md](../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md) (1 trace rows)
-- **Approved evidence:** 60 trace rows over 42 documents (34 high, 10 medium-high, 13 medium, 3 low-medium), of which 25 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 61 trace rows over 42 documents (35 high, 10 medium-high, 13 medium, 3 low-medium), of which 25 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.05.01.01 Affiliated sponsors rely on affiliates for staff, systems and distribution (fact; medium; ceiling high)
-  - DAF-08.05.01.02 Related-party disclosures are inconsistent across returns of the same group (observation; medium; ceiling high)
-  - DAF-08.05.01.03 Self-reported governance answers on returns do not discriminate among large sponsors (observation; medium; ceiling medium)
-  - DAF-08.05.02.01 A sponsor owns a platform that serves competing sponsors (fact; medium-high; ceiling medium-high)
-  - DAF-08.05.02.02 Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships (fact; medium-high; ceiling medium-high)
-  - DAF-08.05.02.03 Whether a charity's prepayment above fair value for vendor-owned technology would raise a private-benefit question is a legal question for any entrant; the only source is a risk note in the commissioning party's own list of possible deal structures; no instance was observed and no case or ruling was found (hypothesis; low; ceiling medium)
-  - DAF-08.05.03.01 A sponsor with seven accounts transferred $1.32bn to other sponsors during 2022; its public-support ratio for that year was 13%, it qualified only on the prior-year test, adopted a plan of dissolution that December and filed a final private-foundation return for 2023; it gave no public reason (inference; medium-high; ceiling medium-high)
-  - DAF-08.05.03.02 A screen finds few other candidates (observation; medium-high; ceiling medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-08.05.01.01 Affiliated sponsors rely on affiliates for staff, systems and distribution (fact; medium; ceiling high; governing R-MIS-125-F01)
+  - DAF-08.05.01.02 Related-party disclosures are inconsistent across returns of the same group (observation; medium; ceiling high; governing R-MIS-056-F04)
+  - DAF-08.05.01.03 Self-reported governance answers on returns do not discriminate among large sponsors (observation; medium; ceiling medium; governing R-MIS-075-F05)
+  - DAF-08.05.02.01 A sponsor owns a platform that serves competing sponsors (fact; medium-high; ceiling medium-high; governing R-MIS-223-F01)
+  - DAF-08.05.02.02 Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships (fact; medium-high; ceiling medium-high; governing R-MIS-198-F05)
+  - DAF-08.05.02.03 Whether a charity's prepayment above fair value for vendor-owned technology would raise a private-benefit question is a legal question for any entrant; the only source is a risk note in the commissioning party's own list of possible deal structures; no instance was observed and no case or ruling was found (hypothesis; low; ceiling medium; governing R-COM-017-F06)
+  - DAF-08.05.03.01 A sponsor with seven accounts transferred $1.32bn to other sponsors during 2022; its public-support ratio for that year was 13%, it qualified only on the prior-year test, adopted a plan of dissolution that December and filed a final private-foundation return for 2023; it gave no public reason (inference; medium-high; ceiling medium-high; governing R-MIS-203-F07)
+  - DAF-08.05.03.02 A screen finds few other candidates (observation; medium-high; ceiling medium; governing R-MIS-206-F04)
+- **Contradictory evidence:** [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (resolved)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06), [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07)
 - **Required exhibits:** EXH-042 Who owns the platforms (ready-with-caveats)
 - **Acceptance criteria:**
@@ -2087,15 +2087,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-288 [research/mission-2026-11-14/validation-wave37b-report.md](../../research/mission-2026-11-14/validation-wave37b-report.md) (3 trace rows)
   - R-MIS-012 [research/mission-2026-11-14/b3946-02-canada-carry-forward.md](../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md) (2 trace rows)
   - R-MIS-013 [research/mission-2026-11-14/b3946-canada-followups.md](../../research/mission-2026-11-14/b3946-canada-followups.md) (2 trace rows)
-- **Approved evidence:** 89 trace rows over 34 documents (20 high, 42 medium-high, 25 medium, 2 low-medium), of which 9 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 90 trace rows over 35 documents (20 high, 43 medium-high, 25 medium, 2 low-medium), of which 10 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.06.01.01 Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none on donor-advised funds (fact; medium; ceiling medium)
-  - DAF-08.06.01.02 Organised opposition dominates the comment record (observation; medium; ceiling medium)
-  - DAF-08.06.01.03 In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level (observation; medium; ceiling medium-high)
-  - DAF-08.06.02.01 Advocate-run polls show majority support for a payout rule; the one probability survey points the other way (industry-claim; medium; ceiling low)
-  - DAF-08.06.02.02 No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read (observation; medium; ceiling low)
-  - DAF-08.06.03.01 Sponsors and their trade bodies fund lobbying; two sponsors are acknowledged as financial supporters of the main industry dataset's 2025 annual report, their share of its funding unknown; sponsors supply faculty and sponsorship around the sector's credential, with no direct funding of it documented (observation; medium; ceiling high)
-  - DAF-08.06.03.02 Reform risk is latent and event-driven (inference; medium; ceiling medium-high)
+  - DAF-08.06.01.01 Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none on donor-advised funds (fact; medium; ceiling medium-high; governing R-MIS-017-F06)
+  - DAF-08.06.01.02 Organised opposition dominates the comment record (observation; medium; ceiling medium; governing R-MIS-119-F03)
+  - DAF-08.06.01.03 In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level (observation; medium; ceiling medium-high; governing R-MIS-017-F09)
+  - DAF-08.06.02.01 Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support (industry-claim; medium; ceiling low; governing R-MIS-120-F01)
+  - DAF-08.06.02.02 No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read (observation; medium; ceiling low; governing R-MIS-096-F09)
+  - DAF-08.06.03.01 Sponsors and their trade bodies fund lobbying; two sponsors are acknowledged as financial supporters of the main industry dataset's 2025 annual report, their share of its funding unknown; sponsors supply faculty and sponsorship around the sector's credential, with no direct funding of it documented (observation; medium; ceiling high; governing R-MIS-015-F08)
+  - DAF-08.06.03.02 Reform risk is latent and event-driven (inference; medium; ceiling medium-high; governing R-MIS-120-F07)
 - **Contradictory evidence:** [CON-019](../evidence/contradictory-evidence.md#CON-019) Public support for a payout rule (disclosed)
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** none
@@ -2120,25 +2120,25 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Required reading (most-cited research for this chapter):**
   - R-MIS-015 [research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md](../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md) (6 trace rows)
   - R-MIS-130 [research/mission-2026-11-14/failed-daf-startups-deep-research.md](../../research/mission-2026-11-14/failed-daf-startups-deep-research.md) (3 trace rows)
+  - R-MIS-136 [research/mission-2026-11-14/g0403-0104-m-detection-ofac.md](../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md) (3 trace rows)
   - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (2 trace rows)
   - R-MIS-095 [research/mission-2026-11-14/daf-user-complaints-deep-research.md](../../research/mission-2026-11-14/daf-user-complaints-deep-research.md) (2 trace rows)
   - R-MIS-233 [research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md](../../research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md) (2 trace rows)
   - R-MIS-244 [research/mission-2026-11-14/sponsor-mortality-analysis.md](../../research/mission-2026-11-14/sponsor-mortality-analysis.md) (2 trace rows)
   - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (2 trace rows)
-  - R-MIS-136 [research/mission-2026-11-14/g0403-0104-m-detection-ofac.md](../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md) (2 trace rows)
   - R-MIS-074 [research/mission-2026-11-14/b49-04-fraud-diversion-controls.md](../../research/mission-2026-11-14/b49-04-fraud-diversion-controls.md) (1 trace rows)
   - R-MIS-210 [research/mission-2026-11-14/queue-batch37-controls-education.md](../../research/mission-2026-11-14/queue-batch37-controls-education.md) (1 trace rows)
   - R-TEV-014 [research/theoretical-enterprise-validation/12-failure-analysis/failure-analysis.md](../../research/theoretical-enterprise-validation/12-failure-analysis/failure-analysis.md) (1 trace rows)
   - R-TEV-018 [research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md](../../research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md) (1 trace rows)
-- **Approved evidence:** 49 trace rows over 36 documents (10 high, 16 medium-high, 21 medium, 2 low-medium), of which 17 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
+- **Approved evidence:** 52 trace rows over 38 documents (11 high, 18 medium-high, 21 medium, 2 low-medium), of which 19 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-08.07.01.01 Losses found in the record are two press-reported payee-detail frauds at a private foundation and a non-DAF nonprofit, the failure of a fundraising platform outside the DAF chain, and one self-described sponsor under a state order; none is an eligibility error and none was found at an established DAF sponsor (observation; medium; ceiling medium-high)
-  - DAF-08.07.01.02 State breach registers name parent firms and vendors, never a DAF sponsor; whether DAF donor records were inside a breached system cannot be seen from them (observation; medium; ceiling medium)
-  - DAF-08.07.01.03 One self-described sponsor reported DAF value rising from $238m to $10.1bn in a year on $9.86bn of contributions before a 2026 state order; valuation and custody of contributed assets are otherwise unevidenced (observation; low-medium; ceiling medium-high)
-  - DAF-08.07.02.01 Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone (inference; medium; ceiling high)
-  - DAF-08.07.02.02 All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed (observation; medium; ceiling medium-high)
-  - DAF-08.07.03.01 Finalisation of the proposed regulations and state platform law are the main regulatory exposures (inference; medium; ceiling medium)
-  - DAF-08.07.03.02 Enforcement is rare: examination coverage is 0.12% to 0.29% of returns a year and state attorneys general are the active channel; whether sponsors' review effort is proportionate is unknown because review effort is unmeasured (observation; medium; ceiling medium-high)
+  - DAF-08.07.01.01 Losses found in the record are two press-reported payee-detail frauds at a private foundation and a non-DAF nonprofit, the failure of a fundraising platform outside the DAF chain, and one self-described sponsor under a state order; none is an eligibility error and none was found at an established DAF sponsor (observation; medium; ceiling medium-high; governing R-MIS-130-F03)
+  - DAF-08.07.01.02 State breach registers name parent firms and vendors, never a DAF sponsor; whether DAF donor records were inside a breached system cannot be seen from them (observation; medium; ceiling medium; governing R-MIS-015-F06)
+  - DAF-08.07.01.03 One self-described sponsor reported DAF value rising from $238m to $10.1bn in a year on $9.86bn of contributions before a 2026 state order; valuation and custody of contributed assets are otherwise unevidenced (observation; low-medium; ceiling medium-high; governing R-MIS-244-F08)
+  - DAF-08.07.02.01 Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone (inference; medium; ceiling high; governing R-MIS-132-F08)
+  - DAF-08.07.02.02 Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed (observation; medium; ceiling medium-high; governing R-CAD-011-F03)
+  - DAF-08.07.03.01 Finalisation of the proposed regulations and state platform law are the main regulatory exposures (inference; medium; ceiling medium; governing R-MIS-242-F02)
+  - DAF-08.07.03.02 Enforcement is rare: examination coverage is 0.12% to 0.29% of returns a year and state attorneys general are the active channel; whether sponsors' review effort is proportionate is unknown because review effort is unmeasured (observation; medium; ceiling medium-high; governing R-MIS-136-F01)
   - DAF-08.07.03.03 Sanctions, data-protection and continuity exposures are evidenced only at DAF-08.02.02, DAF-06.04 and DAF-04.08; no sponsor continuity plan or privacy-law analysis by counsel was read (observation; low; ceiling low)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06), [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08), [DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07), [DAF-08.02](../../report/outline/parts/DAF-08.md#DAF-08.02), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06)
@@ -3002,11 +3002,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CDP-012 [research/competitive-displacement/11-institutional-distribution.md](../../research/competitive-displacement/11-institutional-distribution.md) (1 trace rows)
 - **Approved evidence:** 43 trace rows over 35 documents (10 high, 11 medium-high, 13 medium, 7 low-medium, 2 low), of which 13 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-12.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-12.01.01.01 Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule (hypothesis; low-medium; ceiling high)
-  - DAF-12.01.02.01 Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns (hypothesis; low-medium; ceiling medium-high)
-  - DAF-12.01.02.02 A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report (hypothesis; low-medium; ceiling medium)
-  - DAF-12.01.03.01 Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either (hypothesis; low; ceiling medium-high)
-  - DAF-12.01.03.02 Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it (hypothesis; low; ceiling high)
+  - DAF-12.01.01.01 Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule (hypothesis; low-medium; ceiling high; governing R-MIS-044-F08)
+  - DAF-12.01.02.01 Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns (hypothesis; low-medium; ceiling medium-high; governing R-MIS-111-F03)
+  - DAF-12.01.02.02 A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report (hypothesis; low-medium; ceiling medium; governing R-CAC-014-F02)
+  - DAF-12.01.03.01 Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either (hypothesis; low; ceiling medium-high; governing R-MIS-207-F03)
+  - DAF-12.01.03.02 Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it (hypothesis; low; ceiling high; governing R-MIS-119-F08)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02), [DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07), [DAF-08.06](../../report/outline/parts/DAF-08.md#DAF-08.06)
 - **Required exhibits:** none
@@ -3145,9 +3145,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-DOC-009 [docs/classification-framework.md](../../docs/classification-framework.md) (1 trace rows)
 - **Approved evidence:** 43 trace rows over 37 documents (13 high, 7 medium-high, 22 medium, 1 low), of which 1 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.01`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.01.01.01 The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme (observation; high; ceiling low)
-  - DAF-AP.01.02.01 Pre-2021 history was deliberately deprioritised (observation; high; ceiling medium)
-  - DAF-AP.01.02.02 The ranking of research tasks carried a commercial-impact term (observation; high; ceiling low)
+  - DAF-AP.01.01.01 The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme (observation; high; ceiling low; governing R-DOC-015-F01)
+  - DAF-AP.01.02.01 Pre-2021 history was deliberately deprioritised (observation; high; ceiling medium; governing R-DAT-001-F01)
+  - DAF-AP.01.02.02 The ranking of research tasks carried a commercial-impact term (observation; high; ceiling low; governing R-MIS-001-F04)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -3184,8 +3184,8 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-012 [research/mission-2026-11-14/b3946-02-canada-carry-forward.md](../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md) (1 trace rows)
 - **Approved evidence:** 36 trace rows over 33 documents (18 high, 10 medium-high, 6 medium, 1 low-medium), of which 0 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.02`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.02.01.01 Each exhibit dataset is listed with provenance and known defects (observation; medium-high; ceiling low)
-  - DAF-AP.02.02.01 Reproduction notes exist for the main filing analyses (observation; medium; ceiling low)
+  - DAF-AP.02.01.01 Each exhibit dataset is listed with provenance and known defects (observation; medium-high; ceiling low; governing R-MIS-156-F01)
+  - DAF-AP.02.02.01 Reproduction notes exist for the main filing analyses (observation; medium; ceiling low; governing R-MIS-241-F08)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -3222,9 +3222,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-277 [research/mission-2026-11-14/validation-wave33b-report.md](../../research/mission-2026-11-14/validation-wave33b-report.md) (3 trace rows)
 - **Approved evidence:** 286 trace rows over 212 documents (119 high, 73 medium-high, 65 medium, 10 low-medium, 14 low), of which 4 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.03`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.03.01.01 All re-checking was done within the research programme by the same model family; no independent human or expert review occurred (observation; high; ceiling low)
-  - DAF-AP.03.01.02 Lists of corrections exist that were not applied to all affected documents (observation; high; ceiling medium-high)
-  - DAF-AP.03.02.01 A register of superseded figures and governing replacements is maintained (observation; high; ceiling medium-high)
+  - DAF-AP.03.01.01 All re-checking was done within the research programme by the same model family; no independent human or expert review occurred (observation; high; ceiling low; governing R-TEV-001-F02)
+  - DAF-AP.03.01.02 Lists of corrections exist that were not applied to all affected documents (observation; high; ceiling medium-high; governing R-MIS-154-F09)
+  - DAF-AP.03.02.01 A register of superseded figures and governing replacements is maintained (observation; high; ceiling medium-high; governing R-MIS-245-F11)
 - **Contradictory evidence:** [CON-036](../evidence/contradictory-evidence.md#CON-036) Account growth rate and the account basis it belongs to (resolved)
 - **Dependencies:** none
 - **Required exhibits:** EXH-041 How each kind of claim is evidenced (ready)
@@ -3261,9 +3261,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (1 trace rows)
 - **Approved evidence:** 35 trace rows over 29 documents (23 high, 3 medium-high, 4 medium, 3 low-medium), of which 3 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.04`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.04.01.01 Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history (observation; high; ceiling medium)
-  - DAF-AP.04.01.02 One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403 (observation; high; ceiling low)
-  - DAF-AP.04.02.01 Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision (observation; high; ceiling medium)
+  - DAF-AP.04.01.01 Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history (observation; high; ceiling medium; governing R-MIS-048-F07)
+  - DAF-AP.04.01.02 One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403 (observation; high; ceiling low; governing R-MIS-275-F10)
+  - DAF-AP.04.02.01 Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision (observation; high; ceiling medium; governing R-MIS-320-F07)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -3300,8 +3300,8 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (1 trace rows)
 - **Approved evidence:** 36 trace rows over 26 documents (12 high, 9 medium-high, 12 medium, 2 low-medium, 1 low), of which 5 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.05.01.01 Profiles compile filed figures, platforms, rails and terms for each major sponsor (fact; medium-high; ceiling high)
-  - DAF-AP.05.02.01 Profiles compile ownership, clients by evidence tier, terms and claims for each vendor (fact; medium; ceiling low)
+  - DAF-AP.05.01.01 Profiles compile filed figures, platforms, rails and terms for each major sponsor (fact; medium-high; ceiling high; governing R-ROOT-045-F01)
+  - DAF-AP.05.02.01 Profiles compile ownership, clients by evidence tier, terms and claims for each vendor (fact; medium; ceiling low; governing R-CAC-034-F02)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -3338,9 +3338,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-CAC-105 [research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md](../../research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md) (1 trace rows)
 - **Approved evidence:** 30 trace rows over 23 documents (5 high, 9 medium-high, 14 medium, 1 low-medium), of which 13 are independent supporting documents (3 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.06.01.01 Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967 (observation; medium-high; ceiling medium-high)
-  - DAF-AP.06.02.01 A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel (inference; low-medium; ceiling medium-high)
-  - DAF-AP.06.02.02 Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs (inference; medium; ceiling medium)
+  - DAF-AP.06.01.01 Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967 (observation; medium-high; ceiling medium-high; governing R-AIN-043-F01)
+  - DAF-AP.06.02.01 A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel (inference; low-medium; ceiling medium-high; governing R-AIN-043-F04)
+  - DAF-AP.06.02.02 Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs (inference; medium; ceiling medium; governing R-MIS-005-F04)
 - **Contradictory evidence:** [CON-034](../evidence/contradictory-evidence.md#CON-034) Whether anti-money-laundering programme rules apply to a standalone sponsor (disclosed); [CON-045](../evidence/contradictory-evidence.md#CON-045) Manager tax under section 4967 (resolved)
 - **Dependencies:** none
 - **Required exhibits:** EXH-037 State instruments affecting DAFs (ready-with-caveats)
@@ -3377,11 +3377,11 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-MIS-305 [research/mission-2026-11-14/validation-wave42c-report.md](../../research/mission-2026-11-14/validation-wave42c-report.md) (2 trace rows)
 - **Approved evidence:** 143 trace rows over 111 documents (13 high, 13 medium-high, 40 medium, 24 low-medium, 46 low), of which 10 are independent supporting documents (8 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.07`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.07.01.01 The model's priors, calibration attempts and withdrawn anchors are documented (observation; medium; ceiling medium)
-  - DAF-AP.07.02.01 No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component (observation; medium; ceiling low-medium)
-  - DAF-AP.07.02.02 The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half (observation; medium; ceiling medium)
-  - DAF-AP.07.03.01 The enterprise and transaction models are scenarios whose parameters are mostly assumptions (observation; low; ceiling low-medium)
-- **Contradictory evidence:** [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open); [CON-039](../evidence/contradictory-evidence.md#CON-039) AI's share of the modelled saving (disclosed); [CON-040](../evidence/contradictory-evidence.md#CON-040) Modelled conventional handling minutes per account-year (open)
+  - DAF-AP.07.01.01 The model's priors, calibration attempts and withdrawn anchors are documented (observation; medium; ceiling medium; governing R-MIS-133-F10)
+  - DAF-AP.07.02.01 No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component (observation; medium; ceiling low-medium; governing R-CAC-093-F08)
+  - DAF-AP.07.02.02 The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half (observation; medium; ceiling medium; governing R-CAC-107-F01)
+  - DAF-AP.07.03.01 The enterprise and transaction models are scenarios whose parameters are mostly assumptions (observation; low; ceiling low-medium; governing R-AIN-045-F01)
+- **Contradictory evidence:** [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open); [CON-039](../evidence/contradictory-evidence.md#CON-039) AI's share of the modelled saving (disclosed); [CON-040](../evidence/contradictory-evidence.md#CON-040) Modelled conventional handling minutes per account-year (disclosed)
 - **Dependencies:** none
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -3417,13 +3417,13 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-AIN-060 [research/ai-native-daf-enterprise/charity-vetting-ai/README.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md) (3 trace rows)
 - **Approved evidence:** 176 trace rows over 92 documents (4 high, 10 medium-high, 63 medium, 51 low-medium, 48 low), of which 50 are independent supporting documents (19 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.06`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-06.06.01.01 A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost (estimate; low; ceiling medium-high)
-  - DAF-06.06.01.02 Every dollar pool rests on uncalibrated priors for handling time and error cost (assumption; low; ceiling medium-high)
-  - DAF-06.06.02.01 Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none (estimate; low; ceiling medium-high)
-  - DAF-06.06.02.02 The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates (observation; low; ceiling medium)
-  - DAF-06.06.03.01 A dozen decision classes need an accountable human under the regulatory map (inference; medium; ceiling medium-high)
-  - DAF-06.06.03.02 AI value concentrates at the largest sponsors because fixed project cost does not scale down (inference; medium; ceiling medium-high)
-  - DAF-06.06.03.03 Automation moves authority to those who write rules and set parameters (inference; medium; ceiling low-medium)
+  - DAF-06.06.01.01 A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost (estimate; low; ceiling medium-high; governing R-MIS-148-F04)
+  - DAF-06.06.01.02 Every dollar pool rests on uncalibrated priors for handling time and error cost (assumption; low; ceiling medium-high; governing R-MIS-134-F02)
+  - DAF-06.06.02.01 Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none (estimate; low; ceiling medium-high; governing R-MIS-134-F01)
+  - DAF-06.06.02.02 The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates (observation; low; ceiling medium; governing R-MIS-134-F02)
+  - DAF-06.06.03.01 A dozen decision classes need an accountable human under the regulatory map (inference; medium; ceiling medium-high; governing R-AIN-043-F03)
+  - DAF-06.06.03.02 AI value concentrates at the largest sponsors because fixed project cost does not scale down (inference; medium; ceiling medium-high; governing R-MIS-243-F07)
+  - DAF-06.06.03.03 Automation moves authority to those who write rules and set parameters (inference; medium; ceiling low-medium; governing R-AIN-041-F01)
 - **Contradictory evidence:** [CON-039](../evidence/contradictory-evidence.md#CON-039) AI's share of the modelled saving (disclosed)
 - **Dependencies:** [DAF-06.05](../../report/outline/parts/DAF-06.md#DAF-06.05)
 - **Required exhibits:** none
@@ -3462,15 +3462,15 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-ZBE-001 [research/zero-based-operational-economics/00-executive-findings.md](../../research/zero-based-operational-economics/00-executive-findings.md) (4 trace rows)
 - **Approved evidence:** 221 trace rows over 113 documents (6 high, 6 medium-high, 61 medium, 66 low-medium, 82 low), of which 63 are independent supporting documents (36 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.05`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-07.05.01.01 Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets (inference; low-medium; ceiling medium-high)
-  - DAF-07.05.01.02 Sponsors averaging under $10,000 per account hold most accounts and almost no assets (observation; medium; ceiling medium-high)
-  - DAF-07.05.01.03 In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis (estimate; low; ceiling medium)
-  - DAF-07.05.02.01 In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed (inference; low; ceiling medium)
-  - DAF-07.05.02.02 Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below (estimate; low; ceiling low-medium)
-  - DAF-07.05.03.01 Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes (estimate; low; ceiling medium)
-  - DAF-07.05.03.02 In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation (hypothesis; low; ceiling medium-high)
-  - DAF-07.05.03.03 None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured (estimate; low; ceiling medium)
-  - DAF-07.05.03.04 Licensing a platform transfers work to the sponsor rather than removing it (estimate; low; ceiling medium)
+  - DAF-07.05.01.01 Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets (inference; low-medium; ceiling medium-high; governing R-MIS-083-F02)
+  - DAF-07.05.01.02 Sponsors averaging under $10,000 per account hold most accounts and almost no assets (observation; medium; ceiling medium-high; governing R-COM-048-F02)
+  - DAF-07.05.01.03 In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis (estimate; low; ceiling medium; governing R-CDP-016-F06)
+  - DAF-07.05.02.01 In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed (inference; low; ceiling medium; governing R-COM-007-F02)
+  - DAF-07.05.02.02 Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below (estimate; low; ceiling low-medium; governing R-COM-012-F04)
+  - DAF-07.05.03.01 Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes (estimate; low; ceiling medium; governing R-CDP-011-F04)
+  - DAF-07.05.03.02 In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation (hypothesis; low; ceiling medium-high; governing R-COM-007-F02)
+  - DAF-07.05.03.03 None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured (estimate; low; ceiling medium; governing R-ZBE-021-F03)
+  - DAF-07.05.03.04 Licensing a platform transfers work to the sponsor rather than removing it (estimate; low; ceiling medium; governing R-CAC-011-F10)
 - **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (open); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved); [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open); [CON-037](../evidence/contradictory-evidence.md#CON-037) Mean account balance (disclosed)
 - **Dependencies:** [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04)
 - **Required exhibits:** EXH-034 Accounts against assets by average balance (ready); EXH-035 Modelled break-even by price (labelled model) (needs-research)
@@ -3512,7 +3512,7 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Principal arguments:**
   - DAF-11.04.01.01 The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents (observation; medium-high; ceiling medium-high; governing R-ZBE-034-F04)
   - DAF-11.04.01.02 The 20 basis-point price is an owner assumption above some observed comparators (assumption; medium-high; ceiling medium; governing R-COM-002-F01)
-  - DAF-11.04.02.01 Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled (estimate; low; ceiling low-medium; governing R-COM-019-F01)
+  - DAF-11.04.02.01 Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled (estimate; low; ceiling low-medium; governing R-COM-019-F01)
   - DAF-11.04.02.02 Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital (estimate; low; ceiling medium; governing R-CAC-100-F01)
   - DAF-11.04.02.03 The cost models in the corpus disagree on core parameters and are not reconciled line by line (observation; low; ceiling medium; governing R-CAC-107-F01)
   - DAF-11.04.03.01 Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported (observation; medium-high; ceiling medium-high; governing R-AIN-095-F01)
@@ -3556,9 +3556,9 @@ One work package per chapter, generated from the canonical outline, traceability
   - R-SRC-001 [src/DecisionIntelligence/README.md](../../src/DecisionIntelligence/README.md) (1 trace rows)
 - **Approved evidence:** 54 trace rows over 47 documents (12 high, 6 medium-high, 19 medium, 1 low-medium, 6 low), of which 1 are independent supporting documents (0 Echelon-commercial); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.08`. Per-argument ceilings are in `evidence/evidence-strength.csv`.
 - **Principal arguments:**
-  - DAF-AP.08.01.01 The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states (observation; high; ceiling low)
-  - DAF-AP.08.02.01 Process documents are inventoried and dispositioned as apparatus (observation; high; ceiling low)
-  - DAF-AP.08.02.02 The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric (observation; high; ceiling medium)
+  - DAF-AP.08.01.01 The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states (observation; high; ceiling low; governing R-MIS-087-F01)
+  - DAF-AP.08.02.01 Process documents are inventoried and dispositioned as apparatus (observation; high; ceiling low; governing R-CAC-092-F01)
+  - DAF-AP.08.02.02 The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric (observation; high; ceiling medium; governing R-MIS-176-F02)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none

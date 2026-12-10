@@ -107,7 +107,7 @@
  {
   "outline_id": "DAF-05.02.03.01",
   "governing": "R-CAD-007-F01",
-  "governing_note": "June to July 2026 master-file snapshots: 236,750 501(c)(3) records changed; 405 (0.024% of all 501(c)(3) records) changed an eligibility-relevant field. One month only.",
+  "governing_note": "June to July 2026 master-file snapshots: 236,750 501(c)(3) records changed; 405 (0.024% of all) changed an eligibility-relevant field. About 70% of a year's revocation postings land in August (R-CAD-005-F04).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "Twelve consecutive monthly diffs, including the August revocation batch."
  },
@@ -372,8 +372,8 @@
  },
  {
   "outline_id": "DAF-05.07.01.04",
-  "governing": "R-MIS-210-F01",
-  "governing_note": "No DAF sponsor publishes a mandatory callback before every bank-detail change; one publishes a discretionary call plus documentary checks. Absence from public documents, not proof of practice.",
+  "governing": "R-MIS-074-F03",
+  "governing_note": "No top-20 sponsor or payment rail publishes a mandatory callback before every charity bank-detail change; sponsor-published charity-side checks cover two sponsors (29.8% of assets). Absence from public pages only.",
   "evidence_basis": "first-party-documentation",
   "would_change": "Sponsors' internal payment-control procedures or assurance reports."
  },

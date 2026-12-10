@@ -60,7 +60,7 @@
    "R-MIS-245-F04"
   ],
   "status": "disclosed",
-  "governing": "No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: legal review and right of reply required before publication.",
+  "governing": "No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: disposition recorded in the publication risk register.",
   "outline_ids": [
    "DAF-03.05.02",
    "DAF-10.06"
@@ -447,14 +447,15 @@
   "id": "CON-019",
   "topic": "Public support for a payout rule",
   "sides": [
-   "About 70% support in advocate-run polls",
-   "The one probability survey indicates a preference for perpetuity"
+   "About 70% support for a 10% payout in two advocate-commissioned opt-in polls (69% in 2022, 71% in 2024)",
+   "The one probability panel in the research (2022) measured familiarity with donor-advised funds (11.4%), not support for a payout rule"
   ],
   "refs": [
-   "R-MIS-120-F01"
+   "R-MIS-120-F01",
+   "R-MIS-120-F02"
   ],
   "status": "disclosed",
-  "governing": "Reported as conflicting, with the sponsor of each poll named.",
+  "governing": "Reported with the sponsor of each poll named. No finding in the inventory records a probability survey showing a preference for perpetuity, so that side is withdrawn; the remaining point is a qualification of the polls, not a conflicting measurement.",
   "outline_ids": [
    "DAF-08.06.02"
   ],
@@ -730,7 +731,8 @@
   "governing": "Both figures are correct and unrelated; neither is a transcription error. The two filed amounts differ by $5,031 and coincide only when rounded to $4.43m. Form 990 for calendar 2024, Part VII Section B: US Charitable Gift Trust lists Renaissance Administration LLC, Indianapolis, 'DONOR SERV/FD ACCT', $4,430,459 (second of five listed; seven contractors over $100,000). Dechomai Foundation lists Charitable Solutions LLC, Jacksonville, 'ADMINISTRATIVE SERVICES', $4,425,428 (its only contractor over $100,000). To avoid the appearance of a duplicate, print the exact amounts or round to $4.430m and $4.425m.",
   "outline_ids": [
    "DAF-03.06",
-   "DAF-05.04"
+   "DAF-06.01.02",
+   "DAF-08.05.01"
   ],
   "gap_ids": [
    "GAP-008"
@@ -809,9 +811,9 @@
    "R-MIS-330-F04"
   ],
   "status": "resolved",
-  "governing": "The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: legal review and right of reply required before publication.",
+  "governing": "The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: disposition recorded in the publication risk register.",
   "outline_ids": [
-   "DAF-05.05.01"
+   "DAF-05.02.02"
   ],
   "gap_ids": [
    "GAP-016"
@@ -1130,6 +1132,33 @@
     "research/mission-2026-11-14/ai-governance-failure-modes.md:41,168"
    ],
    "result": "Colorado General Assembly bill page read 2026-12-10: status 'Became Law'; bill history 'Governor Signed' 05/14/2026; session law chapter 131, title 'Automated Decision-Making Technology'; summary 'as enacted' states that the act repeals and re-enacts the provisions of Senate Bill 24-205, defines automated decision-making technology and 'consequential decision' as quoted in the governing text, applies developer duties 'starting January 1, 2027', requires the attorney general to adopt rules by January 1, 2027, is enforced under the Colorado Consumer Protection Act with a 60-day cure notice before January 1, 2030, and creates no new private right of action. The enacted text itself (PDF) was not read: the site's robots rules disallow automated downloads of bill and session-law files. The page summary lists exempt entities only as 'specified entities'; whether charities are among them was not read."
+  }
+ },
+ {
+  "id": "CON-048",
+  "topic": "Date of the proposed interagency third-party risk guidance",
+  "sides": [
+   "Proposed on 2026-09-11 (R-CAC-031-F01)",
+   "Proposed on 2026-09-15 (R-CAC-006-F11)"
+  ],
+  "refs": [
+   "R-CAC-031-F01",
+   "R-CAC-006-F11"
+  ],
+  "status": "resolved",
+  "governing": "Both dates are correct and describe different events. The agencies announced the proposal and requested comment on 2026-09-11; it was published in the Federal Register on 2026-09-15 at 91 FR 58536, with comments due 2026-11-16. Print the announcement date and the publication date as such. It is a proposal; the final text is unknown.",
+  "outline_ids": [
+   "DAF-06.04.02"
+  ],
+  "gap_ids": [],
+  "reread": {
+   "date": "2026-12-10",
+   "sources": [
+    "https://www.federalregister.gov/api/v1/documents/2026-18859.json",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm",
+    "research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md:31"
+   ],
+   "result": "Federal Register API record read 2026-12-10: document 2026-18859, 'Proposed Third-Party Risk Management Guidance', type Notice, action 'Proposed interagency guidance and request for comment', citation 91 FR 58536, publication date 2026-09-15, comments close 2026-11-16; agencies OCC, Federal Reserve, FDIC, NCUA; the abstract says the agencies plan to rescind and replace existing third-party risk management guidance. Federal Reserve joint press release read 2026-12-10: dated September 11, 2026, 'Agencies seek comment on proposed third-party risk management guidance', comments due 60 days after publication in the Federal Register. The full text of the notice was not read. The research's own evidence note already records both dates."
   }
  }
 ]

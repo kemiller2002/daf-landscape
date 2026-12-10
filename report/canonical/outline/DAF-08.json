@@ -77,7 +77,7 @@
   ],
   "arguments": [
    "Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement",
-   "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+   "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates",
    "Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face"
   ],
   "contradictory": "",
@@ -116,15 +116,15 @@
  },
  {
   "id": "DAF-08.01.01.02",
-  "title": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+  "title": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates",
   "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged"
+   "What evidence supports, qualifies or contradicts the claim: Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Both supporting rows are a commissioning-party package's reading of the revenue procedure, cited by section; not reviewed by counsel (GAP-016).",
+  "limitations": "Both supporting rows are a commissioning-party package's reading of the revenue procedure, cited by section; not reviewed by counsel (GAP-016). No finding states whether Rev. Proc. 2026-8 amends Rev. Proc. 2018-32, so the earlier wording that the reliance procedure is 'unchanged' was removed; the statement on subordinates is the research's reading of sections 6.01 and 6.03.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready",
@@ -894,7 +894,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "",
+  "limitations": "The count of seven matters comes from a re-check within the research programme (R-MIS-322-F04); the findings read from court opinions name three cases: one dismissed for standing and affirmed, one judgment for the sponsor after trial, and one pending whose status was not re-checked.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1401,7 +1401,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "The Canadian and Australian rules are traced to legislation. The statement that the UK has no payout rule appears only in a synthesis and a re-check within the research programme (R-MIS-109-F02, R-MIS-262-F07); the US statement is a desk reading, not legal advice.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -1462,7 +1462,7 @@
    "What do polls and research say?"
   ],
   "arguments": [
-   "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+   "Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support",
    "No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read"
   ],
   "contradictory": "Poll results conflict by sponsor of the poll.",
@@ -1480,15 +1480,15 @@
  },
  {
   "id": "DAF-08.06.02.01",
-  "title": "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+  "title": "Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support",
   "purpose": "Establish, qualify or reject this industry-claim within 'Public opinion and academic evidence', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Advocate-run polls show majority support for a payout rule; the one probability survey points the other way"
+   "What evidence supports, qualifies or contradicts the claim: Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "",
+  "limitations": "The poll question bundles foundations with donor-advised funds and followed advocacy-framed preambles. No finding in the research records a probability survey of opinion on a payout rule, so the earlier wording that one 'points the other way' was removed. All supporting rows are a synthesis or re-checks.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1714,7 +1714,7 @@
   ],
   "arguments": [
    "Vendor concentration cannot be computed from filings: returns list only the five highest-paid contractors above $100,000, and the largest inferred vendor link rests on hosting evidence alone",
-   "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
+   "Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1755,10 +1755,10 @@
  },
  {
   "id": "DAF-08.07.02.02",
-  "title": "All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed",
+  "title": "Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed",
   "purpose": "Establish, qualify or reject this observation within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: All six cutovers found with public donor notices froze operations for between four days and about nine weeks; conversions without notices, and failed ones, are not observed"
+   "What evidence supports, qualifies or contradicts the claim: Every cutover found with a public donor notice froze operations, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; conversions without notices, and failed ones, are not observed"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1832,7 +1832,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "No detection-probability estimate appears in Part 8: the 0.1%–1% bound uses average-filer coverage, examinations are not random, and press, attorney-general and whistleblower channels are excluded; if retained it sits in DAF-AP.07 with those caveats. Low reported excise is equally consistent with effective review. The proportionality question is a candidate diagnosis in DAF-10.05, not a finding (GAP-002).",
+  "limitations": "No detection-probability estimate appears in Part 8: the 0.1%–1% bound uses average-filer coverage, examinations are not random, and press, attorney-general and whistleblower channels are excluded; if retained it sits in DAF-AP.07 with those caveats. Low reported excise is equally consistent with effective review. The proportionality question is a candidate diagnosis in DAF-10.05, not a finding (GAP-002). The 0.12% to 0.29% is examined Form 990, 990-EZ and 990-N returns over e-filed 990 and 990-EZ returns, FY2021 to FY2025, for all exempt organisations, not donor-advised fund sponsors; examinations are not random.",
   "depends_on": [
    "DAF-08.02.01"
   ],

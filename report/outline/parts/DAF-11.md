@@ -915,7 +915,7 @@
 
 **Governing finding:** [§ 2. Conflicts of interest (most material first), L27–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md#L27-L33) (R-COM-042-F04, recommendation, low-medium) — Commissioning-party analysis: taking paid work from platform vendors while publishing comparisons of them would be read as capture. Hypothetical; no such assessor exists in the research read.
 
-**Evidence basis:** model-estimate
+**Evidence basis:** editorial
 
 **Would change if:** An operating assessor's funding disclosures and buyers' stated trust in its ratings.
 

@@ -50,9 +50,9 @@
  },
  {
   "outline_id": "DAF-07.02.01.02",
-  "governing": "",
-  "governing_note": "Cross-reference: home item DAF-02.03.03.02. Closest traced finding: R-MIS-125-F01 (10 of 12 affiliated-commercial top-50 sponsors report no paid top officer, TY2024).",
-  "evidence_basis": "editorial",
+  "governing": "R-MIS-125-F01",
+  "governing_note": "Cross-reference to DAF-02.03.03.02, same governing finding: 10 of 12 affiliated-commercial top-50 sponsors report no paid top officer on their own return, TY2024.",
+  "evidence_basis": "filed-document",
   "would_change": "Parent-firm pay disclosure for sponsor officers."
  },
  {
@@ -71,10 +71,10 @@
  },
  {
   "outline_id": "DAF-07.02.02.02",
-  "governing": "R-COM-015-F02",
-  "governing_note": "Traced finding gives the 7 bps platform fee paid by donors and advisory fees up to 1.00%, not the title's $14.9m and $4.2m return lines ($14.93m is in R-MIS-332-F02, traced elsewhere).",
+  "governing": "R-MIS-332-F02",
+  "governing_note": "Form 990 Part VII-B, CY2024: $14,930,249 paid to the administrator. The $4.24m paid to the wealth firm as investment adviser is in R-CDP-012-F02 ($4,237,948 in re-check R-CAD-023-F03).",
   "evidence_basis": "filed-document",
-  "would_change": "The FY2024 return's contractor and adviser lines traced to this item; the wealth firm's fee disclosure."
+  "would_change": "The wealth firm's disclosure of fees collected from donors outside the return."
  },
  {
   "outline_id": "DAF-07.02.03.01",
@@ -163,7 +163,7 @@
  {
   "outline_id": "DAF-07.04.01.02",
   "governing": "R-COM-047-F01",
-  "governing_note": "Same four contracts: $390-$815 per account-year and 15-40 bps. The title's 1.9x, 2.2x and 4.6x ratios are derived, not stated; the finding's 'more stable' wording is not adopted.",
+  "governing_note": "Four contracts: $390-$815 per account-year and 15-40 bps. The 1.9x and 2.2x ratios are derived from R-COM-015-F01 ($429-$815; 18.5-40 bps); the finding's 'more stable' wording is not adopted.",
   "evidence_basis": "computed-from-public-data",
   "would_change": "More contract observations with account counts."
  },

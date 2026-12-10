@@ -865,7 +865,7 @@
   ],
   "arguments": [
    "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
-   "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base",
+   "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base",
    "Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m"
   ],
   "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
@@ -904,15 +904,15 @@
  },
  {
   "id": "DAF-07.04.01.02",
-  "title": "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base",
+  "title": "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base",
   "purpose": "Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base"
+   "What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Four observations. The source's statement that the per-account figure is 'more stable' is not adopted.",
+  "limitations": "Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1210,7 +1210,7 @@
   ],
   "arguments": [
    "In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed",
-   "Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below"
+   "Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below"
   ],
   "contradictory": "Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models.",
   "strength": "low",
@@ -1248,10 +1248,10 @@
  },
  {
   "id": "DAF-07.05.02.02",
-  "title": "Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below",
+  "title": "Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below",
   "purpose": "Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below"
+   "What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below"
   ],
   "arguments": [],
   "contradictory": "",

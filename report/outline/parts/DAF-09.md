@@ -974,7 +974,7 @@
 
 **Evidence base:** 8 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only); the 81 bps realised fee (94% imputed) is from R-MIS-057-F03. The 61 bps lower bound is not in this finding.
+**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only). The 81 bps fee (94% imputed) is R-MIS-057-F03; 61 bps is untraced.
 
 **Evidence basis:** model-estimate
 

@@ -138,7 +138,7 @@
 {"ref": "R-MIS-293-F09", "outline_id": "DAF-AP.03.01.01", "relation": "context", "note": "Wave 39A: 36 claims, 21 confirmed, 12 partial, 2 contradicted, 1 unverifiable"}
 {"ref": "R-MIS-294-F01", "outline_id": "DAF-08.02.01.01", "relation": "supports", "note": "666-1,383 Form 990-series returns examined a year, about 0.12-0.30% of e-filed returns"}
 {"ref": "R-MIS-294-F02", "outline_id": "DAF-08.02.01.02", "relation": "supports", "note": "Returns reporting section 4966 tax: 7, 15, 10, 6 a year (CY2021-24), $0.10m-$1.15m in total"}
-{"ref": "R-MIS-294-F03", "outline_id": "DAF-08.07.03.02", "relation": "supports", "note": "Detection-and-tax probability for an escaped error about 0.1-1%; excludes press, AG and whistleblower channels"}
+{"ref": "R-MIS-294-F03", "outline_id": "DAF-08.07.03.02", "relation": "context", "note": "Detection-and-tax probability for an escaped error about 0.1-1%; excludes press, AG and whistleblower channels"}
 {"ref": "R-MIS-294-F03", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Enforcement probability estimate of 0.0012-0.0099"}
 {"ref": "R-MIS-294-F03", "outline_id": "DAF-10.05.02.02", "relation": "context", "note": "Large sponsors may be examined more and other channels are excluded; rate is average coverage, not a ceiling"}
 {"ref": "R-MIS-294-F04", "outline_id": "DAF-08.02.02.01", "relation": "supports", "note": "No OFAC enforcement release 2021-2026 names a charity"}

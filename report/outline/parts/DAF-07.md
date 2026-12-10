@@ -115,6 +115,12 @@
 
 **Evidence base:** 29 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, direct-observation, high) — 34 of the top-100 community foundations publish a 2021+ schedule (43.0% of top-100 CF DAF assets): median effective admin fee 100 bps at $100k, 100 at $1m, 67 at $10m; 1.7x nationals at $100k (R-MIS-098-F02).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Schedules or realised fees for the 66 non-publishers.
+
 **Supporting research:**
 
 - R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, supports, high); [§ Validation corrections (wave 25A, 2026-11-15) — governing, L273–275](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L273-L275) (R-MIS-098-F02, supports, high); [§ 3.1 Coverage (top 100 by FY2024 DAF assets, $55.35bn), L114–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L114-L128) (R-MIS-098-F03, qualifies, high); [§ 3.4 Comparison with the national sponsors, L192–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L192-L203) (R-MIS-098-F07, supports, medium-high)
@@ -168,6 +174,12 @@
 **Claim class:** observation. **Evidence strength:** high (3 medium-high).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 1.1 The five pre-2021 CF schedules, L53–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L53-L66) (R-MIS-154-F01, direct-observation, medium-high) — After three refreshed schedules (n=37, 46.1% of top-100 CF DAF assets) medians remain 100/100/67.2 bps at $100k/$1m/$10m.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Archived 2021 schedules for the same foundations.
 
 **Supporting research:**
 
@@ -235,6 +247,12 @@
 
 **Evidence base:** 18 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 1.2 Results (annual cost as % of balance; full dollar value…, L52–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L52-L74) (R-MIS-182-F01, estimate, medium) — At a $250k balance, self-directed all-in annual cost with each sponsor's typical pool runs 0.26% to 2.13% across seven sponsors (published fee schedules and pool expense ratios, 2024-26).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Asset-weighted actual pool allocations by sponsor.
+
 **Supporting research:**
 
 - R-MIS-182 [queue-all-in-cost-dafpay-access.md](../../../research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md): [§ 1.2 Results (annual cost as % of balance; full dollar value…, L52–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L52-L74) (R-MIS-182-F01, supports, medium); [§ 1.3 Findings, L93–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L93-L100) (R-MIS-182-F02, qualifies, medium-high); [§ 0. Headline answers, L20–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L20-L24) (R-MIS-182-F03, supports, medium); [§ 5. Implications for repo conclusions, L232–247](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md#L232-L247) (R-MIS-182-F10, context, medium)
@@ -286,6 +304,12 @@
 
 **Evidence base:** 12 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 1.1 What each sponsor's rules allow, L40–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-adviser-fees-pools-npact.md#L40-L54) (R-MIS-179-F01, established-fact, medium-high) — None of four sponsors in scope publishes a numeric cap on adviser fees for adviser-managed accounts; one comparison sponsor publishes a 1% cap (programme documents 2023-2026).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Adviser fees actually charged inside DAF accounts.
+
 **Supporting research:**
 
 - R-COM-043 [wealth-and-entrants-notes.md](../../../research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md): [§ 2. How DAFs affect retention and AUM economics (evidence, n…, L47–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md#L47-L57) (R-COM-043-F02, contradicts, medium-high)
@@ -336,6 +360,12 @@
 **Claim class:** estimate. **Evidence strength:** medium (9 high, 2 medium-high, 3 medium).
 
 **Evidence base:** 14 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1.3 Is 0.46% fair?, L64–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-fees-costs.md#L64-L89) (R-MIS-192-F02, estimate, medium) — One sponsor's returns: investment-management fees are 0.40-0.46% of average assets (TY2022-24); if fee-charging accounts pay 1.00% they hold about 46% of assets, at 0.75% about 62%.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Account-level adviser fee data; fees charged outside the return.
 
 **Supporting research:**
 
@@ -394,6 +424,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (3 high, 1 medium-high, 6 medium, 2 low-medium).
 
 **Evidence base:** 12 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 1. Headlines, L67–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4014-b4427-sponsor-economics.md#L67-L75) (R-MIS-026-F05, estimate, medium-high) — Audited fee revenue over average Schedule D DAF assets, FY2023-24: 22.9-23.4 bps (against a 0.60% first tier), 38.7-43.7 bps and 42.2-42.7 bps at the three comparable sponsors.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Audited fee disclosure by more sponsors; fee revenue by balance tier.
 
 **Supporting research:**
 
@@ -498,6 +534,12 @@
 
 **Evidence base:** 17 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 6. Revenue mix and fee reliance (pooled Part VIII shares, `…, L324–339](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L324-L339) (R-MIS-126-F04, direct-observation, high) — Programme-service revenue is $0 at all 15 affiliated-commercial sponsors; labelled fee lines cover 2.7-13.5% of operating cost by group (Form 990 Part VIII).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A return line or audited note separating DAF fee income.
+
 **Supporting research:**
 
 - R-MIS-057 [b4427b-0405-realised-tail-fees-all.md](../../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md): [§ 0. Answers in brief, L24–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md#L24) (R-MIS-057-F01, supports, high); [§ 4.3 What the test shows [I], L229–235](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md#L229-L235) (R-MIS-057-F05, supports, low-medium); [§ 3.4 Capture and the unknown class [C], L159–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md#L159-L164) (R-MIS-057-F07, qualifies, medium)
@@ -543,6 +585,12 @@
 
 **Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, direct-observation, high) — Cross-reference to DAF-02.03.03.02, same governing finding: 10 of 12 affiliated-commercial top-50 sponsors report no paid top officer on their own return, TY2024.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Parent-firm pay disclosure for sponsor officers.
+
 **Supporting research:**
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F01, supports, high); [§ 6. Related-organisation pay (Part VII column E), L285–293](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L285-L293) (R-MIS-125-F02, supports, high); [§ 5. Where the sponsor shows $0 because an affiliate pays (TY…, L254–283](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (R-MIS-125-F12, supports, high)
@@ -573,6 +621,12 @@
 **Claim class:** inference. **Evidence strength:** medium-high (3 high, 6 medium-high, 2 medium).
 
 **Evidence base:** 11 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ Vanguard, L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md#L5-L14) (R-ROOT-009-F01, established-fact, high) — One national's 0.60% base fee is embedded in investment income (audited statements FY2025, Note 7), so comparing return expense totals across business models understates fee layers.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Audited fee and affiliate-cost disclosure on a common basis.
 
 **Supporting research:**
 
@@ -614,9 +668,9 @@
 - Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points
 - At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
-**Evidence strength:** medium-high (21 high, 5 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (22 high, 6 medium-high, 2 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Evidence base:** 28 trace rows; 15 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+**Evidence base:** 30 trace rows; 16 independent supporting documents (1 Echelon-commercial); strength ceiling high.
 
 **Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
@@ -633,6 +687,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (19 high, 3 medium-high, 2 medium).
 
 **Evidence base:** 24 trace rows; 13 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F07, estimate, medium) — Adding back service and trustee fees that replace payroll, affiliated-commercial sponsors' cost ranges 2-51 bps of DAF assets; the labour share inside the fees is unknown.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Affiliates' cost of serving the sponsor; executed services agreements.
 
 **Supporting research:**
 
@@ -678,27 +738,33 @@
 
 - What evidence supports, qualifies or contradicts the claim: At the one wealth-firm programme where both lines are visible, the FY2024 return shows $14.9m paid to the administrator and $4.2m to the wealth firm as investment adviser; fees the wealth firm collects from donors outside the return are not included
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 2 medium-high).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high).
 
-**Evidence base:** 4 trace rows; 3 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 6 trace rows; 5 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, established-fact, high) — Form 990 Part VII-B, CY2024: $14,930,249 paid to the administrator. The $4.24m paid to the wealth firm as investment adviser is in R-CDP-012-F02 ($4,237,948 in re-check R-CAD-023-F03).
+
+**Evidence basis:** filed-document
+
+**Would change if:** The wealth firm's disclosure of fees collected from donors outside the return.
 
 **Supporting research:**
 
-- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Claims verified (10 checked), L410–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L410-L423) (R-CAD-023-F03, contradicts, high)
+- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Claims verified (10 checked), L410–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L410-L423) (R-CAD-023-F03, supports, high)
+- R-CDP-012 [11-institutional-distribution.md](../../../research/competitive-displacement/11-institutional-distribution.md): [§ Answer, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/11-institutional-distribution.md#L9) (R-CDP-012-F02, supports, medium-high)
 - R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1b: is $737/account a market-wide ceiling? (challenge), L65–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L65-L66) (R-COM-015-F02, supports, medium-high)
 - R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (a) What each provider actually earns and from whom, L51–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L51-L53) (R-COM-047-F07, supports, high)
+- R-MIS-332 [vendor-footprint-990-harvest.md](../../../research/mission-2026-11-14/vendor-footprint-990-harvest.md): [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, supports, high)
 - R-ROOT-014 [bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md](../../../research/bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md): [§ Executive findings, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/bofa-morgan-stanley-institutional-ren-evidence-2026-11-11.md#L9) (R-ROOT-014-F02, supports, medium-high)
 
 **Original external evidence:**
 
 - MS GIFT FY2024 Form 990 (ADVX-009)
+- RCF audit; TIFIN disclosures; MS GIFT 990
 - MS GIFT Form 990 and MSSB fee disclosure
 - Form 990 FY2024-25
+- Form 990 Part VII-B lines for RCF, MS GIFT, USCGT, NCF
 - BofA CGF Form 990 FY2024 (ProPublica)
-
-**Contradictory and qualifying evidence:** 
-
-- R-CAD-023-F03 (contradicts): Morgan Stanley GIFT's FY2024 Form 990 shows $14,930,249 paid to RenPSG and $4,237,948 to Morgan Stanley as investment adviser, on 21,800 DAFs and $9.11B of year-end assets.
 
 **Research limitations:** Return contractor and adviser lines only: the same research records a 7 basis-point platform fee paid by donors to the wealth firm and advisory fees of up to 1.00% on the same assets, neither on the return, so no statement about which party is paid more overall is supported. Named-party statement: disposition recorded in the publication risk register.
 
@@ -751,6 +817,12 @@
 
 **Evidence base:** 13 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F01, direct-observation, medium-high) — At national sponsors DAF assets are 99-100% of net assets; several show zero or negative non-DAF net assets (one -$93m). 78 of 96 stripped 'deficits' are mechanical (R-MIS-126-F11).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Audited statements showing unrestricted operating reserves.
+
 **Supporting research:**
 
 - R-MIS-126 [direction-sponsor-financial-resilience.md](../../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md): [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F01, supports, medium-high); [§ 3. Group results, TY2024 (`group_year` rows), L215–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L215-L228) (R-MIS-126-F05, method, high); [§ 7. Surplus and deficit (TY2024; `group_year`), L341–352](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L341-L352) (R-MIS-126-F11, supports, medium-high); [§ 1.5 Surplus / deficit measures (all [C]), L172–182](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L172-L182) (R-MIS-126-F12, qualifies, medium-high)
@@ -793,6 +865,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 3 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 4. Nationals, processors and faith / single-issue sponsors:…, L240–296](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (R-MIS-126-F09, estimate, medium) — TY2024 non-DAF net assets in months of operating cost among nationals: from 63.2 months to -86.8 months.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Reserves and parent support agreements that are not on the return.
 
 **Supporting research:**
 
@@ -849,6 +927,12 @@
 
 **Evidence base:** 15 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F02, direct-observation, high) — One sponsor accounts for $20.3m of the affiliated group's $21.7m of reported advertising (TY2021-24); the largest sponsor reports $0 on line 12 every year.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Affiliate marketing spend attributable to the DAF programme.
+
 **Supporting research:**
 
 - R-MIS-127 [direction-sponsor-marketing-spend.md](../../../research/mission-2026-11-14/direction-sponsor-marketing-spend.md): [§ 3.1 By group, TY2021 and TY2024, and pooled TY2021–24 [C], L133–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L133-L164) (R-MIS-127-F01, supports, medium-high); [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F02, supports, high); [§ 3.3 Community foundations [F/C], L191–224](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L191-L224) (R-MIS-127-F04, supports, low-medium); [§ 5. Limitations, L237–250](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L237-L250) (R-MIS-127-F06, qualifies, medium-high) …+3 more
@@ -885,6 +969,12 @@
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high, 2 medium, 1 low-medium).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.2 Nationals and digital-first, per sponsor, pooled TY2021…, L166–189](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-marketing-spend.md#L166-L189) (R-MIS-127-F09, direct-observation, medium) — Returns: one digital sponsor books a 'platform fee' of $507k-$653k with no payee named; another's membership fees go to the platform company; a third reports $5.2m-$18.6m a year of professional fundraising.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The platform companies' acquisition spend.
 
 **Supporting research:**
 
@@ -980,6 +1070,12 @@
 
 **Evidence base:** 20 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 4. Segment comparison (TY2024, one return per sponsor), L222–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L222-L252) (R-MIS-125-F03, direct-observation, high) — Staff cost (Part IX lines 5-10): 78.7 bps of DAF assets pooled at community foundations, 5.6-8.6 at three self-staffed nationals, 2.9 at affiliated-commercial (78.7/2.9 = 27x). The 15.0 figure is a re-check (R-MIS-268-F08).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** DAF-only staff cost at community foundations; affiliate staff cost.
+
 **Supporting research:**
 
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.2 Levels by size band, FY2024 (medians; FY2024 corrected …, L174–193](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L174-L193) (R-MIS-083-F05, context, medium); [§ 3.2 Levels by size band, FY2024 (medians; FY2024 corrected …, L190–193](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L190-L193) (R-MIS-083-F06, supports, medium-high); [§ 4.2 CF cost and fee gap (direction-cf-consolidation-fees.md…, L297–305](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L297-L305) (R-MIS-083-F09, supports, low-medium)
@@ -1034,6 +1130,12 @@
 
 **Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 3. Findings, L132–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave51a-report.md#L132-L148) (R-MIS-324-F06, estimate, medium-high) — CON-038: the re-computed elasticities govern: community-foundation operating cost 0.636 on DAF assets (0.556 full universe). Whole-foundation result: 0.78 on total assets, DAF terms 0.03 (R-MIS-083-F02).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A panel regression on DAF-only cost; FY2025 returns.
+
 **Supporting research:**
 
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L139–172](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L139-L172) (R-MIS-083-F01, supports, medium-high); [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high)
@@ -1071,6 +1173,12 @@
 **Claim class:** fact. **Evidence strength:** medium (4 high, 5 medium-high, 8 medium).
 
 **Evidence base:** 17 trace rows; 9 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ PRC: Market pricing for DAF administration - summary, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L31) (R-COM-047-F05, estimate, medium) — Large nationals that run operations in-house spend about 14-27 bps of assets excluding investment fees (lowest 13.6 bps); return operating cost over DAF assets.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Cost borne by affiliates; in-fund expenses.
 
 **Supporting research:**
 
@@ -1119,6 +1227,12 @@
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
+**Governing finding:** [§ 4.5 Market-level DAF cost pool, FY2024, L141–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L141-L153) (R-MIS-243-F01, estimate, medium-high) — FY2024 sponsor operating cost allocated to DAFs: $2.14bn or 67 bps of DAF assets by asset share; $2.83bn or 89 bps by grant share (5,272 returns re-read).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Measured DAF cost at sponsors; affiliate-borne cost; audited grant counts.
+
 **Supporting research:**
 
 - R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 4.5 Market-level DAF cost pool, FY2024, L141–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L141-L153) (R-MIS-243-F01, supports, medium-high); [§ 4.5 Market-level DAF cost pool, FY2024, L144–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L144-L151) (R-MIS-243-F02, qualifies, medium-high); [§ 4.4 Cost per grant (self-reported counts matched to the nea…, L127–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139) (R-MIS-243-F03, supports, medium)
@@ -1155,7 +1269,7 @@
 
 **Evidence strength:** medium (6 high, 6 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
-**Evidence base:** 17 trace rows; 8 independent supporting documents (2 Echelon-commercial); strength ceiling high.
+**Evidence base:** 16 trace rows; 8 independent supporting documents (2 Echelon-commercial); strength ceiling high.
 
 **Supporting research:**
 
@@ -1178,6 +1292,12 @@
 **Claim class:** fact. **Evidence strength:** medium (4 high, 2 medium-high).
 
 **Evidence base:** 6 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.4 Affiliate-staffed sponsors: why their efficiency must n…, L226–253](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L226-L253) (R-MIS-083-F04, direct-observation, medium-high) — Fourteen of the top 50 sponsors report zero employees with documented affiliate staffing (Form 990 Part I line 5). Home statement: DAF-02.03.03.02.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** TY2025 returns; staffing documents for the fifteenth sponsor.
 
 **Supporting research:**
 
@@ -1215,12 +1335,17 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 3 medium-high, 4 medium).
 
-**Evidence base:** 9 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 8 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ P-COST-02: labour rates, L72–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L72-L91) (R-MIS-232-F06, direct-observation, medium-high) — Median loaded labour cost $38.87 an hour across 898 staffed sponsors (IQR $26.84-$52.91); $57.35 at $250m-$1bn, $73.28 at $1-10bn and $60.05 above $10bn of DAF assets.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Payroll by role for grant-processing staff.
 
 **Supporting research:**
 
 - R-COM-049 [03-organization-and-budget.md](../../../research/commercial-opportunity/servicing-economics/03-organization-and-budget.md): [§ Labour market evidence, L80–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L80-L88) (R-COM-049-F03, supports, medium); [§ Employer burden (ECEC-derived), L90–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/03-organization-and-budget.md#L90-L106) (R-COM-049-F05, method, medium-high)
-- R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): document-level reference
 - R-CAC-098 [05-staffing-derivation.md](../../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md): [L5–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md#L5-L12) (R-CAC-098-F04, supports, medium-high)
 - R-COM-037 [demand-signals-and-process-economics.md](../../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md): [§ 3. Process economics, L205–237](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L205-L237) (R-COM-037-F08, supports, medium)
 - R-MIS-214 [queue-batch38-data-followups.md](../../../research/mission-2026-11-14/queue-batch38-data-followups.md): [§ 7. P-LND-04: per-head vs per-FTE pay, L225–252](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-data-followups.md#L225-L252) (R-MIS-214-F07, qualifies, medium)
@@ -1277,6 +1402,12 @@
 
 **Evidence base:** 39 trace rows; 19 independent supporting documents (6 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ Finding, L5–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-grant-exception-unit-economics-evidence-and-sensitivity-2026-11-12.md#L5) (R-ROOT-028-F01, direct-observation, medium) — Negative search as of 2026-11-12: no published per-grant exception frequencies, reviewer minutes, labour cost, appeal rates or error costs for DAF grant review.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A time study at one sponsor.
+
 **Supporting research:**
 
 - R-COM-050 [04-activity-cost-and-capacity.md](../../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md): [§ ACT-0 Summary and verdict, L49–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54) (R-COM-050-F01, supports, low-medium); [§ ACT-2 What is observed vs assumed, L92–92](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L92) (R-COM-050-F03, supports, high); [§ ACT-13 Cross-checks and independence, L327–338](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L327-L338) (R-COM-050-F10, context, medium)
@@ -1306,7 +1437,7 @@
 - workstream status table
 - EV rows; structural reasoning
 
-**Contradictory and qualifying evidence:**  Registered: [CON-040](../../evidence/contradictory-evidence.md#CON-040) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-040](../../evidence/contradictory-evidence.md#CON-040) (disclosed).
 
 **Research limitations:** Absence finding bounded by the documents read; most supporting rows are commissioning-party model documents stating their own assumptions.
 
@@ -1349,12 +1480,12 @@
 **Expected findings and arguments:**
 
 - Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
-- On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+- On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
 - Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
 
-**Evidence strength:** medium (13 high, 11 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium (13 high, 12 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
-**Evidence base:** 32 trace rows; 9 independent supporting documents (2 Echelon-commercial); strength ceiling high.
+**Evidence base:** 33 trace rows; 10 independent supporting documents (3 Echelon-commercial); strength ceiling high.
 
 **Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.
 
@@ -1377,6 +1508,12 @@
 **Claim class:** estimate. **Evidence strength:** medium (4 high, 6 medium-high, 4 medium, 1 low-medium).
 
 **Evidence base:** 15 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, estimate, medium-high) — Fully staffed outsourced administration is observed at about 15-40 bps of average assets, or about $390-$815 per account-year (return contractor lines over Schedule D averages; four contracts).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** An executed administration contract with scope and price.
 
 **Supporting research:**
 
@@ -1418,31 +1555,39 @@
 
 <a id="DAF-07.04.01.02"></a>
 
-#### DAF-07.04.01.02 — On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+#### DAF-07.04.01.02 — On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all staffed lines per-account prices span 4.6 times; the sample is too small to prefer either base
+- What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
 
-**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 2 medium-high).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 high, 3 medium-high).
 
-**Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+**Evidence base:** 4 trace rows; 3 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, estimate, medium-high) — Four contracts: $390-$815 per account-year and 15-40 bps. The 1.9x and 2.2x ratios are derived from R-COM-015-F01 ($429-$815; 18.5-40 bps); the finding's 'more stable' wording is not adopted.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** More contract observations with account counts.
 
 **Supporting research:**
 
 - R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ Summary, L56–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L56-L62) (R-CAD-021-F01, context, medium-high)
+- R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1b: is $737/account a market-wide ceiling? (challenge), L64–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L64-L67) (R-COM-015-F01, supports, medium-high)
 - R-COM-047 [01-pricing-and-scope.md](../../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md): [§ (b) Normalized comparison table, L61–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (R-COM-047-F01, supports, medium-high)
 - R-ROOT-005 [audited-revenue-and-client-cohorts-2026-11-11.md](../../../research/audited-revenue-and-client-cohorts-2026-11-11.md): [§ 1. Audited Ren service fee evidence: 2020–2024, L14–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/audited-revenue-and-client-cohorts-2026-11-11.md#L14-L29) (R-ROOT-005-F04, supports, high)
 
 **Original external evidence:**
 
 - Form 990 contractor lines; repo price-observations.csv
+- Form 990 contractor lines and audited statements divided by account counts (EV-COM-001..005)
 - IRS Form 990 contractor lines over Schedule D averages
 - RCF Form 990 Schedule D; IRS-derived series (furp.org)
 
-**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted.
+**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed.
 
 <a id="DAF-07.04.01.03"></a>
 
@@ -1457,6 +1602,12 @@
 **Claim class:** fact. **Evidence strength:** medium-high (8 high, 3 medium-high, 3 medium).
 
 **Evidence base:** 14 trace rows; 6 independent supporting documents (1 Echelon-commercial); strength ceiling high.
+
+**Governing finding:** [§ 3.3 New vendor relationships, as Part VII-B payments not in…, L150–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L150-L181) (R-MIS-332-F02, established-fact, high) — Form 990 Part VII-B, CY2024: a related sponsor paid the administrator $19,225,546 and a wealth-firm programme paid it $14,930,249.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The contracts behind the lines; FY2025 returns.
 
 **Supporting research:**
 
@@ -1543,6 +1694,12 @@
 
 **Evidence base:** 14 trace rows; 5 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ PRC: Market pricing for DAF administration - summary, L30–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L30) (R-COM-047-F04, estimate, medium) — Software-only licences observed at about 0.5-9 bps of assets ($34-$611 per account); small clients pay an apparent flat floor of about $120k-$175k a year (return software lines).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Price lists or contracts below the $100,000 reporting floor.
+
 **Supporting research:**
 
 - R-MIS-213 [queue-batch38-closeout-checks.md](../../../research/mission-2026-11-14/queue-batch38-closeout-checks.md): [§ 5.1 Observed prices sponsors pay platform vendors (TY2024 F…, L170–197](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-closeout-checks.md#L170-L197) (R-MIS-213-F01, supports, medium-high); [§ 5.1 Observed prices sponsors pay platform vendors (TY2024 F…, L199–204](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch38-closeout-checks.md#L199-L204) (R-MIS-213-F02, context, medium)
@@ -1589,6 +1746,12 @@
 **Claim class:** fact. **Evidence strength:** medium (5 high, 4 medium-high).
 
 **Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ Segment patterns, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/sponsors-notes.md#L24-L29) (R-COM-041-F01, established-fact, medium-high) — Mid-size community foundations ($200m-$5bn of DAF assets) report paying platform vendors $151k-$416k a year (TY2023-24 contractor lines); outside IT firms $120k-$410k (R-COM-041-F02).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Contracts showing scope; payments below the reporting floor.
 
 **Supporting research:**
 
@@ -1656,6 +1819,12 @@
 
 **Evidence base:** 8 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 1. Bottom line, L16–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md#L16-L19) (R-MIS-233-F01, established-fact, high) — The pass-through charity's Form 990 Part VII-B: $45.97m (year to March 2024) and $54.45m (year to March 2025) paid to the platform, 2.56% of grants paid in the latest year.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The following year's return; the services agreement.
+
 **Supporting research:**
 
 - R-MIS-217 [queue-bdc-fix-labour-benevity.md](../../../research/mission-2026-11-14/queue-bdc-fix-labour-benevity.md): [§ 4.2 Results [S] (`aogf-benevity-reconciliation.csv`), L248–266](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-fix-labour-benevity.md#L248-L266) (R-MIS-217-F01, supports, high); [§ 4.3 What grant mix explains the effective rate [I], L268–284](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-fix-labour-benevity.md#L268-L284) (R-MIS-217-F03, qualifies, medium)
@@ -1696,6 +1865,12 @@
 **Claim class:** estimate. **Evidence strength:** medium-high (4 high, 4 medium-high, 6 medium).
 
 **Evidence base:** 14 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+
+**Governing finding:** [§ 3.2 Processors whose processing cost sits in Part IX with n…, L92–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md#L92-L111) (R-MIS-233-F02, direct-observation, medium-high) — Processor non-grant cost: about 0.6-1.7% of grants where a payments or software parent owns it; 2.3-10% at independent foundations renting a platform (latest returns).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Like-for-like sponsor grant-processing cost; realised processor fees.
 
 **Supporting research:**
 
@@ -1790,6 +1965,12 @@
 
 **Evidence base:** 12 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Governing finding:** [§ 3.1 Fee incentives: asset-based administration and affiliat…, L60–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L60-L66) (R-MIS-161-F01, established-fact, high) — Large national sponsors charge administrative fees as tiered basis points on balances (60/30/20/15 bps at three; 65/35/25/20 bps adviser-managed at one), per published schedules and FY2024-25 audits.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Fee schedules at a representative sample of sponsors; executed fee agreements showing non-asset pricing.
+
 **Supporting research:**
 
 - R-COM-015 [10-pricing-strategy-reassessment.md](../../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md): [§ Part 1a: pricing logics distinguished, L49–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md#L49-L58) (R-COM-015-F09, qualifies, medium)
@@ -1837,6 +2018,12 @@
 **Claim class:** inference. **Evidence strength:** medium (2 medium-high, 4 medium, 2 low-medium).
 
 **Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+
+**Governing finding:** [§ Red-team corrections (wave 2B, 2026-11-14) — governing, L487–497](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L487-L497) (R-MIS-161-F02, inference, low-medium) — Asset-based fees create an incentive tilt towards accumulation, rated suggestive only: medium confidence the incentive exists, low that it causes any measured delay; no evidence fee structure slows grants.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** A sponsor-level test of payout against fee basis with controls; account-level payout data by fee type.
 
 **Supporting research:**
 
@@ -1905,6 +2092,12 @@
 
 **Evidence base:** 12 trace rows; 9 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
+**Governing finding:** [§ 3.1 Fee per gift, L73–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-nonprofit-side-panel.md#L73-L88) (R-MIS-228-F01, established-fact, high) — Sponsors and their payout rails charge nonprofits nothing to receive a grant; intermediaries do: 2.99% capped at $500 at one processor, 2.9% default at one checkout vendor (published list terms, 2026).
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed platform agreements showing realised rather than list fees.
+
 **Supporting research:**
 
 - R-CAD-004 [03-competitor-capability-matrix.md](../../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md): [§ 5. Payment networks: who is open to a new sponsor, L80–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md#L80-L85) (R-CAD-004-F08, supports, medium)
@@ -1944,6 +2137,12 @@
 **Claim class:** inference. **Evidence strength:** low-medium (2 medium).
 
 **Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+
+**Governing finding:** [§ 3.5 What can be said about realised fees, L138–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md#L138-L139) (R-MIS-181-F08, inference, medium) — On four platforms the DAF checkout fee costs nonprofits more than card processing although money moves on the sponsor's own rail; that the fee buys intent capture and attribution is the author's inference.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Charities' actual fee invoices or platform agreements; the vendor's own description of what the fee covers.
 
 **Supporting research:**
 
