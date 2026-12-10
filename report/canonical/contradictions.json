@@ -247,18 +247,22 @@
   "id": "CON-013",
   "topic": "Cost of DAF administration at tail community foundations",
   "sides": [
-   "About 205 basis points",
-   "About 258 basis points and $4,500 per account, or about $3,200 frame-scaled"
+   "About 205 basis points of total assets at the median tail foundation (whole-entity cost)",
+   "203 to 323 basis points of DAF assets depending on the allocation rule; 258 basis points and $4,500 per account on the fund-count rule",
+   "About $3,200 per account when frame-scaled"
   ],
   "refs": [
+   "R-MIS-070-F01",
+   "R-MIS-068-F03",
    "R-MIS-318-F02",
    "R-MIS-318-F03"
   ],
-  "status": "open",
-  "governing": "Bases differ; a single reconciled table is required.",
+  "status": "disclosed",
+  "governing": "No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes the 203 to 323 basis-point range with the allocation rule named, and does not quote a point estimate.",
   "outline_ids": [
    "DAF-03.04.02",
-   "DAF-09.03.01"
+   "DAF-09.03.01",
+   "DAF-07.03.02"
   ],
   "gap_ids": [
    "GAP-019"
@@ -500,5 +504,111 @@
    "DAF-03.01.01"
   ],
   "gap_ids": []
+ },
+ {
+  "id": "CON-026",
+  "topic": "Gross FY2024 DAF grants",
+  "sides": [
+   "$64.60bn as published by the DAF Research Collaborative",
+   "$66.44bn after the research replaced imputed values with filed values",
+   "$58.41bn after netting $8.03bn of sponsor-to-sponsor transfers from the corrected figure"
+  ],
+  "refs": [
+   "R-ROOT-030-F01",
+   "R-MIS-132-F01",
+   "R-MIS-090-F01",
+   "R-MIS-030-F03",
+   "R-MIS-115-F03"
+  ],
+  "status": "disclosed",
+  "governing": "Each figure is on a different basis and all three are reported with the basis named: published $64.60bn, corrected gross $66.44bn, netted $58.41bn. Some research documents subtract the netting amount from the published figure or call $64.60bn 'raw'; the report does not mix the bases.",
+  "outline_ids": [
+   "DAF-02.05.03",
+   "DAF-03.01.01"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-027",
+  "topic": "Break-even assets for full-service administration: two rebuilt cost models",
+  "sides": [
+   "$0.33bn to $0.67bn at 10 to 30 basis points with as few as two to five customers (constraint-led commercial model)",
+   "$1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)"
+  ],
+  "refs": [
+   "R-CAC-100-F02",
+   "R-ZBE-001-F03",
+   "R-COM-012-F04",
+   "R-COM-019-F01"
+  ],
+  "status": "open",
+  "governing": "Not reconciled in the research. The models differ in fee level, mean balance, customer count and which costs sit with the sponsor. The report presents break-even as a range across models with each model's assumptions stated, and gives no single figure.",
+  "outline_ids": [
+   "DAF-07.05.03",
+   "DAF-11.04"
+  ],
+  "gap_ids": [
+   "GAP-002"
+  ]
+ },
+ {
+  "id": "CON-028",
+  "topic": "Community-foundation IT spend in the smallest band",
+  "sides": [
+   "Median $81 for foundations under $10m of DAF assets (n=796)",
+   "Median $17,000 for the same band on positive-value returns only"
+  ],
+  "refs": [
+   "R-COM-037-F02",
+   "R-MIS-243-F04"
+  ],
+  "status": "resolved",
+  "governing": "The difference is the treatment of zero and blank lines: the first median includes returns reporting no IT line, the second only positive values. Upper bands agree closely ($455,000 against $468,000 at $250m to $1bn; $1.28m in both above $1bn). The report states which convention is used.",
+  "outline_ids": [
+   "DAF-07.03.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-029",
+  "topic": "Share of assets held by the three in-house national sponsors",
+  "sides": [
+   "45.5% of all DAF assets (three-firm concentration ratio)",
+   "43.1% of active DAF assets"
+  ],
+  "refs": [
+   "R-COM-034-F01",
+   "R-COM-048-F01"
+  ],
+  "status": "resolved",
+  "governing": "Different denominators (all reported assets against the research's 'active' asset base). The report uses 45.5% for concentration and names the base wherever 43.1% appears.",
+  "outline_ids": [
+   "DAF-03.01.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-030",
+  "topic": "Two unrelated payments of $4.43m in 2024",
+  "sides": [
+   "US Charitable Gift Trust paid Renaissance Administration $4.43m",
+   "Dechomai Foundation paid Charitable Solutions LLC $4.43m"
+  ],
+  "refs": [
+   "R-MIS-132-F10",
+   "R-MIS-212-F02",
+   "R-MIS-042-F09"
+  ],
+  "status": "open",
+  "governing": "Two different relationships carry the same rounded amount in the same year. This may be coincidence or a transcription error in one document; both filings must be re-read before either figure is published.",
+  "outline_ids": [
+   "DAF-03.06",
+   "DAF-05.04"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
  }
 ]

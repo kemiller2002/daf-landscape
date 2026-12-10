@@ -747,7 +747,7 @@
 
 **Evidence strength:** medium (3 high, 3 medium-high, 13 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Contradictory and qualifying evidence:** Whether community foundations are attractive customers is disputed within the research. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (open).
+**Contradictory and qualifying evidence:** Whether community foundations are attractive customers is disputed within the research. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed).
 
 **Additional research required:** [GAP-019](../../planning/research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
 

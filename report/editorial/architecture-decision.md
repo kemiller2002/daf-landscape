@@ -27,7 +27,7 @@
 | Part II "History and evolution" as a section among eight | Reduced to one short chapter plus a timeline exhibit and appendix | Three inventoried documents are tagged to history; the usable material is a technology and competitive timeline, not a narrative history |
 | Part II "Industry size and growth" before roles | Reordered: roles and flows first, then the numbers | The research's central correction is that each headline counts something other than what readers assume; the role map must come first |
 | Part V "Charity information and intelligence" | Broadened to the whole grant side, including payment rails and the recipient's experience | Recipient-side, payment-rail and donor-information research is among the strongest and most original in the repository and had no part of its own |
-| Part V "Fraud and risk identification" | Moved to Part 8 | Fraud evidence concerns sponsor and operator failures more than charity data |
+| Part V "Fraud and risk identification" | Split: grant-side fraud and loss stays in Part 5 (DAF-05.07); the risk register and sponsor-side failures sit in Part 8 (DAF-08.07) | The evidence divides into payment and payee fraud on the grant path, and sponsor or operator failures. Mapping showed the first belongs with the grant process it describes |
 | Part VI "Software development economics", "Technology modernization" | Software economics moved to Part 7; modernization folded into the announced-versus-delivered record | The software-cost evidence is modelled for one venture; it belongs with the economics and must be labelled |
 | Part VI "Identity and access management" | Removed as a section; covered inside integration and data rights | No industry evidence beyond contractual access terms; the rest is product design |
 | Part VII "Cost per contribution", "Cost per grant" as sections | Combined into one section on unit economics with the evidence boundary stated | Only modelled figures exist; no sponsor publishes unit costs |
@@ -35,7 +35,7 @@
 | Part IX "Donor behavior", "Accessibility", "Customer complaints" | Kept, with complaints explicitly bounded | The complaints corpus is not a prevalence sample and cannot rank sponsors |
 | Part X "Structural weaknesses" | Kept as a diagnostic part, rebuilt around mechanisms the evidence supports | Follows the EDF requirement that diagnosis starts from observed outcomes |
 | Parts XII and XIII | Merged | Scenario evidence is thin and model-based; conclusions and reconsideration criteria read better beside the scenarios than after them |
-| (absent) | Added: international comparators (Canada, Australia) inside Part 2 | The repository holds original comparative work |
+| (absent) | Added: international comparators (Canada, Australia) inside Part 8 (DAF-08.06.01) | The repository holds original comparative work. It bears on regulatory design more than on the description of the U.S. system |
 | (absent) | Added: community foundations, faith and affinity sponsors, corporate and workplace programmes, and the long tail as named segments in Part 3 | Each has a distinct evidence base and distinct economics |
 | (absent) | Added: a labelled entrant case study in Part 11 and an appendix for the venture's models | Keeps the owner's commercial work available without letting it shape the industry narrative |
 

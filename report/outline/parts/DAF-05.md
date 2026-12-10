@@ -1433,7 +1433,7 @@
 
 **Estimated length:** 2,400 words.
 
-**Contradictory and qualifying evidence:** The privacy policy says credentials are not stored and also describes their storage; two shares of fee-free use are reported.
+**Contradictory and qualifying evidence:** The privacy policy says credentials are not stored and also describes their storage; two shares of fee-free use are reported. Registered: [CON-030](../../evidence/contradictory-evidence.md#CON-030) (open).
 
 **Research limitations:** Legal conclusions are researcher readings; clauses from one sponsor were read from a host that disallows automated access and need owner clearance.
 

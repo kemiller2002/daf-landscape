@@ -281,7 +281,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-02.05.04.01 The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely (fact; high)
   - DAF-02.05.04.02 The median account pays out far less than the aggregate rate implies (observation; high)
   - DAF-02.05.04.03 Every payout figure in the report carries its definition (recommendation; high)
-- **Contradictory evidence:** [CON-001](../evidence/contradictory-evidence.md#CON-001) FY2024 payout rate (resolved); [CON-002](../evidence/contradictory-evidence.md#CON-002) Number of DAF accounts (resolved)
+- **Contradictory evidence:** [CON-001](../evidence/contradictory-evidence.md#CON-001) FY2024 payout rate (resolved); [CON-002](../evidence/contradictory-evidence.md#CON-002) Number of DAF accounts (resolved); [CON-026](../evidence/contradictory-evidence.md#CON-026) Gross FY2024 DAF grants (disclosed)
 - **Dependencies:** none
 - **Required exhibits:** EXH-003 Accounts: three counts of the same market (ready); EXH-004 Three payout rates (ready); EXH-005 Market totals, published against corrected and netted (ready)
 - **Acceptance criteria:**
@@ -360,7 +360,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-03.01.01.02 Netted grant growth is lower than gross grant growth (estimate; high)
   - DAF-03.01.02.01 FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns (fact; medium)
   - DAF-03.01.03.01 DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share (estimate; medium)
-- **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed)
+- **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed); [CON-026](../evidence/contradictory-evidence.md#CON-026) Gross FY2024 DAF grants (disclosed); [CON-029](../evidence/contradictory-evidence.md#CON-029) Share of assets held by the three in-house national sponsors (resolved)
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05)
 - **Required exhibits:** EXH-005 Market totals, published against corrected and netted (ready); EXH-007 FY2025 filings: filed and pending (needs-research)
 - **Acceptance criteria:**
@@ -484,7 +484,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-03.04.02.01 The tail's realised administrative-fee pool is in the tens of millions of dollars a year (estimate; medium)
   - DAF-03.04.02.02 Tail community-foundation cost per DAF dollar is a multiple of realised fees (estimate; medium)
   - DAF-03.04.02.03 Median tail payout is lower than top-50 payout (fact; medium)
-- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (open)
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed)
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
 - **Required exhibits:** EXH-008 The long tail against the top fifty (ready)
 - **Acceptance criteria:**
@@ -572,7 +572,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-03.06.02.03 Other vendors' visible debt is at or near par, and several have no visible debt (observation; medium)
   - DAF-03.06.03.01 A related sponsor passes nearly all individual-fundholder administrative fees to its administrator (fact; medium-high)
   - DAF-03.06.03.02 Observable administrator revenue is concentrated in a few programmes (observation; medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (open)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required exhibits:** EXH-042 Who owns the platforms (ready-with-caveats)
 - **Acceptance criteria:**
@@ -1174,7 +1174,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-05.04.03.01 Processor delays follow written policy: thresholds, batching, long void windows and redirection (fact; medium-high)
   - DAF-05.04.03.02 Processors charge fees that sponsors do not (fact; medium-high)
   - DAF-05.04.03.03 The friction nonprofits report sits in the processor layer, not at DAF sponsors (inference; medium-high)
-- **Contradictory evidence:** [CON-021](../evidence/contradictory-evidence.md#CON-021) Checkout vendor's handling of donor credentials (disclosed)
+- **Contradictory evidence:** [CON-021](../evidence/contradictory-evidence.md#CON-021) Checkout vendor's handling of donor credentials (disclosed); [CON-030](../evidence/contradictory-evidence.md#CON-030) Two unrelated payments of $4.43m in 2024 (open)
 - **Dependencies:** [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05), [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03)
 - **Required exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (ready-with-caveats); EXH-024 Processor against sponsor disbursement rules (ready); EXH-025 Sponsor terms on credentials, automation and export (needs-research)
 - **Acceptance criteria:**
@@ -1720,7 +1720,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-07.03.02.01 Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees (fact; medium)
   - DAF-07.03.02.02 Loaded labour rates differ by sponsor size, which changes any automation case (estimate; medium)
   - DAF-07.03.03.01 No time study of any DAF activity has been published; every model minute in the research is an assumption (fact; high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed); [CON-028](../evidence/contradictory-evidence.md#CON-028) Community-foundation IT spend in the smallest band (resolved)
 - **Dependencies:** [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02)
 - **Required exhibits:** EXH-032 Cost and technology spend by sponsor size (ready-with-caveats)
 - **Acceptance criteria:**
@@ -1806,7 +1806,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-07.05.03.02 Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin (inference; low)
   - DAF-07.05.03.03 The research finds no order-of-magnitude advantage over a well-run incumbent (observation; low)
   - DAF-07.05.03.04 Licensing a platform transfers work to the sponsor rather than removing it (estimate; low)
-- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved)
+- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved); [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open)
 - **Dependencies:** [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04)
 - **Required exhibits:** EXH-034 Accounts against assets by average balance (ready); EXH-035 Modelled break-even by price (labelled model) (ready-with-caveats)
 - **Acceptance criteria:**
@@ -2222,7 +2222,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-09.03.01.01 At the tail, cost of DAF administration exceeds realised DAF fees (estimate; medium)
   - DAF-09.03.01.02 DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead (observation; medium)
   - DAF-09.03.02.01 Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel (fact; medium)
-- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (open)
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (disclosed)
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03), [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -2903,7 +2903,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-11.04.03.01 Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported (fact; medium-high)
   - DAF-11.04.03.02 The reviews are same-model-family self-criticism (fact; medium-high)
   - DAF-11.04.04.01 Entry economics turn on fixed obligations and distribution, and an entrant's design choices should be tested against measured operations before capital is committed (inference; low-medium)
-- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved)
+- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved); [CON-027](../evidence/contradictory-evidence.md#CON-027) Break-even assets for full-service administration: two rebuilt cost models (open)
 - **Dependencies:** [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03)
 - **Required exhibits:** EXH-035 Modelled break-even by price (labelled model) (ready-with-caveats)
 - **Acceptance criteria:**

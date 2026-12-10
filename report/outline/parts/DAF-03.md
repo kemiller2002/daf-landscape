@@ -73,7 +73,7 @@
 
 **Evidence strength:** high (4 high, 10 medium-high, 3 medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
 
-**Contradictory and qualifying evidence:**  Registered: [CON-025](../../evidence/contradictory-evidence.md#CON-025) (disclosed).
+**Contradictory and qualifying evidence:**  Registered: [CON-025](../../evidence/contradictory-evidence.md#CON-025) (disclosed), [CON-026](../../evidence/contradictory-evidence.md#CON-026) (disclosed).
 
 **Recommended exhibits:** EXH-005 Market totals, published against corrected and netted (table)
 
@@ -166,6 +166,8 @@
 - FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns
 
 **Evidence strength:** medium (6 high, 5 medium-high). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
+
+**Contradictory and qualifying evidence:**  Registered: [CON-029](../../evidence/contradictory-evidence.md#CON-029) (resolved).
 
 **Research limitations:** Partial coverage; totals are lower bounds.
 
@@ -1172,7 +1174,7 @@
 - model table A
 - extension sample of 60
 
-**Contradictory and qualifying evidence:** Two estimates of tail cost (about 205 and about 258 basis points) use different bases. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (open).
+**Contradictory and qualifying evidence:** Two estimates of tail cost (about 205 and about 258 basis points) use different bases. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed).
 
 **Research limitations:** Tail fees rest on a handful of published schedules.
 
@@ -1833,6 +1835,8 @@
 - Revenue concentration at vendors
 
 **Estimated length:** 1,800 words.
+
+**Contradictory and qualifying evidence:**  Registered: [CON-030](../../evidence/contradictory-evidence.md#CON-030) (open).
 
 **Research limitations:** Credit evidence comes from lenders' public filings, not from the vendors.
 

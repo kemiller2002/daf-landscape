@@ -5387,7 +5387,9 @@
         "EXH-005"
       ],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-026"
+      ],
       "evidence": [
         {
           "ref": "R-MIS-197-F08",
@@ -6762,7 +6764,8 @@
       ],
       "research_gaps": [],
       "contradictions": [
-        "CON-025"
+        "CON-025",
+        "CON-026"
       ],
       "evidence": []
     },
@@ -6979,7 +6982,9 @@
       "research_gaps": [
         "GAP-007"
       ],
-      "contradictions": [],
+      "contradictions": [
+        "CON-029"
+      ],
       "evidence": []
     },
     {
@@ -11966,7 +11971,9 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-030"
+      ],
       "evidence": []
     },
     {
@@ -28297,7 +28304,9 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-030"
+      ],
       "evidence": []
     },
     {
@@ -41580,7 +41589,10 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-013",
+        "CON-028"
+      ],
       "evidence": [
         {
           "ref": "R-MIS-125-F06",
@@ -44416,7 +44428,8 @@
         "GAP-002"
       ],
       "contradictions": [
-        "CON-016"
+        "CON-016",
+        "CON-027"
       ],
       "evidence": []
     },
@@ -61116,7 +61129,9 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-027"
+      ],
       "evidence": []
     },
     {

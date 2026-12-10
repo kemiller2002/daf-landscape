@@ -6,9 +6,9 @@ Scope: every Markdown file under `report/` (30 files). Relative links are resolv
 
 | Check | Count |
 |---|---|
-| Links examined | 12950 |
-| Relative links | 8209 |
-| Commit-pinned permalinks | 4740 |
+| Links examined | 12998 |
+| Relative links | 8239 |
+| Commit-pinned permalinks | 4758 |
 | Broken | 4 |
 
 - LNK-04: report/editorial/architecture-decision.md: broken relative link ../reviews/review-reconciliation.md

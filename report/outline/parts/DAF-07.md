@@ -1070,6 +1070,8 @@
 
 - R-MIS-125 [direction-sponsor-executive-compensation.md](../../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md): [§ 8. Trends TY2021→TY2024 (matched sponsors; `segment_trend` …, L307–322](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L307-L322) (R-MIS-125-F06, context, high); [§ 7. The five highest-paid after the top officer (role level,…, L295–305](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L295-L305) (R-MIS-125-F14, context, medium-high)
 
+**Contradictory and qualifying evidence:**  Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed), [CON-028](../../evidence/contradictory-evidence.md#CON-028) (resolved).
+
 **Additional research required:** none registered.
 
 <a id="DAF-07.03.02.01"></a>
@@ -1914,7 +1916,7 @@
 
 **Evidence strength:** low (1 medium-high, 12 medium, 27 low-medium, 40 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
 
-**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+**Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved), [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
 
 **Synthesised insights (inference):** [SYN-007](../../reviews/cross-disciplinary-synthesis.md#SYN-007)
 

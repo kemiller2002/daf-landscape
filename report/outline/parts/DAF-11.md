@@ -757,7 +757,7 @@
 
 **Estimated length:** 2,100 words.
 
-**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions.
+**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
 
 **Depends on:** [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-11.03](../../../report/outline/parts/DAF-11.md#DAF-11.03)
 

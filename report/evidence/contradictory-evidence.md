@@ -4,7 +4,7 @@
 
 Part 1 is the curated register of contradictions that matter to the report's arguments (`report/canonical/contradictions.json`). Status `resolved` means the repository itself states which figure governs; `disclosed` means both readings must be shown to the reader; `open` means the question is tied to a research gap. Part 2 lists every contradiction the inventory reviewers recorded at document level.
 
-Curated: 25 (5 resolved, 14 disclosed, 6 open). Document-level records: 937.
+Curated: 30 (7 resolved, 16 disclosed, 7 open). Document-level records: 937.
 
 ## Part 1 — Curated register
 
@@ -167,13 +167,14 @@ Curated: 25 (5 resolved, 14 disclosed, 6 open). Document-level records: 937.
 
 ### CON-013 — Cost of DAF administration at tail community foundations
 
-- About 205 basis points
-- About 258 basis points and $4,500 per account, or about $3,200 frame-scaled
+- About 205 basis points of total assets at the median tail foundation (whole-entity cost)
+- 203 to 323 basis points of DAF assets depending on the allocation rule; 258 basis points and $4,500 per account on the fund-count rule
+- About $3,200 per account when frame-scaled
 
-- **Status:** open
-- **Governing reading:** Bases differ; a single reconciled table is required.
-- **Evidence:** [R-MIS-318-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L55-L60), [R-MIS-318-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L74-L101)
-- **Outline items:** [DAF-03.04.02](../../report/outline/parts/DAF-03.md#DAF-03.04.02), [DAF-09.03.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01)
+- **Status:** disclosed
+- **Governing reading:** No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes the 203 to 323 basis-point range with the allocation rule named, and does not quote a point estimate.
+- **Evidence:** [R-MIS-070-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L74-L80), [R-MIS-068-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md#L21-L25), [R-MIS-318-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L55-L60), [R-MIS-318-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L74-L101)
+- **Outline items:** [DAF-03.04.02](../../report/outline/parts/DAF-03.md#DAF-03.04.02), [DAF-09.03.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01), [DAF-07.03.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02)
 - **Research gaps:** [GAP-019](../planning/research-gaps.md#GAP-019)
 
 <a id="CON-014"></a>
@@ -326,6 +327,70 @@ Curated: 25 (5 resolved, 14 disclosed, 6 open). Document-level records: 937.
 - **Governing reading:** DAFRC revised totals are used, with the alternative noted.
 - **Evidence:** [R-ROOT-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-market-demand-and-evidence-gaps-2026-11-11.md#L17-L31)
 - **Outline items:** [DAF-02.02.02](../../report/outline/parts/DAF-02.md#DAF-02.02.02), [DAF-03.01.01](../../report/outline/parts/DAF-03.md#DAF-03.01.01)
+
+<a id="CON-026"></a>
+
+### CON-026 — Gross FY2024 DAF grants
+
+- $64.60bn as published by the DAF Research Collaborative
+- $66.44bn after the research replaced imputed values with filed values
+- $58.41bn after netting $8.03bn of sponsor-to-sponsor transfers from the corrected figure
+
+- **Status:** disclosed
+- **Governing reading:** Each figure is on a different basis and all three are reported with the basis named: published $64.60bn, corrected gross $66.44bn, netted $58.41bn. Some research documents subtract the netting amount from the published figure or call $64.60bn 'raw'; the report does not mix the bases.
+- **Evidence:** [R-ROOT-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-market-demand-and-evidence-gaps-2026-11-11.md#L17-L31), [R-MIS-132-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L199-L224), [R-MIS-090-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog-wave21.md#L43), [R-MIS-030-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n12-daf-share-of-recipient-revenue.md#L24), [R-MIS-115-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md#L148-L175)
+- **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-03.01.01](../../report/outline/parts/DAF-03.md#DAF-03.01.01)
+- **Research gaps:** [GAP-008](../planning/research-gaps.md#GAP-008)
+
+<a id="CON-027"></a>
+
+### CON-027 — Break-even assets for full-service administration: two rebuilt cost models
+
+- $0.33bn to $0.67bn at 10 to 30 basis points with as few as two to five customers (constraint-led commercial model)
+- $1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)
+
+- **Status:** open
+- **Governing reading:** Not reconciled in the research. The models differ in fee level, mean balance, customer count and which costs sit with the sponsor. The report presents break-even as a range across models with each model's assumptions stated, and gives no single figure.
+- **Evidence:** [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-COM-012-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30), [R-COM-019-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60)
+- **Outline items:** [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03), [DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04)
+- **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
+
+<a id="CON-028"></a>
+
+### CON-028 — Community-foundation IT spend in the smallest band
+
+- Median $81 for foundations under $10m of DAF assets (n=796)
+- Median $17,000 for the same band on positive-value returns only
+
+- **Status:** resolved
+- **Governing reading:** The difference is the treatment of zero and blank lines: the first median includes returns reporting no IT line, the second only positive values. Upper bands agree closely ($455,000 against $468,000 at $250m to $1bn; $1.28m in both above $1bn). The report states which convention is used.
+- **Evidence:** [R-COM-037-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md#L129-L138), [R-MIS-243-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L16-L20)
+- **Outline items:** [DAF-07.03.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02)
+
+<a id="CON-029"></a>
+
+### CON-029 — Share of assets held by the three in-house national sponsors
+
+- 45.5% of all DAF assets (three-firm concentration ratio)
+- 43.1% of active DAF assets
+
+- **Status:** resolved
+- **Governing reading:** Different denominators (all reported assets against the research's 'active' asset base). The report uses 45.5% for concentration and names the base wherever 43.1% appears.
+- **Evidence:** [R-COM-034-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/phase0-repository-inventory.md#L15-L20), [R-COM-048-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L15-L18)
+- **Outline items:** [DAF-03.01.02](../../report/outline/parts/DAF-03.md#DAF-03.01.02)
+
+<a id="CON-030"></a>
+
+### CON-030 — Two unrelated payments of $4.43m in 2024
+
+- US Charitable Gift Trust paid Renaissance Administration $4.43m
+- Dechomai Foundation paid Charitable Solutions LLC $4.43m
+
+- **Status:** open
+- **Governing reading:** Two different relationships carry the same rounded amount in the same year. This may be coincidence or a transcription error in one document; both filings must be re-read before either figure is published.
+- **Evidence:** [R-MIS-132-F10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L144-L163), [R-MIS-212-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md#L51-L77), [R-MIS-042-F09](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md#L173-L184)
+- **Outline items:** [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06), [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
+- **Research gaps:** [GAP-008](../planning/research-gaps.md#GAP-008)
 
 ## Part 2 — Document-level contradictions recorded during inventory
 

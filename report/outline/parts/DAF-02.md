@@ -1591,7 +1591,7 @@
 - Schedule G line 2b joined to DAFRC totals
 - Urban Institute dashboard [B15]; DAFRC [B01]
 
-**Contradictory and qualifying evidence:** An anomalous filed NPT FY2023 value persists in published tables.
+**Contradictory and qualifying evidence:** An anomalous filed NPT FY2023 value persists in published tables. Registered: [CON-026](../../evidence/contradictory-evidence.md#CON-026) (disclosed).
 
 - R-MIS-197-F08 (qualifies): A Schedule G screen of 5,272 returns finds three sponsors besides Givinga with a platform pattern in which sweepstakes or online-auction agents' gross receipts are booked as DAF contributions and the agent keeps 40-85%: Pledgeling Foundation ($36.8-38.9m gros…
 - R-MIS-199-F04 (qualifies): Sweepstakes and auction gross receipts are inside published DAF contribution totals but small: $91.5m (0.12%) in FY2022, $70.7m (0.11%) in FY2023 and $41.3m (0.05%) in FY2024, of which agents retained $71.0m, $42.8m and $20.5m that never reached a charity.
