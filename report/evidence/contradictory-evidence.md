@@ -4,7 +4,7 @@
 
 Part 1 is the curated register of contradictions that matter to the report's arguments (`report/canonical/contradictions.json`). Status `resolved` means the repository itself states which figure governs; `disclosed` means both readings must be shown to the reader; `open` means the question is tied to a research gap. Part 2 lists every contradiction the inventory reviewers recorded at document level.
 
-Curated: 51 (20 resolved, 31 disclosed, 0 open). Document-level records: 937.
+Curated: 53 (21 resolved, 32 disclosed, 0 open). Document-level records: 937.
 
 ## Part 1 — Curated register
 
@@ -678,6 +678,31 @@ Curated: 51 (20 resolved, 31 disclosed, 0 open). Document-level records: 937.
 - **Evidence:** [R-MIS-218-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-cf-vendor-map.md#L128-L149)
 - **Outline items:** [DAF-03.05.01](../../report/outline/parts/DAF-03.md#DAF-03.05.01)
 - **Primary source re-read (2026-12-10):** Summary file read: 65 closures of 315 unmapped, by confidence low 44, high 15, medium 6.; sources: [data/mission-2026-11-14/cf-vendor-map-summary-v2.json](../../data/mission-2026-11-14/cf-vendor-map-summary-v2.json)
+
+<a id="CON-052"></a>
+
+### CON-052 — Fidelity Charitable's FY2025 payment to its affiliated manager
+
+- $159.9m paid to the affiliated manager (R-MIS-250-F03)
+- $179.9m at Part IX line 11a, management fees, for the same year (source table of the compensation note, R-MIS-125-F01)
+
+- **Status:** disclosed
+- **Governing reading:** Not reconciled. The two figures may be different lines of the same return (payment to one named contractor against total management fees); the research does not say, and the return was not re-read. A draft that prints either figure names the form line it comes from and does not describe it as the whole cost of administration. Found by the Part 2 draft review on 2026-12-10.
+- **Evidence:** [R-MIS-250-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave12-report.md#L13), [R-MIS-125-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283)
+- **Outline items:** [DAF-02.03.03](../../report/outline/parts/DAF-02.md#DAF-02.03.03)
+
+<a id="CON-053"></a>
+
+### CON-053 — Whether the dataset compiler publishes its data cut-off date
+
+- Cut-off date unpublished (R-MIS-332-F06 caveat; the full-universe harvest document)
+- Cut-off of 1 October 2025, with a later data update, stated in a validation document and in the compiler's own report
+
+- **Status:** resolved
+- **Governing reading:** The later reading governs: the compiler states a cut-off. The draft no longer says the cut-off is unpublished. The research's attribution of imputed rows to filing lag was made without that date and should be re-tested against it before it is stated as the cause.
+- **Evidence:** [R-MIS-332-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L23-L25)
+- **Outline items:** [DAF-02.05.01](../../report/outline/parts/DAF-02.md#DAF-02.05.01)
+- **Primary source re-read (2026-12-10):** The validation document gives the compiler's cut-off as 1 October 2025; the Part 2 draft reviewer also read the compiler's report PDF on this date and found the same.; sources: research/mission-2026-11-14/validation-wave39b-report.md:61
 
 ## Part 2 — Document-level contradictions recorded during inventory
 

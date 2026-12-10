@@ -661,7 +661,7 @@
 
 **Expected findings and arguments:**
 
-- Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
+- Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated
 - No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route
 - Contract bans can be overridden by order form
 
@@ -686,13 +686,13 @@
 
 <a id="DAF-06.02.02.01"></a>
 
-#### DAF-06.02.02.01 — Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
+#### DAF-06.02.02.01 — Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text
+- What evidence supports, qualifies or contradicts the claim: Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated
 
 **Claim class:** observation. **Evidence strength:** medium (4 high, 4 medium-high, 2 medium).
 
@@ -732,7 +732,7 @@
 - R-MIS-235-F01 (qualifies): Four top-10 sponsors now have written limits on automated or third-party access: NCF's Program Agreement (2025-09-17) prohibits credential sharing, scraping and any third-party service acting for users; Vanguard Charitable's User Agreement (May 2025) bars any…
 - R-MIS-246-F01 (qualifies): Headline structural claims lean on inference or vendor statements: Ren's technology footprint (about half of it NPT, on hosting evidence only — iPhi login redirect, shared Ren load balancer, Ren-hosted status page; no NPT contract or 990 payee line), Give Int…
 
-**Research limitations:** Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed.
+**Research limitations:** Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed. Earlier wording counted six of the top twenty on the research's collection; the count was withdrawn because not every clause was read by a permitted route (PRR-075, GAP-005).
 
 <a id="DAF-06.02.02.02"></a>
 
@@ -1537,7 +1537,7 @@
 
 **Expected findings and arguments:**
 
-- A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
+- A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption
 - Interagency third-party-risk guidance was proposed in 2026
 - No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations
 - Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits
@@ -1560,13 +1560,13 @@
 
 <a id="DAF-06.04.02.01"></a>
 
-#### DAF-06.04.02.01 — A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
+#### DAF-06.04.02.01 — A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors
+- What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption
 
 **Claim class:** observation. **Evidence strength:** low-medium (1 medium-high).
 
@@ -1602,7 +1602,7 @@
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ 5. Regulatory reference is stale (P3-CHL-REV1025, medium, f…, L31–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L31) (R-CAC-031-F01, established-fact, medium-high) — OCC, Federal Reserve, FDIC and NCUA announced proposed third-party risk guidance on 2026-09-11; published 2026-09-15 at 91 FR 58536; comments due 2026-11-16. Both dates re-read at source on 2026-12-10.
+**Governing finding:** [§ 6. Regulatory context relevant to new programmes, L223–228](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L223-L228) (R-CAC-006-F11, established-fact, medium) — Interagency third-party risk guidance proposed to replace the June 2023 guidance: announced 2026-09-11, published 2026-09-15 at 91 FR 58536, comments due 2026-11-16 (R-CAC-031-F01). Both dates re-read at source on 2026-12-10.
 
 **Evidence basis:** statute-or-regulator
 

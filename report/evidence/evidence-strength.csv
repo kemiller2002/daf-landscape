@@ -11,9 +11,9 @@ DAF-02.01.02.04,medium,medium,7,1,0,R-MIS-079-F06
 DAF-02.01.03,medium-high,medium-high,13,8,0,
 DAF-02.01.03.01,medium-high,medium-high,10,7,0,R-MIS-040-F02
 DAF-02.01.03.02,medium,medium,3,1,0,R-DOC-009-F01
-DAF-02.02,low,high,46,18,0,
-DAF-02.02.01,low,medium,3,1,0,
-DAF-02.02.01.01,low,low,2,0,0,
+DAF-02.02,low,high,47,18,0,
+DAF-02.02.01,low,medium,4,1,0,
+DAF-02.02.01.01,low,low,3,0,0,
 DAF-02.02.01.02,low,medium,1,1,0,R-MIS-178-F04
 DAF-02.02.02,medium,high,43,17,0,
 DAF-02.02.02.01,medium,medium-high,15,3,0,R-MIS-188-F07
@@ -378,7 +378,7 @@ DAF-06.04.01.01,medium,medium-high,27,10,0,R-MIS-183-F01
 DAF-06.04.01.02,medium,medium,5,2,0,R-ROOT-073-F02
 DAF-06.04.02,low-medium,medium-high,15,8,1,
 DAF-06.04.02.01,low-medium,medium,1,1,0,R-AIN-061-F05
-DAF-06.04.02.02,medium,medium,4,1,0,R-CAC-031-F01
+DAF-06.04.02.02,medium,medium,4,1,0,R-CAC-006-F11
 DAF-06.04.02.03,low-medium,medium-high,2,2,0,R-AIN-043-F06
 DAF-06.04.02.04,low,medium,2,1,1,R-CAD-014-F03
 DAF-06.04.02.05,medium,medium-high,4,2,0,R-MIS-015-F06
@@ -443,7 +443,7 @@ DAF-07.02.04.02,medium,medium,4,1,0,R-MIS-127-F09
 DAF-07.03,medium,high,109,34,9,
 DAF-07.03.01,medium,high,54,9,1,
 DAF-07.03.01.01,medium,high,20,2,0,R-MIS-125-F03
-DAF-07.03.01.02,medium,high,9,3,0,R-MIS-324-F06
+DAF-07.03.01.02,medium,high,9,3,0,R-MIS-083-F01
 DAF-07.03.01.03,medium,high,17,9,1,R-COM-047-F05
 DAF-07.03.01.04,medium,medium,4,1,0,R-MIS-243-F01
 DAF-07.03.02,medium,high,16,8,2,
@@ -473,7 +473,7 @@ DAF-07.05.02.02,low,low-medium,24,6,6,R-COM-012-F04
 DAF-07.05.03,low,medium-high,84,30,17,
 DAF-07.05.03.01,low,medium,41,20,12,R-CDP-011-F04
 DAF-07.05.03.02,low,medium-high,19,9,5,R-COM-007-F02
-DAF-07.05.03.03,low,medium,21,10,7,R-ZBE-021-F03
+DAF-07.05.03.03,low,medium,21,10,7,R-CAC-014-F05
 DAF-07.05.03.04,low,medium,3,2,2,R-CAC-011-F10
 DAF-08.01,medium-high,high,93,26,0,
 DAF-08.01.01,medium-high,medium-high,24,12,0,

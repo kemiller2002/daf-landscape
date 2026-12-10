@@ -10,7 +10,7 @@
   "chapter": "DAF-03.05",
   "subject": "Ren (Renaissance Administration LLC / RenPSG) and the sponsors linked to it",
   "category": "defamation-or-misleading",
-  "claim": "Sponsors holding 9.6% of FY2024 DAF assets name the largest vendor as a top-five contractor in their latest return; 19% have a documented technology or administration link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
+  "claim": "Sponsors holding 9.2% of FY2024 DAF assets (9.6% counting a merged sponsor's final return) name the largest vendor as a top-five contractor in their latest return; 19% have a documented link; a further 13%, one sponsor, rests on hosting evidence alone; the vendor claims half to over 60%",
   "supporting": [
    "R-MIS-156-F03",
    "R-MIS-245-F04",
@@ -30,8 +30,8 @@
   ],
   "harm": "A tiered floor could be read as a measured market share, or as a finding that the vendor overstates its position; the vendor's own claim of half to over 60% uses a measure it does not define, so the comparison may be unlike with unlike.",
   "strength": "medium",
-  "mitigation": "Print the three tiers as separate rows on the single $327.87bn published-panel denominator, with sponsor counts and the return year; never sum them into one \"evidenced\" figure; quote the vendor claim with its date and the words \"measure not defined\"; state that Form 990 lists only the five highest-paid contractors over $100,000. If no reply is authorised, publish the 9.6% filed tier and the 19% documented tier only, with the hosting-only tier in the method appendix.",
-  "residual": "True share is unknown; software bought as a licence may never appear in a return, and the 9.6% includes one merged sponsor's final return.",
+  "mitigation": "Print the three tiers as separate rows on the single $327.87bn published-panel denominator, with sponsor counts and the return year; never sum them into one \"evidenced\" figure; quote the vendor claim with its date and the words \"measure not defined\"; state that Form 990 lists only the five highest-paid contractors over $100,000. No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a right of reply: publish the 9.2% filed tier (18 sponsors; 9.6% counting a merged sponsor's final return) and the 19% documented tier only, with the hosting-only tier in the method appendix.",
+  "residual": "True share is unknown; software bought as a licence may never appear in a return; the 9.6% variant counts one merged sponsor's final return.",
   "disposition": "offer-right-of-reply"
  },
  {
@@ -63,7 +63,7 @@
   ],
   "harm": "Infers a commercial relationship between two named organisations from DNS records, a login redirect, published JavaScript and a status page; the sponsor presents the platform as its own and its return shows no payment. A wrong inference misdescribes both parties' operations to their clients.",
   "strength": "medium",
-  "mitigation": "Describe as a hosting observation only, with the observation date and the four signals listed; add that the sponsor describes the platform as its own and that no sponsor document names the vendor; never write \"administers\", \"client\" or \"pays\". If no reply is authorised, anonymise to \"one national sponsor\", keep it out of every share total and print it only in the method appendix.",
+  "mitigation": "Describe as a hosting observation only, with the observation date and the four signals listed; add that the sponsor describes the platform as its own and that no sponsor document names the vendor; never write \"administers\", \"client\" or \"pays\". No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a right of reply: anonymise to \"one national sponsor\", keep it out of every share total and print it only in the method appendix.",
   "residual": "Whether any contract exists, what it covers and whether the hosting signals are current; single-source after a second-source pass.",
   "disposition": "offer-right-of-reply"
  },
@@ -76,7 +76,7 @@
   "chapter": "DAF-03.02",
   "subject": "Ren and the branded national programmes on its hosting or portal build",
   "category": "defamation-or-misleading",
-  "claim": "Several large branded programmes share one vendor's hosting or portal build; whether they share operations, a ledger or a codebase is not established, and concentration at the vendor layer cannot be computed for want of denominators",
+  "claim": "Several large branded programmes share one vendor's hosting or portal build, and one front-end codebase serves 13 sites of one sponsor family; whether they share operations or a ledger is not established, and concentration at the vendor layer cannot be computed for want of denominators",
   "supporting": [
    "R-MIS-059-F05",
    "R-MIS-085-F02",
@@ -94,9 +94,9 @@
    "R-ROOT-067-F05",
    "CON-003"
   ],
-  "harm": "Readers may take shared hosting to mean shared operations, ledger or codebase, and so infer a single point of failure across named programmes.",
+  "harm": "Readers may take shared hosting, or a front-end codebase shared within one sponsor family, to mean shared operations or a shared ledger, and so infer a single point of failure across named programmes.",
   "strength": "low-medium",
-  "mitigation": "Keep the sentence that sharing of operations, ledger or codebase is not established; use \"hosting or portal build\", not \"administrator\" or \"platform family\", for the hosting-only programme; do not print a concentration figure for the vendor layer.",
+  "mitigation": "Keep the sentence that sharing of operations or a ledger is not established; state the shared front-end codebase only for the 13 sites of the one sponsor family where it was observed; use \"hosting or portal build\", not \"administrator\" or \"platform family\", for the hosting-only programme; do not print a concentration figure for the vendor layer.",
   "residual": "What is actually shared between programmes is unknown without contracts or architecture documents.",
   "disposition": "publish-with-qualification"
  },
@@ -142,7 +142,7 @@
   "chapter": "DAF-03.05",
   "subject": "Ren; other vendors publishing scale claims",
   "category": "defamation-or-misleading",
-  "claim": "Vendor scale claims are mutually inconsistent and lack a denominator",
+  "claim": "Vendor scale claims measure different things and state no denominator",
   "supporting": [
    "R-CAD-003-F01",
    "R-CDP-030-F01",
@@ -157,11 +157,11 @@
    "R-MIS-261-F03",
    "R-MIS-273-F03"
   ],
-  "harm": "\"Mutually inconsistent\" could be read as an allegation of misleading marketing by a named vendor.",
+  "harm": "\"Mutually inconsistent\", the earlier heading, could be read as an allegation of misleading marketing by a named vendor; a table of differing figures can still be read that way.",
   "strength": "medium",
-  "mitigation": "Quote each claim verbatim with its source page and date in a table; say only that the figures measure different things and that no denominator is stated; drop the word \"inconsistent\" from the heading.",
+  "mitigation": "Rewrite applied: the outline title now reads \"Vendor scale claims measure different things and state no denominator\" and no longer says \"inconsistent\". Remaining qualification: quote each claim verbatim with its source page and date in a table, as the vendor's own claim, and say only that the figures measure different things and that no denominator is stated.",
   "residual": "The vendor may hold a consistent internal definition that is not public.",
-  "disposition": "rewrite"
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-006",
@@ -216,9 +216,9 @@
   "contrary": [],
   "harm": "Naming probable owners that the research itself rates low-confidence could misattribute ownership of a private company.",
   "strength": "medium-high",
-  "mitigation": "Publish only that the owner could not be confirmed from the documents read; name no candidate investor unless that investor's own public portfolio page lists the company, and then cite the page and read date. Re-read the state business registries by hand before drafting.",
-  "residual": "Ownership remains unconfirmed until a registry record or company statement is read.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Publish only that the owner could not be confirmed from the documents read. One investor's own portfolio page lists the company (cambriagroup.com/portfolio/npact, read first-hand on 2026-12-10: company name, a Dallas location and a one-line description; no stake, date or statement of control). If that investor is named, cite the page and read date and say that a portfolio listing does not show who controls the company; name no other candidate. Say that the state business registries were not read.",
+  "residual": "Ownership remains unconfirmed: no registry record or company statement was read; the vendor's own site did not respond on 2026-12-10; the portfolio page gives Dallas although the vendor's 2025 documents give Wakefield, Massachusetts, so the listing may be out of date.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-008",
@@ -228,7 +228,7 @@
   "chapter": "DAF-03.06",
   "subject": "Bain Capital and GTCR; Ren, Envestnet, Foundation Source and AssetMark",
   "category": "defamation-or-misleading",
-  "claim": "Private-equity firms own both main administration platforms, each on its second or third owner; no public partnership announcement shows either routing its wealth platform's DAF business to its own vendor, which is an inference from absence",
+  "claim": "Private-equity firms own both main administration platforms, each on its second or third owner; no public announcement was found of either owner routing its wealth platform's DAF business to its own vendor",
   "supporting": [
    "R-MIS-166-F01",
    "R-MIS-131-F02",
@@ -237,11 +237,11 @@
    "R-ROOT-042-F02"
   ],
   "contrary": [],
-  "harm": "The routing statement is an inference from the absence of announcements; readers may take it as a finding about how two named investors run their portfolio companies.",
+  "harm": "The routing statement reports an absence of announcements; readers may take it as a finding about how two named investors run their portfolio companies.",
   "strength": "medium",
-  "mitigation": "Split into two sentences: the ownership facts with deal dates and announcement sources; then \"no public announcement of such routing was found in the documents read (date)\". Do not characterise owners' intentions.",
+  "mitigation": "Rewrite applied: the outline title now says \"no public announcement was found\" and no longer states the inference from absence as a finding. Remaining qualification: give the ownership facts with deal dates and announcement sources in one sentence, and the absence with \"in the documents read\" and the read date in the next; do not characterise the owners' intentions.",
   "residual": "Private commercial arrangements between portfolio companies would not be announced.",
-  "disposition": "rewrite"
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-009",
@@ -263,8 +263,8 @@
   "contrary": [],
   "harm": "A wrong statement about a named private company's credit could damage its commercial standing; the earlier wording said the loan was converted to payment-in-kind and refinanced, neither of which the filings show, and the dataset mislabelled comparative rows.",
   "strength": "medium",
-  "mitigation": "Re-read the lenders' schedules of investments on SEC EDGAR for each period quoted and cite filer, period and line; state only the tranche added, the marks and the repayment; say the 2032 facility's borrower \"is not confirmed as the same company\"; do not use \"stressed\", \"distressed\" or any adjective.",
-  "residual": "Identity of the 2032 borrower; marks are lenders' valuations, not a statement of the company's condition.",
+  "mitigation": "State only the tranche added, the marks and the repayment, with filer, period and line as the research documents record them; say the 2032 facility's borrower \"is not confirmed as the same company\"; do not use \"stressed\", \"distressed\" or any adjective. Not re-read on 2026-12-10: sec.gov refused a request made with a generic user agent (HTTP 403 on robots.txt), EDGAR's access rules ask for an identifying user agent, which the repository's rules do not allow, and no other route was tried. Missing before publication: a person opens the lenders' schedules of investments for each period quoted (the research cites Golub accessions 0001476765-25-000016 and 0001868878-25-000011 for 31 December 2024, and the 2021 to 2026 10-K and 10-Q filings of Golub, Monroe, BlackRock, AB, FS KKR and New Mountain) and records filer, period and line.",
+  "residual": "Identity of the 2032 borrower; marks are lenders' valuations, not a statement of the company's condition; no lender filing was read first-hand on 2026-12-10.",
   "disposition": "seek-additional-evidence"
  },
  {
@@ -274,26 +274,26 @@
    "DAF-12.01.02.02"
   ],
   "chapter": "DAF-03.06",
-  "subject": "Give Interactive and Bonterra as alternative platforms; large vendors generally",
+  "subject": "Give Interactive and Foundation Source as alternative platforms; large vendors generally",
   "category": "defamation-or-misleading",
-  "claim": "Each of the two main alternative platforms has a filed fact a buyer would weigh: one is owned by a competing sponsor whose return books losses from it; one carried debt marked below par in 2022 to 2023; whether either affects continuity is not evidenced",
+  "claim": "One alternative platform is owned by a competing sponsor whose return books losses from it; the other main platform's visible debt is carried at par; whether either fact affects continuity is not evidenced",
   "supporting": [
    "R-MIS-223-F08",
    "R-CAC-014-F02",
    "R-MIS-329-F04",
    "R-MIS-131-F08",
    "R-MIS-166-F08",
-   "R-MIS-198-F04"
+   "R-MIS-198-F04",
+   "R-MIS-329-F01"
   ],
   "contrary": [
-   "R-MIS-329-F01",
    "R-MIS-195-F04"
   ],
-  "harm": "Suggests continuity risk at named going concerns on the research's inference; the scenario item speaks of \"a failure at a large vendor\".",
+  "harm": "Suggests continuity risk at named going concerns on the research's inference; an earlier version of the title cited another vendor's debt marked below par.",
   "strength": "low-medium",
-  "mitigation": "State the two filed facts only and keep \"whether either affects continuity is not evidenced\"; in the scenario chapter write \"a change of ownership or financing at a large vendor\" and name no company.",
+  "mitigation": "Rewrite applied: the title now states two filed facts only (a competing sponsor's return books losses from the platform it owns; the other platform's loans are carried at par in a lender's third-quarter 2026 filing) and keeps \"whether either fact affects continuity is not evidenced\"; the scenario item reads \"a change of ownership or financing at a large vendor\" and names no company. Remaining qualification: \"visible debt\" is what one lender's filing shows, cited with filer and period; a lender's mark is its valuation, not a statement of the company's condition; lenders' filings were not re-read on 2026-12-10 because sec.gov refused the request.",
   "residual": "Vendor financial condition is largely unknown (private companies; GAP-023).",
-  "disposition": "rewrite"
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-011",
@@ -346,8 +346,8 @@
   ],
   "harm": "A related-party payment of about 98% of fee revenue may be read as an improper transfer rather than a disclosed contract.",
   "strength": "medium-high",
-  "mitigation": "Cite the audited statement and return lines for the FY2024 payment and the fee revenue; add \"disclosed as a related-party transaction in the sponsor's audit\"; do not generalise the pass-through share to other sponsors.",
-  "residual": "Scope of services bought for the payment is not itemised in the filings.",
+  "mitigation": "Cite the audited statement and return lines for the FY2024 payment and the fee revenue; add \"disclosed as a related-party transaction in the sponsor's audit\"; do not generalise the pass-through share to other sponsors. Read first-hand on 2026-12-10: the sponsor's FY2024 audited statements on its own site (note 9, related party transactions: the fee paid to the administrator \"is based on 98% of the value of administrative fee revenue earned by the Foundation from individual fund holder accounts\"; $19,225,546 paid in 2024 against administrative fees of $19,617,095, which is 98.0%) and its FY2024 Form 990 e-file (Part VII Section B: $19,225,546 to the administrator for administration; Schedule L: a business transaction of the same amount, disclosed because an officer of the sponsor is also an officer of the administrator; no employees).",
+  "residual": "Scope of services bought for the payment is not itemised in the filings; the agreement itself was not seen.",
   "disposition": "publish-as-written"
  },
  {
@@ -409,7 +409,7 @@
   ],
   "harm": "The return names no payee for the platform fee; attributing it to a named firm, or implying an undisclosed related-party payment, would be an adverse inference the research's own check does not support (CON-023 is open).",
   "strength": "medium",
-  "mitigation": "Cut to the filed facts: the fee amount and line, that no payee is named, that no contractor over $100,000 is listed, and the Schedule O sentence quoted verbatim. Do not link the fee to the services firm and do not name or describe the officer. If no reply is authorised, publish exactly these filed facts and nothing more.",
+  "mitigation": "Cut to the filed facts: the fee amount and line, that no payee is named, that no contractor over $100,000 is listed, and the Schedule O sentence quoted verbatim. Do not link the fee to the services firm and do not name or describe the officer. No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a right of reply: publish exactly these filed facts and nothing more.",
   "residual": "Who receives the fee and why no contractor is listed.",
   "disposition": "offer-right-of-reply"
  },
@@ -508,7 +508,7 @@
   "chapter": "DAF-09.05",
   "subject": "Workplace-giving platforms and their pass-through charities (Benevity/AOGF, Bright Funds, Groundswell)",
   "category": "defamation-or-misleading",
-  "claim": "Workplace giving runs through pass-through charities controlled by platform owners",
+  "claim": "Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links",
   "supporting": [
    "R-MIS-020-F05",
    "R-MIS-029-F11",
@@ -519,9 +519,9 @@
    "R-MIS-224-F02"
   ],
   "contrary": [],
-  "harm": "The title says the charities are \"controlled by platform owners\" without the qualification the Part 3 and Part 8 items now carry.",
+  "harm": "The earlier title said the charities were \"controlled by platform owners\" without the qualification the Part 3 and Part 8 items carry.",
   "strength": "medium",
-  "mitigation": "Retitle to match DAF-03.03.05.01: three affiliated with the platform owner, two vendor-customer links; cross-refer instead of restating.",
+  "mitigation": "Rewrite applied: the outline title now matches DAF-03.03.05.01 (three of the five largest affiliated with the platform owner, two vendor-customer links) and no longer says \"controlled by platform owners\". No further qualification is needed beyond that carried by DAF-03.03.05.01; cross-refer instead of restating.",
   "residual": "As for DAF-03.03.05.01.",
   "disposition": "rewrite"
  },
@@ -531,9 +531,9 @@
    "DAF-02.01.02.02"
   ],
   "chapter": "DAF-02.01",
-  "subject": "Groundswell Charitable Foundation",
+  "subject": "Groundswell Charitable Foundation and Every.org (two giving platforms)",
   "category": "defamation-or-misleading",
-  "claim": "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
+  "claim": "On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance",
   "supporting": [
    "R-MIS-029-F05",
    "R-MIS-029-F10",
@@ -544,9 +544,9 @@
    "R-MIS-196-F04"
   ],
   "contrary": [],
-  "harm": "Suggests on a desk reading that a named charity misreports its accounts as non-DAFs, with possible tax consequences for donors; no IRS guidance was found and the platform's terms page was not read.",
+  "harm": "Suggests on a desk reading that balances at two named platforms are donor advised funds not reported as such, with possible tax consequences for donors; no IRS guidance was found, one platform's terms page was not read, and at the second the accounting treatment points against the DAF reading.",
   "strength": "low-medium",
-  "mitigation": "Anonymise to \"one giving platform\"; frame as an open classification question; state the three statutory elements and what the amended return answers, with line; state no donor tax consequence; read the platform's published terms by a permitted route before drafting. If no reply is authorised, publish the filed answer and the open question only.",
+  "mitigation": "Anonymise to \"two giving platforms\"; frame as an open classification question; state the three statutory elements, what the first platform's amended return answers, with line, and that the second books giving credits as customer deposits, which points against the DAF reading; state no donor tax consequence; read each platform's published terms by a permitted route before drafting. No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a right of reply: publish the filed answers and the open question only.",
   "residual": "How the IRS would classify the balances.",
   "disposition": "offer-right-of-reply"
  },
@@ -556,9 +556,9 @@
    "DAF-02.01.02.01"
   ],
   "chapter": "DAF-02.01",
-  "subject": "American Online Giving Foundation (Benevity) and Goodstack Impact Foundation US",
+  "subject": "American Online Giving Foundation (Benevity) and Goodstack Impact Foundation US; a third processor whose reported DAF count fell",
   "category": "defamation-or-misleading",
-  "claim": "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
+  "claim": "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
   "supporting": [
    "R-MIS-040-F03",
    "R-MIS-243-F09",
@@ -572,9 +572,9 @@
    "R-MIS-013-F07",
    "R-MIS-214-F04"
   ],
-  "harm": "\"Appear to have reversed\" a filing choice could be read as an admission of earlier misreporting.",
+  "harm": "A change in how micro-donation balances are reported could be read as an admission of earlier misreporting; the earlier wording said two processors \"appear to have reversed\" a filing choice.",
   "strength": "medium-high",
-  "mitigation": "State what each return reports in each year (accounts in the DAF column and in other columns) and quote the filer's own description; replace \"reversed\" with \"reported differently from year X\".",
+  "mitigation": "State what each return reports in each year (accounts in the DAF column and in other columns) and quote the filer's own description. The title no longer says \"reversed\" and gives the counts: 751,746 accounts moved to the other-funds column at one processor, a stated intent without a changed schedule at a second, and a reported DAF count that fell from 7,268 to 3 at a third. Attribute no motive.",
   "residual": "The filers' reasons are not public.",
   "disposition": "publish-with-qualification"
  },
@@ -620,11 +620,11 @@
   "contrary": [
    "R-MIS-077-F04"
   ],
-  "harm": "Describes a named filer as unaudited and links it to state action known only from press reports and an attorney-general release; the allegations are not adjudicated and the order and complaint were not read.",
+  "harm": "Describes a named filer as unaudited and links it to state action; the allegations are not adjudicated, the Secretary of State order is known only from press reports, and the complaint was not read.",
   "strength": "high",
-  "mitigation": "Publish the filed figures by tax year with form and line and the reason for exclusion from market totals (one unaudited non-cash line). For the state matter, obtain the Secretary of State order and the complaint from the state's public sites and cite them; until then say only \"a state order and a civil suit, neither read; allegations not adjudicated\". Name no individual.",
-  "residual": "Outcome of the suit; whether the filed asset value is real.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Publish the filed figures by tax year with form and line and the reason for exclusion from market totals (one unaudited non-cash line). Read first-hand on 2026-12-10 (Form 990 e-file XML on the GivingTuesday mirror of IRS data; ProPublica Nonprofit Explorer API): TY2021 total assets $10,098,941,206, 152 donor advised funds, contributions to them $9,860,933,786, one other-assets line \"various digital and non cash assets\" of $10,076,805,074, no audit, review or compilation of the financial statements, no employees; TY2022 total assets $10,107,192,856, 146 funds, the same line unchanged, statements compiled or reviewed by an accountant but not audited; no later return in the index. For the state matter, the attorney general's release of 2026-09-25 (law.georgia.gov) was read on the same date: a civil complaint in Fulton County Superior Court alleging unlawful distribution of charitable assets and misleading of donors, seeking restitution, civil penalties and a receiver. Say \"a civil suit by the state attorney general (release read; complaint not read) and a Secretary of State order reported by press (not read); allegations not adjudicated\". Name no individual, although the release does.",
+  "residual": "Outcome of the suit; whether the filed asset value is real; the Secretary of State order (the office's site refused the request, HTTP 403) and the complaint were not read.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-023",
@@ -634,7 +634,7 @@
   "chapter": "DAF-08.03",
   "subject": "SDG Impact Fund; the Georgia Secretary of State and Attorney General",
   "category": "defamation-or-misleading",
-  "claim": "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read",
+  "claim": "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only",
   "supporting": [
    "R-CDP-029-F04",
    "R-MIS-077-F02",
@@ -645,11 +645,11 @@
   "contrary": [
    "R-MIS-077-F04"
   ],
-  "harm": "Regulatory action, penalty and receivership request are taken from local television, trade press and a release; one document carries the penalty as \"secondary source, unverified\".",
+  "harm": "The Secretary of State order, the penalty and the phrase \"barred from operating as a charity\" are taken from local television and trade press; one document carries the penalty as \"secondary source, unverified\". Only the attorney general's suit rests on an official source read first-hand.",
   "strength": "low-medium",
-  "mitigation": "Read the order and complaint and cite them by date and case number; give no penalty figure unless it is in the order; use \"barred from operating as a charity in the state\" only if the order says so; add \"allegations not adjudicated\". If the primary documents cannot be read, reduce to one sentence citing the attorney-general release.",
-  "residual": "Adjudicated outcome.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Rewrite the title to what was read first-hand on 2026-12-10: in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor, alleging unlawful distribution of charitable assets and misleading of donors and seeking restitution, civil penalties and a receiver (release of 2026-09-25 on law.georgia.gov; complaint not read; allegations not adjudicated). The Secretary of State order could not be read (the office's site refused the request, HTTP 403): either attribute it to press in a separate clause (\"press reports say the Secretary of State had earlier ordered it to stop operating as a charity in the state\") or drop it, and give no penalty figure. Name no individual, although the release does. The rewrite was applied to the outline title on 2026-12-10.",
+  "residual": "Adjudicated outcome; the order and the complaint were not read; the release gives no case number.",
+  "disposition": "rewrite"
  },
  {
   "id": "PRR-024",
@@ -697,8 +697,8 @@
   ],
   "harm": "The $29m figure is press-reported from a creditor schedule; the docket was mostly inaccessible and no ruling on title exists. Statements about the principal or insider transfers would be unadjudicated allegations about a person.",
   "strength": "low-medium",
-  "mitigation": "Cite the bankruptcy case number and the schedule as \"scheduled as owed\", with the conversion date; obtain the schedule from the court's public record if possible; omit the principal and any transfer allegation entirely.",
-  "residual": "Recoveries and title to donations are undetermined.",
+  "mitigation": "Cite the bankruptcy case number and print the figure only as \"scheduled as owed\" and \"press-reported from the creditor schedule\", with the conversion date; omit the principal and any transfer allegation entirely. Read first-hand on 2026-12-10: the California attorney general's release on the November 2025 cease-and-desist order (oag.ca.gov), which alleges about $500,000 of delayed donations at that date and unregistered operation and does not give the $29m figure. Not read: the creditor schedule or any docket entry (the claims agent's document host refused the request, HTTP 403; the court's own record needs a login, which the access rules bar). Missing before the figure can be stated without the press attribution: the debtor's schedule of unsecured creditors in case 25-12246 (Delaware), opened by a person from a public copy.",
+  "residual": "Recoveries and title to donations are undetermined; the $29m and 3,200 figures rest on press reading of the schedule.",
   "disposition": "seek-additional-evidence"
  },
  {
@@ -710,7 +710,7 @@
   "chapter": "DAF-02.05",
   "subject": "DAF Research Collaborative; DAFgiving360 and other sponsors acknowledged as funders",
   "category": "defamation-or-misleading",
-  "claim": "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced",
+  "claim": "The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced",
   "supporting": [
    "R-MIS-007-F02",
    "R-MIS-015-F08",
@@ -729,7 +729,7 @@
   ],
   "harm": "Juxtaposing funding with data quality imputes bias to named researchers on whose data the report itself relies.",
   "strength": "medium",
-  "mitigation": "Quote the acknowledgement line verbatim with the report year; keep \"no effect on the data is evidenced\"; place it in the description of sources, beside a statement that this report uses the same dataset; remove personal names from the lobbying material.",
+  "mitigation": "Quote the acknowledgement line verbatim with the report year; say, as the title now does, that the supporters include DAF sponsors and a DAF technology vendor and that the adviser-study funding is as the research records it; keep \"no effect on the data is evidenced\"; place it in the description of sources, beside a statement that this report uses the same dataset; remove personal names from the lobbying material.",
   "residual": "Share of the compiler's funding is not published.",
   "disposition": "publish-with-qualification"
  },
@@ -748,7 +748,7 @@
   "contrary": [],
   "harm": "Placed in a chapter on the origins of overstated totals, a neutral funding fact reads as a cause; the item rests on a single acknowledgement line.",
   "strength": "low",
-  "mitigation": "Move the sentence out of the origin network to DAF-02.05.01.03 and leave a cross-reference; in Part 10 state the origin as return design and convention only.",
+  "mitigation": "Move the sentence out of the origin network to DAF-02.05.01.03 and leave a cross-reference; in Part 10 state the origin as return design and convention only. Not yet applied at 2026-12-10: the sentence is still the title of DAF-10.02.02.02.",
   "residual": "None beyond DAF-02.05.01.03.",
   "disposition": "rewrite"
  },
@@ -760,16 +760,16 @@
   "chapter": "DAF-04.03",
   "subject": "Fidelity Charitable",
   "category": "defamation-or-misleading",
-  "claim": "One large sponsor's asset-allocation pools trail their composite benchmarks over five years by about its first-tier administrative fee (0.58 to 0.76 points); the source classes this as fee arithmetic and a disclosure-basis effect, not poor management; over one and three years the pools are mostly above",
+  "claim": "One large sponsor publishes pool returns net of its administrative fee; over five years its asset-allocation pools are 0.58 to 0.76 points below their composite benchmarks, about that fee, and over one and three years mostly above",
   "supporting": [
    "R-MIS-110-F03",
    "R-MIS-150-F04",
    "R-MIS-267-F02"
   ],
   "contrary": [],
-  "harm": "\"Pools trail benchmarks\" reads as under-performance by a named sponsor; the source classes it as fee arithmetic and a disclosure-basis effect.",
+  "harm": "\"Pools trail benchmarks\", the earlier wording, reads as under-performance by a named sponsor; the source classes the gap as fee arithmetic and a disclosure-basis effect.",
   "strength": "low-medium",
-  "mitigation": "Lead with the cause: \"published pool returns are net of the administrative fee; over five years the gap to composite benchmarks is 0.58 to 0.76 points, about that fee\"; give the one- and three-year results in the same sentence; cite the sponsor's published performance page and date.",
+  "mitigation": "Applied in the outline title, which now leads with the cause (pool returns are published net of the administrative fee; the five-year gap to composite benchmarks is 0.58 to 0.76 points, about that fee; one- and three-year results mostly above). Cite the sponsor's published performance page and date; do not describe the gap as under-performance.",
   "residual": "Attribution to the fee is arithmetic, not tested pool by pool.",
   "disposition": "publish-with-qualification"
  },
@@ -825,11 +825,11 @@
    "R-MIS-090-F03",
    "R-MIS-208-F09"
   ],
-  "harm": "Printing \"cheque only\" for a sponsor whose current terms were not read would misstate its service; a reviewer believes one sponsor has paid electronically for some years.",
+  "harm": "Printing \"cheque only\" for a sponsor whose current terms were not read, or whose current terms document an electronic rail, would misstate its service; a reviewer believes one sponsor has paid electronically for some years.",
   "strength": "medium",
-  "mitigation": "Re-read each named programme's current published policies by a permitted route and date the row; print \"not determinable from documents read\" where the 2026 policy could not be opened; describe rails as \"documented in published terms\", not as practice.",
-  "residual": "Rails offered under private arrangement or enrolment are not in published terms.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Describe rails as \"documented in published terms\", not as practice, and date each row. Read first-hand on 2026-12-10 from the sponsors' own sites: one national's donor guide (file path dated 2024-09) says grants of up to $250,000 are processed \"via Grant Payments (electronic funds transfer via PayPal) or check\"; another's Policies and Guidelines of January 2026 say grants are disbursed \"electronically or via a physical check\". Neither documents cheque as the only rail, so neither may be printed as cheque-only. The large national whose position rests on 2024 policies could not be re-read (its site refused the request, HTTP 403) and stays \"not determinable from documents read\"; the bank-affiliated programme's guidelines (version 3.2024) were not re-read. Name a programme as cheque-only or cheque-default only where its own dated document says so.",
+  "residual": "Rails offered under private arrangement or enrolment are not in published terms; two programmes' current terms were not read on 2026-12-10; which programmes count among the \"several\" must be restated from dated documents.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-031",
@@ -1003,7 +1003,7 @@
   "contrary": [],
   "harm": "\"Route acquisition cost through other lines\" implies deliberate presentation by named sponsors.",
   "strength": "medium",
-  "mitigation": "Retitle neutrally and state the filed lines: where marketing is paid by a platform company it does not appear on the charity's return.",
+  "mitigation": "Retitle neutrally and state the filed lines: where marketing is paid by a platform company it does not appear on the charity's return. Not yet applied at 2026-12-10: the outline title is unchanged.",
   "residual": "Amounts spent by the platform companies are not public.",
   "disposition": "rewrite"
  },
@@ -1034,7 +1034,7 @@
   ],
   "harm": "Says a named vendor's default flow relies on a donor warranty that two named sponsors' agreements appear to negate; the legal reading is untested, three readings are possible, and one sponsor's clauses are GAP-005 material.",
   "strength": "low-medium",
-  "mitigation": "Quote the two agreement clauses and the vendor's help-centre and terms wording with dates, in parallel; state the three possible readings; draw no conclusion on validity; limit the claim to two sponsors; re-obtain the NCF clause by a permitted route or drop that sponsor. If no reply is authorised, publish the quoted public terms only, without the sentence on the warranty.",
+  "mitigation": "Quote the two agreement clauses and the vendor's help-centre and terms wording with dates, in parallel; state the three possible readings; draw no conclusion on validity; limit the claim to two sponsors; re-obtain the NCF clause by a permitted route or drop that sponsor. No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a right of reply: publish the quoted public terms only, without the sentence on the warranty.",
   "residual": "Whether credentials are passed at these sponsors today, and whether a private agreement exists.",
   "disposition": "offer-right-of-reply"
  },
@@ -1082,7 +1082,7 @@
   "contrary": [],
   "harm": "A public description of how a named sponsor's money-moving API can be driven with a stored key is a security observation published without notice; \"unscoped\" rests on silence in the documentation, not on a test.",
   "strength": "medium",
-  "mitigation": "Anonymise to \"one digital sponsor\"; say \"no key scoping, expiry or spend limit is described in the documentation read (date)\"; omit wrapper names, endpoints and tool names; note the sponsor built or endorses two routes. If no notice or reply is authorised, publish this anonymised, non-operational wording only.",
+  "mitigation": "Anonymise to \"one digital sponsor\"; say \"no key scoping, expiry or spend limit is described in the documentation read (date)\"; omit wrapper names, endpoints and tool names; note the sponsor built or endorses two routes. No contact with the organisation has been authorised (owner decision of 2026-12-10: no outreach without authorisation). The fallback form, published unless the owner authorises a notice or right of reply: publish this anonymised, non-operational wording only.",
   "residual": "What controls exist server-side.",
   "disposition": "offer-right-of-reply"
  },
@@ -1128,7 +1128,7 @@
   ],
   "harm": "An earlier title said the administrator \"is paid more\"; donor-paid platform and advisory fees to the wealth firm are outside the return.",
   "strength": "medium-high",
-  "mitigation": "Publish the two return lines with form, part and year, and the existing sentence that fees collected from donors outside the return are not included; make no statement about which party is paid more.",
+  "mitigation": "Publish the two return lines with form, part and year, and the existing sentence that fees collected from donors outside the return are not included; make no statement about which party is paid more. Read first-hand on 2026-12-10: the programme's Form 990 e-file for the year ended 31 December 2024, Part VII Section B ($14,930,249 to the administrator, described as \"admin & legal\"; $4,237,948 to the wealth firm, described as \"investment advisor\"), Part IX investment management fees of $4,237,948, and no employees.",
   "residual": "Total wealth-firm revenue from the programme.",
   "disposition": "publish-as-written"
  },
@@ -1168,7 +1168,7 @@
   "chapter": "DAF-09.01",
   "subject": "Sponsors whose tax pages were audited (including Vanguard Charitable, DAFgiving360 and Bank of America Charitable Gift Fund)",
   "category": "defamation-or-misleading",
-  "claim": "Sponsors' tax pages and calculators contain errors and lag 2026 law",
+  "claim": "Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named",
   "supporting": [
    "R-MIS-043-F04",
    "R-MIS-044-F07",
@@ -1181,9 +1181,9 @@
    "R-MIS-314-F04",
    "CON-035"
   ],
-  "harm": "Says named sponsors publish tax errors; pages may have been corrected since the read date and errors were not reported to the sponsors.",
+  "harm": "Says sponsors publish outdated or wrong tax statements; pages may have been corrected since the read date and the errors were not reported to the sponsors.",
   "strength": "low-medium",
-  "mitigation": "Publish counts by category on one stated base (42 classified findings) with the read date; name no sponsor; re-read any page quoted as an example on the day of drafting.",
+  "mitigation": "Applied in the outline title: counts on one stated base (42 classified statements on the pages of sponsors ranked 11 to 25; 13 outdated for 2026 law, one arithmetic error) and no sponsor named. Give the read date; re-read any page quoted as an example on the day of drafting.",
   "residual": "Pages change; the audit is a snapshot.",
   "disposition": "publish-with-qualification"
  },
@@ -1539,8 +1539,8 @@
   ],
   "harm": "Coverage evidence includes scripted requests to a site whose terms bar automated extraction; publishing the derived coverage table uses that material and the provider's ratings data.",
   "strength": "medium-high",
-  "mitigation": "Recompute rating eligibility from the provider's published eligibility criteria applied to public IRS data, without the scripted responses; publish shares only; drop any figure that cannot be recomputed that way.",
-  "residual": "Published criteria may not match actual coverage exactly.",
+  "mitigation": "The shares are computed from public IRS filing data against the provider's published eligibility rules, and no rating was read (research document lines 37, 107 and 297, re-checked on 2026-12-10). What is missing: the rules themselves were fetched by script on 2026-11-19 from the provider's help centre and site, whose terms are recorded as barring automated extraction, so they were not fetched again. Before publication a person reads the published eligibility criteria in a browser and records wording and date. Then publish shares only, as \"eligible on the published filing rules: an upper bound, not a count of rated charities\", and drop any figure that depends on a scripted response from the provider.",
+  "residual": "Published criteria may not match actual coverage exactly; rules that filings cannot test (alerts, subsidiaries) are outside the computation.",
   "disposition": "seek-additional-evidence"
  },
  {
@@ -1814,7 +1814,7 @@
   ],
   "harm": "Counting where 22 listed people work, with six at one administrator firm, makes individuals identifiable; some employers come from search snippets and the page prints none.",
   "strength": "low-medium",
-  "mitigation": "Publish the count as a range (0 to 68%, with the ten-of-22 point estimate rated medium confidence); name no person and no firm-level tally; keep no person-level table in the published data.",
+  "mitigation": "Publish the count as a range (0 to 68%, with the ten-of-22 point estimate rated medium confidence); name no person and no firm-level tally; keep no person-level table in the published data. Not yet applied at 2026-12-10: the outline title still gives the tally at one administrator firm.",
   "residual": "Employers of most listed people are not confirmed by a first-party source.",
   "disposition": "rewrite"
  },
@@ -1914,7 +1914,7 @@
   "chapter": "DAF-05.07",
   "subject": "Seven sponsors whose returns disclose a diversion of assets",
   "category": "privacy-personal-data",
-  "claim": "Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
+  "claim": "Seven of 5,272 returns filed by 1,512 sponsors (FY2022 to FY2025) disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
   "supporting": [
    "R-CAD-010-F07",
    "R-MIS-074-F04",
@@ -1927,7 +1927,7 @@
   "contrary": [],
   "harm": "Diversion disclosures at small sponsors usually describe an identifiable employee or officer.",
   "strength": "medium",
-  "mitigation": "Report the count and the type of diversion only; name no sponsor and quote no Schedule O narrative.",
+  "mitigation": "Report the count, its base as the title now gives it (5,272 returns filed by 1,512 sponsors, FY2022 to FY2025) and the type of diversion only; name no sponsor and quote no Schedule O narrative.",
   "residual": "The return captures only what filers choose to disclose.",
   "disposition": "publish-with-qualification"
  },
@@ -2019,7 +2019,7 @@
   "chapter": "DAF-06.02",
   "subject": "National Christian Foundation and other top-twenty sponsors whose terms bar credential sharing or automated access",
   "category": "access-restrictions",
-  "claim": "At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read",
+  "claim": "Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated",
   "supporting": [
    "R-MIS-245-F07",
    "R-MIS-182-F06",
@@ -2035,9 +2035,9 @@
   ],
   "harm": "Clauses from one sponsor's Program Agreement were read from a host whose robots file disallows all agents and are cited in dozens of files; two further quotations were not re-confirmed (403).",
   "strength": "medium",
-  "mitigation": "Have a person open each quoted agreement in a browser and record clause, version and date; count a sponsor only where that reading exists; otherwise report it as \"terms not read\"; restate the count with its base (ten largest, or top twenty with half unread).",
-  "residual": "Half the top twenty's terms remain unread.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Count a sponsor only where its terms were read by a permitted route. Read first-hand on 2026-12-10 on the sponsors' own public pages: one top-ten sponsor's User Agreement (last updated May 2025: no \"program, expert system, electronic agent, bot, or other automated means\" may access the secure site, and user names and passwords may not be used by \"charities or grant recommendation processing services\"); a second's Terms of Use (last updated 29 October 2026: no harvesting of data \"using robots, spiders, scripts\", and no use of site content or user data to develop an AI system); a third's fund agreement (collection of portal information by automated means barred for purposes unrelated to the fund, and third-party use prohibited). The fourth top-ten sponsor's clauses come from a host whose robots file disallows all agents and were not re-read; two community foundations' quotations were not re-read either. Rewrite the count as three of the ten largest on terms read first-hand, with the fourth and the two further top-twenty sponsors either dropped or shown as recorded by the research and not re-read; keep the reading base (at least one document for 18 of the twenty, two unreadable, one on 2024 text). The rewrite is not yet applied in the outline titles. The rewrite was applied to the outline title on 2026-12-10.",
+  "residual": "No permitted substitute source has been read for the flagged sponsor's clauses; two sponsors' documents are unreadable and one was read only on 2024 text; executed contracts were not seen.",
+  "disposition": "rewrite"
  },
  {
   "id": "PRR-076",
@@ -2273,7 +2273,7 @@
   ],
   "harm": "The map was built by the commissioning programme, whose product plans assume lighter controls; publishing \"do not apply\" for sixteen requirements invites reliance, and twelve questions were deferred.",
   "strength": "low-medium",
-  "mitigation": "Move the map to the appendix as the commissioning programme's working classification; in the main text cite only rows where the statute or regulation text is quoted; print the twelve deferred questions beside it; use \"the research found no source imposing it\", not \"does not apply\".",
+  "mitigation": "Move the map to the appendix as the commissioning programme's working classification; in the main text cite only rows where the statute or regulation text is quoted; print the twelve deferred questions beside it; use \"the research found no source imposing it\", not \"does not apply\". \"Deferred to counsel\" records how the commissioning programme classed twelve questions; external counsel review is not a condition of publication (owner decision of 2026-12-10), and the twelve are printed as open questions. This desk analysis is not legal advice and not a substitute for it. Not yet applied at 2026-12-10: the title of DAF-04.04.02.03 still says \"do not apply\".",
   "residual": "Each row is an untested reading; state law and auditor expectation vary.",
   "disposition": "rewrite"
  },
@@ -2322,7 +2322,7 @@
   ],
   "harm": "A money-transmission hypothesis drawn from the commissioning party's design work could be read as a finding that existing shared-infrastructure providers are unlicensed transmitters.",
   "strength": "low",
-  "mitigation": "Move to the labelled case study in DAF-11.04 as a design question for an entrant; name no existing provider; keep \"untested\".",
+  "mitigation": "Move to the labelled case study in DAF-11.04 as a design question for an entrant; name no existing provider; keep \"untested\". \"No counsel opinion exists\" describes the evidence; it is not a step awaited before publication (owner decision of 2026-12-10), and the desk analysis is not a substitute for legal advice. Not yet applied at 2026-12-10: the item is still at DAF-08.03.04.01.",
   "residual": "State-by-state treatment is unknown.",
   "disposition": "rewrite"
  },
@@ -2350,9 +2350,9 @@
   ],
   "harm": "The operative test is the research's inference with no attorney-general guidance; stated as fact it could tell a sponsor that it is or is not regulated as a fundraising platform.",
   "strength": "medium",
-  "mitigation": "Give the statutory text and effective dates as fact in one sentence and the reading as inference in a second; keep \"for solicitation purposes\" and the conjunctive conditions; re-read both statutes on the legislature sites and cite sections.",
-  "residual": "How either attorney general applies the exclusion.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Give the statutory text and effective dates as fact in one sentence and the reading as inference in a second; keep \"for solicitation purposes\" and the conjunctive conditions; cite sections; add that this is not legal advice. Read first-hand on 2026-12-10: Hawaii Act 205 (Session Laws 2024) and Act 108 (Session Laws 2025) on the legislature's data site (a sponsor is excluded where it solicits donors to open accounts, receives their recommendations and \"does not list or reference by name one or more recipient charitable organizations for solicitation purposes on its platform for persons who do not have advisory privileges\"; Act 108 section 13 sets 1 July 2026); the California Attorney General's rulemaking page (supervision of platforms \"effective January 1, 2023\"; regulation sections effective 26 March 2024, 12 June 2024 and 1 January 2025) and 11 CCR 314 at law.cornell.edu. Not read first-hand: Government Code section 12599.9 itself (the legislature's site refused the request, HTTP 403); its exclusion wording is as the research quoted it from a commercial code host and matches the Hawaii text.",
+  "residual": "How either attorney general applies the exclusion; the California section's wording on an official site.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-087",
@@ -2362,7 +2362,7 @@
   "chapter": "DAF-06.04",
   "subject": "State automated-decision statutes (Colorado) and federal AI law",
   "category": "regulatory-interpretation",
-  "claim": "No federal AI statute was found that governs grant decisions; on a desk reading, state automated-decision law probably does not reach grants to organisations, and the research disagrees with itself on the status of one state's statute",
+  "claim": "No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations",
   "supporting": [
    "R-AIN-043-F06",
    "R-MIS-005-F03"
@@ -2370,11 +2370,11 @@
   "contrary": [
    "CON-047"
   ],
-  "harm": "The research disagrees with itself on the status of one state's statute; \"probably does not reach grants\" is a desk reading.",
+  "harm": "\"Probably does not reach grants\" is a desk reading; an earlier research note gave the status of the state's statute differently.",
   "strength": "low-medium",
-  "mitigation": "Re-read the statute and any amending act on the state legislature's site and state its current status with the citation and date; keep \"no federal statute was found\" as an absence in the sources read.",
-  "residual": "Scope of consequential-decision rules as applied to grants to organisations.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Read first-hand on 2026-12-10: the Colorado General Assembly's page for SB26-189 (status \"Became Law\"; signed by the Governor on 14 May 2026; the summary of the bill as enacted says the act repeals and re-enacts the 2024 provisions, defines a consequential decision as one relating to \"an individual's\" access to listed services, and starts duties on 1 January 2027). The signed act itself was not opened, because the site's robots file disallows bill-file downloads, so the reading rests on the legislature's summary and not on the enacted text. State the status with this citation and date; keep \"no federal statute was found\" as an absence in the sources read and \"probably does not reach grants to organisations\" as a desk reading that is not legal advice. The page supports the later of the two research readings of the statute's status (CON-047).",
+  "residual": "Scope of consequential-decision rules as applied to grants to organisations; the attorney general's rules due by 1 January 2027; the enacted text.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-088",
@@ -2391,11 +2391,11 @@
   "contrary": [
    "R-MIS-005-F03"
   ],
-  "harm": "\"Leaves generative AI out of scope\" can be read as an exemption; the Federal Reserve half rests on secondary sources; the guidance does not bind sponsors.",
+  "harm": "\"Leaves generative AI out of scope\" can be read as an exemption; the guidance does not bind sponsors.",
   "strength": "low-medium",
-  "mitigation": "Cite the OCC bulletin by number from the primary text; either read the Federal Reserve letter on its site or drop that half; keep \"it binds banks, not DAF sponsors\" and \"out of scope is not an exemption\".",
-  "residual": "Whether examiners apply the guidance by analogy to bank-affiliated sponsors.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Read first-hand on 2026-12-10: OCC Bulletin 2026-13 of 17 April 2026 (\"Generative AI and agentic AI models are novel and rapidly evolving. As such, they are not within the scope of this guidance\"; it rescinds OCC Bulletin 2011-12 among others) and Federal Reserve SR 26-2 of the same date (the attached revised guidance \"supersedes and replaces SR letter 11-7\" and SR letter 21-8). Both agencies' own pages have now been read; the scope sentence was read in the OCC bulletin, and the Federal Reserve's attachment was not opened. The title's \"secondary sources for the other\" is therefore out of date and can be changed to say that both agencies' pages were read. Cite the bulletin and the letter by number; keep \"it binds banks, not DAF sponsors\" and say that being out of scope is not an exemption.",
+  "residual": "Whether examiners apply the guidance by analogy to bank-affiliated sponsors; the agencies say they plan a request for information on banks' use of AI.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-089",
@@ -2425,7 +2425,7 @@
   "chapter": "DAF-08.01",
   "subject": "Treasury and IRS (2023 proposed regulations under section 4966)",
   "category": "regulatory-interpretation",
-  "claim": "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read",
+  "claim": "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees",
   "supporting": [
    "R-AIN-009-F03",
    "R-MIS-119-F01",
@@ -2439,11 +2439,11 @@
    "R-MIS-242-F02",
    "R-MIS-119-F04"
   ],
-  "harm": "The content of the proposal is taken from secondary summaries; the rule text was not read, and the summary omits what existing law already covers for advisers.",
+  "harm": "The title takes the content of the proposal from secondary summaries and says there is no administrative-expense carve-out; the rule text, now read, excludes reasonable investment or grant-related fees from distributions, and the summary omits what existing law already covers for advisers.",
   "strength": "medium",
-  "mitigation": "Read the Federal Register notice (88 FR 77922) and preamble and quote the proposed definitions directly; until then keep \"as secondary summaries report it\"; do not describe adviser exposure as wholly new.",
-  "residual": "What a final rule would contain.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "The rule text was read first-hand on 2026-12-10 (88 FR 77922, on govinfo.gov). Rewrite the title to the text. Proposed section 53.4966-1(h)(3) treats an investment adviser who advises on both a donor's personal assets and the assets in that donor's fund as a donor-advisor while serving in that dual capacity, except where the adviser is \"properly viewed as providing services to the sponsoring organization as a whole\". Proposed section 53.4966-1(e) defines a distribution as \"any grant, payment, disbursement, or transfer\", says \"investments and reasonable investment or grant-related fees are not considered distributions\", and deems an expense charged solely to one fund and paid to a donor, donor-advisor or related person to be a distribution. \"No administrative-expense carve-out\" is therefore too broad and \"the rule text was not read\" is no longer true; drop both. Do not describe adviser exposure as wholly new; label the rule as proposed, and the reading as not legal advice. The rewrite was applied to the outline title on 2026-12-10.",
+  "residual": "What a final rule would contain; how the fee exclusion and the deemed-distribution rule would apply to adviser fees.",
+  "disposition": "rewrite"
  },
  {
   "id": "PRR-091",
@@ -2468,11 +2468,11 @@
   "contrary": [
    "R-MIS-076-F06"
   ],
-  "harm": "Status (\"neither final nor withdrawn\") was checked on a date and may have changed; several related items were \"unclear\" because sources could not be fetched.",
+  "harm": "Status (\"neither final nor withdrawn\") is true on a check date and may change; several related items were \"unclear\" because sources could not be fetched.",
   "strength": "medium-high",
-  "mitigation": "Re-check the Federal Register and the Unified Agenda on the day of drafting and print the check date; present scenarios as scenarios.",
-  "residual": "Timing of any final rule.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Checked first-hand on 2026-12-10: the Federal Register API lists four documents under RIN 1545-BI33 (the proposal of 14 November 2023, a further notice of 9 January 2024 and two hearing notices of 2024), with no final rule and no withdrawal; the eCFR structure of 26 CFR part 53 (current to 8 December 2026) has no section 53.4966 or 53.4967. The Unified Agenda entry could not be read (the page returned no rule content). Print \"neither final nor withdrawn at 10 December 2026\" with the check date, re-check on the day of drafting, and present scenarios as scenarios.",
+  "residual": "Timing of any final rule; the Unified Agenda status was not read.",
+  "disposition": "publish-with-qualification"
  },
  {
   "id": "PRR-092",
@@ -2482,17 +2482,18 @@
   "chapter": "DAF-08.01",
   "subject": "IRS revenue procedures on group exemptions and grantor reliance (Rev. Proc. 2026-8; Rev. Proc. 2018-32)",
   "category": "regulatory-interpretation",
-  "claim": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; the reliance procedure for grantors (Rev. Proc. 2018-32) is unchanged",
+  "claim": "Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates",
   "supporting": [
    "R-CAC-012-F05",
-   "R-CAC-044-F01"
+   "R-CAC-044-F01",
+   "R-CAD-006-F02"
   ],
   "contrary": [],
-  "harm": "An earlier title said the reliance procedure had been revised, the opposite of the source; both supporting rows are a commissioning-party package's reading.",
+  "harm": "An earlier title said the reliance procedure had been revised, the opposite of the source; the supporting rows for the 2026 procedure are a commissioning-party package's reading.",
   "strength": "medium-high",
-  "mitigation": "Read Rev. Proc. 2026-8 on irs.gov and cite section numbers and the transition date from the text; keep \"the reliance procedure for grantors is unchanged\" only if the text confirms it.",
-  "residual": "None once the primary text is cited.",
-  "disposition": "seek-additional-evidence"
+  "mitigation": "Cite section numbers from the primary texts, not from the commissioning-party package. Read first-hand on 2026-12-10 on irs.gov: Rev. Proc. 2026-8 (section 14.01: Rev. Proc. 80-27 \"is modified and superseded\"; section 15: effective on and after 20 January 2026; section 12.02(2): the transition for preexisting group exemption letters ends on 22 January 2027; section 14 does not list Rev. Proc. 2018-32 among the procedures it affects) and Rev. Proc. 2018-32 (section 6.03, \"Reliance Provisions Do Not Apply to Subordinate Organizations\": reliance \"does not apply to a subordinate organization covered by a group exemption letter regardless of whether the subordinate organization appears in the EO BMF Extract\").",
+  "residual": "None for the texts cited; either procedure may be modified later.",
+  "disposition": "publish-as-written"
  },
  {
   "id": "PRR-093",
@@ -2518,7 +2519,7 @@
   ],
   "harm": "Research notes give the manager tax inconsistently (with and without its cap); a writer could copy the wrong one.",
   "strength": "high",
-  "mitigation": "Cite only the statutory table in DAF-AP.06.01, built from the statute text at a public source; do not cite individual research notes for rates.",
+  "mitigation": "Cite only the statutory table in DAF-AP.06.01, built from the statute text at a public source; do not cite individual research notes for rates. Read first-hand on 2026-12-10 at law.cornell.edu: section 4966 (20% of a taxable distribution on the sponsoring organisation; 5% on a fund manager who agrees knowing it is taxable, capped at $10,000 for any one distribution), section 4967 (125% of the benefit on the donor, donor advisor or related person; 10% on a fund manager, capped at $10,000) and section 6033(k) (the return gives the number of funds, their aggregate assets and aggregate contributions and grants, all sponsor-level totals). Neither excise section sets a payout requirement.",
   "residual": "None for the statutory figures.",
   "disposition": "publish-as-written"
  },
@@ -2547,7 +2548,7 @@
   ],
   "harm": "Tax parameters stated to donors and advisers; low risk because the primary text was read.",
   "strength": "high",
-  "mitigation": "Cite the public law section for each parameter; add \"not tax advice\".",
+  "mitigation": "Cite the public law section for each parameter; add \"not tax advice\". Read first-hand on 2026-12-10 on govinfo.gov (Public Law 119-21, sections 70111, 70424, 70425 and 70426) and at law.cornell.edu (section 170(p) as amended): the non-itemiser deduction is up to $1,000 ($2,000 on a joint return) for cash gifts, for tax years beginning after 31 December 2025, and excludes gifts to section 509(a)(3) organisations and gifts \"for the establishment of a new, or maintenance of an existing, donor advised fund\"; the individual floor is 0.5% of the contribution base (some research notes say adjusted gross income; use the statute's term); itemised deductions are reduced by 2/37 of the stated amount; the corporate floor is 1% of taxable income.",
   "residual": "Later guidance may refine application.",
   "disposition": "publish-as-written"
  },
@@ -2970,7 +2971,7 @@
   "chapter": "DAF-11.02",
   "subject": "Sponsors screened as \"plausible platform buyers\"",
   "category": "commercial-conflict",
-  "claim": "33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel",
+  "claim": "33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; about 160 sponsors hold $100m or more (164 on one panel; 156 addressable sponsors in another package)",
   "supporting": [
    "R-CAC-018-F01",
    "R-CAC-100-F03",
@@ -2990,7 +2991,7 @@
   ],
   "harm": "An addressable-buyer count from a screen built for the commissioning party would be read as market sizing; another screen in the same research gives two to four, with no evidence that any would outsource.",
   "strength": "low-medium",
-  "mitigation": "Keep the filing counts (33 sponsors at 2,646 or more accounts; 156 to 164 at $100m or more) as facts in Part 3; move the buyer screens, with both results, into DAF-11.04; name no sponsor as a prospect.",
+  "mitigation": "Keep the filing counts (33 sponsors at 2,646 or more accounts; about 160 at $100m or more: 164 on one panel, 156 addressable sponsors in another package) as facts in Part 3; move the buyer screens, with both results, into DAF-11.04; name no sponsor as a prospect. The move is not yet applied: the screens remain in this item's title.",
   "residual": "No buyer was interviewed (GAP-001).",
   "disposition": "rewrite"
  },
@@ -3266,7 +3267,7 @@
   "chapter": "DAF-03.05",
   "subject": "Foundant and other community-foundation portal vendors",
   "category": "competitive-claim",
-  "claim": "By donor portal detected on the foundation's website, Foundant leads community foundations by count (361 of 803, 45.0%) with 32.7% of their DAF assets; 315 foundations (39.2%) show no portal signal",
+  "claim": "By donor portal detected on foundation websites in November 2026, Foundant's portal appears at 361 of 803 community foundations (45.0%; 32.7% of their DAF assets) on the first pass and 373 (46.5%; 33.7%) after a closure pass; foundations with no portal signal fell from 315 (39.2%) to 250 (31.1%)",
   "supporting": [
    "R-CAC-008-F03",
    "R-CDP-007-F06",
@@ -3281,9 +3282,9 @@
    "R-MIS-189-F03",
    "CON-011"
   ],
-  "harm": "\"Leads by count\" reads as a ranking of named vendors; the basis is a portal signal on public websites at one date, and the vendor's own client count differs.",
+  "harm": "A count of detected portals reads as a ranking of named vendors; the basis is a portal signal on public websites in one month, the count moved between two passes, and the vendor's own client count differs.",
   "strength": "medium-high",
-  "mitigation": "Say \"by donor portal detected on foundation websites on 2026-11-14\"; give the 39% with no signal in the same sentence; avoid \"leads\" and \"market share\"; show the vendor's own claimed count as a claim.",
+  "mitigation": "Say \"by donor portal detected on foundation websites in November 2026\" and give both passes as the title now does (361 of 803, 45.0%, then 373, 46.5%, after a closure pass; no portal signal at 315, 39.2%, then 250, 31.1%); avoid \"leads\" and \"market share\", which the title no longer uses; show the vendor's own claimed count as a claim.",
   "residual": "Portal is not ledger; undetected portals.",
   "disposition": "publish-with-qualification"
  },
@@ -3359,7 +3360,7 @@
   "chapter": "DAF-07.03",
   "subject": "Community foundations compared with self-staffed national sponsors",
   "category": "competitive-claim",
-  "claim": "On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
+  "claim": "On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
   "supporting": [
    "R-COM-034-F03",
    "R-COM-018-F06",
@@ -3378,7 +3379,7 @@
   ],
   "harm": "A staff-cost ratio between sponsor types reads as an efficiency ranking; numerator and denominator are not like-for-like.",
   "strength": "medium",
-  "mitigation": "Keep \"not like-for-like\" in the sentence; give the bases; do not print the 27-times figure except to withdraw it.",
+  "mitigation": "Keep \"not like-for-like\" in the sentence; give the bases (the 21 community foundations in the top 50; about 76 to 79 basis points, depending on the computation, against 5.6 to 15.0 at the four self-staffed nationals); do not print the 27-times figure except to withdraw it.",
   "residual": "DAF-only cost at community foundations is unmeasured.",
   "disposition": "publish-with-qualification"
  },
@@ -3426,7 +3427,7 @@
   "chapter": "DAF-07.04",
   "subject": "Ren and the sponsors whose administration contracts are visible (RCF, Morgan Stanley GIFT and others)",
   "category": "competitive-claim",
-  "claim": "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
+  "claim": "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points",
   "supporting": [
    "R-AIN-045-F07",
    "R-COM-047-F01",
@@ -3446,7 +3447,7 @@
   ],
   "harm": "A price band for named administrators built from a handful of return lines with different scopes could be quoted as a price list.",
   "strength": "medium",
-  "mitigation": "Give each observation with scope, year and source; say \"four comparable contracts\"; do not state a typical price.",
+  "mitigation": "Give each observation with scope, year and source; say \"four comparable observations from three payer relationships\", not \"contracts\"; give the spreads on the common basis the outline now uses (2.1 times per account, $389 to $815; 2.6 times in basis points, 15.4 to 40.1; 4.4 times per account across staffed lines of high or medium comparability); do not state a typical price.",
   "residual": "No executed contract or price list was seen (GAP-003).",
   "disposition": "publish-with-qualification"
  },
@@ -3492,7 +3493,7 @@
   "chapter": "DAF-05.04",
   "subject": "Chariot (DAFpay) against card and cheque rails",
   "category": "competitive-claim",
-  "claim": "At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled",
+  "claim": "At default list prices the rail costs a charity about the same as card ($29 against $29.30 per $1,000), and more than card on the five platforms with a quantified comparison when the donor does not cover fees; a modelled all-in cost of about $32 rests on assumed staff time",
   "supporting": [
    "R-CAD-008-F09",
    "R-MIS-181-F05",
@@ -3508,7 +3509,7 @@
   ],
   "harm": "A cost comparison at list prices, extended with modelled staff time, against a named vendor's product.",
   "strength": "medium",
-  "mitigation": "Separate list-price arithmetic (with the published rate and date) from the modelled staff-time part; label the second \"modelled\"; state that negotiated rates are not public.",
+  "mitigation": "Separate the list-price arithmetic ($29 against $29.30 per $1,000 at default list prices, with the published rate and date; more than card on the five platforms with a quantified comparison when the donor does not cover fees) from the modelled part (about $32 all-in, on assumed staff time) and label the second \"modelled\"; state that negotiated rates are not public.",
   "residual": "Actual rates and recipient staff time.",
   "disposition": "publish-with-qualification"
  },
@@ -3543,7 +3544,7 @@
   "chapter": "DAF-04.08",
   "subject": "Sponsors and vendors in the six documented cutovers (including American Endowment Foundation, ImpactAssets, Vermont Community Foundation)",
   "category": "competitive-claim",
-  "claim": "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks, and all required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
+  "claim": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; all six required credential resets; conversions without public notices, and failed or abandoned ones, are not observed",
   "supporting": [
    "R-CAD-011-F03",
    "R-CAD-003-F06",
@@ -3557,9 +3558,9 @@
    "R-ROOT-072-F05",
    "R-MIS-086-F03"
   ],
-  "harm": "\"All six froze grant processing\" is a small selected set (only cutovers with public donor notices) and may be read as a rate of failure for named vendors.",
+  "harm": "\"Every cutover found froze grant processing\" describes a small selected set (only cutovers with public donor notices) and may be read as a rate of failure for named vendors.",
   "strength": "medium-high",
-  "mitigation": "Say \"all six found with public donor notices\"; give each freeze with the notice quoted and dated; say planned freezes were announced as planned; attach no result to a vendor.",
+  "mitigation": "Say \"every cutover found with a public donor notice\"; give the freezes as the corrected titles do (four days to about five and a half weeks in the six notices of one review; about nine weeks at one further foundation), with each notice quoted and dated; say planned freezes were announced as planned; attach no result to a vendor. The two summary titles (DAF-01.01.01.06 and DAF-12.02.01.03) still read \"all six ... 4 days to about 9 weeks\" and need bringing into line before drafting.",
   "residual": "Cutovers without public notices are unseen.",
   "disposition": "publish-with-qualification"
  },
@@ -3569,9 +3570,9 @@
    "DAF-04.08.02.02"
   ],
   "chapter": "DAF-04.08",
-  "subject": "Incumbent vendors said to \"deliver deep history when paid to\"",
+  "subject": "Incumbent vendors in the conversions found (history carried over)",
   "category": "competitive-claim",
-  "claim": "Incumbents deliver deep history when paid to",
+  "claim": "Where sponsors negotiated for it, conversions carried over deeper history (7 and 26 years in two cases, against 2 years of self-service history in a third); not every receiving system was a DAF vendor's, and whether deeper history was priced is not evidenced",
   "supporting": [
    "R-CAD-011-F04",
    "R-CDP-007-F04"
@@ -3579,9 +3580,9 @@
   "contrary": [
    "R-CAD-012-F08"
   ],
-  "harm": "Implies vendors withhold history unless paid.",
+  "harm": "The earlier title (\"Incumbents deliver deep history when paid to\") implied that vendors withhold history unless paid.",
   "strength": "medium",
-  "mitigation": "Reword to the observed fact: the history carried over was negotiated in the conversions found (two, seven and 26 years), and paid export is a term of the public templates; cite each.",
+  "mitigation": "Rewrite applied: the outline title now states the observed fact (deeper history carried over where sponsors negotiated for it: 7 and 26 years in two cases, against 2 years of self-service history in a third) and says that whether deeper history was priced is not evidenced. No further qualification is needed beyond citing each conversion; paid export as a term of the public templates is cited separately.",
   "residual": "Executed terms.",
   "disposition": "rewrite"
  },
@@ -3956,7 +3957,7 @@
   "chapter": "DAF-05.07",
   "subject": "Top-20 sponsors and payment rails (payee-change controls)",
   "category": "product-misrepresentation",
-  "claim": "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority",
+  "claim": "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; sponsor-published charity-side checks were found for two sponsors (29.8% of assets); absence of publication is not absence of control, and no verification method proves both account ownership and authority",
   "supporting": [
    "R-MIS-210-F01",
    "R-CAD-010-F05",
@@ -3965,7 +3966,7 @@
   "contrary": [],
   "harm": "Absence of a published callback control may be read as absence of the control at named sponsors.",
   "strength": "medium",
-  "mitigation": "Keep \"absence of publication is not absence of control\"; name only the two sponsors that publish verification; give documents read and date.",
+  "mitigation": "Keep \"absence of publication is not absence of control\"; name only the two sponsors that publish charity-side checks (29.8% of assets on the title's base); give documents read and date.",
   "residual": "Internal controls are not published.",
   "disposition": "publish-with-qualification"
  },
@@ -3997,7 +3998,7 @@
   ],
   "harm": "Non-publication of a SOC report is normal practice; summary lines in Parts 1 and 12 omit that qualification, and one vendor's two public statements of report type conflict.",
   "strength": "medium",
-  "mitigation": "Add \"such reports are usually released on request\" to the Part 1 and Part 12 lines; report what was found (stated report types, with dates) and not what was not; quote the two conflicting statements with their dates and no comment; replace \"boilerplate\" with \"the administrator's published wording\".",
+  "mitigation": "Add \"such reports are usually released on request\" to the Part 1 and Part 12 lines; report what was found (stated report types, with dates) and not what was not; quote the two conflicting statements with their dates and no comment; replace \"boilerplate\" with \"the administrator's published wording\". Not yet applied at 2026-12-10: the Part 1 and Part 12 lines still omit \"released on request\" and DAF-06.04.01.02 still says \"boilerplate\".",
   "residual": "Whether current reports exist and what they cover.",
   "disposition": "rewrite"
  },
@@ -4040,7 +4041,7 @@
   "chapter": "DAF-06.02",
   "subject": "Top-twenty sponsors (delegation to software); NPact (standard terms)",
   "category": "product-misrepresentation",
-  "claim": "No top-twenty sponsor document read lets a donor appoint a software service; half the top twenty's terms were not read",
+  "claim": "No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route",
   "supporting": [
    "R-MIS-005-F05",
    "R-MIS-231-F08",
@@ -4055,9 +4056,9 @@
    "R-MIS-235-F06",
    "R-MIS-330-F02"
   ],
-  "harm": "Says no sponsor document lets a donor appoint a software service, with half the terms unread; cites one vendor's clause as the only express ban.",
+  "harm": "Says no sponsor document read names a software service as a party a donor can appoint, with two sponsors' documents unread; cites one vendor's clause as the only express ban.",
   "strength": "medium",
-  "mitigation": "Keep \"half the top twenty's terms were not read\" in the sentence; quote the vendor clause by section and template date; say \"public templates only\".",
+  "mitigation": "Keep the reading base in the sentence as the title now gives it (two sponsors' documents were not read; several sponsors document no delegation route); quote the vendor clause by section and template date; say \"public templates only\".",
   "residual": "Unread terms and executed contracts.",
   "disposition": "publish-with-qualification"
  },
@@ -4071,7 +4072,7 @@
   "chapter": "DAF-07.05",
   "subject": "Models built for the commissioning party (break-even assets)",
   "category": "financial-model-limits",
-  "claim": "Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below",
+  "claim": "Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even",
   "supporting": [
    "R-CDP-011-F02",
    "R-CDP-025-F06",
@@ -4091,9 +4092,9 @@
    "CON-027",
    "CON-037"
   ],
-  "harm": "Break-even figures from three unreconciled models differ by nearly ten times and could be quoted as the scale an administrator needs.",
+  "harm": "Break-even figures from five models that are not reconciled differ about four to seven times on a common basis ($0.30bn against $1.2bn to $2.0bn) and could be quoted as the scale an administrator needs.",
   "strength": "low",
-  "mitigation": "Print all three with model name, scope and inputs in one table, with the $100,000-balance results and the \"never breaks even\" cases; call them model outputs in the sentence; print none in Part 1 or in any exhibit title.",
+  "mitigation": "Print all five with model name, scope and inputs in one table on the common basis the outline now uses (cash break-even at 20 basis points, a $250,000 mean balance and five sponsors: $0.30bn in one model and $1.2bn to $2.0bn in the other four; $0.48bn against $1.9bn to $2.3bn fully loaded), with the $100,000-balance results ($1.7bn to $5.1bn in four models) and the three that never break even at $50,000; say that the gap lies in assumed staffing cost; call them model outputs in the sentence; print none in Part 1 or in any exhibit title. The appendix title DAF-AP.07.02.01 still names three models and needs bringing into line.",
   "residual": "No measured cost exists for any administrator; the models are not reconciled (GAP-020).",
   "disposition": "publish-with-qualification"
  },
@@ -4200,7 +4201,7 @@
   "chapter": "DAF-03.04",
   "subject": "Tail community foundations (fee pool and allocated cost)",
   "category": "financial-model-limits",
-  "claim": "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from published schedules and the observed floor is $3.2m",
+  "claim": "Tail community foundations' realised administrative-fee pool is estimated at about $49m a year (range $38m to $62m; whole tail $49m to $74m); 94% of the estimate is imputed from band medians of realised rates at 47 disclosing foundations, whose own total is the $3.2m floor",
   "supporting": [
    "R-CAC-007-F08",
    "R-MIS-064-F03",
@@ -4218,9 +4219,9 @@
    "R-MIS-276-F07",
    "CON-013"
   ],
-  "harm": "A fee pool that is about 94% imputed and a full-cost allocation of 205 to 285 basis points could be read as showing that small foundations lose money on DAFs, which also sizes a market for the commissioning party.",
+  "harm": "A fee pool that is about 94% imputed (from band medians of realised rates at 47 disclosing foundations) and a full-cost allocation of 205 to 285 basis points could be read as showing that small foundations lose money on DAFs, which also sizes a market for the commissioning party.",
   "strength": "low-medium",
-  "mitigation": "Give the range and the imputed share with the fee pool; say the cost figure holds only under full-cost allocation of whole-organisation cost; draw no profitability conclusion.",
+  "mitigation": "Give the range and the imputed share with the fee pool, and the basis of imputation as the title now states it (band medians of realised rates at 47 disclosing foundations, whose own total is the $3.2m floor; not published schedules); say the cost figure holds only under full-cost allocation of whole-organisation cost; draw no profitability conclusion.",
   "residual": "DAF-only cost at any tail foundation is unmeasured.",
   "disposition": "publish-with-qualification"
  },
@@ -4234,7 +4235,7 @@
   "chapter": "DAF-07.05",
   "subject": "The commissioning party's models of price against cost at given mean balances",
   "category": "financial-model-limits",
-  "claim": "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis",
+  "claim": "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis",
   "supporting": [
    "R-CAC-099-F02",
    "R-CAC-098-F01",
@@ -4254,7 +4255,7 @@
   ],
   "harm": "A statement that basis-point pricing does not cover cost at typical balances is a model result on assumed inputs.",
   "strength": "low",
-  "mitigation": "Keep the model label and the input balances beside the filed mean balances; state that the cost side is unmeasured.",
+  "mitigation": "Keep the model label and the input balances beside the filed mean balances; say, as the title now does, that no single threshold balance is common to the models; state that the cost side is unmeasured.",
   "residual": "Cost per account at any sponsor.",
   "disposition": "publish-with-qualification"
  },
@@ -4542,6 +4543,25 @@
   "strength": "medium-high",
   "mitigation": "Keep \"comparable only across the three sponsors\"; give each figure with form line and year; state that the adviser-fee inference is an implication of booked amounts.",
   "residual": "Fee waivers and tier mix are not disclosed.",
+  "disposition": "publish-with-qualification"
+ },
+ {
+  "id": "PRR-164",
+  "outline_ids": [
+   "DAF-02.04.02.02"
+  ],
+  "chapter": "DAF-02.04",
+  "subject": "Silicon Valley Community Foundation, National Philanthropic Trust, DAFgiving360 and Fidelity Charitable (two filed inter-sponsor transfer lines)",
+  "category": "defamation-or-misleading",
+  "claim": "The largest filed transfer lines between sponsors are named with payer, recipient, amount and year (for example $1,591.3m from one community foundation to one national sponsor in 2024)",
+  "supporting": [
+   "R-MIS-236-F03"
+  ],
+  "contrary": [],
+  "harm": "A reader could take a large transfer out of a sponsor as a sign of trouble at that sponsor, or infer donors' reasons; the filings give neither a reason nor the number of accounts involved.",
+  "strength": "medium-high",
+  "mitigation": "Print the filed line only: payer, recipient, amount, year and its share of the payer's itemised grants. State no reason and no inference about the number or size of accounts moved. Amounts, years and filers were re-checked against the research's source during the draft review on 2026-12-10; the returns themselves were not re-opened.",
+  "residual": "The figures are as extracted by the research from filed returns; an extraction error would misstate a named organisation's filing. The organisations have not been asked to comment.",
   "disposition": "publish-with-qualification"
  }
 ]

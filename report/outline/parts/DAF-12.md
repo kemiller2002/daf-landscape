@@ -370,7 +370,7 @@
 
 - On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m
 - Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m
-- All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks
+- Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation
 - None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)
 - None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only
 
@@ -450,13 +450,13 @@
 
 <a id="DAF-12.02.01.03"></a>
 
-#### DAF-12.02.01.03 — All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks
+#### DAF-12.02.01.03 — Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks
+- What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high).
 

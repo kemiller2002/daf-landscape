@@ -182,7 +182,7 @@
 **Expected findings and arguments:**
 
 - Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3
-- On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance
+- On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance
 - Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors
 - Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
 
@@ -263,13 +263,13 @@
 
 <a id="DAF-02.01.02.02"></a>
 
-#### DAF-02.01.02.02 — On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance
+#### DAF-02.01.02.02 — On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance
+- What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance
 
 **Claim class:** inference. **Evidence strength:** low-medium (7 high, 2 medium-high, 4 medium).
 
@@ -520,12 +520,12 @@
 
 **Expected findings and arguments:**
 
-- The modern statutory framework dates from the Pension Protection Act of 2006
+- The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history
 - In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research
 
-**Evidence strength:** low (1 medium-high). **Publication readiness:** needs-research. **Estimated length:** 360 words. **Scope:** independent-industry.
+**Evidence strength:** low (1 high, 1 medium-high). **Publication readiness:** needs-research. **Estimated length:** 360 words. **Scope:** independent-industry.
 
-**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Research limitations:** The repository's research scope begins in 2021; pre-2021 history is thin and must be re-sourced before drafting.
 
@@ -533,17 +533,17 @@
 
 <a id="DAF-02.02.01.01"></a>
 
-#### DAF-02.02.01.01 — The modern statutory framework dates from the Pension Protection Act of 2006
+#### DAF-02.02.01.01 — The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'A short history to 2020', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The modern statutory framework dates from the Pension Protection Act of 2006
+- What evidence supports, qualifies or contradicts the claim: The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history
 
-**Claim class:** fact. **Evidence strength:** low (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** low (1 high).
 
-**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
 **Governing finding:** none — No finding states the 2006 statutory framework: only two document-level rows (R-MIS-005, R-MIS-006 source tables citing Pub. L. 109-280) exist. Pre-2021 history was not researched (GAP-010).
 
@@ -553,8 +553,12 @@
 
 **Supporting research:**
 
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): [§ 3.1 Primary-source minimums (facts), L24–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L24-L41) (R-MIS-006-F01, context, high)
 - R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): document-level reference
-- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): document-level reference
+
+**Original external evidence:**
+
+- 26 USC 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18); Form 990 Sch D
 
 <a id="DAF-02.02.01.02"></a>
 
@@ -599,7 +603,7 @@
 **Expected findings and arguments:**
 
 - One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only
-- Part of reported growth is the same dollars circulating between sponsors
+- Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed
 - From 2026 the non-itemiser deduction excludes gifts to DAFs
 - A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type
 
@@ -666,13 +670,13 @@
 
 <a id="DAF-02.02.02.02"></a>
 
-#### DAF-02.02.02.02 — Part of reported growth is the same dollars circulating between sponsors
+#### DAF-02.02.02.02 — Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Growth drivers since 2021', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Part of reported growth is the same dollars circulating between sponsors
+- What evidence supports, qualifies or contradicts the claim: Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed
 
 **Claim class:** inference. **Evidence strength:** medium (3 high, 5 medium-high, 1 medium, 1 low-medium).
 
@@ -831,7 +835,7 @@
 **Expected findings and arguments:**
 
 - The roles are separable and are bought separately by large sponsors
-- The brand a donor sees is often not the sponsor of record
+- In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists
 
 **Evidence strength:** medium-high (3 high, 12 medium-high, 4 medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
 
@@ -901,13 +905,13 @@
 
 <a id="DAF-02.03.01.02"></a>
 
-#### DAF-02.03.01.02 — The brand a donor sees is often not the sponsor of record
+#### DAF-02.03.01.02 — In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Nine roles', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The brand a donor sees is often not the sponsor of record
+- What evidence supports, qualifies or contradicts the claim: In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists
 
 **Claim class:** observation. **Evidence strength:** medium-high (2 high, 5 medium-high, 1 medium).
 
@@ -1068,6 +1072,8 @@
 
 **Evidence base:** 40 trace rows; 21 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
+**Contradictory and qualifying evidence:**  Registered: [CON-052](../../evidence/contradictory-evidence.md#CON-052) (disclosed).
+
 **Additional research required:** none registered.
 
 <a id="DAF-02.03.03.01"></a>
@@ -1199,7 +1205,7 @@
 
 **Expected findings and arguments:**
 
-- A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
+- A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)
 - Intake is pooled receipt followed by attribution to a fund
 
 **Evidence strength:** medium (2 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 450 words. **Scope:** independent-industry.
@@ -1212,13 +1218,13 @@
 
 <a id="DAF-02.04.01.01"></a>
 
-#### DAF-02.04.01.01 — A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
+#### DAF-02.04.01.01 — A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
+- What evidence supports, qualifies or contradicts the claim: A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)
 
 **Claim class:** fact. **Evidence strength:** medium (1 high, 1 medium-high).
 
@@ -1283,7 +1289,7 @@
 **Expected findings and arguments:**
 
 - Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions
-- Transfers are large and lumpy, and a single filing line can conceal many transfers
+- Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which
 - Private foundations pay material sums into DAF sponsors
 
 **Evidence strength:** medium-high (38 high, 34 medium-high, 14 medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 900 words. **Scope:** independent-industry.
@@ -1371,13 +1377,13 @@
 
 <a id="DAF-02.04.02.02"></a>
 
-#### DAF-02.04.02.02 — Transfers are large and lumpy, and a single filing line can conceal many transfers
+#### DAF-02.04.02.02 — Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Circulation between sponsors', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy, and a single filing line can conceal many transfers
+- What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which
 
 **Claim class:** observation. **Evidence strength:** medium-high (27 high, 12 medium-high, 2 medium, 1 low).
 
@@ -1421,7 +1427,7 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-029-F01 (qualifies): The OJC Fund's Schedule I lines are not pass-throughs to other DAF sponsors or federations: of $720.5m on 6,419 lines in FY2023-24, 0.23% goes to DAF sponsors, 0.07% to other DAFRC panel members and 0.008% to federation-named recipients.
-- R-MIS-325-F04 (qualifies): Two large FY2022 lines are transfers to sponsors' own supporting organisations (Marin CF $385.7m to Dayton Foundation Plus; Greater Houston CF $170m to WoodNext Philanthropies); removing both moves FY2022 top-10 share from 7.67% to 7.11% without changing the …
+- R-MIS-325-F04 (qualifies): Two large FY2022 lines are transfers to supporting organisations (Marin CF $385.7m to Dayton Foundation Plus, which supports The Dayton Foundation, not Marin; Greater Houston CF $170m to WoodNext Philanthropies); removing both moves FY2022 top-10 share from 7…
 
 <a id="DAF-02.04.02.03"></a>
 
@@ -1622,7 +1628,7 @@
 
 - Sponsor counts depend on which Form 990 field is used
 - The DAFRC dataset contains imputations and coding choices that have been corrected in the research
-- Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced
+- The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced
 
 **Evidence strength:** high (53 high, 16 medium-high, 9 medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
 
@@ -1636,7 +1642,7 @@
 
 - 990 XML recomputation
 
-**Contradictory and qualifying evidence:** 
+**Contradictory and qualifying evidence:**  Registered: [CON-053](../../evidence/contradictory-evidence.md#CON-053) (resolved).
 
 - R-MIS-319-F03 (qualifies): Bequests into DAFs cannot be measured from Form 990: the XML has no bequest or estate element in Part VIII line 1 or Schedule M. Top sponsors' contributions were $85.9bn, 64.5% noncash; reported life-insurance gifts were $1.57m (0.0018%).
 
@@ -1713,7 +1719,7 @@
 
 **Evidence basis:** computed-from-public-data
 
-**Would change if:** The compiler's next dataset revision and its published cut-off date; amended returns.
+**Would change if:** The compiler's next dataset revision; a re-test of the filing-lag attribution against the compiler's stated cut-off of 1 October 2025 (CON-053); amended returns.
 
 **Supporting research:**
 
@@ -1756,13 +1762,13 @@
 
 <a id="DAF-02.05.01.03"></a>
 
-#### DAF-02.05.01.03 — Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced
+#### DAF-02.05.01.03 — The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Sources and their coverage', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced
+- What evidence supports, qualifies or contradicts the claim: The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced
 
 **Claim class:** observation. **Evidence strength:** medium (2 medium).
 
@@ -1784,7 +1790,7 @@
 - DAFRC 2026 report PDF, Figures 3.4 and 5.1 (read in full per wave 19)
 - Ren blog; DAFRC 2025 report
 
-**Research limitations:** Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: disposition recorded in the publication risk register.
+**Research limitations:** Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: disposition recorded in the publication risk register. The research document names one sponsor and one vendor among the supporters; the report's acknowledgements page, read 2026-12-10, lists eleven supporters. The research's cited lines say the sponsor 'hosts' the adviser study; 'funded' comes from a later correction in the same document.
 
 <a id="DAF-02.05.02"></a>
 

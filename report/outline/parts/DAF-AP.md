@@ -1240,7 +1240,7 @@
 
 **Expected findings and arguments:**
 
-- No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+- No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
 - The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
 
 **Evidence strength:** medium (6 high, 7 medium-high, 27 medium, 9 low-medium, 21 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
@@ -1253,13 +1253,13 @@
 
 <a id="DAF-AP.07.02.01"></a>
 
-#### DAF-AP.07.02.01 — No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+#### DAF-AP.07.02.01 — No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Servicing and zero-based models', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
+- What evidence supports, qualifies or contradicts the claim: No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component
 
 **Claim class:** observation. **Evidence strength:** low-medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
 
@@ -2408,7 +2408,7 @@
 
 **Evidence base:** 21 trace rows; 10 independent supporting documents (7 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ 4. Conventional administrators (repository benchmarks), L38–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/20-competitive-comparison.md#L38) (R-ZBE-021-F03, estimate, low) — CON-016: the comparison re-check governs: the model 'does not suggest an order-of-magnitude AI-native cost advantage over a well-run incumbent'; modelled gap about $11-71 per account-year (R-CAC-014-F05).
+**Governing finding:** [§ 3.2 The administration mode under a fee response, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L80) (R-CAC-014-F05, estimate, low-medium) — Modelled advantage over a well-automated incumbent is about $11-71 per account-year, 2.2-14.2% of a 20 bps fee on a $250k account; unmeasured. A re-check finds no order-of-magnitude advantage (R-ZBE-021-F03; CON-016).
 
 **Evidence basis:** model-estimate
 

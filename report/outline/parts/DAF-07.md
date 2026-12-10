@@ -1130,7 +1130,7 @@
 
 **Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
-**Governing finding:** [§ 3. Findings, L132–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave51a-report.md#L132-L148) (R-MIS-324-F06, estimate, medium-high) — CON-038: the re-computed elasticities govern: community-foundation operating cost 0.636 on DAF assets (0.556 full universe). Whole-foundation result: 0.78 on total assets, DAF terms 0.03 (R-MIS-083-F02).
+**Governing finding:** [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L139–172](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L139-L172) (R-MIS-083-F01, estimate, medium-high) — A 1% larger community foundation has 0.64% more operating cost (SE 0.05; 113 foundations); with total assets in the model the elasticity is 0.78 and DAF terms 0.03 (R-MIS-083-F02); re-computed 0.636 (CON-038).
 
 **Evidence basis:** computed-from-public-data
 

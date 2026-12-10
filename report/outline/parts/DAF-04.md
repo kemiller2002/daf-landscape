@@ -2051,7 +2051,7 @@
 **Expected findings and arguments:**
 
 - The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists
-- Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable
+- Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read
 - The announced move to electronic-only payment at the largest sponsor is not in force
 - Community foundations holding a large block of DAF assets document cheque payment
 - A small number of providers supply electronic grant payment to sponsors
@@ -2153,13 +2153,13 @@
 
 <a id="DAF-04.05.01.02"></a>
 
-#### DAF-04.05.01.02 — Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable
+#### DAF-04.05.01.02 — Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable
+- What evidence supports, qualifies or contradicts the claim: Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read
 
 **Claim class:** observation. **Evidence strength:** medium (9 high, 7 medium-high, 9 medium).
 

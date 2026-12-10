@@ -386,7 +386,7 @@
    "Do sponsors permit software to act for a donor?"
   ],
   "arguments": [
-   "Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text",
+   "Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated",
    "No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route",
    "Contract bans can be overridden by order form"
   ],
@@ -405,15 +405,15 @@
  },
  {
   "id": "DAF-06.02.02.01",
-  "title": "Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text",
+  "title": "Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated",
   "purpose": "Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text"
+   "What evidence supports, qualifies or contradicts the claim: Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed.",
+  "limitations": "Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed. Earlier wording counted six of the top twenty on the research's collection; the count was withdrawn because not every clause was read by a permitted route (PRR-075, GAP-005).",
   "depends_on": [],
   "words": 200,
   "readiness": "blocked",
@@ -884,7 +884,7 @@
    "Which outside control expectations reach DAF operations?"
   ],
   "arguments": [
-   "A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors",
+   "A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption",
    "Interagency third-party-risk guidance was proposed in 2026",
    "No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations",
    "Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits",
@@ -906,10 +906,10 @@
  },
  {
   "id": "DAF-06.04.02.01",
-  "title": "A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors",
+  "title": "A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption",
   "purpose": "Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors"
+   "What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption"
   ],
   "arguments": [],
   "contradictory": "",

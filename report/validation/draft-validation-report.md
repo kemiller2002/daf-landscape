@@ -4,4 +4,32 @@
 
 Drafted chapters are hand-written Markdown files at `report/draft/part-NN/DAF-NN.CC.md`. Each claim carries a marker of the form `[[outline argument id | finding id, finding id]]`. The checks establish that every marker names a real argument and real findings, that each cited finding is traced to that argument, and which arguments and governing findings a draft has not yet used. They do not establish that the prose is a fair reading of the findings.
 
-No drafted chapters exist yet.
+5 drafted chapters, 10,461 words, 152 markers.
+
+| Chapter | File | Words | Markers | Arguments covered | Distinct findings cited | Errors | Warnings |
+|---|---|---|---|---|---|---|---|
+| DAF-02.01 | `report/draft/part-02/DAF-02.01.md` | 2,046 | 39 | 8 / 8 | 57 | 0 | 0 |
+| DAF-02.02 | `report/draft/part-02/DAF-02.02.md` | 1,138 | 19 | 6 / 6 | 22 | 0 | 0 |
+| DAF-02.03 | `report/draft/part-02/DAF-02.03.md` | 2,124 | 16 | 6 / 6 | 43 | 0 | 0 |
+| DAF-02.04 | `report/draft/part-02/DAF-02.04.md` | 2,076 | 47 | 7 / 7 | 41 | 0 | 0 |
+| DAF-02.05 | `report/draft/part-02/DAF-02.05.md` | 3,077 | 31 | 11 / 11 | 70 | 0 | 0 |
+
+## DAF-02.01
+
+No issues.
+
+## DAF-02.02
+
+No issues.
+
+## DAF-02.03
+
+No issues.
+
+## DAF-02.04
+
+No issues.
+
+## DAF-02.05
+
+No issues.

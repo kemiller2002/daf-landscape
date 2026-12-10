@@ -165,7 +165,7 @@
   ],
   "arguments": [
    "The 2023 proposed regulations are neither final nor withdrawn",
-   "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+   "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -203,15 +203,15 @@
  },
  {
   "id": "DAF-08.01.02.02",
-  "title": "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read",
+  "title": "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees",
   "purpose": "Establish, qualify or reject this observation within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+   "What evidence supports, qualifies or contradicts the claim: The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016).",
+  "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016). Rule text read on govinfo.gov on 2026-12-10; the research's own findings rest on secondary summaries. A desk reading of a proposed rule, not legal advice; status last checked 2026-12-10 (still proposed on the evidence read).",
   "depends_on": [],
   "words": 300,
   "readiness": "needs-research",
@@ -644,7 +644,7 @@
   "arguments": [
    "California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance",
    "State platform and disclosure law is the nearer regulatory exposure for new products",
-   "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+   "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -703,10 +703,10 @@
  },
  {
   "id": "DAF-08.03.02.03",
-  "title": "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read",
+  "title": "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only",
   "purpose": "Establish, qualify or reject this observation within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
   ],
   "arguments": [],
   "contradictory": "",

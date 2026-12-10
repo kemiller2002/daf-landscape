@@ -110,7 +110,7 @@
         "Administration is priced mainly on assets; that cost follows accounts and grants is a premise of models built for the commissioning party, with the cost side unmeasured: an open hypothesis, not a finding",
         "Sponsors holding 9.2% of FY2024 DAF assets (18 sponsors; 9.6% counting a merged sponsor's final return) name one vendor as a top-five contractor and 19% have a documented link to it; a further 13%, one sponsor, rests on hosting evidence alone; costs borne by affiliates do not appear in sponsors' returns",
         "Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance",
-        "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years",
+        "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years",
         "None of the eight sponsors examined publishes an outbound transfer procedure or a history-export right; public template terms give short post-termination access and paid export",
         "None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope",
         "On the published FY2024 panel the three largest sponsors hold 45.5% of DAF assets and the top 50 hold 83% to 86%, while about four in five sponsors hold under $50m and together under 3%",
@@ -422,10 +422,10 @@
       "id": "DAF-01.01.01.06",
       "level": "argument",
       "parent": "DAF-01.01.01",
-      "title": "All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years",
+      "title": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years"
+        "What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation; the history carried over is negotiated and sometimes cut to a few years"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -1671,7 +1671,7 @@
       ],
       "arguments": [
         "Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3",
-        "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
+        "On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance",
         "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
         "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
       ],
@@ -1932,10 +1932,10 @@
       "id": "DAF-02.01.02.02",
       "level": "argument",
       "parent": "DAF-02.01.02",
-      "title": "On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance",
+      "title": "On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance"
+        "What evidence supports, qualifies or contradicts the claim: On the research's reading of the statute and the 2023 proposed regulations, balances at two giving platforms raise an open DAF classification question: one reports donor-advised funds on Schedule D while answering 'No' to the DAF question on its return, the other books giving credits as customer deposits, which points against the DAF reading; no IRS guidance was found, and this is not a finding of non-compliance"
       ],
       "arguments": [],
       "claim_class": "inference",
@@ -2457,7 +2457,7 @@
         "How did the present structure come about?"
       ],
       "arguments": [
-        "The modern statutory framework dates from the Pension Protection Act of 2006",
+        "The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history",
         "In FY2024 standard national sponsors hold 71.1% of DAF assets and community foundations 20.2%, on the compiler's classification; when national sponsors overtook community foundations is not established in the research"
       ],
       "claim_class": "observation",
@@ -2485,10 +2485,10 @@
       "id": "DAF-02.02.01.01",
       "level": "argument",
       "parent": "DAF-02.02.01",
-      "title": "The modern statutory framework dates from the Pension Protection Act of 2006",
+      "title": "The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history",
       "editorial_purpose": "Establish, qualify or reject this fact within 'A short history to 2020', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: The modern statutory framework dates from the Pension Protection Act of 2006"
+        "What evidence supports, qualifies or contradicts the claim: The statutory definitions and excise taxes (sections 4966 and 4967 and related provisions) were enacted by the Pension Protection Act of 2006 (Pub. L. 109-280); the research did not source the vehicle's earlier history"
       ],
       "arguments": [],
       "claim_class": "fact",
@@ -2520,6 +2520,14 @@
           "relation": "supports",
           "path": "research/mission-2026-11-14/ai-native-entrant-simulation.md",
           "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md"
+        },
+        {
+          "ref": "R-MIS-006-F01",
+          "relation": "context",
+          "path": "research/mission-2026-11-14/ai-native-entrant-simulation.md",
+          "heading": "3.1 Primary-source minimums (facts)",
+          "lines": "24-41",
+          "permalink": "https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-native-entrant-simulation.md#L24-L41"
         }
       ]
     },
@@ -2572,7 +2580,7 @@
       ],
       "arguments": [
         "One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only",
-        "Part of reported growth is the same dollars circulating between sponsors",
+        "Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed",
         "From 2026 the non-itemiser deduction excludes gifts to DAFs",
         "A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type"
       ],
@@ -2751,10 +2759,10 @@
       "id": "DAF-02.02.02.02",
       "level": "argument",
       "parent": "DAF-02.02.02",
-      "title": "Part of reported growth is the same dollars circulating between sponsors",
+      "title": "Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed",
       "editorial_purpose": "Establish, qualify or reject this inference within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Part of reported growth is the same dollars circulating between sponsors"
+        "What evidence supports, qualifies or contradicts the claim: Part of reported grant totals is transfers between sponsors (14.1% of itemised grants at 46 large sponsors over FY2023 and FY2024), and the amount rose between those years; how much of reported growth is such circulation is not computed"
       ],
       "arguments": [],
       "claim_class": "inference",
@@ -3107,7 +3115,7 @@
       ],
       "arguments": [
         "The roles are separable and are bought separately by large sponsors",
-        "The brand a donor sees is often not the sponsor of record"
+        "In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists"
       ],
       "claim_class": "observation",
       "evidence_strength": "medium-high",
@@ -3253,10 +3261,10 @@
       "id": "DAF-02.03.01.02",
       "level": "argument",
       "parent": "DAF-02.03.01",
-      "title": "The brand a donor sees is often not the sponsor of record",
+      "title": "In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Nine roles', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: The brand a donor sees is often not the sponsor of record"
+        "What evidence supports, qualifies or contradicts the claim: In several documented cases the brand a donor sees is not the sponsor of record; no census of such arrangements exists"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -3600,7 +3608,9 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-052"
+      ],
       "evidence": []
     },
     {
@@ -4030,7 +4040,7 @@
         "Who holds the money at each stage?"
       ],
       "arguments": [
-        "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+        "A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)",
         "Intake is pooled receipt followed by attribution to a fund"
       ],
       "claim_class": "observation",
@@ -4058,10 +4068,10 @@
       "id": "DAF-02.04.01.01",
       "level": "argument",
       "parent": "DAF-02.04.01",
-      "title": "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+      "title": "A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation"
+        "What evidence supports, qualifies or contradicts the claim: A contribution is irrevocable and passes legal control to the sponsor; a grant is the sponsor's payment on a donor's recommendation (the research's desk reading of the statute)"
       ],
       "arguments": [],
       "claim_class": "fact",
@@ -4149,7 +4159,7 @@
       ],
       "arguments": [
         "Sponsor-to-sponsor transfers were $7.0bn to $9.4bn in FY2024 depending on the netting tier (central $8.0bn) and $4.1bn to $6.4bn on the central tier in the three prior years; they are removed from both grants and contributions",
-        "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+        "Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which",
         "Private foundations pay material sums into DAF sponsors"
       ],
       "claim_class": "estimate",
@@ -4501,10 +4511,10 @@
       "id": "DAF-02.04.02.02",
       "level": "argument",
       "parent": "DAF-02.04.02",
-      "title": "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+      "title": "Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy, and a single filing line can conceal many transfers"
+        "What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy; a single filing line may stand for one transfer or many, and the filings do not say which"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -5274,7 +5284,7 @@
       "arguments": [
         "Sponsor counts depend on which Form 990 field is used",
         "The DAFRC dataset contains imputations and coding choices that have been corrected in the research",
-        "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
+        "The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced"
       ],
       "claim_class": "observation",
       "evidence_strength": "high",
@@ -5292,7 +5302,9 @@
       "substantive": true,
       "exhibits": [],
       "research_gaps": [],
-      "contradictions": [],
+      "contradictions": [
+        "CON-053"
+      ],
       "evidence": [
         {
           "ref": "R-MIS-319-F03",
@@ -5980,16 +5992,16 @@
       "id": "DAF-02.05.01.03",
       "level": "argument",
       "parent": "DAF-02.05.01",
-      "title": "Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced",
+      "title": "The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Sources and their coverage', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Two sponsors are listed as financial supporters of the compiler's 2025 annual report and one sponsor funded its adviser study; the share of funding is not published and no effect on the data is evidenced"
+        "What evidence supports, qualifies or contradicts the claim: The compiler's 2025 annual report acknowledges financial supporters that include DAF sponsors and a DAF technology vendor, and the research records one sponsor as funder of its adviser study; the share of funding is not published and no effect on the data is evidenced"
       ],
       "arguments": [],
       "claim_class": "observation",
       "evidence_strength": "medium",
       "contradictory_evidence": "",
-      "limitations": "Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: disposition recorded in the publication risk register.",
+      "limitations": "Rests on sponsorship acknowledgements; do not infer bias from funding. The report itself relies on this compiler's data, surveys and account study. Named-party statement: disposition recorded in the publication risk register. The research document names one sponsor and one vendor among the supporters; the report's acknowledgements page, read 2026-12-10, lists eleven supporters. The research's cited lines say the sponsor 'hosts' the adviser study; 'funded' comes from a later correction in the same document.",
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-02",
@@ -22541,7 +22553,7 @@
       ],
       "arguments": [
         "The largest sponsor reports that 67% of its grants by number, more than 2 million, are paid electronically (2026 report); the rest, up to a third, are non-electronic; the dollar share is unpublished and no industry-wide share exists",
-        "Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable",
+        "Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read",
         "The announced move to electronic-only payment at the largest sponsor is not in force",
         "Community foundations holding a large block of DAF assets document cheque payment",
         "A small number of providers supply electronic grant payment to sponsors"
@@ -22855,10 +22867,10 @@
       "id": "DAF-04.05.01.02",
       "level": "argument",
       "parent": "DAF-04.05.01",
-      "title": "Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable",
+      "title": "Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Several programmes' published terms document cheque as the only or default grant rail, which is a programme choice since no rule requires it; one large national's position rests on 2024 policies because its 2026 policies could not be read, and is shown as not determinable"
+        "What evidence supports, qualifies or contradicts the claim: Some programmes' published terms document cheque as the only or default grant rail, a programme choice since no rule requires it; two nationals' current documents give an electronic rail or cheque, and one large national's position is not determinable from the documents read"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -37369,7 +37381,7 @@
         "Do sponsors permit software to act for a donor?"
       ],
       "arguments": [
-        "Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text",
+        "Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated",
         "No top-twenty sponsor document read names a software service as a party a donor can appoint; two sponsors' documents were not read and several sponsors document no delegation route",
         "Contract bans can be overridden by order form"
       ],
@@ -37419,16 +37431,16 @@
       "id": "DAF-06.02.02.01",
       "level": "argument",
       "parent": "DAF-06.02.02",
-      "title": "Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text",
+      "title": "Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors, four of them in the top ten, have written limits on automated or third-party access; at least one document was read for 18 of the twenty, two sponsors' documents were unreadable and one sponsor was read only on 2024 text"
+        "What evidence supports, qualifies or contradicts the claim: Three of the top ten sponsors have written limits on automated or third-party access in terms read first-hand on their own public pages; a fourth top-ten sponsor's and two community foundations' clauses were recorded by the research but not re-read by a permitted route, and no count across the top twenty is stated"
       ],
       "arguments": [],
       "claim_class": "observation",
       "evidence_strength": "medium",
       "contradictory_evidence": "",
-      "limitations": "Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed.",
+      "limitations": "Rests partly on clauses caught by GAP-005. Stated once here; DAF-05.04.02.01 refers to this item. Named-party statement: disposition recorded in the publication risk register. An earlier finding's caveat that ten of the top twenty were not read (R-MIS-235-F01, 2026-11-14) is superseded by the later census (R-MIS-201-F04, R-MIS-257-F10); for one further sponsor no terms were found, and two sponsors' quotes were not re-confirmed. Earlier wording counted six of the top twenty on the research's collection; the count was withdrawn because not every clause was read by a permitted route (PRR-075, GAP-005).",
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-06",
@@ -39305,7 +39317,7 @@
         "Which outside control expectations reach DAF operations?"
       ],
       "arguments": [
-        "A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors",
+        "A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption",
         "Interagency third-party-risk guidance was proposed in 2026",
         "No federal AI statute was found that governs grant decisions; one state's automated-decision statute was signed in May 2026 with duties from 1 January 2027, and on a desk reading it probably does not reach grants to organisations",
         "Which privacy and safeguards rules reach a sponsor, its affiliate and its vendor is a desk reading: the federal safeguards rule probably does not bind a charity sponsor directly, while several states' privacy laws cover nonprofits",
@@ -39351,10 +39363,10 @@
       "id": "DAF-06.04.02.01",
       "level": "argument",
       "parent": "DAF-06.04.02",
-      "title": "A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors",
+      "title": "A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin replacing earlier model-risk guidance leaves generative AI out of its scope (primary text read for one agency, secondary sources for the other); it binds banks, not DAF sponsors"
+        "What evidence supports, qualifies or contradicts the claim: A 2026 bank regulators' bulletin and supervisory letter replacing earlier model-risk guidance leave generative and agentic AI out of scope (both agencies' pages read; the scope sentence read in one); the guidance binds banks, not DAF sponsors, and being out of scope is not an exemption"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -39402,7 +39414,7 @@
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-06",
-      "governing_finding": "R-CAC-031-F01",
+      "governing_finding": "R-CAC-006-F11",
       "evidence_basis": "statute-or-regulator",
       "strength_ceiling": "medium",
       "independent_supporting_documents": 1,
@@ -46155,7 +46167,7 @@
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-07",
-      "governing_finding": "R-MIS-324-F06",
+      "governing_finding": "R-MIS-083-F01",
       "evidence_basis": "computed-from-public-data",
       "strength_ceiling": "high",
       "independent_supporting_documents": 3,
@@ -50042,7 +50054,7 @@
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-AP",
-      "governing_finding": "R-ZBE-021-F03",
+      "governing_finding": "R-CAC-014-F05",
       "evidence_basis": "model-estimate",
       "strength_ceiling": "medium",
       "independent_supporting_documents": 10,
@@ -50690,7 +50702,7 @@
       ],
       "arguments": [
         "The 2023 proposed regulations are neither final nor withdrawn",
-        "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+        "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
       ],
       "claim_class": "fact",
       "evidence_strength": "medium-high",
@@ -50924,16 +50936,16 @@
       "id": "DAF-08.01.02.02",
       "level": "argument",
       "parent": "DAF-08.01.02",
-      "title": "As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read",
+      "title": "The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees",
       "editorial_purpose": "Establish, qualify or reject this observation within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: As secondary summaries report it, the 2023 proposal would treat a personal investment adviser as a donor-advisor and defines 'distribution' broadly with no administrative-expense carve-out; the rule text was not read"
+        "What evidence supports, qualifies or contradicts the claim: The 2023 proposed regulations (88 FR 77922, not final) would treat an investment adviser who advises on both a donor's personal assets and that donor's fund as a donor-advisor while in that dual capacity, unless properly viewed as serving the sponsor as a whole, and define a distribution as any grant, payment, disbursement or transfer, excluding investments and reasonable investment or grant-related fees"
       ],
       "arguments": [],
       "claim_class": "industry-claim",
       "evidence_strength": "medium",
       "contradictory_evidence": "",
-      "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016).",
+      "limitations": "Read the Federal Register text and preamble before drafting. What existing section 4958 already covers for advisers to a sponsoring organisation is a reviewer point not evidenced in the repository; the text must not imply adviser exposure would be wholly new (GAP-016). Rule text read on govinfo.gov on 2026-12-10; the research's own findings rest on secondary summaries. A desk reading of a proposed rule, not legal advice; status last checked 2026-12-10 (still proposed on the evidence read).",
       "depends_on": [],
       "estimated_words": 0,
       "placed_in": "DAF-08",
@@ -52321,7 +52333,7 @@
       "arguments": [
         "California (from 2023) and Hawaii (from 1 July 2026) exclude a DAF sponsor from charitable-fundraising-platform regulation only on conditions; listing charities to non-account-holders for solicitation purposes appears to bring it in, a desk reading without attorney-general guidance",
         "State platform and disclosure law is the nearer regulatory exposure for new products",
-        "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+        "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
       ],
       "claim_class": "fact",
       "evidence_strength": "medium",
@@ -52613,10 +52625,10 @@
       "id": "DAF-08.03.02.03",
       "level": "argument",
       "parent": "DAF-08.03.02",
-      "title": "State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read",
+      "title": "State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in 2026 one state's Secretary of State barred a self-described sponsor from operating as a charity and its attorney general has sued; the allegations are not adjudicated and the order and complaint were not read"
+        "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors; in September 2026 one state's attorney general filed a civil complaint against a self-described sponsor alleging unlawful distribution of charitable assets and misleading of donors; the allegations are not adjudicated, the complaint was not read, and an earlier Secretary of State order is reported by press only"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -73134,7 +73146,7 @@
       "arguments": [
         "On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m",
         "Among the 34 top-100 community foundations that publish a full fee schedule (43% of top-100 community-foundation DAF assets), the median administrative fee is 100 basis points at $100,000 and 67 at $10m",
-        "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+        "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation",
         "None of the sponsors read publishes an outbound transfer procedure or a history-export right (twelve in one read, eight in another)",
         "None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only"
       ],
@@ -73268,10 +73280,10 @@
       "id": "DAF-12.02.01.03",
       "level": "argument",
       "parent": "DAF-12.02.01",
-      "title": "All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks",
+      "title": "Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation",
       "editorial_purpose": "Establish, qualify or reject this observation within 'Established', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks"
+        "What evidence supports, qualifies or contradicts the claim: Every platform cutover found with a public donor notice froze grant processing, for four days to about five and a half weeks in the six notices of one review and for about nine weeks at one further foundation"
       ],
       "arguments": [],
       "claim_class": "observation",
@@ -79103,7 +79115,7 @@
         "How do the cost models differ and which governs?"
       ],
       "arguments": [
-        "No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component",
+        "No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component",
         "The models disagree on core inputs: conventional handling of about 183 minutes per account-year in the displacement model and about 260 (range 109 to 692) in the servicing-economics model, grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half"
       ],
       "claim_class": "observation",
@@ -79135,10 +79147,10 @@
       "id": "DAF-AP.07.02.01",
       "level": "argument",
       "parent": "DAF-AP.07.02",
-      "title": "No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component",
+      "title": "No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component",
       "editorial_purpose": "Establish, qualify or reject this fact within 'Servicing and zero-based models', citing the mapped findings and stating its limits.",
       "questions": [
-        "What evidence supports, qualifies or contradicts the claim: No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component"
+        "What evidence supports, qualifies or contradicts the claim: No single cost model governs: the five models built for the commissioning party give different break-even figures on a common basis, the difference is traced to assumed staffing cost and is not reconciled; superseded models must not be cited by component"
       ],
       "arguments": [],
       "claim_class": "observation",
