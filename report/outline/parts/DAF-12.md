@@ -60,7 +60,7 @@
 
 - Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes
 
-**Evidence strength:** low-medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (6 high, 2 medium-high, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -74,7 +74,28 @@
 
 - What evidence supports, qualifies or contradicts the claim: Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes
 
-**Claim class:** hypothesis. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (6 high, 2 medium-high, 1 low).
+
+**Supporting research:**
+
+- R-MIS-119 [direction-policy-lobbying-obbba.md](../../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md): [§ 1.5 Status as of 2026-11-15 [F], L108–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L108-L116) (R-MIS-119-F01, supports, high); [§ 1.4 Main positions by issue, L94–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L94-L106) (R-MIS-119-F09, supports, low)
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F06, context, medium-high)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 2. Regulatory and standards baseline, L26–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L26-L43) (R-MIS-005-F03, context, medium-high)
+- R-MIS-014 [b39n1-01-docket-2026-submissions.md](../../../research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md): [§ 5. Context read in passing [F, P unless marked], L149–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md#L149-L153) (R-MIS-014-F05, context, high)
+- R-MIS-044 [b41n16-b42n20-daf-tax-guidance.md](../../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md): [§ 2.2 Later guidance checked, L100–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L100-L113) (R-MIS-044-F08, supports, high)
+- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 2. Adjudications, L119–123](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L119-L123) (R-MIS-241-F06, context, high)
+- R-MIS-311 [validation-wave45a-report.md](../../../research/mission-2026-11-14/validation-wave45a-report.md): [§ Study 2: docket 2026 submissions, L100–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave45a-report.md#L100-L106) (R-MIS-311-F04, context, high)
+- R-ROOT-030 [daf-market-demand-and-evidence-gaps-2026-11-11.md](../../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md): [§ 8. Regulatory monitoring is a separate, versioned evidence …, L119–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-market-demand-and-evidence-gaps-2026-11-11.md#L119) (R-ROOT-030-F10, context, high)
+
+**Original external evidence:**
+
+- Federal Register API; Colorado SB 26-189
+- Federal Register; PGP via EY summary; FINRA RN 24-09; law-firm summaries
+- reginfo.gov RIN 1545-BI33; wave 45A validation identified the edition
+- 88 FR 77922; IRS Priority Guidance Plans 2023-24 to 2026-27; eCFR Part 53; Federal Register search to 2026-11-19
+- Federal Register API; IRS 2026–2027 PGP
+- reginfo.gov Unified Agenda editions
+- Treasury/IRS Priority Guidance Plan [B12]
 
 <a id="DAF-12.01.02"></a>
 
@@ -91,7 +112,7 @@
 - Continued asset concentration through the adviser channel is the base case
 - A vendor ownership change or failure is the main discontinuity
 
-**Evidence strength:** low-medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (2 high, 7 medium-high, 8 medium, 4 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -105,7 +126,24 @@
 
 - What evidence supports, qualifies or contradicts the claim: Continued asset concentration through the adviser channel is the base case
 
-**Claim class:** hypothesis. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (1 high, 1 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-CDP-012 [11-institutional-distribution.md](../../../research/competitive-displacement/11-institutional-distribution.md): [§ Answer, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/11-institutional-distribution.md#L11) (R-CDP-012-F03, supports, medium)
+- R-DAT-003 [2026-11-14.md](../../../data/watchlist-snapshots/reports/2026-11-14.md): [§ http-altruist-daf (http): Altruist DAF program, L460–496](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/watchlist-snapshots/reports/2026-11-14.md#L460-L496) (R-DAT-003-F04, context, medium-high)
+- R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ 4.1 Gross corrected (FY2021–24), L156–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L156-L181) (R-MIS-111-F03, qualifies, high)
+- R-MIS-195 [queue-batch32-feeds-owners-codebases.md](../../../research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md): [§ Validation corrections (wave 21, 2026-11-15) — governing, L293–298](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md#L293-L298) (R-MIS-195-F02, supports, medium)
+
+**Original external evidence:**
+
+- announcements
+- altruist.com; Vanguard press release
+- InvestmentNews; BridgeFT release and registration-type reference
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-111-F03 (qualifies): FY2024 asset concentration: CR1 20.5%, CR3 46.2%, CR5 56.9%, CR10 68.8%, HHI 853. Asset concentration is rising (CR5 51.0% to 56.9%, HHI 734 to 853 FY2021-24), driven by ranks 2-5, chiefly NPT (6.8% to 13.0%), not by Fidelity.
 
 <a id="DAF-12.01.02.02"></a>
 
@@ -117,7 +155,40 @@
 
 - What evidence supports, qualifies or contradicts the claim: A vendor ownership change or failure is the main discontinuity
 
-**Claim class:** hypothesis. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (1 high, 6 medium-high, 6 medium, 4 low-medium, 1 low).
+
+**Supporting research:**
+
+- R-MIS-166 [private-equity-daf-ecosystem-map.md](../../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md): [§ 1. Summary, L15–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L15-L21) (R-MIS-166-F01, context, medium-high); [§ 6. Hold periods and exit windows [Inference], L207–226](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L207-L226) (R-MIS-166-F08, supports, low)
+- R-MIS-195 [queue-batch32-feeds-owners-codebases.md](../../../research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md): [§ 2. P-PE-07: Clearlake and Blackbaud, L70–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md#L70-L90) (R-MIS-195-F03, context, high); [§ 2. P-PE-07: Clearlake and Blackbaud, L91–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md#L91-L95) (R-MIS-195-F04, qualifies, medium)
+- R-CAC-007 [06-customer-acquisition-without-displacement.md](../../../research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md): [§ 4. Does a narrow offering lead to full platform adoption? (…, L82–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md#L82-L90) (R-CAC-007-F02, context, medium)
+- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 1. Response catalogue with public precedent, L20–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L20-L21) (R-CAC-014-F02, supports, medium-high)
+- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 2. I do not cut price; I buy your partner (P3-CHL-REV1002, …, L24–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L24) (R-CAC-034-F03, context, low-medium)
+- R-CAC-040 [REV2-venture-investor.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV2-venture-investor.md): [§ 3. Not venture-scale, and no exit thesis (P3-CHL-REV2013, h…, L29–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV2-venture-investor.md#L29) (R-CAC-040-F03, context, low-medium)
+- R-COM-018 [13-incumbent-replication-analysis.md](../../../research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md): [§ Part 4: incumbent replication, L33–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/13-incumbent-replication-analysis.md#L33) (R-COM-018-F04, context, medium)
+- R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 4.3 Ownership changes and what followed, L343–358](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L343-L358) (R-MIS-088-F03, context, medium-high)
+- R-MIS-130 [failed-daf-startups-deep-research.md](../../../research/mission-2026-11-14/failed-daf-startups-deep-research.md): [§ P2. Acquisition by an incumbent or consolidator is the moda…, L354–366](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/failed-daf-startups-deep-research.md#L354-L366) (R-MIS-130-F02, context, medium-high)
+- R-MIS-131 [firms-interested-in-daf-organizations.md](../../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md): [§ 8.2 Pattern and implications, L288–295](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/firms-interested-in-daf-organizations.md#L288-L295) (R-MIS-131-F08, supports, low-medium)
+- R-MIS-198 [queue-batch33-market-structure.md](../../../research/mission-2026-11-14/queue-batch33-market-structure.md): [§ 2.2 Reading, L78–86](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L78-L86) (R-MIS-198-F04, supports, medium)
+- R-MIS-204 [queue-batch35-access-owners-faith.md](../../../research/mission-2026-11-14/queue-batch35-access-owners-faith.md): [§ 3. P-BUY-04: is TIFIN Give being prepared for separation or…, L124–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-access-owners-faith.md#L124-L151) (R-MIS-204-F04, context, low-medium)
+- R-MIS-331 [vendor-dependency-concentration.md](../../../research/mission-2026-11-14/vendor-dependency-concentration.md): [§ 6. Single points of failure (SPOF), L295–307](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-dependency-concentration.md#L295-L307) (R-MIS-331-F07, context, medium)
+- R-ROOT-033 [daf-technology-audit-and-provider-exits-2026-11-11.md](../../../research/daf-technology-audit-and-provider-exits-2026-11-11.md): [§ 6. What is still missing before this becomes a true technol…, L159–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-technology-audit-and-provider-exits-2026-11-11.md#L159-L161) (R-ROOT-033-F08, context, medium)
+- …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-12.01.02.02`.
+
+**Original external evidence:**
+
+- Acquisition press (SRC-053/054); nCino FY2026 results
+- Press releases and filings (P3-CLM-EK009, EK012)
+- Public acquisition record cited in report 13; reviewer judgment
+- Phase II claims CLM-025, CHL-087
+- Form 990 contractor lines; repository exit and migration records
+- Bain, GTCR, Great Hill, Foundation Source press releases; wave-4 and wave-7 validation
+- Entry dates from CSV; generic hold-period assumption
+- 13F-HR 2026-08-14; DEF 14A 2026-04-21; 10-Q Q3-2026
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-195-F04 (qualifies): A Blackbaud change of control would be a vendor-side risk (pricing, product rationalisation, data access) for YourCause and Financial Edge users, not a risk to charitable assets, because Blackbaud Giving Fund is a separate 501(c)(3).
 
 <a id="DAF-12.01.03"></a>
 
@@ -134,9 +205,9 @@
 - Sanctioned delegated access and an open standard are possible but have no present sponsor
 - A post-2025 contribution hangover would test growth assumptions
 
-**Evidence strength:** low (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** low (1 high, 3 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-007](../../planning/research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 
 <a id="DAF-12.01.03.01"></a>
 
@@ -160,7 +231,25 @@
 
 - What evidence supports, qualifies or contradicts the claim: A post-2025 contribution hangover would test growth assumptions
 
-**Claim class:** hypothesis. **Evidence strength:** low (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low (1 high, 3 medium, 2 low-medium).
+
+**Supporting research:**
+
+- R-MIS-047 [b41n18-02-corporate-floor-pull-forward.md](../../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md): [§ 0. Verdict in brief, L29–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md#L29) (R-MIS-047-F04, context, medium); [§ 5. Verdict, L154–156](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md#L154-L156) (R-MIS-047-F07, qualifies, low-medium); [§ 4. Results: sponsor side (CSV SA01), L118–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md#L118-L130) (R-MIS-047-F10, supports, medium)
+- R-MIS-119 [direction-policy-lobbying-obbba.md](../../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md): [§ 3.2 Evidence of 2025 bunching or timing shifts, L195–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-policy-lobbying-obbba.md#L195-L211) (R-MIS-119-F08, supports, low-medium)
+- R-MIS-262 [validation-wave24a-report.md](../../../research/mission-2026-11-14/validation-wave24a-report.md): [§ Verdicts, L80–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave24a-report.md#L80-L82) (R-MIS-262-F04, supports, high)
+- R-MIS-304 [validation-wave42b-report.md](../../../research/mission-2026-11-14/validation-wave42b-report.md): [§ Findings: Study 2 (corporate 1% floor pull-forward), L92–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave42b-report.md#L92-L100) (R-MIS-304-F06, context, medium)
+
+**Original external evidence:**
+
+- Company materials; some via search-index captures
+- Synthesis
+- Fidelity Charitable 2025 and 2026 Giving Reports
+- P.L. 119-21 §§70111, 70424–70426; IR-2026-135; Fidelity 2026 Giving Report; Philanthropy Daily on Giving USA 2026
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-047-F07 (qualifies): Overall, a modest corporate pull-forward into late 2025 is plausible but not demonstrated.
 
 <a id="DAF-12.02"></a>
 

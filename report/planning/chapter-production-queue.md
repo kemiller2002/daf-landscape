@@ -20,7 +20,7 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-01.01"></a>
 
 ## DAF-01.01 — The report in brief
-- **Wave:** 9 · **Expected length:** 2,000 words · **Status:** requires upstream chapters
+- **Wave:** 9 · **Expected length:** 2,000 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** State what the report establishes, in order of confidence, and what it cannot establish.
 - **Scope:** DAF-01.01.01 Ten findings and how far each can be trusted; DAF-01.01.02 What the evidence cannot say; DAF-01.01.03 Independence statement
 - **Exclusions:** None recorded.
@@ -39,7 +39,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-01.01.03.02 Question selection, not only conclusions, reflects that interest (fact; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-12.02](../../report/outline/parts/DAF-12.md#DAF-12.02)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-041 How each kind of claim is evidenced (ready)
 - **Acceptance criteria:**
   - Every sentence resolves to an outline item in Parts 2 to 12
   - No modelled figure appears without its label
@@ -48,7 +48,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-01.02"></a>
@@ -89,13 +89,26 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.01`.
+  - R-MIS-040 [research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md](../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md) (3 trace rows)
+  - R-MIS-190 [research/mission-2026-11-14/queue-batch30-everyorg-givinga-goodstack.md](../../research/mission-2026-11-14/queue-batch30-everyorg-givinga-goodstack.md) (3 trace rows)
+  - R-MIS-076 [research/mission-2026-11-14/b50-01-daf-litigation.md](../../research/mission-2026-11-14/b50-01-daf-litigation.md) (2 trace rows)
+  - R-ZBE-033 [research/zero-based-operational-economics/data/evidence/control-obligations-notes.md](../../research/zero-based-operational-economics/data/evidence/control-obligations-notes.md) (2 trace rows)
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (2 trace rows)
+  - R-MIS-079 [research/mission-2026-11-14/b50-04-giving-circles.md](../../research/mission-2026-11-14/b50-04-giving-circles.md) (2 trace rows)
+  - R-MIS-013 [research/mission-2026-11-14/b3946-canada-followups.md](../../research/mission-2026-11-14/b3946-canada-followups.md) (2 trace rows)
+  - R-MIS-209 [research/mission-2026-11-14/queue-batch36-metrics-rails.md](../../research/mission-2026-11-14/queue-batch36-metrics-rails.md) (2 trace rows)
+  - R-MIS-255 [research/mission-2026-11-14/validation-wave17-report.md](../../research/mission-2026-11-14/validation-wave17-report.md) (2 trace rows)
+  - R-MIS-029 [research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md](../../research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md) (2 trace rows)
+  - R-MIS-193 [research/mission-2026-11-14/queue-batch31-filings-feeds.md](../../research/mission-2026-11-14/queue-batch31-filings-feeds.md) (2 trace rows)
+  - R-MIS-254 [research/mission-2026-11-14/validation-wave16-report.md](../../research/mission-2026-11-14/validation-wave16-report.md) (2 trace rows)
+- **Approved evidence:** 69 trace rows over 55 documents (36 high, 17 medium-high, 16 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.01`.
 - **Principal arguments:**
   - DAF-02.01.01.01 A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only (fact; high)
   - DAF-02.01.01.02 Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy (fact; high)
-  - DAF-02.01.02.01 Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed (observation; medium-high)
+  - DAF-02.01.02.01 Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed (observation; medium-high)
   - DAF-02.01.02.02 Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance (observation; medium-high)
+  - DAF-02.01.02.03 Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors (observation; medium-high)
+  - DAF-02.01.02.04 Giving circles and institutionally hosted funds sit at the definitional edge (observation; medium-high)
   - DAF-02.01.03.01 Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings (fact; medium-high)
   - DAF-02.01.03.02 The report adopts a nine-role classification and a staged workflow vocabulary from the research (recommendation; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
@@ -107,7 +120,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Open legal questions without counsel's opinion
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-02.02"></a>
@@ -119,15 +132,27 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.02](../../report/outline/parts/DAF-02.md#DAF-02.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.02`.
+  - R-MIS-047 [research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md](../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md) (4 trace rows)
+  - R-MIS-104 [research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md](../../research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md) (4 trace rows)
+  - R-MIS-119 [research/mission-2026-11-14/direction-policy-lobbying-obbba.md](../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md) (2 trace rows)
+  - R-MIS-304 [research/mission-2026-11-14/validation-wave42b-report.md](../../research/mission-2026-11-14/validation-wave42b-report.md) (2 trace rows)
+  - R-ROOT-038 [research/donor-tax-personas-2026.md](../../research/donor-tax-personas-2026.md) (2 trace rows)
+  - R-MIS-041 [research/mission-2026-11-14/b40n14-03-b38c-03-noncash-vendors-dpn.md](../../research/mission-2026-11-14/b40n14-03-b38c-03-noncash-vendors-dpn.md) (2 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (1 trace rows)
+  - R-MIS-100 [research/mission-2026-11-14/direction-corporate-dafs.md](../../research/mission-2026-11-14/direction-corporate-dafs.md) (1 trace rows)
+  - R-MIS-102 [research/mission-2026-11-14/direction-donor-behaviour-crises.md](../../research/mission-2026-11-14/direction-donor-behaviour-crises.md) (1 trace rows)
+  - R-MIS-188 [research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md](../../research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md) (1 trace rows)
+  - R-MIS-252 [research/mission-2026-11-14/validation-wave14-report.md](../../research/mission-2026-11-14/validation-wave14-report.md) (1 trace rows)
+  - R-MIS-018 [research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md](../../research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md) (1 trace rows)
+- **Approved evidence:** 39 trace rows over 29 documents (12 high, 12 medium-high, 12 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.02`.
 - **Principal arguments:**
   - DAF-02.02.01.01 The modern statutory framework dates from the Pension Protection Act of 2006 (fact; low)
   - DAF-02.02.01.02 Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets (observation; low)
   - DAF-02.02.02.01 Contributions track market conditions and tax-law changes (observation; medium)
   - DAF-02.02.02.02 Part of reported growth is the same dollars circulating between sponsors (inference; medium)
   - DAF-02.02.02.03 From 2026 the non-itemiser deduction excludes gifts to DAFs (fact; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-02.02.02.04 A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type (fact; medium)
+- **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed)
 - **Dependencies:** none
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -136,7 +161,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-010](research-gaps.md#GAP-010) (significant) Pre-2021 history not researched
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-02.03"></a>
@@ -148,8 +173,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.03`.
+  - R-MIS-230 [research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md](../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md) (3 trace rows)
+  - R-MIS-332 [research/mission-2026-11-14/vendor-footprint-990-harvest.md](../../research/mission-2026-11-14/vendor-footprint-990-harvest.md) (3 trace rows)
+  - R-ROOT-026 [research/daf-economics-and-distribution-2026-11-11.md](../../research/daf-economics-and-distribution-2026-11-11.md) (2 trace rows)
+  - R-DOC-009 [docs/classification-framework.md](../../docs/classification-framework.md) (2 trace rows)
+  - R-MIS-238 [research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md](../../research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md) (2 trace rows)
+  - R-ROOT-070 [research/ren-tifin-chariot-deep-dive-2026-11-11.md](../../research/ren-tifin-chariot-deep-dive-2026-11-11.md) (2 trace rows)
+  - R-MIS-132 [research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md](../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md) (2 trace rows)
+  - R-MIS-250 [research/mission-2026-11-14/validation-wave12-report.md](../../research/mission-2026-11-14/validation-wave12-report.md) (2 trace rows)
+  - R-ROOT-061 [research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md](../../research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md) (2 trace rows)
+  - R-ROOT-022 [research/cross-industry-daf-economic-value-chain-2026-11-11.md](../../research/cross-industry-daf-economic-value-chain-2026-11-11.md) (1 trace rows)
+  - R-ROOT-072 [research/revenue-retention-and-switching-2026-11-11.md](../../research/revenue-retention-and-switching-2026-11-11.md) (1 trace rows)
+  - R-MIS-203 [research/mission-2026-11-14/queue-batch34-pass-through-channels.md](../../research/mission-2026-11-14/queue-batch34-pass-through-channels.md) (1 trace rows)
+- **Approved evidence:** 76 trace rows over 65 documents (34 high, 28 medium-high, 13 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.03`.
 - **Principal arguments:**
   - DAF-02.03.01.01 The roles are separable and are bought separately by large sponsors (observation; medium-high)
   - DAF-02.03.01.02 The brand a donor sees is often not the sponsor of record (observation; medium-high)
@@ -159,7 +195,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-02.03.03.02 Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost (observation; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
-- **Required exhibits:** none
+- **Required exhibits:** EXH-001 The nine roles and who fills them (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -172,32 +208,43 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-02.04"></a>
 
 ## DAF-02.04 — How money moves
-- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** requires upstream chapters
+- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Trace a dollar from contribution to recipient and show where it can circulate without leaving the system.
 - **Scope:** DAF-02.04.01 Contribution to grant: the basic path; DAF-02.04.02 Circulation between sponsors; DAF-02.04.03 Where the money ends up
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.04`.
+  - R-MIS-202 [research/mission-2026-11-14/queue-batch34-netting-filings.md](../../research/mission-2026-11-14/queue-batch34-netting-filings.md) (6 trace rows)
+  - R-MIS-071 [research/mission-2026-11-14/b49-01-pf-to-daf-flows.md](../../research/mission-2026-11-14/b49-01-pf-to-daf-flows.md) (6 trace rows)
+  - R-MIS-227 [research/mission-2026-11-14/queue-net-payout-fidelity-outliers.md](../../research/mission-2026-11-14/queue-net-payout-fidelity-outliers.md) (5 trace rows)
+  - R-MIS-018 [research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md](../../research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md) (5 trace rows)
+  - R-MIS-020 [research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md](../../research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md) (3 trace rows)
+  - R-MIS-081 [research/mission-2026-11-14/b51-02-recipient-concentration-growth.md](../../research/mission-2026-11-14/b51-02-recipient-concentration-growth.md) (3 trace rows)
+  - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (3 trace rows)
+  - R-MIS-096 [research/mission-2026-11-14/direction-academic-literature.md](../../research/mission-2026-11-14/direction-academic-literature.md) (3 trace rows)
+  - R-MIS-123 [research/mission-2026-11-14/direction-recipients-impact-matching.md](../../research/mission-2026-11-14/direction-recipients-impact-matching.md) (3 trace rows)
+  - R-MIS-199 [research/mission-2026-11-14/queue-batch33-panel-scans.md](../../research/mission-2026-11-14/queue-batch33-panel-scans.md) (3 trace rows)
+  - R-MIS-236 [research/mission-2026-11-14/queue-state-filings-transfer-terms.md](../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md) (3 trace rows)
+  - R-MIS-257 [research/mission-2026-11-14/validation-wave19-report.md](../../research/mission-2026-11-14/validation-wave19-report.md) (3 trace rows)
+- **Approved evidence:** 111 trace rows over 63 documents (49 high, 43 medium-high, 17 medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.04`.
 - **Principal arguments:**
   - DAF-02.04.01.01 A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation (fact; medium-high)
   - DAF-02.04.01.02 Intake is pooled receipt followed by attribution to a fund (observation; medium-high)
-  - DAF-02.04.02.01 Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions (estimate; medium-high)
+  - DAF-02.04.02.01 Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier (estimate; medium-high)
   - DAF-02.04.02.02 Transfers are large and lumpy, and a single filing line can conceal many transfers (observation; medium-high)
   - DAF-02.04.02.03 Private foundations pay material sums into DAF sponsors (observation; medium-high)
   - DAF-02.04.03.01 Net grants are diffuse across recipients, with education the largest sector (observation; medium-high)
   - DAF-02.04.03.02 A small share goes abroad directly (observation; medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-005](../evidence/contradictory-evidence.md#CON-005) Fidelity Charitable grant to Johns Hopkins, FY2024 (open); [CON-018](../evidence/contradictory-evidence.md#CON-018) Inter-sponsor transfers by community foundations (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-002 How a dollar moves, and where it circulates (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-006](research-gaps.md#GAP-006) (critical) Personal names remain in datasets and research notes proposed for exhibits; [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-022](research-gaps.md#GAP-022) (desirable) Composition of large sponsor-to-sponsor transfer lines unknown
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-02.05"></a>
@@ -209,8 +256,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.05`.
+  - R-MIS-022 [research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md](../../research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md) (10 trace rows)
+  - R-MIS-132 [research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md](../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md) (10 trace rows)
+  - R-MIS-021 [research/mission-2026-11-14/b39n8-01-01-blank-vs-zero.md](../../research/mission-2026-11-14/b39n8-01-01-blank-vs-zero.md) (7 trace rows)
+  - R-ROOT-030 [research/daf-market-demand-and-evidence-gaps-2026-11-11.md](../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md) (6 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (6 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (5 trace rows)
+  - R-MIS-209 [research/mission-2026-11-14/queue-batch36-metrics-rails.md](../../research/mission-2026-11-14/queue-batch36-metrics-rails.md) (5 trace rows)
+  - R-MIS-297 [research/mission-2026-11-14/validation-wave40a-report.md](../../research/mission-2026-11-14/validation-wave40a-report.md) (5 trace rows)
+  - R-MIS-112 [research/mission-2026-11-14/direction-long-tail-sponsors.md](../../research/mission-2026-11-14/direction-long-tail-sponsors.md) (4 trace rows)
+  - R-MIS-146 [research/mission-2026-11-14/g1915b-04-line6-vs-schedule-d.md](../../research/mission-2026-11-14/g1915b-04-line6-vs-schedule-d.md) (4 trace rows)
+  - R-MIS-214 [research/mission-2026-11-14/queue-batch38-data-followups.md](../../research/mission-2026-11-14/queue-batch38-data-followups.md) (4 trace rows)
+  - R-MIS-294 [research/mission-2026-11-14/validation-wave39b-report.md](../../research/mission-2026-11-14/validation-wave39b-report.md) (4 trace rows)
+- **Approved evidence:** 205 trace rows over 92 documents (98 high, 73 medium-high, 32 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.05`.
 - **Principal arguments:**
   - DAF-02.05.01.01 Sponsor counts depend on which Form 990 field is used (fact; high)
   - DAF-02.05.01.02 The DAFRC dataset contains imputations and coding choices that have been corrected in the research (fact; high)
@@ -218,13 +276,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-02.05.02.01 A small number of micro-account processors hold most reported accounts and a negligible share of assets (fact; high)
   - DAF-02.05.02.02 Corrected counts range from about 3.3 million to under 1 million depending on what is excluded (estimate; high)
   - DAF-02.05.03.01 Corrected FY2024 assets are about $323bn against a published $328bn (fact; high)
-  - DAF-02.05.03.02 Netted FY2024 grants are about $58bn against about $66bn gross (estimate; high)
+  - DAF-02.05.03.02 Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction (estimate; high)
+  - DAF-02.05.03.03 One large self-reported filer is unaudited and excluded from market totals (fact; high)
   - DAF-02.05.04.01 The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely (fact; high)
   - DAF-02.05.04.02 The median account pays out far less than the aggregate rate implies (observation; high)
   - DAF-02.05.04.03 Every payout figure in the report carries its definition (recommendation; high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-001](../evidence/contradictory-evidence.md#CON-001) FY2024 payout rate (resolved); [CON-002](../evidence/contradictory-evidence.md#CON-002) Number of DAF accounts (resolved)
 - **Dependencies:** none
-- **Required exhibits:** none
+- **Required exhibits:** EXH-003 Accounts: three counts of the same market (ready); EXH-004 Three payout rates (ready); EXH-005 Market totals, published against corrected and netted (ready)
 - **Acceptance criteria:**
   - Each headline figure names its source, year, basis and the superseded value it replaces
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
@@ -244,16 +303,27 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.06`.
+  - R-MIS-161 [research/mission-2026-11-14/industry-incentives-structural-analysis.md](../../research/mission-2026-11-14/industry-incentives-structural-analysis.md) (3 trace rows)
+  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (2 trace rows)
+  - R-ROOT-016 [research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md) (2 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (2 trace rows)
+  - R-MIS-181 [research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md](../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md) (2 trace rows)
+  - R-MIS-224 [research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md](../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md) (2 trace rows)
+  - R-COM-047 [research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md](../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md) (1 trace rows)
+  - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (1 trace rows)
+  - R-MIS-083 [research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md](../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md) (1 trace rows)
+  - R-MIS-098 [research/mission-2026-11-14/direction-cf-consolidation-fees.md](../../research/mission-2026-11-14/direction-cf-consolidation-fees.md) (1 trace rows)
+  - R-MIS-109 [research/mission-2026-11-14/direction-international-comparison.md](../../research/mission-2026-11-14/direction-international-comparison.md) (1 trace rows)
+  - R-MIS-126 [research/mission-2026-11-14/direction-sponsor-financial-resilience.md](../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md) (1 trace rows)
+- **Approved evidence:** 34 trace rows over 27 documents (7 high, 10 medium-high, 15 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-02.06`.
 - **Principal arguments:**
   - DAF-02.06.01.01 Administrative and advisory fees are charged mainly on assets (observation; medium)
-  - DAF-02.06.01.02 Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment (inference; medium)
+  - DAF-02.06.01.02 Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less (inference; medium)
   - DAF-02.06.02.01 Sponsors do not charge recipients; processors and checkout intermediaries do (fact; medium-high)
   - DAF-02.06.02.02 Recipients pay intermediaries for donor identity rather than for payment (inference; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03), [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -272,23 +342,34 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.01](../../report/outline/parts/DAF-03.md#DAF-03.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.01`.
+  - R-MIS-155 [research/mission-2026-11-14/gap19-fy2025-refresh.md](../../research/mission-2026-11-14/gap19-fy2025-refresh.md) (3 trace rows)
+  - R-MIS-132 [research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md](../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md) (2 trace rows)
+  - R-MIS-278 [research/mission-2026-11-14/validation-wave34a-report.md](../../research/mission-2026-11-14/validation-wave34a-report.md) (2 trace rows)
+  - R-MIS-202 [research/mission-2026-11-14/queue-batch34-netting-filings.md](../../research/mission-2026-11-14/queue-batch34-netting-filings.md) (2 trace rows)
+  - R-MIS-115 [research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md](../../research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md) (2 trace rows)
+  - R-MIS-058 [research/mission-2026-11-14/b4427b-b4501-npt-screen-and-realised-fees.md](../../research/mission-2026-11-14/b4427b-b4501-npt-screen-and-realised-fees.md) (1 trace rows)
+  - R-MIS-061 [research/mission-2026-11-14/b44n27-b39n4-dafrc-data-quality.md](../../research/mission-2026-11-14/b44n27-b39n4-dafrc-data-quality.md) (1 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (1 trace rows)
+  - R-MIS-209 [research/mission-2026-11-14/queue-batch36-metrics-rails.md](../../research/mission-2026-11-14/queue-batch36-metrics-rails.md) (1 trace rows)
+  - R-MIS-243 [research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md](../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md) (1 trace rows)
+  - R-MIS-269 [research/mission-2026-11-14/validation-wave29-report.md](../../research/mission-2026-11-14/validation-wave29-report.md) (1 trace rows)
+  - R-MIS-301 [research/mission-2026-11-14/validation-wave41b-report.md](../../research/mission-2026-11-14/validation-wave41b-report.md) (1 trace rows)
+- **Approved evidence:** 32 trace rows over 26 documents (10 high, 18 medium-high, 4 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.01`.
 - **Principal arguments:**
   - DAF-03.01.01.01 Corrected and netted series differ materially from published headline series (fact; high)
   - DAF-03.01.01.02 Netted grant growth is lower than gross grant growth (estimate; high)
-  - DAF-03.01.02.01 The four largest sponsors have filed FY2025 figures; about half the top 50 had not been indexed at the research date (fact; medium)
+  - DAF-03.01.02.01 FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns (fact; medium)
   - DAF-03.01.03.01 DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share (estimate; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-025](../evidence/contradictory-evidence.md#CON-025) FY2024 contributions (disclosed)
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-005 Market totals, published against corrected and netted (ready); EXH-007 FY2025 filings: filed and pending (needs-research)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-007](research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.02"></a>
@@ -300,24 +381,35 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.02`.
+  - R-MIS-111 [research/mission-2026-11-14/direction-league-table-concentration.md](../../research/mission-2026-11-14/direction-league-table-concentration.md) (7 trace rows)
+  - R-MIS-269 [research/mission-2026-11-14/validation-wave29-report.md](../../research/mission-2026-11-14/validation-wave29-report.md) (4 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (4 trace rows)
+  - R-MIS-241 [research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md](../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md) (3 trace rows)
+  - R-MIS-156 [research/mission-2026-11-14/gap19-graph-consolidation.md](../../research/mission-2026-11-14/gap19-graph-consolidation.md) (3 trace rows)
+  - R-MIS-331 [research/mission-2026-11-14/vendor-dependency-concentration.md](../../research/mission-2026-11-14/vendor-dependency-concentration.md) (3 trace rows)
+  - R-COM-048 [research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md](../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md) (2 trace rows)
+  - R-MIS-061 [research/mission-2026-11-14/b44n27-b39n4-dafrc-data-quality.md](../../research/mission-2026-11-14/b44n27-b39n4-dafrc-data-quality.md) (2 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (2 trace rows)
+  - R-MIS-245 [research/mission-2026-11-14/strategic-synthesis.md](../../research/mission-2026-11-14/strategic-synthesis.md) (2 trace rows)
+  - R-MIS-230 [research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md](../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md) (2 trace rows)
+  - R-MIS-304 [research/mission-2026-11-14/validation-wave42b-report.md](../../research/mission-2026-11-14/validation-wave42b-report.md) (1 trace rows)
+- **Approved evidence:** 52 trace rows over 29 documents (16 high, 20 medium-high, 15 medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.02`.
 - **Principal arguments:**
   - DAF-03.02.01.01 The top 50 sponsors hold roughly 85% of assets and the largest about a fifth (fact; high)
-  - DAF-03.02.01.02 Three commercially affiliated sponsors hold over 40% of assets (fact; high)
+  - DAF-03.02.01.02 The three largest sponsors hold about 46% of assets; the three largest commercially affiliated ones about 40% (fact; high)
   - DAF-03.02.02.01 Asset concentration is rising while grant concentration is falling (fact; high)
   - DAF-03.02.02.02 HHI is low by antitrust convention despite a high CR3 (fact; high)
   - DAF-03.02.03.01 Platform-level concentration exceeds sponsor-level concentration because several large programmes share one administrator or codebase (inference; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.01](../../report/outline/parts/DAF-03.md#DAF-03.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-006 League table and concentration (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-007](research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.03"></a>
@@ -329,19 +421,30 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.03`.
+  - R-MIS-078 [research/mission-2026-11-14/b50-03-institutional-daf-programs.md](../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md) (4 trace rows)
+  - R-MIS-125 [research/mission-2026-11-14/direction-sponsor-executive-compensation.md](../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md) (3 trace rows)
+  - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (3 trace rows)
+  - R-MIS-256 [research/mission-2026-11-14/validation-wave18-report.md](../../research/mission-2026-11-14/validation-wave18-report.md) (3 trace rows)
+  - R-MIS-050 [research/mission-2026-11-14/b42n21-02-cf-local-share-top100.md](../../research/mission-2026-11-14/b42n21-02-cf-local-share-top100.md) (3 trace rows)
+  - R-MIS-027 [research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md](../../research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md) (3 trace rows)
+  - R-MIS-321 [research/mission-2026-11-14/validation-wave5-report.md](../../research/mission-2026-11-14/validation-wave5-report.md) (3 trace rows)
+  - R-MIS-230 [research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md](../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md) (2 trace rows)
+  - R-MIS-331 [research/mission-2026-11-14/vendor-dependency-concentration.md](../../research/mission-2026-11-14/vendor-dependency-concentration.md) (2 trace rows)
+  - R-DAT-003 [data/watchlist-snapshots/reports/2026-11-14.md](../../data/watchlist-snapshots/reports/2026-11-14.md) (2 trace rows)
+  - R-MIS-152 [research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md](../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md) (2 trace rows)
+  - R-MIS-327 [research/mission-2026-11-14/validation-wave6-report.md](../../research/mission-2026-11-14/validation-wave6-report.md) (2 trace rows)
+- **Approved evidence:** 109 trace rows over 82 documents (45 high, 33 medium-high, 29 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.03`.
 - **Principal arguments:**
   - DAF-03.03.01.01 Affiliated nationals report few or no employees and pay affiliates for services (fact; medium-high)
   - DAF-03.03.01.02 Their growth is tied to adviser distribution (observation; medium-high)
   - DAF-03.03.02.01 Independent nationals act as sponsor of record for many branded programmes (fact; medium-high)
   - DAF-03.03.02.02 NPT is the main net receiver of inter-sponsor transfers (observation; medium-high)
-  - DAF-03.03.03.01 Community foundations keep most grant dollars in-state, unlike nationals (fact; medium-high)
-  - DAF-03.03.03.02 The median community foundation runs a few dozen accounts (fact; medium-high)
+  - DAF-03.03.03.01 The median community foundation keeps over four-fifths of grant dollars in-state (about two-thirds on a pooled basis), against under a tenth for nationals (fact; medium-high)
+  - DAF-03.03.03.02 The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand (fact; medium-high)
   - DAF-03.03.04.01 Faith-based sponsors show distinct platform choices and ownership links to vendors (observation; medium)
   - DAF-03.03.05.01 Platform owners control pass-through charities that carry several billion dollars of grants a year (fact; high)
   - DAF-03.03.05.02 Their accounts are numerous and near-empty (fact; high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-006](../evidence/contradictory-evidence.md#CON-006) Sponsor of record of the UBS programme (open); [CON-024](../evidence/contradictory-evidence.md#CON-024) Count of community foundations (open)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -350,7 +453,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.04"></a>
@@ -362,49 +465,72 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.04](../../report/outline/parts/DAF-03.md#DAF-03.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.04`.
+  - R-MIS-112 [research/mission-2026-11-14/direction-long-tail-sponsors.md](../../research/mission-2026-11-14/direction-long-tail-sponsors.md) (8 trace rows)
+  - R-MIS-064 [research/mission-2026-11-14/b4501-04-tail-fee-pool-revision.md](../../research/mission-2026-11-14/b4501-04-tail-fee-pool-revision.md) (4 trace rows)
+  - R-MIS-281 [research/mission-2026-11-14/validation-wave35a-report.md](../../research/mission-2026-11-14/validation-wave35a-report.md) (4 trace rows)
+  - R-MIS-303 [research/mission-2026-11-14/validation-wave42a-report.md](../../research/mission-2026-11-14/validation-wave42a-report.md) (3 trace rows)
+  - R-MIS-276 [research/mission-2026-11-14/validation-wave33a-report.md](../../research/mission-2026-11-14/validation-wave33a-report.md) (3 trace rows)
+  - R-MIS-318 [research/mission-2026-11-14/validation-wave48b-report.md](../../research/mission-2026-11-14/validation-wave48b-report.md) (3 trace rows)
+  - R-MIS-271 [research/mission-2026-11-14/validation-wave30-report.md](../../research/mission-2026-11-14/validation-wave30-report.md) (2 trace rows)
+  - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (2 trace rows)
+  - R-MIS-279 [research/mission-2026-11-14/validation-wave34b-report.md](../../research/mission-2026-11-14/validation-wave34b-report.md) (2 trace rows)
+  - R-MIS-068 [research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md](../../research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md) (2 trace rows)
+  - R-MIS-070 [research/mission-2026-11-14/b45n33-long-tail-operating-cost.md](../../research/mission-2026-11-14/b45n33-long-tail-operating-cost.md) (2 trace rows)
+  - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (1 trace rows)
+- **Approved evidence:** 55 trace rows over 31 documents (13 high, 9 medium-high, 21 medium, 8 low-medium, 3 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.04`.
 - **Principal arguments:**
   - DAF-03.04.01.01 About four in five sponsors hold under $50m and together under 3% of assets (fact; high)
   - DAF-03.04.01.02 Only a few dozen sponsors have several thousand accounts (fact; high)
   - DAF-03.04.02.01 The tail's realised administrative-fee pool is in the tens of millions of dollars a year (estimate; medium)
   - DAF-03.04.02.02 Tail community-foundation cost per DAF dollar is a multiple of realised fees (estimate; medium)
   - DAF-03.04.02.03 Median tail payout is lower than top-50 payout (fact; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (open)
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-008 The long tail against the top fifty (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.05"></a>
 
 ## DAF-03.05 — The vendor layer
-- **Wave:** 2 · **Expected length:** 2,800 words · **Status:** requires upstream chapters
+- **Wave:** 2 · **Expected length:** 2,800 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Identify who supplies administration and technology, on evidence rather than on vendors' claims.
 - **Scope:** DAF-03.05.01 Administrators and platforms: who they are; DAF-03.05.02 Evidenced share against claimed share; DAF-03.05.03 Portal is not ledger; DAF-03.05.04 Recipient-side and payment vendors
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.05`.
+  - R-MIS-189 [research/mission-2026-11-14/queue-batch30-cf-coverage-give.md](../../research/mission-2026-11-14/queue-batch30-cf-coverage-give.md) (8 trace rows)
+  - R-MIS-270 [research/mission-2026-11-14/validation-wave3-report.md](../../research/mission-2026-11-14/validation-wave3-report.md) (6 trace rows)
+  - R-MIS-194 [research/mission-2026-11-14/queue-batch31-ren-npact-gl.md](../../research/mission-2026-11-14/queue-batch31-ren-npact-gl.md) (6 trace rows)
+  - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (5 trace rows)
+  - R-MIS-094 [research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md](../../research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md) (5 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (5 trace rows)
+  - R-MIS-225 [research/mission-2026-11-14/queue-ledger-segment-npact-owner.md](../../research/mission-2026-11-14/queue-ledger-segment-npact-owner.md) (4 trace rows)
+  - R-MIS-187 [research/mission-2026-11-14/queue-batch29-fit-ledgers.md](../../research/mission-2026-11-14/queue-batch29-fit-ledgers.md) (4 trace rows)
+  - R-MIS-218 [research/mission-2026-11-14/queue-cf-vendor-map.md](../../research/mission-2026-11-14/queue-cf-vendor-map.md) (4 trace rows)
+  - R-MIS-238 [research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md](../../research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md) (4 trace rows)
+  - R-MIS-157 [research/mission-2026-11-14/gap19-second-source-pass.md](../../research/mission-2026-11-14/gap19-second-source-pass.md) (4 trace rows)
+  - R-MIS-234 [research/mission-2026-11-14/queue-ren-iphi-attrition.md](../../research/mission-2026-11-14/queue-ren-iphi-attrition.md) (4 trace rows)
+- **Approved evidence:** 223 trace rows over 114 documents (25 high, 59 medium-high, 122 medium, 11 low-medium, 5 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.05`.
 - **Principal arguments:**
   - DAF-03.05.01.01 The vendor market splits between full administration for national programmes and portal or ledger software for community foundations (observation; medium-high)
   - DAF-03.05.01.02 Foundant leads community foundations by client count (fact; medium-high)
-  - DAF-03.05.02.01 The largest administrator's evidenced footprint is roughly 28% to 32% of DAF assets, against claims of 60% or more (estimate; medium)
+  - DAF-03.05.01.03 Some community foundations run general-purpose platforms as their system of record (observation; medium-high)
+  - DAF-03.05.02.01 The largest administrator is named as a paid contractor by sponsors holding about 9% to 15% of DAF assets and is linked on any confirmed evidence to about 32%, against its own claims of half to over 60% (estimate; medium)
   - DAF-03.05.02.02 Part of that footprint rests on hosting evidence alone (observation; medium)
   - DAF-03.05.02.03 Vendor scale claims are mutually inconsistent and lack a denominator (industry-claim; medium)
-  - DAF-03.05.03.01 Tenants of one portal product run another vendor's ledger wherever the ledger can be identified (fact; medium-high)
+  - DAF-03.05.03.01 Tenants of one portal product run another vendor's ledger in almost every case where the ledger can be identified (fact; medium-high)
   - DAF-03.05.03.02 The ledger is unknown for most portal-layer assets (fact; medium-high)
   - DAF-03.05.04.01 Checkout, processor and charity-data vendors form a separate layer with different owners and incentives (observation; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-003](../evidence/contradictory-evidence.md#CON-003) Largest administrator's share of DAF assets (disclosed); [CON-011](../evidence/contradictory-evidence.md#CON-011) Foundant client count (disclosed)
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-009 Largest administrator: claimed against evidenced share (ready-with-caveats); EXH-010 Community-foundation portals and ledgers (ready-with-caveats)
 - **Acceptance criteria:**
   - Every vendor scale figure is labelled as vendor claim, filing evidence or inference
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
@@ -412,72 +538,98 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-018](research-gaps.md#GAP-018) (significant) General ledgers and systems of record unknown for most community-foundation assets
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.06"></a>
 
 ## DAF-03.06 — Ownership, capital and continuity
-- **Wave:** 3 · **Expected length:** 1,800 words · **Status:** requires upstream chapters
+- **Wave:** 3 · **Expected length:** 1,800 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Assess who owns the vendors and what that implies for continuity.
 - **Scope:** DAF-03.06.01 Ownership of platforms; DAF-03.06.02 Debt and financial stress; DAF-03.06.03 Revenue concentration at vendors
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.06`.
+  - R-MIS-212 [research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md](../../research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md) (6 trace rows)
+  - R-MIS-232 [research/mission-2026-11-14/queue-pe-lenders-labour-rates.md](../../research/mission-2026-11-14/queue-pe-lenders-labour-rates.md) (5 trace rows)
+  - R-MIS-166 [research/mission-2026-11-14/private-equity-daf-ecosystem-map.md](../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md) (4 trace rows)
+  - R-MIS-260 [research/mission-2026-11-14/validation-wave22-report.md](../../research/mission-2026-11-14/validation-wave22-report.md) (4 trace rows)
+  - R-MIS-329 [research/mission-2026-11-14/validation-wave8-report.md](../../research/mission-2026-11-14/validation-wave8-report.md) (4 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (3 trace rows)
+  - R-ROOT-062 [research/ren-contract-durability-concentration-2026-11-11.md](../../research/ren-contract-durability-concentration-2026-11-11.md) (3 trace rows)
+  - R-ROOT-005 [research/audited-revenue-and-client-cohorts-2026-11-11.md](../../research/audited-revenue-and-client-cohorts-2026-11-11.md) (3 trace rows)
+  - R-MIS-088 [research/mission-2026-11-14/competitive-history-timelines.md](../../research/mission-2026-11-14/competitive-history-timelines.md) (2 trace rows)
+  - R-MIS-131 [research/mission-2026-11-14/firms-interested-in-daf-organizations.md](../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md) (2 trace rows)
+  - R-MIS-198 [research/mission-2026-11-14/queue-batch33-market-structure.md](../../research/mission-2026-11-14/queue-batch33-market-structure.md) (2 trace rows)
+  - R-MIS-223 [research/mission-2026-11-14/queue-give-interactive-displacement.md](../../research/mission-2026-11-14/queue-give-interactive-displacement.md) (2 trace rows)
+- **Approved evidence:** 97 trace rows over 60 documents (46 high, 32 medium-high, 15 medium, 2 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.06`.
 - **Principal arguments:**
   - DAF-03.06.01.01 One platform is almost wholly owned by a competing sponsor and loss-making (fact; medium-high)
   - DAF-03.06.01.02 Another vendor's owner cannot be confirmed from public documents (fact; medium-high)
+  - DAF-03.06.01.03 Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor (fact; medium-high)
   - DAF-03.06.02.01 One vendor's loan was amended to payment-in-kind interest and later refinanced (fact; medium)
   - DAF-03.06.02.02 The main alternatives to the largest administrator each carry a continuity risk of their own (inference; medium)
+  - DAF-03.06.02.03 Other vendors' visible debt is at or near par, and several have no visible debt (observation; medium)
   - DAF-03.06.03.01 A related sponsor passes nearly all individual-fundholder administrative fees to its administrator (fact; medium-high)
   - DAF-03.06.03.02 Observable administrator revenue is concentrated in a few programmes (observation; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-042 Who owns the platforms (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships; [GAP-023](research-gaps.md#GAP-023) (desirable) Vendor ownership and financial condition partly unknown
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.07"></a>
 
 ## DAF-03.07 — Entry, exit and switching
-- **Wave:** 3 · **Expected length:** 2,900 words · **Status:** requires upstream chapters
+- **Wave:** 3 · **Expected length:** 2,900 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Measure how often sponsors appear, disappear and change platform.
 - **Scope:** DAF-03.07.01 Entrants since 2021; DAF-03.07.02 Exits; DAF-03.07.03 Platform switching; DAF-03.07.04 Why displacement is rare
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.07`.
+  - R-MIS-244 [research/mission-2026-11-14/sponsor-mortality-analysis.md](../../research/mission-2026-11-14/sponsor-mortality-analysis.md) (7 trace rows)
+  - R-MIS-130 [research/mission-2026-11-14/failed-daf-startups-deep-research.md](../../research/mission-2026-11-14/failed-daf-startups-deep-research.md) (6 trace rows)
+  - R-CDP-008 [research/competitive-displacement/07-institutional-switching-incentives.md](../../research/competitive-displacement/07-institutional-switching-incentives.md) (6 trace rows)
+  - R-MIS-158 [research/mission-2026-11-14/gap19-startup-cohort.md](../../research/mission-2026-11-14/gap19-startup-cohort.md) (5 trace rows)
+  - R-MIS-292 [research/mission-2026-11-14/validation-wave38c-report.md](../../research/mission-2026-11-14/validation-wave38c-report.md) (5 trace rows)
+  - R-MIS-160 [research/mission-2026-11-14/gap1915-b4011-filing-frames.md](../../research/mission-2026-11-14/gap1915-b4011-filing-frames.md) (4 trace rows)
+  - R-MIS-296 [research/mission-2026-11-14/validation-wave4-report.md](../../research/mission-2026-11-14/validation-wave4-report.md) (4 trace rows)
+  - R-MIS-223 [research/mission-2026-11-14/queue-give-interactive-displacement.md](../../research/mission-2026-11-14/queue-give-interactive-displacement.md) (4 trace rows)
+  - R-CAD-011 [research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md) (4 trace rows)
+  - R-ROOT-075 [research/startups-and-emerging-competitors-2026-11-12.md](../../research/startups-and-emerging-competitors-2026-11-12.md) (3 trace rows)
+  - R-ROOT-018 [research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md](../../research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md) (3 trace rows)
+  - R-MIS-196 [research/mission-2026-11-14/queue-batch32-filing-reconciliations.md](../../research/mission-2026-11-14/queue-batch32-filing-reconciliations.md) (3 trace rows)
+- **Approved evidence:** 179 trace rows over 100 documents (35 high, 51 medium-high, 73 medium, 16 low-medium, 4 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.07`.
 - **Principal arguments:**
   - DAF-03.07.01.01 Tracked entrants show no documented shutdown, with several of unknown status (observation; medium)
   - DAF-03.07.01.02 One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it (fact; medium)
-  - DAF-03.07.02.01 The annual sponsor exit rate is under 1%, lower on documented exits only (estimate; medium-high)
+  - DAF-03.07.01.03 Much apparent sponsor entry is a data-coverage effect (observation; medium)
+  - DAF-03.07.02.01 Estimates of the annual sponsor exit rate run from about 0.2% to about 1.5% by count depending on the test; about 0.9% is the central corrected figure (estimate; medium-high)
   - DAF-03.07.02.02 The largest recorded exit followed a failed public-support test, not commercial failure (fact; medium-high)
   - DAF-03.07.02.03 Balances moved to other sponsors on exit (fact; medium-high)
-  - DAF-03.07.03.01 Switching is concentrated among community and faith foundations and mostly toward one vendor (fact; medium)
-  - DAF-03.07.03.02 Almost no national programme has switched administrator in the period (fact; medium)
+  - DAF-03.07.03.01 Portal switching is concentrated among community and faith foundations and mostly toward one vendor; ledger moves go to general-purpose platforms (fact; medium)
+  - DAF-03.07.03.02 Almost no national programme has switched administrator in the period, though portal migrations occur (fact; medium)
   - DAF-03.07.03.03 Most switch records state no reason (observation; medium)
   - DAF-03.07.04.01 Distribution and fee-sharing arrangements, not technology, are the binding barrier (hypothesis; low-medium)
   - DAF-03.07.04.02 Migration cost and audit continuity bind self-administered sponsors (hypothesis; low-medium)
   - DAF-03.07.04.03 Those who feel operating pain often do not control the purchase (observation; low-medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-03.07.04.04 Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition (observation; low-medium)
+- **Contradictory evidence:** [CON-004](../evidence/contradictory-evidence.md#CON-004) Sponsor exit rate (disclosed); [CON-023](../evidence/contradictory-evidence.md#CON-023) Charityvest payments to a vendor (resolved)
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-011 Platform switches 2015-2026 (ready-with-caveats); EXH-012 Sponsor exits and their recorded reasons (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-03.08"></a>
@@ -489,25 +641,36 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.08`.
+  - R-MIS-144 [research/mission-2026-11-14/g1913-02-grant-count-denominators.md](../../research/mission-2026-11-14/g1913-02-grant-count-denominators.md) (5 trace rows)
+  - R-MIS-275 [research/mission-2026-11-14/validation-wave32b-report.md](../../research/mission-2026-11-14/validation-wave32b-report.md) (4 trace rows)
+  - R-MIS-124 [research/mission-2026-11-14/direction-sponsor-accessibility-service.md](../../research/mission-2026-11-14/direction-sponsor-accessibility-service.md) (3 trace rows)
+  - R-CDP-012 [research/competitive-displacement/11-institutional-distribution.md](../../research/competitive-displacement/11-institutional-distribution.md) (2 trace rows)
+  - R-MIS-131 [research/mission-2026-11-14/firms-interested-in-daf-organizations.md](../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md) (2 trace rows)
+  - R-MIS-273 [research/mission-2026-11-14/validation-wave31b-report.md](../../research/mission-2026-11-14/validation-wave31b-report.md) (2 trace rows)
+  - R-ROOT-077 [research/tax-opportunity-lifecycle-2026-11-11.md](../../research/tax-opportunity-lifecycle-2026-11-11.md) (2 trace rows)
+  - R-MIS-154 [research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md](../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md) (2 trace rows)
+  - R-MIS-246 [research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md](../../research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md) (2 trace rows)
+  - R-ROOT-082 [research/vendor-test-execution-2026-11-11.md](../../research/vendor-test-execution-2026-11-11.md) (2 trace rows)
+  - R-MIS-095 [research/mission-2026-11-14/daf-user-complaints-deep-research.md](../../research/mission-2026-11-14/daf-user-complaints-deep-research.md) (2 trace rows)
+  - R-MIS-151 [research/mission-2026-11-14/gap19-complaints-with-denominators.md](../../research/mission-2026-11-14/gap19-complaints-with-denominators.md) (2 trace rows)
+- **Approved evidence:** 68 trace rows over 48 documents (13 high, 12 medium-high, 34 medium, 6 low-medium, 3 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-03.08`.
 - **Principal arguments:**
   - DAF-03.08.01.01 Adviser channels add providers rather than replace them (observation; medium)
   - DAF-03.08.01.02 Sponsors pay wealth firms directly (fact; medium)
   - DAF-03.08.02.01 Of tracked announcements, fewer than half were delivered in full (fact; medium)
   - DAF-03.08.02.02 Much of the donor-feature matrix could not be assessed from public sources (observation; medium)
   - DAF-03.08.03.01 Rankings from complaint data flip with the denominator chosen (fact; medium-high)
-  - DAF-03.08.03.02 No sponsor publishes service standards or a timing commitment (fact; medium-high)
+  - DAF-03.08.03.02 No sponsor publishes binding service standards; a few publish indicative turnaround times (fact; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-013 Announced against delivered (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-026](research-gaps.md#GAP-026) (desirable) Donor-feature matrix more than half unassessed
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.01"></a>
@@ -519,12 +682,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.01](../../report/outline/parts/DAF-04.md#DAF-04.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.01`.
+  - R-MIS-152 [research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md](../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md) (3 trace rows)
+  - R-COM-043 [research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md](../../research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md) (2 trace rows)
+  - R-MIS-131 [research/mission-2026-11-14/firms-interested-in-daf-organizations.md](../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md) (2 trace rows)
+  - R-ROOT-062 [research/ren-contract-durability-concentration-2026-11-11.md](../../research/ren-contract-durability-concentration-2026-11-11.md) (2 trace rows)
+  - R-MIS-124 [research/mission-2026-11-14/direction-sponsor-accessibility-service.md](../../research/mission-2026-11-14/direction-sponsor-accessibility-service.md) (1 trace rows)
+  - R-CAC-014 [research/competitive-advantage-creation/13-incumbent-response-model.md](../../research/competitive-advantage-creation/13-incumbent-response-model.md) (1 trace rows)
+  - R-CAD-020 [research/competitive-advantage/charity-network-and-onboarding/19-participant-onboarding.md](../../research/competitive-advantage/charity-network-and-onboarding/19-participant-onboarding.md) (1 trace rows)
+  - R-MIS-063 [research/mission-2026-11-14/b4501-01-tail-cf-fee-sample.md](../../research/mission-2026-11-14/b4501-01-tail-cf-fee-sample.md) (1 trace rows)
+  - R-MIS-067 [research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md](../../research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md) (1 trace rows)
+  - R-MIS-078 [research/mission-2026-11-14/b50-03-institutional-daf-programs.md](../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md) (1 trace rows)
+  - R-MIS-088 [research/mission-2026-11-14/competitive-history-timelines.md](../../research/mission-2026-11-14/competitive-history-timelines.md) (1 trace rows)
+  - R-MIS-098 [research/mission-2026-11-14/direction-cf-consolidation-fees.md](../../research/mission-2026-11-14/direction-cf-consolidation-fees.md) (1 trace rows)
+- **Approved evidence:** 51 trace rows over 46 documents (8 high, 24 medium-high, 18 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.01`.
 - **Principal arguments:**
   - DAF-04.01.01.01 Published minimums and opening terms vary by sponsor segment (fact; low-medium)
   - DAF-04.01.01.02 Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys (industry-claim; low-medium)
-  - DAF-04.01.02.01 Sub-scale wealth firms white-label through a sponsor of record rather than form their own (observation; medium)
+  - DAF-04.01.02.01 Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own (observation; medium)
   - DAF-04.01.02.02 Published template contracts show what a programme sponsor commits to (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03)
@@ -535,7 +709,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.02"></a>
@@ -547,8 +721,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.02](../../report/outline/parts/DAF-04.md#DAF-04.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.02`.
+  - R-FIS-003 [research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md](../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md) (6 trace rows)
+  - R-MIS-114 [research/mission-2026-11-14/direction-noncash-gift-infrastructure.md](../../research/mission-2026-11-14/direction-noncash-gift-infrastructure.md) (4 trace rows)
+  - R-MIS-042 [research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md](../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md) (3 trace rows)
+  - R-MIS-265 [research/mission-2026-11-14/validation-wave25b-report.md](../../research/mission-2026-11-14/validation-wave25b-report.md) (3 trace rows)
+  - R-MIS-288 [research/mission-2026-11-14/validation-wave37b-report.md](../../research/mission-2026-11-14/validation-wave37b-report.md) (3 trace rows)
+  - R-MIS-300 [research/mission-2026-11-14/validation-wave41a-report.md](../../research/mission-2026-11-14/validation-wave41a-report.md) (3 trace rows)
+  - R-AIN-080 [research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-cash-and-securities-contributions.md](../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-cash-and-securities-contributions.md) (2 trace rows)
+  - R-CAC-097 [research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md](../../research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md) (2 trace rows)
+  - R-FIS-008 [research/file-ingestion-and-straight-through-processing/07-INSTITUTIONAL-INTEGRATION.md](../../research/file-ingestion-and-straight-through-processing/07-INSTITUTIONAL-INTEGRATION.md) (2 trace rows)
+  - R-FIS-012 [research/file-ingestion-and-straight-through-processing/11-EVIDENCE-GAPS.md](../../research/file-ingestion-and-straight-through-processing/11-EVIDENCE-GAPS.md) (2 trace rows)
+  - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (2 trace rows)
+  - R-MIS-188 [research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md](../../research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md) (2 trace rows)
+- **Approved evidence:** 61 trace rows over 39 documents (18 high, 13 medium-high, 23 medium, 5 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.02`.
 - **Principal arguments:**
   - DAF-04.02.01.01 Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts (observation; medium)
   - DAF-04.02.01.02 No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake (fact; medium)
@@ -564,7 +749,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.03"></a>
@@ -576,51 +761,76 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.03](../../report/outline/parts/DAF-04.md#DAF-04.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.03`.
+  - R-MIS-110 [research/mission-2026-11-14/direction-investment-menus-performance.md](../../research/mission-2026-11-14/direction-investment-menus-performance.md) (7 trace rows)
+  - R-MIS-267 [research/mission-2026-11-14/validation-wave27-report.md](../../research/mission-2026-11-14/validation-wave27-report.md) (5 trace rows)
+  - R-MIS-197 [research/mission-2026-11-14/queue-batch32-infund-costs.md](../../research/mission-2026-11-14/queue-batch32-infund-costs.md) (4 trace rows)
+  - R-MIS-282 [research/mission-2026-11-14/validation-wave35b-report.md](../../research/mission-2026-11-14/validation-wave35b-report.md) (4 trace rows)
+  - R-MIS-163 [research/mission-2026-11-14/npt-ren-followups-2026-11-19.md](../../research/mission-2026-11-14/npt-ren-followups-2026-11-19.md) (3 trace rows)
+  - R-ROOT-055 [research/pave-daf-adviser-managed-sponsor-access-2026-11-11.md](../../research/pave-daf-adviser-managed-sponsor-access-2026-11-11.md) (3 trace rows)
+  - R-MIS-143 [research/mission-2026-11-14/g0702-b4531-national-990-reads.md](../../research/mission-2026-11-14/g0702-b4531-national-990-reads.md) (3 trace rows)
+  - R-MIS-179 [research/mission-2026-11-14/queue-adviser-fees-pools-npact.md](../../research/mission-2026-11-14/queue-adviser-fees-pools-npact.md) (2 trace rows)
+  - R-MIS-192 [research/mission-2026-11-14/queue-batch31-fees-costs.md](../../research/mission-2026-11-14/queue-batch31-fees-costs.md) (2 trace rows)
+  - R-MIS-254 [research/mission-2026-11-14/validation-wave16-report.md](../../research/mission-2026-11-14/validation-wave16-report.md) (2 trace rows)
+  - R-MIS-211 [research/mission-2026-11-14/queue-batch37-filing-questions.md](../../research/mission-2026-11-14/queue-batch37-filing-questions.md) (2 trace rows)
+  - R-MIS-152 [research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md](../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md) (1 trace rows)
+- **Approved evidence:** 58 trace rows over 32 documents (16 high, 20 medium-high, 18 medium, 4 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.03`.
 - **Principal arguments:**
   - DAF-04.03.01.01 In-fund and wrap fees sit outside the sponsor's expense statement (fact; medium)
   - DAF-04.03.01.02 One large sponsor's pools trail benchmarks by about the embedded fee (observation; medium)
+  - DAF-04.03.01.03 Only a minority of the top twenty sponsors publish pool returns against benchmarks (fact; medium)
   - DAF-04.03.02.01 At the largest sponsor nearly half of investments are adviser-managed and the share is rising (fact; medium-high)
   - DAF-04.03.02.02 At another large sponsor the share is known only within a wide bound (estimate; medium-high)
+  - DAF-04.03.02.03 Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock (observation; medium-high)
   - DAF-04.03.03.01 Impact pools exist at a minority of sponsors with heterogeneous terms (observation; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
-- **Required exhibits:** none
+- **Required exhibits:** EXH-038 Adviser-managed share of the largest sponsor's investments (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.04"></a>
 
 ## DAF-04.04 — From recommendation to approval
-- **Wave:** 2 · **Expected length:** 3,200 words · **Status:** requires upstream chapters
+- **Wave:** 2 · **Expected length:** 3,200 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe grant due diligence, how much of the flow is non-routine and which review practices are law and which are habit.
 - **Scope:** DAF-04.04.01 The approval workflow; DAF-04.04.02 What the law requires and what sponsors add; DAF-04.04.03 How much of the flow is non-routine; DAF-04.04.04 Shared recipients across sponsors
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.04`.
+  - R-MIS-153 [research/mission-2026-11-14/gap19-exception-load-proxy.md](../../research/mission-2026-11-14/gap19-exception-load-proxy.md) (7 trace rows)
+  - R-CAC-011 [research/competitive-advantage-creation/10-structural-cost-elimination.md](../../research/competitive-advantage-creation/10-structural-cost-elimination.md) (6 trace rows)
+  - R-AIN-096 [research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md](../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md) (6 trace rows)
+  - R-ROOT-025 [research/daf-discretionary-grant-review-policy-explainability-audit-2026-11-12.md](../../research/daf-discretionary-grant-review-policy-explainability-audit-2026-11-12.md) (5 trace rows)
+  - R-ROOT-065 [research/ren-instant-grant-approval-rcf-policy-clarity-audit-2026-11-12.md](../../research/ren-instant-grant-approval-rcf-policy-clarity-audit-2026-11-12.md) (5 trace rows)
+  - R-MIS-274 [research/mission-2026-11-14/validation-wave32a-report.md](../../research/mission-2026-11-14/validation-wave32a-report.md) (5 trace rows)
+  - R-CAC-044 [research/competitive-advantage-creation/data/evidence/adversarial/REV3-nonprofit-data-specialist.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-nonprofit-data-specialist.md) (5 trace rows)
+  - R-MIS-134 [research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md](../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md) (5 trace rows)
+  - R-MIS-140 [research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md](../../research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md) (5 trace rows)
+  - R-ROOT-010 [research/batch-2a-charity-vetting-grant-approval-2026-11-12.md](../../research/batch-2a-charity-vetting-grant-approval-2026-11-12.md) (4 trace rows)
+  - R-MIS-121 [research/mission-2026-11-14/direction-recipient-compliance-screen.md](../../research/mission-2026-11-14/direction-recipient-compliance-screen.md) (4 trace rows)
+  - R-MIS-044 [research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md](../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md) (4 trace rows)
+- **Approved evidence:** 178 trace rows over 97 documents (12 high, 56 medium-high, 90 medium, 12 low-medium, 8 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.04`.
 - **Principal arguments:**
   - DAF-04.04.01.01 Approval combines eligibility checks, policy checks and release controls, described in a staged workflow (observation; medium)
   - DAF-04.04.01.02 Approval cadence is published by few sponsors and stated inconsistently by one (fact; medium)
+  - DAF-04.04.01.03 Unpaid grants fall into distinct classes with different causes (observation; medium)
   - DAF-04.04.02.01 The legal checks attach at approval and release; periodic re-verification is policy (fact; medium)
   - DAF-04.04.02.02 Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute (observation; medium)
   - DAF-04.04.02.03 Several commonly assumed requirements do not legally apply (observation; medium)
   - DAF-04.04.03.01 On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review (estimate; medium)
   - DAF-04.04.03.02 This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time (fact; medium)
   - DAF-04.04.03.03 Identity defects, not eligibility law, drive most of the non-routine volume (observation; medium)
-  - DAF-04.04.04.01 Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds (fact; medium-high)
+  - DAF-04.04.04.01 Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared (fact; medium-high)
   - DAF-04.04.04.02 A shared record would avoid about half of pair verifications, with benefit depending heavily on join order (estimate; medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-017](../evidence/contradictory-evidence.md#CON-017) Share of grants needing non-routine review (disclosed); [CON-022](../evidence/contradictory-evidence.md#CON-022) Is the 180-day re-verification cycle needed? (disclosed)
 - **Dependencies:** [DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-014 Review-need screen by category (ready-with-caveats)
 - **Acceptance criteria:**
   - The review-need proxy is never described as an observed exception rate
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
@@ -628,7 +838,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates; [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-016](research-gaps.md#GAP-016) (significant) Open legal questions without counsel's opinion
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.05"></a>
@@ -640,29 +850,43 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.05`.
+  - R-MIS-231 [research/mission-2026-11-14/queue-payment-rails-cluster.md](../../research/mission-2026-11-14/queue-payment-rails-cluster.md) (7 trace rows)
+  - R-ROOT-029 [research/daf-grant-tracking-payment-rails-comparison-2026-11-11.md](../../research/daf-grant-tracking-payment-rails-comparison-2026-11-11.md) (5 trace rows)
+  - R-MIS-185 [research/mission-2026-11-14/queue-batch28-ledgers-voids-cf-apps.md](../../research/mission-2026-11-14/queue-batch28-ledgers-voids-cf-apps.md) (5 trace rows)
+  - R-MIS-209 [research/mission-2026-11-14/queue-batch36-metrics-rails.md](../../research/mission-2026-11-14/queue-batch36-metrics-rails.md) (4 trace rows)
+  - R-MIS-252 [research/mission-2026-11-14/validation-wave14-report.md](../../research/mission-2026-11-14/validation-wave14-report.md) (4 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (4 trace rows)
+  - R-MIS-186 [research/mission-2026-11-14/queue-batch29-complaints-voids.md](../../research/mission-2026-11-14/queue-batch29-complaints-voids.md) (4 trace rows)
+  - R-MIS-117 [research/mission-2026-11-14/direction-nonprofit-side-experience.md](../../research/mission-2026-11-14/direction-nonprofit-side-experience.md) (3 trace rows)
+  - R-MIS-219 [research/mission-2026-11-14/queue-community-foundation-rails-portals.md](../../research/mission-2026-11-14/queue-community-foundation-rails-portals.md) (3 trace rows)
+  - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (3 trace rows)
+  - R-MIS-228 [research/mission-2026-11-14/queue-nonprofit-side-panel.md](../../research/mission-2026-11-14/queue-nonprofit-side-panel.md) (3 trace rows)
+  - R-MIS-256 [research/mission-2026-11-14/validation-wave18-report.md](../../research/mission-2026-11-14/validation-wave18-report.md) (3 trace rows)
+- **Approved evidence:** 129 trace rows over 72 documents (27 high, 32 medium-high, 57 medium, 9 low-medium, 4 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.05`.
 - **Principal arguments:**
   - DAF-04.05.01.01 A third of the largest sponsor's grants still go by cheque (fact; medium-high)
   - DAF-04.05.01.02 Cheque-only or cheque-default payment at some programmes is a programme choice (fact; medium-high)
   - DAF-04.05.01.03 The announced move to electronic-only payment at the largest sponsor is not in force (observation; medium-high)
-  - DAF-04.05.02.01 No sponsor publishes a timing commitment (fact; low-medium)
+  - DAF-04.05.01.04 Community foundations holding a large block of DAF assets document cheque payment (fact; medium-high)
+  - DAF-04.05.01.05 A small number of providers supply electronic grant payment to sponsors (observation; medium-high)
+  - DAF-04.05.02.01 No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times (fact; low-medium)
   - DAF-04.05.02.02 Measured timing data are published by the seller of a competing rail (industry-claim; low-medium)
   - DAF-04.05.03.01 Where a rule is published the grant returns to the donor's fund after about 90 days (fact; medium)
   - DAF-04.05.03.02 No sponsor states an escheat treatment (fact; medium)
   - DAF-04.05.03.03 Voids run at a fraction of 1% where itemised (estimate; medium)
   - DAF-04.05.04.01 Paying grants by 31 December is a service expectation, not a legal deadline (fact; low-medium)
-  - DAF-04.05.04.02 Evidence on seasonality is dated press coverage (industry-claim; low-medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-04.05.04.02 Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage (observation; low-medium)
+  - DAF-04.05.04.03 In the research's model, deferring December execution is the largest cost lever and needs no AI (estimate; low-medium)
+- **Contradictory evidence:** [CON-008](../evidence/contradictory-evidence.md#CON-008) Vanguard Charitable FY2024 grant count (open); [CON-009](../evidence/contradictory-evidence.md#CON-009) Is electronic-only grant payment in force at the largest sponsor? (resolved)
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-015 Grant payment rules by sponsor (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished; [GAP-024](research-gaps.md#GAP-024) (desirable) Seasonality evidence is dated
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.06"></a>
@@ -674,12 +898,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.06](../../report/outline/parts/DAF-04.md#DAF-04.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.06`.
+  - R-MIS-039 [research/mission-2026-11-14/b40n13-01-grant-purpose-panel.md](../../research/mission-2026-11-14/b40n13-01-grant-purpose-panel.md) (4 trace rows)
+  - R-MIS-281 [research/mission-2026-11-14/validation-wave35a-report.md](../../research/mission-2026-11-14/validation-wave35a-report.md) (4 trace rows)
+  - R-MIS-038 [research/mission-2026-11-14/b40n120201-01-coverage-gap-decomposition.md](../../research/mission-2026-11-14/b40n120201-01-coverage-gap-decomposition.md) (3 trace rows)
+  - R-MIS-301 [research/mission-2026-11-14/validation-wave41b-report.md](../../research/mission-2026-11-14/validation-wave41b-report.md) (3 trace rows)
+  - R-MIS-058 [research/mission-2026-11-14/b4427b-b4501-npt-screen-and-realised-fees.md](../../research/mission-2026-11-14/b4427b-b4501-npt-screen-and-realised-fees.md) (3 trace rows)
+  - R-MIS-255 [research/mission-2026-11-14/validation-wave17-report.md](../../research/mission-2026-11-14/validation-wave17-report.md) (3 trace rows)
+  - R-TEV-003 [research/theoretical-enterprise-validation/02-ontology/enterprise-ontology.md](../../research/theoretical-enterprise-validation/02-ontology/enterprise-ontology.md) (2 trace rows)
+  - R-AIN-069 [research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W11-reconciliation-close.md](../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W11-reconciliation-close.md) (2 trace rows)
+  - R-TEV-008 [research/theoretical-enterprise-validation/07-financial-invariants/financial-invariants.md](../../research/theoretical-enterprise-validation/07-financial-invariants/financial-invariants.md) (2 trace rows)
+  - R-MIS-225 [research/mission-2026-11-14/queue-ledger-segment-npact-owner.md](../../research/mission-2026-11-14/queue-ledger-segment-npact-owner.md) (2 trace rows)
+  - R-MIS-251 [research/mission-2026-11-14/validation-wave13-report.md](../../research/mission-2026-11-14/validation-wave13-report.md) (2 trace rows)
+  - R-MIS-042 [research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md](../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md) (2 trace rows)
+- **Approved evidence:** 118 trace rows over 87 documents (49 high, 32 medium-high, 28 medium, 5 low-medium, 3 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.06`.
 - **Principal arguments:**
   - DAF-04.06.01.01 Fund accounting requires reconciling pooled cash and investments to individual fund balances (observation; low-medium)
   - DAF-04.06.01.02 General ledgers at many large community foundations cannot be identified from public sources (fact; low-medium)
-  - DAF-04.06.02.01 Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading (fact; medium-high)
+  - DAF-04.06.02.01 Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading (fact; medium-high)
   - DAF-04.06.02.02 Some filings fail their own roll-forward or contain apparent filer errors (fact; medium-high)
   - DAF-04.06.03.01 Several large sponsors publish no audit notes (fact; medium)
   - DAF-04.06.03.02 Audit expectations shape controls more than statute does (observation; medium)
@@ -692,7 +927,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-012](research-gaps.md#GAP-012) (significant) Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced; [GAP-018](research-gaps.md#GAP-018) (significant) General ledgers and systems of record unknown for most community-foundation assets
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-04.07"></a>
@@ -704,11 +939,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.07](../../report/outline/parts/DAF-04.md#DAF-04.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.07`.
+  - R-MIS-095 [research/mission-2026-11-14/daf-user-complaints-deep-research.md](../../research/mission-2026-11-14/daf-user-complaints-deep-research.md) (5 trace rows)
+  - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (3 trace rows)
+  - R-MIS-151 [research/mission-2026-11-14/gap19-complaints-with-denominators.md](../../research/mission-2026-11-14/gap19-complaints-with-denominators.md) (3 trace rows)
+  - R-MIS-124 [research/mission-2026-11-14/direction-sponsor-accessibility-service.md](../../research/mission-2026-11-14/direction-sponsor-accessibility-service.md) (3 trace rows)
+  - R-MIS-015 [research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md](../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md) (2 trace rows)
+  - R-MIS-118 [research/mission-2026-11-14/direction-patents-security.md](../../research/mission-2026-11-14/direction-patents-security.md) (2 trace rows)
+  - R-ROOT-059 [research/public-forum-daf-experience-evidence-2026-11-11.md](../../research/public-forum-daf-experience-evidence-2026-11-11.md) (2 trace rows)
+  - R-MIS-264 [research/mission-2026-11-14/validation-wave25a-report.md](../../research/mission-2026-11-14/validation-wave25a-report.md) (2 trace rows)
+  - R-MIS-213 [research/mission-2026-11-14/queue-batch38-closeout-checks.md](../../research/mission-2026-11-14/queue-batch38-closeout-checks.md) (1 trace rows)
+  - R-AIN-064 [research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/contrarian-hypotheses.md](../../research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/contrarian-hypotheses.md) (1 trace rows)
+  - R-MIS-185 [research/mission-2026-11-14/queue-batch28-ledgers-voids-cf-apps.md](../../research/mission-2026-11-14/queue-batch28-ledgers-voids-cf-apps.md) (1 trace rows)
+  - R-MIS-251 [research/mission-2026-11-14/validation-wave13-report.md](../../research/mission-2026-11-14/validation-wave13-report.md) (1 trace rows)
+- **Approved evidence:** 36 trace rows over 22 documents (6 high, 3 medium-high, 18 medium, 6 low-medium, 3 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.07`.
 - **Principal arguments:**
   - DAF-04.07.01.01 Recorded failures stem from deterministic data plumbing and third-party vendors (observation; medium)
   - DAF-04.07.01.02 Grant delay is the leading complaint category and most recent records concern processors (fact; medium)
+  - DAF-04.07.01.03 Most complaint records concern fixable service matters, but the most serious are structural (observation; medium)
   - DAF-04.07.02.01 Published service levels are rare (fact; low-medium)
   - DAF-04.07.02.02 Automated accessibility scans find defects on sponsor sites (observation; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
@@ -726,14 +973,25 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-04.08"></a>
 
 ## DAF-04.08 — Migration and platform change
-- **Wave:** 4 · **Expected length:** 1,200 words · **Status:** requires upstream chapters
+- **Wave:** 4 · **Expected length:** 1,200 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe what happens operationally when a sponsor changes platform or administrator.
 - **Scope:** DAF-04.08.01 Cutovers observed; DAF-04.08.02 Exit terms
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.08`.
+  - R-CAD-011 [research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md) (6 trace rows)
+  - R-ROOT-067 [research/ren-iphi-platform-contract-architecture-integration-audit-2026-11-12.md](../../research/ren-iphi-platform-contract-architecture-integration-audit-2026-11-12.md) (3 trace rows)
+  - R-CAC-014 [research/competitive-advantage-creation/13-incumbent-response-model.md](../../research/competitive-advantage-creation/13-incumbent-response-model.md) (2 trace rows)
+  - R-CAD-015 [research/competitive-advantage/charity-network-and-onboarding/14-canonical-migration-model.md](../../research/competitive-advantage/charity-network-and-onboarding/14-canonical-migration-model.md) (2 trace rows)
+  - R-CDP-030 [research/competitive-displacement/data/evidence/trackC-notes.md](../../research/competitive-displacement/data/evidence/trackC-notes.md) (2 trace rows)
+  - R-COM-029 [research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md](../../research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md) (2 trace rows)
+  - R-FIS-003 [research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md](../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md) (2 trace rows)
+  - R-ROOT-046 [research/historical-daf-sponsor-technology-lifecycle-2011-2026.md](../../research/historical-daf-sponsor-technology-lifecycle-2011-2026.md) (2 trace rows)
+  - R-ROOT-072 [research/revenue-retention-and-switching-2026-11-11.md](../../research/revenue-retention-and-switching-2026-11-11.md) (2 trace rows)
+  - R-MIS-161 [research/mission-2026-11-14/industry-incentives-structural-analysis.md](../../research/mission-2026-11-14/industry-incentives-structural-analysis.md) (2 trace rows)
+  - R-CDP-007 [research/competitive-displacement/06-competitive-displacement.md](../../research/competitive-displacement/06-competitive-displacement.md) (2 trace rows)
+  - R-ROOT-048 [research/migration-runbook-2026.md](../../research/migration-runbook-2026.md) (1 trace rows)
+- **Approved evidence:** 52 trace rows over 36 documents (4 high, 27 medium-high, 17 medium, 3 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-04.08`.
 - **Principal arguments:**
   - DAF-04.08.01.01 Every observed cutover froze operations, from days to about nine weeks (fact; medium-high)
   - DAF-04.08.01.02 History carried over is negotiated and sometimes truncated to a few years (fact; medium-high)
@@ -741,14 +999,14 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-04.08.02.02 Incumbents deliver deep history when paid to (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-016 Cutovers: freeze, history and exit terms (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.01"></a>
@@ -760,26 +1018,38 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.01`.
+  - R-MIS-030 [research/mission-2026-11-14/b40n12-daf-share-of-recipient-revenue.md](../../research/mission-2026-11-14/b40n12-daf-share-of-recipient-revenue.md) (10 trace rows)
+  - R-MIS-032 [research/mission-2026-11-14/b40n1202-04-recipient-census.md](../../research/mission-2026-11-14/b40n1202-04-recipient-census.md) (8 trace rows)
+  - R-MIS-018 [research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md](../../research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md) (7 trace rows)
+  - R-MIS-050 [research/mission-2026-11-14/b42n21-02-cf-local-share-top100.md](../../research/mission-2026-11-14/b42n21-02-cf-local-share-top100.md) (7 trace rows)
+  - R-MIS-034 [research/mission-2026-11-14/b40n1202-b43n26-02-chariot-size-match.md](../../research/mission-2026-11-14/b40n1202-b43n26-02-chariot-size-match.md) (7 trace rows)
+  - R-MIS-108 [research/mission-2026-11-14/direction-grant-geography.md](../../research/mission-2026-11-14/direction-grant-geography.md) (6 trace rows)
+  - R-MIS-115 [research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md](../../research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md) (6 trace rows)
+  - R-MIS-031 [research/mission-2026-11-14/b40n1202-01-non-top50-numerator.md](../../research/mission-2026-11-14/b40n1202-01-non-top50-numerator.md) (6 trace rows)
+  - R-MIS-123 [research/mission-2026-11-14/direction-recipients-impact-matching.md](../../research/mission-2026-11-14/direction-recipients-impact-matching.md) (5 trace rows)
+  - R-MIS-080 [research/mission-2026-11-14/b51-01-sector-mix-trend.md](../../research/mission-2026-11-14/b51-01-sector-mix-trend.md) (5 trace rows)
+  - R-MIS-082 [research/mission-2026-11-14/b51-03-grant-size-distribution.md](../../research/mission-2026-11-14/b51-03-grant-size-distribution.md) (5 trace rows)
+  - R-MIS-324 [research/mission-2026-11-14/validation-wave51a-report.md](../../research/mission-2026-11-14/validation-wave51a-report.md) (4 trace rows)
+- **Approved evidence:** 150 trace rows over 50 documents (39 high, 63 medium-high, 43 medium, 5 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.01`.
 - **Principal arguments:**
-  - DAF-05.01.01.01 Education leads; religion's share has risen and human services' has fallen (fact; medium-high)
+  - DAF-05.01.01.01 Education leads; sector-share trends differ by sponsor panel and period and are stated with both (fact; medium-high)
   - DAF-05.01.01.02 Recipient concentration is falling (fact; medium-high)
-  - DAF-05.01.01.03 Grants of $1m or more are about 2% of lines and two-thirds of dollars (fact; medium-high)
+  - DAF-05.01.01.03 Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000 (fact; medium-high)
+  - DAF-05.01.01.04 Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available (observation; medium-high)
   - DAF-05.01.02.01 Five states receive half of dollars (fact; medium-high)
-  - DAF-05.01.02.02 Community foundations keep most dollars in-state (fact; medium-high)
-  - DAF-05.01.03.01 DAF grants are about 9% of total and 14% of private contributions at recipients in the matched sample (estimate; medium)
+  - DAF-05.01.02.02 Community foundations keep most dollars in-state on both median and pooled measures (fact; medium-high)
+  - DAF-05.01.03.01 In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower (estimate; medium)
   - DAF-05.01.03.02 Higher recipient-side figures come from a payments vendor's study (industry-claim; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-012](../evidence/contradictory-evidence.md#CON-012) DAF share at recipients: vendor study against filings (disclosed); [CON-020](../evidence/contradictory-evidence.md#CON-020) Do DAF grants over-index to political causes? (disclosed)
 - **Dependencies:** [DAF-02.04](../../report/outline/parts/DAF-02.md#DAF-02.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-017 Where net grants go by sector (ready-with-caveats); EXH-018 DAF share of recipient revenue (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-014](research-gaps.md#GAP-014) (significant) Recipient-side evidence is vendor-sourced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.02"></a>
@@ -791,13 +1061,27 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.02`.
+  - R-MIS-035 [research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md](../../research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md) (11 trace rows)
+  - R-CAC-012 [research/competitive-advantage-creation/11-continuous-charity-intelligence.md](../../research/competitive-advantage-creation/11-continuous-charity-intelligence.md) (9 trace rows)
+  - R-CAD-005 [research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md](../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md) (8 trace rows)
+  - R-ZBE-032 [research/zero-based-operational-economics/data/evidence/beneficium-public-data-notes.md](../../research/zero-based-operational-economics/data/evidence/beneficium-public-data-notes.md) (7 trace rows)
+  - R-ZBE-014 [research/zero-based-operational-economics/13-beneficium-public-data-economics.md](../../research/zero-based-operational-economics/13-beneficium-public-data-economics.md) (7 trace rows)
+  - R-CAD-006 [research/competitive-advantage/charity-network-and-onboarding/05-charity-registry-design.md](../../research/competitive-advantage/charity-network-and-onboarding/05-charity-registry-design.md) (6 trace rows)
+  - R-MIS-036 [research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md](../../research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md) (6 trace rows)
+  - R-MIS-121 [research/mission-2026-11-14/direction-recipient-compliance-screen.md](../../research/mission-2026-11-14/direction-recipient-compliance-screen.md) (6 trace rows)
+  - R-MIS-140 [research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md](../../research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md) (6 trace rows)
+  - R-MIS-099 [research/mission-2026-11-14/direction-charity-ratings-integrations.md](../../research/mission-2026-11-14/direction-charity-ratings-integrations.md) (6 trace rows)
+  - R-CDP-003 [research/competitive-displacement/02-charity-intelligence-sources.md](../../research/competitive-displacement/02-charity-intelligence-sources.md) (5 trace rows)
+  - R-MIS-037 [research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md](../../research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md) (5 trace rows)
+- **Approved evidence:** 178 trace rows over 62 documents (49 high, 65 medium-high, 52 medium, 12 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.02`.
 - **Principal arguments:**
   - DAF-05.02.01.01 No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list (fact; high)
   - DAF-05.02.01.02 Status facts are public; control, equivalency and state registration are not (fact; high)
+  - DAF-05.02.01.03 Dated history of the IRS status files is publicly available (fact; high)
   - DAF-05.02.02.01 Incumbent directories sit inside the same public universe of about two million records (fact; medium-high)
   - DAF-05.02.02.02 No candidate data asset creates a network effect; only an adopted standard would (inference; medium-high)
+  - DAF-05.02.02.03 Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units (fact; medium-high)
+  - DAF-05.02.02.04 Commercial charity-data licences mostly bar AI or automated-decision use (fact; medium-high)
   - DAF-05.02.03.01 Only a tiny fraction of monthly record changes bear on eligibility (fact; high)
   - DAF-05.02.03.02 Grants to already-revoked recipients are a negligible share of dollars (fact; high)
   - DAF-05.02.03.03 Revocation batches arrive in spikes (fact; high)
@@ -806,7 +1090,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-05.02.04.03 One in three 'recently ruled' grantees is not a new organisation (fact; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-019 Charity data sources and what each lacks (ready); EXH-020 Identity defects on grant records (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -825,41 +1109,64 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.03`.
+  - R-MIS-116 [research/mission-2026-11-14/direction-nonprofit-donate-pages.md](../../research/mission-2026-11-14/direction-nonprofit-donate-pages.md) (11 trace rows)
+  - R-MIS-025 [research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md](../../research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md) (8 trace rows)
+  - R-MIS-062 [research/mission-2026-11-14/b44n28-01-donor-info-defaults.md](../../research/mission-2026-11-14/b44n28-01-donor-info-defaults.md) (6 trace rows)
+  - R-MIS-059 [research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md](../../research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md) (4 trace rows)
+  - R-MIS-208 [research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md](../../research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md) (4 trace rows)
+  - R-MIS-024 [research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md](../../research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md) (4 trace rows)
+  - R-MIS-060 [research/mission-2026-11-14/b4428-04-bofa-cgf-conflict.md](../../research/mission-2026-11-14/b4428-04-bofa-cgf-conflict.md) (3 trace rows)
+  - R-MIS-150 [research/mission-2026-11-14/gap19-clarity-edf-new-findings.md](../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md) (3 trace rows)
+  - R-MIS-245 [research/mission-2026-11-14/strategic-synthesis.md](../../research/mission-2026-11-14/strategic-synthesis.md) (3 trace rows)
+  - R-MIS-278 [research/mission-2026-11-14/validation-wave34a-report.md](../../research/mission-2026-11-14/validation-wave34a-report.md) (3 trace rows)
+  - R-MIS-282 [research/mission-2026-11-14/validation-wave35b-report.md](../../research/mission-2026-11-14/validation-wave35b-report.md) (3 trace rows)
+  - R-MIS-293 [research/mission-2026-11-14/validation-wave39a-report.md](../../research/mission-2026-11-14/validation-wave39a-report.md) (3 trace rows)
+- **Approved evidence:** 116 trace rows over 53 documents (18 high, 41 medium-high, 52 medium, 4 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.03`.
 - **Principal arguments:**
-  - DAF-05.03.01.01 Only about a third of sponsors send full donor contact details by default (fact; medium)
-  - DAF-05.03.01.02 Most nonprofits report being unable to tell which donors hold a DAF (industry-claim; medium)
+  - DAF-05.03.01.01 Full donor contact is the documented default at sponsors holding about a third of top-20 assets; withholding is documented for about a sixth and the default is undocumented for nearly half (fact; medium)
+  - DAF-05.03.01.02 Surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF (industry-claim; medium)
   - DAF-05.03.01.03 Fund-name-only remittance is a sponsor default, not a legal requirement (observation; medium)
+  - DAF-05.03.01.04 Most grants carry no stated purpose; 'restricted' means only that a purpose was entered (fact; medium)
   - DAF-05.03.02.01 Anonymity does not carry end to end on the checkout rail (fact; medium)
   - DAF-05.03.03.01 No open multi-sponsor grant-request standard exists (fact; medium-high)
   - DAF-05.03.03.02 Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN (fact; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-021 What reaches the charity, by rail (ready-with-caveats); EXH-022 DAF options on charities' donate pages (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-014](research-gaps.md#GAP-014) (significant) Recipient-side evidence is vendor-sourced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.04"></a>
 
 ## DAF-05.04 — Intermediary rails and what they cost
-- **Wave:** 5 · **Expected length:** 2,400 words · **Status:** requires upstream chapters
+- **Wave:** 5 · **Expected length:** 2,400 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Examine the checkout and processor layer between sponsor and charity.
 - **Scope:** DAF-05.04.01 The checkout rail; DAF-05.04.02 Terms, warranties and who bears loss; DAF-05.04.03 Workplace processors
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.04`.
+  - R-MIS-145 [research/mission-2026-11-14/g1913-processor-disbursement-rules.md](../../research/mission-2026-11-14/g1913-processor-disbursement-rules.md) (7 trace rows)
+  - R-MIS-208 [research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md](../../research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md) (5 trace rows)
+  - R-MIS-182 [research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md](../../research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md) (4 trace rows)
+  - R-MIS-181 [research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md](../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md) (4 trace rows)
+  - R-MIS-222 [research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md](../../research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md) (3 trace rows)
+  - R-MIS-259 [research/mission-2026-11-14/validation-wave21-report.md](../../research/mission-2026-11-14/validation-wave21-report.md) (3 trace rows)
+  - R-MIS-235 [research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md](../../research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md) (3 trace rows)
+  - R-MIS-231 [research/mission-2026-11-14/queue-payment-rails-cluster.md](../../research/mission-2026-11-14/queue-payment-rails-cluster.md) (2 trace rows)
+  - R-MIS-328 [research/mission-2026-11-14/validation-wave7-report.md](../../research/mission-2026-11-14/validation-wave7-report.md) (2 trace rows)
+  - R-CAD-008 [research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md) (2 trace rows)
+  - R-MIS-117 [research/mission-2026-11-14/direction-nonprofit-side-experience.md](../../research/mission-2026-11-14/direction-nonprofit-side-experience.md) (2 trace rows)
+  - R-MIS-213 [research/mission-2026-11-14/queue-batch38-closeout-checks.md](../../research/mission-2026-11-14/queue-batch38-closeout-checks.md) (2 trace rows)
+- **Approved evidence:** 88 trace rows over 53 documents (27 high, 24 medium-high, 33 medium, 4 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.04`.
 - **Principal arguments:**
   - DAF-05.04.01.01 The rail operates on donor credentials rather than sponsor APIs (fact; medium)
-  - DAF-05.04.01.02 Without donor-covered fees it costs a charity more than card on the platforms compared (fact; medium)
+  - DAF-05.04.01.02 At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled (estimate; medium)
   - DAF-05.04.01.03 The vendor's fee-free usage share and electronic share are self-reported (industry-claim; medium)
   - DAF-05.04.02.01 Several top sponsors' terms bar credential sharing or automated access (fact; medium)
   - DAF-05.04.02.02 Loss falls on the donor everywhere checked, and the intermediary's liability is capped (fact; medium)
@@ -867,16 +1174,16 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-05.04.03.01 Processor delays follow written policy: thresholds, batching, long void windows and redirection (fact; medium-high)
   - DAF-05.04.03.02 Processors charge fees that sponsors do not (fact; medium-high)
   - DAF-05.04.03.03 The friction nonprofits report sits in the processor layer, not at DAF sponsors (inference; medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-021](../evidence/contradictory-evidence.md#CON-021) Checkout vendor's handling of donor credentials (disclosed)
 - **Dependencies:** [DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05), [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-023 Cost to a charity of $1,000 received, by rail (ready-with-caveats); EXH-024 Processor against sponsor disbursement rules (ready); EXH-025 Sponsor terms on credentials, automation and export (needs-research)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-016](research-gaps.md#GAP-016) (significant) Open legal questions without counsel's opinion
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.05"></a>
@@ -888,16 +1195,29 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.05](../../report/outline/parts/DAF-05.md#DAF-05.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.05`.
+  - R-MIS-106 [research/mission-2026-11-14/direction-foreign-grants-schedule-f.md](../../research/mission-2026-11-14/direction-foreign-grants-schedule-f.md) (7 trace rows)
+  - R-MIS-019 [research/mission-2026-11-14/b39n6-03-pass-through-recipients.md](../../research/mission-2026-11-14/b39n6-03-pass-through-recipients.md) (6 trace rows)
+  - R-MIS-065 [research/mission-2026-11-14/b4531-01-03-non-q-foreign-spending.md](../../research/mission-2026-11-14/b4531-01-03-non-q-foreign-spending.md) (5 trace rows)
+  - R-MIS-066 [research/mission-2026-11-14/b45n31-01-daf-money-abroad.md](../../research/mission-2026-11-14/b45n31-01-daf-money-abroad.md) (5 trace rows)
+  - R-MIS-271 [research/mission-2026-11-14/validation-wave30-report.md](../../research/mission-2026-11-14/validation-wave30-report.md) (5 trace rows)
+  - R-MIS-134 [research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md](../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md) (4 trace rows)
+  - R-MIS-139 [research/mission-2026-11-14/g0503-03-de-facto-fiscal-sponsors.md](../../research/mission-2026-11-14/g0503-03-de-facto-fiscal-sponsors.md) (4 trace rows)
+  - R-MIS-141 [research/mission-2026-11-14/g050303-01-sponsored-project-recall.md](../../research/mission-2026-11-14/g050303-01-sponsored-project-recall.md) (4 trace rows)
+  - R-MIS-018 [research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md](../../research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md) (3 trace rows)
+  - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (3 trace rows)
+  - R-MIS-142 [research/mission-2026-11-14/g050303-02-aum-and-npt-foreign.md](../../research/mission-2026-11-14/g050303-02-aum-and-npt-foreign.md) (3 trace rows)
+  - R-MIS-285 [research/mission-2026-11-14/validation-wave36b-report.md](../../research/mission-2026-11-14/validation-wave36b-report.md) (3 trace rows)
+- **Approved evidence:** 124 trace rows over 63 documents (28 high, 47 medium-high, 42 medium, 6 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.05`.
 - **Principal arguments:**
-  - DAF-05.05.01.01 Direct foreign grants are about 2% of dollars; about 5% reaches foreign purposes including intermediaries (estimate; medium)
+  - DAF-05.05.01.01 Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced (estimate; medium)
   - DAF-05.05.01.02 Sponsors' reported legal method and their filings do not always agree (observation; medium)
-  - DAF-05.05.02.01 Churches and group-ruling subordinates dominate the 'not listed' count (fact; medium-high)
+  - DAF-05.05.02.01 Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead (fact; medium-high)
   - DAF-05.05.02.02 Projects are filed under host identifiers (fact; medium-high)
   - DAF-05.05.03.01 Fuzzy screening of recipient names yields a small number of alerts, most removable by a deterministic rule (fact; medium-high)
   - DAF-05.05.03.02 No public penalty in the period names a charity or donor platform (fact; medium-high)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-05.05.03.03 Screening against one sanctions list omits other free consolidated lists (observation; medium-high)
+  - DAF-05.05.03.04 Documented screening harm is over-screening rather than missed matches (observation; medium-high)
+- **Contradictory evidence:** [CON-007](../evidence/contradictory-evidence.md#CON-007) NPT foreign grants (open)
 - **Dependencies:** [DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -906,25 +1226,37 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.06"></a>
 
 ## DAF-05.06 — Recipient-side operations and cost
-- **Wave:** 6 · **Expected length:** 1,100 words · **Status:** requires upstream chapters
+- **Wave:** 6 · **Expected length:** 1,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe what receiving DAF grants costs a charity.
 - **Scope:** DAF-05.06.01 Reconciliation burden; DAF-05.06.02 Receiving terms
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.06](../../report/outline/parts/DAF-05.md#DAF-05.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.06`.
+  - R-MIS-023 [research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md](../../research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md) (7 trace rows)
+  - R-MIS-107 [research/mission-2026-11-14/direction-gift-office-daf-handling.md](../../research/mission-2026-11-14/direction-gift-office-daf-handling.md) (4 trace rows)
+  - R-CAD-008 [research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md) (4 trace rows)
+  - R-CAD-009 [research/competitive-advantage/charity-network-and-onboarding/08-organic-network-growth.md](../../research/competitive-advantage/charity-network-and-onboarding/08-organic-network-growth.md) (2 trace rows)
+  - R-MIS-171 [research/mission-2026-11-14/quadrant-A2-A5-rationale.md](../../research/mission-2026-11-14/quadrant-A2-A5-rationale.md) (2 trace rows)
+  - R-MIS-224 [research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md](../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md) (2 trace rows)
+  - R-ROOT-024 [research/daf-cross-institution-reconciliation-evidence-2026-11-11.md](../../research/daf-cross-institution-reconciliation-evidence-2026-11-11.md) (2 trace rows)
+  - R-ROOT-027 [research/daf-end-to-end-experience-comparative-diagnostic-2026-11-11.md](../../research/daf-end-to-end-experience-comparative-diagnostic-2026-11-11.md) (2 trace rows)
+  - R-ROOT-032 [research/daf-reconciliation-economics-scenario-model-2026-11-11.md](../../research/daf-reconciliation-economics-scenario-model-2026-11-11.md) (2 trace rows)
+  - R-CAD-003 [research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md](../../research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md) (2 trace rows)
+  - R-AIN-097 [research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md](../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md) (1 trace rows)
+  - R-DOC-029 [docs/workflow.md](../../docs/workflow.md) (1 trace rows)
+- **Approved evidence:** 47 trace rows over 28 documents (5 high, 13 medium-high, 20 medium, 5 low-medium, 4 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.06`.
 - **Principal arguments:**
   - DAF-05.06.01.01 Staff reconciliation time is the main recipient-side cost and is unmeasured (assumption; low-medium)
   - DAF-05.06.01.02 Cost per $1,000 received differs by rail (estimate; low-medium)
   - DAF-05.06.02.01 Enrolment to receive electronic payment is a real constraint on moving off cheques (observation; medium)
   - DAF-05.06.02.02 Some routes require a portal registration to be paid (observation; medium)
+  - DAF-05.06.02.03 Sponsors and recipients apply inconsistent rules on pledges and donor benefits (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04)
 - **Required exhibits:** none
@@ -934,7 +1266,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates; [GAP-014](research-gaps.md#GAP-014) (significant) Recipient-side evidence is vendor-sourced
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-05.07"></a>
@@ -946,11 +1278,24 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.07`.
+  - R-MIS-074 [research/mission-2026-11-14/b49-04-fraud-diversion-controls.md](../../research/mission-2026-11-14/b49-04-fraud-diversion-controls.md) (7 trace rows)
+  - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (5 trace rows)
+  - R-MIS-233 [research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md](../../research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md) (4 trace rows)
+  - R-MIS-196 [research/mission-2026-11-14/queue-batch32-filing-reconciliations.md](../../research/mission-2026-11-14/queue-batch32-filing-reconciliations.md) (2 trace rows)
+  - R-MIS-320 [research/mission-2026-11-14/validation-wave49b-report.md](../../research/mission-2026-11-14/validation-wave49b-report.md) (2 trace rows)
+  - R-MIS-130 [research/mission-2026-11-14/failed-daf-startups-deep-research.md](../../research/mission-2026-11-14/failed-daf-startups-deep-research.md) (2 trace rows)
+  - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (2 trace rows)
+  - R-FIS-007 [research/file-ingestion-and-straight-through-processing/06-DELIVERY-MECHANISMS.md](../../research/file-ingestion-and-straight-through-processing/06-DELIVERY-MECHANISMS.md) (1 trace rows)
+  - R-MIS-002 [research/mission-2026-11-14/FINAL-STATUS.md](../../research/mission-2026-11-14/FINAL-STATUS.md) (1 trace rows)
+  - R-MIS-210 [research/mission-2026-11-14/queue-batch37-controls-education.md](../../research/mission-2026-11-14/queue-batch37-controls-education.md) (1 trace rows)
+  - R-MIS-260 [research/mission-2026-11-14/validation-wave22-report.md](../../research/mission-2026-11-14/validation-wave22-report.md) (1 trace rows)
+  - R-TEV-018 [research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md](../../research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md) (1 trace rows)
+- **Approved evidence:** 42 trace rows over 25 documents (11 high, 10 medium-high, 20 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-05.07`.
 - **Principal arguments:**
-  - DAF-05.07.01.01 Documented losses follow one pattern, substitution of bank details (fact; medium)
+  - DAF-05.07.01.01 Documented diversions in adjacent grantmaking most often involve substituted bank details; none was found at a DAF sponsor (fact; medium)
   - DAF-05.07.01.02 Fraud disclosures in returns are extremely rare (fact; medium)
+  - DAF-05.07.01.03 Cheque fraud is a large reported category across the banking system (fact; medium)
+  - DAF-05.07.01.04 No sponsor publishes a mandatory callback or payee-change control, and no verification method proves both account ownership and authority (fact; medium)
   - DAF-05.07.02.01 An intermediary's failure left tens of millions of dollars owed to nonprofits (fact; medium)
   - DAF-05.07.02.02 Insolvency of an intermediary is a larger recorded loss than fraud (inference; medium)
   - DAF-05.07.03.01 From 2026, originators and their service providers must monitor for fraud under network rules (fact; medium-high)
@@ -963,7 +1308,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-013](research-gaps.md#GAP-013) (significant) Grant timing, void, reissue and fraud rates unpublished
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-06.01"></a>
@@ -975,18 +1320,29 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.01`.
+  - R-COM-037 [research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md](../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md) (4 trace rows)
+  - R-COM-035 [research/commercial-opportunity/evidence/validation-wave-co1-report.md](../../research/commercial-opportunity/evidence/validation-wave-co1-report.md) (4 trace rows)
+  - R-MIS-327 [research/mission-2026-11-14/validation-wave6-report.md](../../research/mission-2026-11-14/validation-wave6-report.md) (3 trace rows)
+  - R-COM-030 [research/commercial-opportunity/competitive-landscape/competition-and-pricing.md](../../research/commercial-opportunity/competitive-landscape/competition-and-pricing.md) (3 trace rows)
+  - R-COM-017 [research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md](../../research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md) (2 trace rows)
+  - R-MIS-230 [research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md](../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md) (2 trace rows)
+  - R-MIS-238 [research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md](../../research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md) (2 trace rows)
+  - R-ROOT-049 [research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md](../../research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md) (2 trace rows)
+  - R-MIS-184 [research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md](../../research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md) (2 trace rows)
+  - R-MIS-331 [research/mission-2026-11-14/vendor-dependency-concentration.md](../../research/mission-2026-11-14/vendor-dependency-concentration.md) (2 trace rows)
+  - R-MIS-243 [research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md](../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md) (2 trace rows)
+  - R-ROOT-005 [research/audited-revenue-and-client-cohorts-2026-11-11.md](../../research/audited-revenue-and-client-cohorts-2026-11-11.md) (2 trace rows)
+- **Approved evidence:** 91 trace rows over 69 documents (26 high, 29 medium-high, 33 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.01`.
 - **Principal arguments:**
   - DAF-06.01.01.01 Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals (observation; medium)
-  - DAF-06.01.01.02 One codebase underlies many branded national programmes (fact; medium)
+  - DAF-06.01.01.02 One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified (observation; medium)
   - DAF-06.01.02.01 Observed core-platform payments run from low six figures per sponsor (fact; medium-high)
   - DAF-06.01.02.02 Community-foundation IT spend rises steeply with DAF assets (fact; medium-high)
-  - DAF-06.01.03.01 No public tender, analyst coverage or contract price was found for the period (fact; medium)
+  - DAF-06.01.03.01 No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates (fact; medium)
   - DAF-06.01.03.02 The absence may indicate relationship selling or weak demand; the evidence cannot say which (inference; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-032 Cost and technology spend by sponsor size (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -999,32 +1355,44 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-06.02"></a>
 
 ## DAF-06.02 — Integration and access
-- **Wave:** 4 · **Expected length:** 1,700 words · **Status:** requires upstream chapters
+- **Wave:** 4 · **Expected length:** 1,700 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Assess how open sponsor systems are to other software.
 - **Scope:** DAF-06.02.01 Published interfaces; DAF-06.02.02 Restrictions on automated access; DAF-06.02.03 Unsanctioned access in practice
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.02`.
+  - R-AIN-037 [research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md](../../research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md) (5 trace rows)
+  - R-MIS-220 [research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md](../../research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md) (4 trace rows)
+  - R-MIS-176 [research/mission-2026-11-14/quadrant-v11-rescore.md](../../research/mission-2026-11-14/quadrant-v11-rescore.md) (3 trace rows)
+  - R-MIS-193 [research/mission-2026-11-14/queue-batch31-filings-feeds.md](../../research/mission-2026-11-14/queue-batch31-filings-feeds.md) (3 trace rows)
+  - R-MIS-172 [research/mission-2026-11-14/quadrant-A3-A4-blind-rationale.md](../../research/mission-2026-11-14/quadrant-A3-A4-blind-rationale.md) (3 trace rows)
+  - R-MIS-231 [research/mission-2026-11-14/queue-payment-rails-cluster.md](../../research/mission-2026-11-14/queue-payment-rails-cluster.md) (3 trace rows)
+  - R-MIS-055 [research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md](../../research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md) (3 trace rows)
+  - R-MIS-235 [research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md](../../research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md) (3 trace rows)
+  - R-MIS-330 [research/mission-2026-11-14/validation-wave9-report.md](../../research/mission-2026-11-14/validation-wave9-report.md) (3 trace rows)
+  - R-MIS-207 [research/mission-2026-11-14/queue-batch36-agent-terms-controls.md](../../research/mission-2026-11-14/queue-batch36-agent-terms-controls.md) (3 trace rows)
+  - R-MIS-205 [research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md](../../research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md) (3 trace rows)
+  - R-MIS-259 [research/mission-2026-11-14/validation-wave21-report.md](../../research/mission-2026-11-14/validation-wave21-report.md) (2 trace rows)
+- **Approved evidence:** 75 trace rows over 45 documents (16 high, 26 medium-high, 31 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.02`.
 - **Principal arguments:**
   - DAF-06.02.01.01 The large custodians publish no readable API reference (fact; medium)
   - DAF-06.02.01.02 No sponsor is named as live on the checkout vendor's provider API (fact; medium)
-  - DAF-06.02.02.01 Six of the top twenty sponsors restrict automated or third-party access (fact; medium)
+  - DAF-06.02.01.03 Adviser portfolio systems receive DAF data through a small number of named feeds (observation; medium)
+  - DAF-06.02.02.01 At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read (fact; medium)
   - DAF-06.02.02.02 No top-twenty document lets a donor appoint a software service (fact; medium)
   - DAF-06.02.02.03 Contract bans can be overridden by order form (observation; medium)
   - DAF-06.02.03.01 Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor (fact; medium)
   - DAF-06.02.03.02 One platform requires registered clients, showing scoped access is a design choice (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-025 Sponsor terms on credentials, automation and export (needs-research); EXH-029 Routes by which software can act on a DAF (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-06.03"></a>
@@ -1036,8 +1404,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.03](../../report/outline/parts/DAF-06.md#DAF-06.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.03`.
+  - R-CAD-012 [research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md](../../research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md) (7 trace rows)
+  - R-CDP-031 [research/competitive-displacement/data/evidence/trackD-notes.md](../../research/competitive-displacement/data/evidence/trackD-notes.md) (5 trace rows)
+  - R-MIS-200 [research/mission-2026-11-14/queue-batch33-voids-exports-rails.md](../../research/mission-2026-11-14/queue-batch33-voids-exports-rails.md) (4 trace rows)
+  - R-COM-039 [research/commercial-opportunity/migration-integration-tooling/01-findings.md](../../research/commercial-opportunity/migration-integration-tooling/01-findings.md) (4 trace rows)
+  - R-MIS-327 [research/mission-2026-11-14/validation-wave6-report.md](../../research/mission-2026-11-14/validation-wave6-report.md) (3 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (3 trace rows)
+  - R-CDP-009 [research/competitive-displacement/08-frictionless-onboarding.md](../../research/competitive-displacement/08-frictionless-onboarding.md) (3 trace rows)
+  - R-MIS-242 [research/mission-2026-11-14/regulation-market-structure-portability.md](../../research/mission-2026-11-14/regulation-market-structure-portability.md) (3 trace rows)
+  - R-MIS-184 [research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md](../../research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md) (2 trace rows)
+  - R-DAT-003 [data/watchlist-snapshots/reports/2026-11-14.md](../../data/watchlist-snapshots/reports/2026-11-14.md) (2 trace rows)
+  - R-MIS-236 [research/mission-2026-11-14/queue-state-filings-transfer-terms.md](../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md) (2 trace rows)
+  - R-MIS-023 [research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md](../../research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md) (1 trace rows)
+- **Approved evidence:** 71 trace rows over 44 documents (15 high, 20 medium-high, 36 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.03`.
 - **Principal arguments:**
   - DAF-06.03.01.01 One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one (fact; medium)
   - DAF-06.03.01.02 No public export schema exists for the main platforms (fact; medium)
@@ -1045,16 +1424,17 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-06.03.02.02 Cash-only transfer is convention; in-kind transfers occur (observation; medium-high)
   - DAF-06.03.03.01 Where switching became routine there was a standard, a guarantee and a clock; DAFs have none (observation; medium)
   - DAF-06.03.03.02 Switching cost is set by governance and contract rather than by difficulty of copying data (inference; medium)
+  - DAF-06.03.03.03 Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.08](../../report/outline/parts/DAF-04.md#DAF-04.08)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-026 Portability terms (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-06.04"></a>
@@ -1066,14 +1446,26 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.04`.
+  - R-DOC-007 [docs/assurance-methodology.md](../../docs/assurance-methodology.md) (3 trace rows)
+  - R-ROOT-073 [research/soc2-assessment-2026-11-11.md](../../research/soc2-assessment-2026-11-11.md) (3 trace rows)
+  - R-MIS-171 [research/mission-2026-11-14/quadrant-A2-A5-rationale.md](../../research/mission-2026-11-14/quadrant-A2-A5-rationale.md) (3 trace rows)
+  - R-MIS-183 [research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md](../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md) (3 trace rows)
+  - R-MIS-118 [research/mission-2026-11-14/direction-patents-security.md](../../research/mission-2026-11-14/direction-patents-security.md) (2 trace rows)
+  - R-CAC-008 [research/competitive-advantage-creation/07-architectural-competitive-advantages.md](../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md) (2 trace rows)
+  - R-MIS-093 [research/mission-2026-11-14/coverage-matrix-rebuild-2026-11-19.md](../../research/mission-2026-11-14/coverage-matrix-rebuild-2026-11-19.md) (2 trace rows)
+  - R-MIS-247 [research/mission-2026-11-14/validation-wave1-report.md](../../research/mission-2026-11-14/validation-wave1-report.md) (2 trace rows)
+  - R-AIN-061 [research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md) (2 trace rows)
+  - R-TEV-025 [research/theoretical-enterprise-validation/18-executive/executive-findings.md](../../research/theoretical-enterprise-validation/18-executive/executive-findings.md) (1 trace rows)
+  - R-CAC-023 [research/competitive-advantage-creation/22-evidence-gaps.md](../../research/competitive-advantage-creation/22-evidence-gaps.md) (1 trace rows)
+  - R-CDP-007 [research/competitive-displacement/06-competitive-displacement.md](../../research/competitive-displacement/06-competitive-displacement.md) (1 trace rows)
+- **Approved evidence:** 42 trace rows over 29 documents (4 high, 14 medium-high, 23 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.04`.
 - **Principal arguments:**
   - DAF-06.04.01.01 No vendor publishes a scoped assurance report, and stated report types are inconsistent (fact; medium)
   - DAF-06.04.01.02 Assurance statements at a sponsor are its administrator's boilerplate (observation; medium)
   - DAF-06.04.02.01 Bank model-risk guidance was replaced in 2026 and excludes generative AI (fact; medium)
   - DAF-06.04.02.02 Interagency third-party-risk guidance was proposed in 2026 (fact; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-06.04.02.03 No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations (fact; medium)
+- **Contradictory evidence:** [CON-010](../evidence/contradictory-evidence.md#CON-010) An administrator's assurance report type (disclosed)
 - **Dependencies:** [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1094,11 +1486,22 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.05](../../report/outline/parts/DAF-06.md#DAF-06.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.05`.
+  - R-MIS-052 [research/mission-2026-11-14/b43n25-01-green-overlay-validation.md](../../research/mission-2026-11-14/b43n25-01-green-overlay-validation.md) (5 trace rows)
+  - R-MIS-097 [research/mission-2026-11-14/direction-ai-product-census.md](../../research/mission-2026-11-14/direction-ai-product-census.md) (5 trace rows)
+  - R-MIS-149 [research/mission-2026-11-14/gap19-ai-coverage-20-entities.md](../../research/mission-2026-11-14/gap19-ai-coverage-20-entities.md) (5 trace rows)
+  - R-MIS-113 [research/mission-2026-11-14/direction-news-hiring-signals.md](../../research/mission-2026-11-14/direction-news-hiring-signals.md) (4 trace rows)
+  - R-AIN-061 [research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md) (4 trace rows)
+  - R-MIS-133 [research/mission-2026-11-14/g0401-0103-ai-bd-recut.md](../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md) (4 trace rows)
+  - R-AIN-060 [research/ai-native-daf-enterprise/charity-vetting-ai/README.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md) (4 trace rows)
+  - R-MIS-003 [research/mission-2026-11-14/ai-economics-replacement-analysis.md](../../research/mission-2026-11-14/ai-economics-replacement-analysis.md) (3 trace rows)
+  - R-MIS-240 [research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md](../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md) (3 trace rows)
+  - R-MIS-268 [research/mission-2026-11-14/validation-wave28-report.md](../../research/mission-2026-11-14/validation-wave28-report.md) (3 trace rows)
+  - R-COM-037 [research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md](../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md) (3 trace rows)
+  - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (3 trace rows)
+- **Approved evidence:** 99 trace rows over 53 documents (7 high, 10 medium-high, 58 medium, 13 low-medium, 11 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.05`.
 - **Principal arguments:**
   - DAF-06.05.01.01 Of thirty products, two move DAF money, both with sponsor approval downstream (fact; medium)
-  - DAF-06.05.01.02 Large platforms ship no generative AI; hiring data agree (fact; medium)
+  - DAF-06.05.01.02 No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products (fact; medium)
   - DAF-06.05.01.03 No readable sponsor document describes AI in approval or money movement (fact; medium)
   - DAF-06.05.02.01 Field studies show single-digit to low-teens time savings (fact; medium-high)
   - DAF-06.05.02.02 Audited public-sector automation realised a fraction of planned savings (fact; medium-high)
@@ -1107,7 +1510,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-06.05.03.02 Most of the saving attributed to AI comes from workflow redesign and exception prevention (inference; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-027 AI products that touch DAFs (ready-with-caveats); EXH-028 Field evidence on AI time savings and realised automation savings (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -1120,21 +1523,33 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-06.06"></a>
 
 ## DAF-06.06 — AI economics and limits
-- **Wave:** 4 · **Expected length:** 1,700 words · **Status:** requires upstream chapters
+- **Wave:** 4 · **Expected length:** 1,700 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Present the modelled value of AI as a labelled model, with its sensitivity and self-criticism.
 - **Scope:** DAF-06.06.01 The value at stake; DAF-06.06.02 Where AI wins and where it does not; DAF-06.06.03 Decisions that need an accountable human
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.06`.
+  - R-MIS-133 [research/mission-2026-11-14/g0401-0103-ai-bd-recut.md](../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md) (8 trace rows)
+  - R-MIS-148 [research/mission-2026-11-14/gap19-ai-calibration.md](../../research/mission-2026-11-14/gap19-ai-calibration.md) (6 trace rows)
+  - R-MIS-240 [research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md](../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md) (6 trace rows)
+  - R-MIS-134 [research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md](../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md) (5 trace rows)
+  - R-MIS-135 [research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md](../../research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md) (5 trace rows)
+  - R-MIS-004 [research/mission-2026-11-14/ai-economics-v2-observed-costs.md](../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md) (5 trace rows)
+  - R-MIS-289 [research/mission-2026-11-14/validation-wave37c-report.md](../../research/mission-2026-11-14/validation-wave37c-report.md) (5 trace rows)
+  - R-ZBE-006 [research/zero-based-operational-economics/05-activity-elimination-and-automation.md](../../research/zero-based-operational-economics/05-activity-elimination-and-automation.md) (5 trace rows)
+  - R-MIS-272 [research/mission-2026-11-14/validation-wave31a-report.md](../../research/mission-2026-11-14/validation-wave31a-report.md) (4 trace rows)
+  - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (4 trace rows)
+  - R-MIS-137 [research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md](../../research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md) (4 trace rows)
+  - R-AIN-060 [research/ai-native-daf-enterprise/charity-vetting-ai/README.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md) (3 trace rows)
+- **Approved evidence:** 165 trace rows over 86 documents (4 high, 10 medium-high, 63 medium, 45 low-medium, 43 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.06`.
 - **Principal arguments:**
-  - DAF-06.06.01.01 The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied (estimate; low)
+  - DAF-06.06.01.01 For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross (estimate; low)
   - DAF-06.06.01.02 Every dollar pool rests on uncalibrated priors for handling time and error cost (assumption; low)
-  - DAF-06.06.02.01 Under the model, flagging for human review dominates; assistance wins no back-office process (estimate; low)
+  - DAF-06.06.02.01 Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process (estimate; low)
   - DAF-06.06.02.02 The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates (observation; low)
   - DAF-06.06.03.01 A dozen decision classes need an accountable human under the regulatory map (observation; medium)
   - DAF-06.06.03.02 AI value concentrates at the largest sponsors because fixed project cost does not scale down (inference; medium)
+  - DAF-06.06.03.03 Automation moves authority to those who write rules and set parameters (inference; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-06.05](../../report/outline/parts/DAF-06.md#DAF-06.05)
 - **Required exhibits:** none
@@ -1146,7 +1561,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
 - **Review requirements:** financial/economic analyst; technology/operations; skeptical external reader
 
 <a id="DAF-06.07"></a>
@@ -1158,18 +1573,29 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.07`.
+  - R-MIS-180 [research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md](../../research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md) (6 trace rows)
+  - R-MIS-097 [research/mission-2026-11-14/direction-ai-product-census.md](../../research/mission-2026-11-14/direction-ai-product-census.md) (4 trace rows)
+  - R-MIS-207 [research/mission-2026-11-14/queue-batch36-agent-terms-controls.md](../../research/mission-2026-11-14/queue-batch36-agent-terms-controls.md) (4 trace rows)
+  - R-MIS-220 [research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md](../../research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md) (4 trace rows)
+  - R-MIS-054 [research/mission-2026-11-14/b43n26-03-0304-pledge-mcp-cn-ai.md](../../research/mission-2026-11-14/b43n26-03-0304-pledge-mcp-cn-ai.md) (4 trace rows)
+  - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (3 trace rows)
+  - R-MIS-181 [research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md](../../research/mission-2026-11-14/queue-agentic-products-dafpay-fees.md) (3 trace rows)
+  - R-DAT-002 [data/terms-snapshots/reports/2026-11-14-terms-diff.md](../../data/terms-snapshots/reports/2026-11-14-terms-diff.md) (2 trace rows)
+  - R-MIS-176 [research/mission-2026-11-14/quadrant-v11-rescore.md](../../research/mission-2026-11-14/quadrant-v11-rescore.md) (2 trace rows)
+  - R-MIS-204 [research/mission-2026-11-14/queue-batch35-access-owners-faith.md](../../research/mission-2026-11-14/queue-batch35-access-owners-faith.md) (2 trace rows)
+  - R-MIS-003 [research/mission-2026-11-14/ai-economics-replacement-analysis.md](../../research/mission-2026-11-14/ai-economics-replacement-analysis.md) (2 trace rows)
+  - R-MIS-183 [research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md](../../research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md) (1 trace rows)
+- **Approved evidence:** 56 trace rows over 31 documents (8 high, 14 medium-high, 29 medium, 5 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-06.07`.
 - **Principal arguments:**
   - DAF-06.07.01.01 No contract examined defines an AI agent as a role (fact; medium)
-  - DAF-06.07.01.02 Human-only delegation reflects drafting, not statute (observation; medium)
+  - DAF-06.07.01.02 Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open (hypothesis; medium)
   - DAF-06.07.02.01 No agentic giving product has independent outcome evidence and none touches sponsor approval (fact; low-medium)
   - DAF-06.07.02.02 One product has no documented control (observation; low-medium)
   - DAF-06.07.03.01 Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error (inference; low-medium)
   - DAF-06.07.03.02 A donor-consented, recommendation-only write with staff review already exists in ledger software (observation; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-027 AI products that touch DAFs (ready-with-caveats); EXH-029 Routes by which software can act on a DAF (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -1188,18 +1614,29 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.01`.
+  - R-MIS-182 [research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md](../../research/mission-2026-11-14/queue-all-in-cost-dafpay-access.md) (6 trace rows)
+  - R-MIS-063 [research/mission-2026-11-14/b4501-01-tail-cf-fee-sample.md](../../research/mission-2026-11-14/b4501-01-tail-cf-fee-sample.md) (4 trace rows)
+  - R-MIS-098 [research/mission-2026-11-14/direction-cf-consolidation-fees.md](../../research/mission-2026-11-14/direction-cf-consolidation-fees.md) (4 trace rows)
+  - R-MIS-154 [research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md](../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md) (4 trace rows)
+  - R-MIS-179 [research/mission-2026-11-14/queue-adviser-fees-pools-npact.md](../../research/mission-2026-11-14/queue-adviser-fees-pools-npact.md) (4 trace rows)
+  - R-MIS-245 [research/mission-2026-11-14/strategic-synthesis.md](../../research/mission-2026-11-14/strategic-synthesis.md) (3 trace rows)
+  - R-MIS-310 [research/mission-2026-11-14/validation-wave44b-report.md](../../research/mission-2026-11-14/validation-wave44b-report.md) (3 trace rows)
+  - R-COM-043 [research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md](../../research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md) (3 trace rows)
+  - R-MIS-248 [research/mission-2026-11-14/validation-wave10-report.md](../../research/mission-2026-11-14/validation-wave10-report.md) (3 trace rows)
+  - R-MIS-192 [research/mission-2026-11-14/queue-batch31-fees-costs.md](../../research/mission-2026-11-14/queue-batch31-fees-costs.md) (3 trace rows)
+  - R-MIS-254 [research/mission-2026-11-14/validation-wave16-report.md](../../research/mission-2026-11-14/validation-wave16-report.md) (3 trace rows)
+  - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (3 trace rows)
+- **Approved evidence:** 99 trace rows over 57 documents (26 high, 29 medium-high, 39 medium, 4 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.01`.
 - **Principal arguments:**
-  - DAF-07.01.01.01 Community foundations charge a median of about 100 basis points at $100,000, a multiple of the nationals that widens with balance (fact; high)
+  - DAF-07.01.01.01 Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance (fact; high)
   - DAF-07.01.01.02 Community-foundation fee medians did not change over the tracking period (fact; high)
   - DAF-07.01.02.01 All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser (estimate; medium)
-  - DAF-07.01.02.02 No sponsor publishes a numeric cap on adviser fees (fact; medium)
+  - DAF-07.01.02.02 Few sponsors publish a numeric cap on adviser fees; where one is published it is 1% (fact; medium)
   - DAF-07.01.02.03 Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF (estimate; medium)
   - DAF-07.01.03.01 Realised administrative yield is well below the first-tier schedule rate at the sponsors examined (fact; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-030 Administrative fees by balance and segment (ready-with-caveats); EXH-031 The all-in cost stack (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -1218,17 +1655,28 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.02`.
+  - R-MIS-126 [research/mission-2026-11-14/direction-sponsor-financial-resilience.md](../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md) (12 trace rows)
+  - R-MIS-127 [research/mission-2026-11-14/direction-sponsor-marketing-spend.md](../../research/mission-2026-11-14/direction-sponsor-marketing-spend.md) (10 trace rows)
+  - R-MIS-268 [research/mission-2026-11-14/validation-wave28-report.md](../../research/mission-2026-11-14/validation-wave28-report.md) (7 trace rows)
+  - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (6 trace rows)
+  - R-MIS-056 [research/mission-2026-11-14/b4427-03-b43n23-proxy-and-parent-marketing.md](../../research/mission-2026-11-14/b4427-03-b43n23-proxy-and-parent-marketing.md) (6 trace rows)
+  - R-MIS-125 [research/mission-2026-11-14/direction-sponsor-executive-compensation.md](../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md) (6 trace rows)
+  - R-MIS-299 [research/mission-2026-11-14/validation-wave40c-report.md](../../research/mission-2026-11-14/validation-wave40c-report.md) (6 trace rows)
+  - R-MIS-291 [research/mission-2026-11-14/validation-wave38b-report.md](../../research/mission-2026-11-14/validation-wave38b-report.md) (5 trace rows)
+  - R-MIS-002 [research/mission-2026-11-14/FINAL-STATUS.md](../../research/mission-2026-11-14/FINAL-STATUS.md) (4 trace rows)
+  - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (3 trace rows)
+  - R-MIS-269 [research/mission-2026-11-14/validation-wave29-report.md](../../research/mission-2026-11-14/validation-wave29-report.md) (3 trace rows)
+  - R-ROOT-009 [research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md](../../research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md) (3 trace rows)
+- **Approved evidence:** 108 trace rows over 41 documents (54 high, 35 medium-high, 16 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.02`.
 - **Principal arguments:**
   - DAF-07.02.01.01 DAF fee income is not separately visible on the return (fact; medium-high)
   - DAF-07.02.01.02 Most affiliated sponsors report no paid top officer; affiliate pay never appears (fact; medium-high)
   - DAF-07.02.01.03 Cost benchmarks that compare affiliated nationals with community foundations are biased (inference; medium-high)
-  - DAF-07.02.02.01 Affiliated sponsors' cost sits in fees paid to affiliates, at tens of basis points (fact; medium-high)
-  - DAF-07.02.02.02 Captive and channel payments exceed administration payments at the programmes examined (fact; medium-high)
+  - DAF-07.02.02.01 Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points (fact; medium-high)
+  - DAF-07.02.02.02 The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more (observation; medium-high)
   - DAF-07.02.03.01 Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress (fact; medium)
   - DAF-07.02.03.02 Months of cover vary from years to negative (observation; medium)
-  - DAF-07.02.04.01 Reported advertising is negligible at affiliated sponsors, and growth occurs without it (fact; medium)
+  - DAF-07.02.04.01 Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it (fact; medium)
   - DAF-07.02.04.02 Digital-first sponsors route acquisition cost through other lines (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
@@ -1239,93 +1687,128 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-021](research-gaps.md#GAP-021) (desirable) Customer-acquisition cost unpublished in every segment
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-07.03"></a>
 
 ## DAF-07.03 — Cost structure and staffing
-- **Wave:** 4 · **Expected length:** 1,600 words · **Status:** requires upstream chapters
+- **Wave:** 4 · **Expected length:** 1,600 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Report what is known about cost to serve.
 - **Scope:** DAF-07.03.01 Cost by segment; DAF-07.03.02 Labour; DAF-07.03.03 What is not measured
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.03`.
+  - R-MIS-083 [research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md](../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md) (9 trace rows)
+  - R-MIS-125 [research/mission-2026-11-14/direction-sponsor-executive-compensation.md](../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md) (9 trace rows)
+  - R-MIS-243 [research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md](../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md) (6 trace rows)
+  - R-MIS-324 [research/mission-2026-11-14/validation-wave51a-report.md](../../research/mission-2026-11-14/validation-wave51a-report.md) (4 trace rows)
+  - R-MIS-321 [research/mission-2026-11-14/validation-wave5-report.md](../../research/mission-2026-11-14/validation-wave5-report.md) (3 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (3 trace rows)
+  - R-ZBE-036 [research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md](../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md) (3 trace rows)
+  - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (3 trace rows)
+  - R-COM-037 [research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md](../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md) (2 trace rows)
+  - R-MIS-070 [research/mission-2026-11-14/b45n33-long-tail-operating-cost.md](../../research/mission-2026-11-14/b45n33-long-tail-operating-cost.md) (2 trace rows)
+  - R-MIS-197 [research/mission-2026-11-14/queue-batch32-infund-costs.md](../../research/mission-2026-11-14/queue-batch32-infund-costs.md) (2 trace rows)
+  - R-MIS-268 [research/mission-2026-11-14/validation-wave28-report.md](../../research/mission-2026-11-14/validation-wave28-report.md) (2 trace rows)
+- **Approved evidence:** 106 trace rows over 66 documents (20 high, 28 medium-high, 43 medium, 6 low-medium, 8 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.03`.
 - **Principal arguments:**
   - DAF-07.03.01.01 Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times (estimate; medium)
-  - DAF-07.03.01.02 Community-foundation cost rises less than proportionately with size (estimate; medium)
+  - DAF-07.03.01.02 Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book (estimate; medium)
   - DAF-07.03.01.03 Nationals that run in-house show operating cost in the low tens of basis points (fact; medium)
-  - DAF-07.03.02.01 Fourteen of the top fifty sponsors report zero employees (fact; medium)
+  - DAF-07.03.01.04 Total sponsor operating cost is about two-thirds of 1% of assets, and cost per grant ranges from tens to hundreds of dollars (estimate; medium)
+  - DAF-07.03.02.01 Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees (fact; medium)
   - DAF-07.03.02.02 Loaded labour rates differ by sponsor size, which changes any automation case (estimate; medium)
   - DAF-07.03.03.01 No time study of any DAF activity has been published; every model minute in the research is an assumption (fact; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-07.02](../../report/outline/parts/DAF-07.md#DAF-07.02)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-032 Cost and technology spend by sponsor size (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-07.04"></a>
 
 ## DAF-07.04 — The price of administration and software
-- **Wave:** 3 · **Expected length:** 1,700 words · **Status:** requires upstream chapters
+- **Wave:** 3 · **Expected length:** 1,700 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Report observed prices for outsourced administration and software.
 - **Scope:** DAF-07.04.01 Staffed administration; DAF-07.04.02 Software licences; DAF-07.04.03 Processor and intermediary take
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.04`.
+  - R-COM-047 [research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md](../../research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md) (5 trace rows)
+  - R-CAD-021 [research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md](../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md) (3 trace rows)
+  - R-ZBE-018 [research/zero-based-operational-economics/17-revenue-models.md](../../research/zero-based-operational-economics/17-revenue-models.md) (3 trace rows)
+  - R-MIS-332 [research/mission-2026-11-14/vendor-footprint-990-harvest.md](../../research/mission-2026-11-14/vendor-footprint-990-harvest.md) (3 trace rows)
+  - R-MIS-203 [research/mission-2026-11-14/queue-batch34-pass-through-channels.md](../../research/mission-2026-11-14/queue-batch34-pass-through-channels.md) (3 trace rows)
+  - R-MIS-233 [research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md](../../research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md) (3 trace rows)
+  - R-AIN-045 [research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md](../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md) (2 trace rows)
+  - R-CAC-005 [research/competitive-advantage-creation/04-low-cost-commercial-validation.md](../../research/competitive-advantage-creation/04-low-cost-commercial-validation.md) (2 trace rows)
+  - R-CAC-093 [research/competitive-advantage-creation/zero-based-economics/00-answers.md](../../research/competitive-advantage-creation/zero-based-economics/00-answers.md) (2 trace rows)
+  - R-CAD-023 [research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md](../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md) (2 trace rows)
+  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (2 trace rows)
+  - R-MIS-238 [research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md](../../research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md) (2 trace rows)
+- **Approved evidence:** 80 trace rows over 51 documents (30 high, 25 medium-high, 22 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.04`.
 - **Principal arguments:**
-  - DAF-07.04.01.01 Observed staffed administration runs roughly 15 to 40 basis points, or several hundred dollars per account-year (fact; medium-high)
+  - DAF-07.04.01.01 Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year (fact; medium-high)
   - DAF-07.04.01.02 The per-account figure is more stable than the basis-point figure (observation; medium-high)
-  - DAF-07.04.01.03 The anchor observation is one wealth-firm programme with no employees paying its administrator about $15m (fact; medium-high)
-  - DAF-07.04.02.01 Software-only licences are observed at single-digit basis points with an apparent six-figure floor (fact; medium)
+  - DAF-07.04.01.03 Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m (fact; medium-high)
+  - DAF-07.04.02.01 Software-only licences are observed at single-digit basis points; the apparent price floor rests on few observations (estimate; medium)
   - DAF-07.04.02.02 Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums (fact; medium)
   - DAF-07.04.03.01 One workplace platform takes over $50m a year from its pass-through charity (fact; medium-high)
   - DAF-07.04.03.02 Processor take is a far higher share of grants than sponsor-side administration cost (estimate; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.05](../../report/outline/parts/DAF-03.md#DAF-03.05)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-033 Observed prices for administration and software (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-07.05"></a>
 
 ## DAF-07.05 — Scale economics
-- **Wave:** 5 · **Expected length:** 2,000 words · **Status:** requires upstream chapters
+- **Wave:** 5 · **Expected length:** 2,000 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Explain why scale matters, using models only as labelled illustration.
 - **Scope:** DAF-07.05.01 The unit mismatch; DAF-07.05.02 Fixed obligations and minimum scale; DAF-07.05.03 What automation changes
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.05`.
+  - R-COM-007 [research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md](../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md) (8 trace rows)
+  - R-CDP-011 [research/competitive-displacement/10-zero-touch-administration-economics.md](../../research/competitive-displacement/10-zero-touch-administration-economics.md) (7 trace rows)
+  - R-CDP-010 [research/competitive-displacement/09-event-level-operating-model.md](../../research/competitive-displacement/09-event-level-operating-model.md) (6 trace rows)
+  - R-ZBE-011 [research/zero-based-operational-economics/10-workload-and-capacity-model.md](../../research/zero-based-operational-economics/10-workload-and-capacity-model.md) (6 trace rows)
+  - R-COM-051 [research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md](../../research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md) (5 trace rows)
+  - R-COM-019 [research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md](../../research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md) (5 trace rows)
+  - R-AIN-045 [research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md](../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md) (5 trace rows)
+  - R-COM-012 [research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md](../../research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md) (5 trace rows)
+  - R-CAC-098 [research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md](../../research/competitive-advantage-creation/zero-based-economics/05-staffing-derivation.md) (4 trace rows)
+  - R-ZBE-001 [research/zero-based-operational-economics/00-executive-findings.md](../../research/zero-based-operational-economics/00-executive-findings.md) (4 trace rows)
+  - R-CAC-095 [research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md](../../research/competitive-advantage-creation/zero-based-economics/02-minimum-operating-configuration.md) (4 trace rows)
+  - R-COM-021 [research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md](../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md) (4 trace rows)
+- **Approved evidence:** 217 trace rows over 111 documents (6 high, 6 medium-high, 59 medium, 65 low-medium, 81 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-07.05`.
 - **Principal arguments:**
   - DAF-07.05.01.01 The industry prices on assets and incurs cost on accounts and grants (inference; medium)
   - DAF-07.05.01.02 Sponsors averaging under $10,000 per account hold most accounts and almost no assets (fact; medium)
   - DAF-07.05.01.03 At the industry's mean balance no administration mode is comfortable on basis-point pricing (inference; medium)
-  - DAF-07.05.02.01 Legal and assurance obligations and indivisible dual control, not software, set the floor (inference; low)
-  - DAF-07.05.02.02 Modelled break-even for a staffed servicer at 20 basis points is of the order of $1.5bn to $2.5bn of assets (estimate; low)
+  - DAF-07.05.02.01 Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor (inference; low)
+  - DAF-07.05.02.02 Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn (estimate; low)
   - DAF-07.05.03.01 Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving (estimate; low)
   - DAF-07.05.03.02 Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin (inference; low)
   - DAF-07.05.03.03 The research finds no order-of-magnitude advantage over a well-run incumbent (observation; low)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-07.05.03.04 Licensing a platform transfers work to the sponsor rather than removing it (estimate; low)
+- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved)
 - **Dependencies:** [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03), [DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-034 Accounts against assets by average balance (ready); EXH-035 Modelled break-even by price (labelled model) (ready-with-caveats)
 - **Acceptance criteria:**
   - Modelled figures appear only with scenario, price assumption and the statement that no input is measured
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
@@ -1333,20 +1816,31 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates; [GAP-020](research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
 - **Review requirements:** financial/economic analyst; skeptical external reader
 
 <a id="DAF-08.01"></a>
 
 ## DAF-08.01 — The federal framework
-- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** requires upstream chapters
+- **Wave:** 2 · **Expected length:** 2,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe federal law and pending rules.
 - **Scope:** DAF-08.01.01 Statute and guidance; DAF-08.01.02 The 2023 proposed regulations; DAF-08.01.03 2026 tax-law changes; DAF-08.01.04 Public support and earmarking
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.01`.
+  - R-MIS-161 [research/mission-2026-11-14/industry-incentives-structural-analysis.md](../../research/mission-2026-11-14/industry-incentives-structural-analysis.md) (6 trace rows)
+  - R-MIS-044 [research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md](../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md) (5 trace rows)
+  - R-MIS-104 [research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md](../../research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md) (4 trace rows)
+  - R-MIS-277 [research/mission-2026-11-14/validation-wave33b-report.md](../../research/mission-2026-11-14/validation-wave33b-report.md) (4 trace rows)
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (3 trace rows)
+  - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (3 trace rows)
+  - R-MIS-014 [research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md](../../research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md) (3 trace rows)
+  - R-MIS-119 [research/mission-2026-11-14/direction-policy-lobbying-obbba.md](../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md) (3 trace rows)
+  - R-ROOT-038 [research/donor-tax-personas-2026.md](../../research/donor-tax-personas-2026.md) (3 trace rows)
+  - R-MIS-033 [research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md](../../research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md) (3 trace rows)
+  - R-MIS-312 [research/mission-2026-11-14/validation-wave45b-report.md](../../research/mission-2026-11-14/validation-wave45b-report.md) (3 trace rows)
+  - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (2 trace rows)
+- **Approved evidence:** 90 trace rows over 53 documents (41 high, 31 medium-high, 17 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.01`.
 - **Principal arguments:**
   - DAF-08.01.01.01 Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement (fact; high)
   - DAF-08.01.01.02 Reliance procedures for charity status were revised, with a transition ending in January 2027 (fact; high)
@@ -1363,7 +1857,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-016](research-gaps.md#GAP-016) (significant) Open legal questions without counsel's opinion; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked
 - **Review requirements:** regulatory/risk; research editor
 
 <a id="DAF-08.02"></a>
@@ -1375,8 +1869,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.02](../../report/outline/parts/DAF-08.md#DAF-08.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.02`.
+  - R-MIS-136 [research/mission-2026-11-14/g0403-0104-m-detection-ofac.md](../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md) (7 trace rows)
+  - R-MIS-294 [research/mission-2026-11-14/validation-wave39b-report.md](../../research/mission-2026-11-14/validation-wave39b-report.md) (5 trace rows)
+  - R-AIN-061 [research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md) (3 trace rows)
+  - R-MIS-075 [research/mission-2026-11-14/b49-05-sponsor-governance-quality.md](../../research/mission-2026-11-14/b49-05-sponsor-governance-quality.md) (1 trace rows)
+  - R-MIS-260 [research/mission-2026-11-14/validation-wave22-report.md](../../research/mission-2026-11-14/validation-wave22-report.md) (1 trace rows)
+  - R-MIS-319 [research/mission-2026-11-14/validation-wave49a-report.md](../../research/mission-2026-11-14/validation-wave49a-report.md) (1 trace rows)
+  - R-TEV-009 [research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md](../../research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md) (1 trace rows)
+  - R-TEV-016 [research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-compliance-evidence.md](../../research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-compliance-evidence.md) (1 trace rows)
+  - R-ZBE-007 [research/zero-based-operational-economics/06-human-control-obligations.md](../../research/zero-based-operational-economics/06-human-control-obligations.md) (1 trace rows)
+  - R-AIN-060 [research/ai-native-daf-enterprise/charity-vetting-ai/README.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md) (1 trace rows)
+  - R-CDP-015 [research/competitive-displacement/14-alternative-enterprise-models.md](../../research/competitive-displacement/14-alternative-enterprise-models.md) (1 trace rows)
+  - R-MIS-138 [research/mission-2026-11-14/g0403-04-escaped-error-cost.md](../../research/mission-2026-11-14/g0403-04-escaped-error-cost.md) (1 trace rows)
+- **Approved evidence:** 24 trace rows over 12 documents (11 high, 7 medium-high, 4 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.02`.
 - **Principal arguments:**
   - DAF-08.02.01.01 Examination coverage of exempt returns is a fraction of 1% a year (fact; high)
   - DAF-08.02.01.02 A handful of returns a year report sponsor-level excise tax, in small amounts (fact; high)
@@ -1385,7 +1890,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-08.02.02.02 The exposure is a low-probability, high-severity tail (inference; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-036 Enforcement intensity (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -1404,26 +1909,39 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.03](../../report/outline/parts/DAF-08.md#DAF-08.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.03`.
+  - R-MIS-128 [research/mission-2026-11-14/direction-state-daf-law-tracker.md](../../research/mission-2026-11-14/direction-state-daf-law-tracker.md) (9 trace rows)
+  - R-MIS-264 [research/mission-2026-11-14/validation-wave25a-report.md](../../research/mission-2026-11-14/validation-wave25a-report.md) (4 trace rows)
+  - R-MIS-275 [research/mission-2026-11-14/validation-wave32b-report.md](../../research/mission-2026-11-14/validation-wave32b-report.md) (4 trace rows)
+  - R-MIS-188 [research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md](../../research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md) (4 trace rows)
+  - R-MIS-159 [research/mission-2026-11-14/gap19-state-law-50-state-check.md](../../research/mission-2026-11-14/gap19-state-law-50-state-check.md) (3 trace rows)
+  - R-MIS-077 [research/mission-2026-11-14/b50-02-state-registration.md](../../research/mission-2026-11-14/b50-02-state-registration.md) (3 trace rows)
+  - R-MIS-191 [research/mission-2026-11-14/queue-batch30-legal-circulars.md](../../research/mission-2026-11-14/queue-batch30-legal-circulars.md) (3 trace rows)
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (3 trace rows)
+  - R-MIS-201 [research/mission-2026-11-14/queue-batch34-escheat-terms.md](../../research/mission-2026-11-14/queue-batch34-escheat-terms.md) (3 trace rows)
+  - R-MIS-322 [research/mission-2026-11-14/validation-wave50a-report.md](../../research/mission-2026-11-14/validation-wave50a-report.md) (2 trace rows)
+  - R-MIS-253 [research/mission-2026-11-14/validation-wave15-report.md](../../research/mission-2026-11-14/validation-wave15-report.md) (2 trace rows)
+  - R-CAC-042 [research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md) (2 trace rows)
+- **Approved evidence:** 60 trace rows over 29 documents (19 high, 10 medium-high, 27 medium, 3 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.03`.
 - **Principal arguments:**
-  - DAF-08.03.01.01 No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists (fact; medium-high)
+  - DAF-08.03.01.01 No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists (fact; medium-high)
   - DAF-08.03.01.02 A reported state DAF reporting law and form do not exist (fact; medium-high)
+  - DAF-08.03.01.03 States touch DAFs through tax credits and disclosure rather than mandates (observation; medium-high)
   - DAF-08.03.02.01 Two states regulate a sponsor as a platform if it lists charities to non-account-holders (fact; medium)
   - DAF-08.03.02.02 State platform and disclosure law is the nearer regulatory exposure for new products (inference; medium)
+  - DAF-08.03.02.03 State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others (observation; medium)
   - DAF-08.03.03.01 No enforcement history on escheat of grant cheques was found (fact; medium)
   - DAF-08.03.03.02 The 90-day void matches a model-statute defence but is not a legal requirement (observation; medium)
   - DAF-08.03.04.01 Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists (hypothesis; low)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-037 State instruments affecting DAFs (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-016](research-gaps.md#GAP-016) (significant) Open legal questions without counsel's opinion; [GAP-025](research-gaps.md#GAP-025) (desirable) Docket letters and one state unchecked
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-08.04"></a>
@@ -1435,14 +1953,27 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.04](../../report/outline/parts/DAF-08.md#DAF-08.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.04`.
+  - R-MIS-076 [research/mission-2026-11-14/b50-01-daf-litigation.md](../../research/mission-2026-11-14/b50-01-daf-litigation.md) (6 trace rows)
+  - R-MIS-095 [research/mission-2026-11-14/daf-user-complaints-deep-research.md](../../research/mission-2026-11-14/daf-user-complaints-deep-research.md) (3 trace rows)
+  - R-MIS-322 [research/mission-2026-11-14/validation-wave50a-report.md](../../research/mission-2026-11-14/validation-wave50a-report.md) (3 trace rows)
+  - R-MIS-188 [research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md](../../research/mission-2026-11-14/queue-batch29-regulation-litigation-crypto.md) (2 trace rows)
+  - R-MIS-073 [research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md](../../research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md) (2 trace rows)
+  - R-MIS-319 [research/mission-2026-11-14/validation-wave49a-report.md](../../research/mission-2026-11-14/validation-wave49a-report.md) (2 trace rows)
+  - R-MIS-235 [research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md](../../research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md) (2 trace rows)
+  - R-MIS-002 [research/mission-2026-11-14/FINAL-STATUS.md](../../research/mission-2026-11-14/FINAL-STATUS.md) (1 trace rows)
+  - R-MIS-162 [research/mission-2026-11-14/monitoring-sweep-2026-11-19.md](../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md) (1 trace rows)
+  - R-MIS-252 [research/mission-2026-11-14/validation-wave14-report.md](../../research/mission-2026-11-14/validation-wave14-report.md) (1 trace rows)
+  - R-MIS-191 [research/mission-2026-11-14/queue-batch30-legal-circulars.md](../../research/mission-2026-11-14/queue-batch30-legal-circulars.md) (1 trace rows)
+  - R-CAD-023 [research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md](../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md) (1 trace rows)
+- **Approved evidence:** 37 trace rows over 24 documents (15 high, 13 medium-high, 9 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.04`.
 - **Principal arguments:**
   - DAF-08.04.01.01 No donor has won a post-2021 suit against a sponsor (fact; medium-high)
   - DAF-08.04.01.02 The leading fee case is limited to disclosed, agreed fees (fact; medium-high)
   - DAF-08.04.01.03 One donor-standing case was pending at the research date (fact; medium-high)
-  - DAF-08.04.02.01 Terms examined give no data ownership, export right or transfer right (fact; medium)
+  - DAF-08.04.02.01 Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export (fact; medium)
   - DAF-08.04.02.02 Loss from unauthorised access is placed on the donor (fact; medium)
+  - DAF-08.04.02.03 Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period (fact; medium)
+  - DAF-08.04.02.04 Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** none
@@ -1452,7 +1983,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-017](research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-08.05"></a>
@@ -1464,18 +1995,31 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.05](../../report/outline/parts/DAF-08.md#DAF-08.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.05`.
+  - R-ROOT-074 [research/sponsor-governance-and-fee-transparency-2026-11-11.md](../../research/sponsor-governance-and-fee-transparency-2026-11-11.md) (4 trace rows)
+  - R-MIS-075 [research/mission-2026-11-14/b49-05-sponsor-governance-quality.md](../../research/mission-2026-11-14/b49-05-sponsor-governance-quality.md) (3 trace rows)
+  - R-ROOT-061 [research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md](../../research/rcf-ren-governance-related-party-controls-institutional-comparison-2026-11-12.md) (3 trace rows)
+  - R-MIS-042 [research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md](../../research/mission-2026-11-14/b40n14-b38c-dechomai-dafpay.md) (2 trace rows)
+  - R-MIS-223 [research/mission-2026-11-14/queue-give-interactive-displacement.md](../../research/mission-2026-11-14/queue-give-interactive-displacement.md) (2 trace rows)
+  - R-MIS-041 [research/mission-2026-11-14/b40n14-03-b38c-03-noncash-vendors-dpn.md](../../research/mission-2026-11-14/b40n14-03-b38c-03-noncash-vendors-dpn.md) (2 trace rows)
+  - R-MIS-257 [research/mission-2026-11-14/validation-wave19-report.md](../../research/mission-2026-11-14/validation-wave19-report.md) (2 trace rows)
+  - R-MIS-258 [research/mission-2026-11-14/validation-wave20-report.md](../../research/mission-2026-11-14/validation-wave20-report.md) (2 trace rows)
+  - R-MIS-206 [research/mission-2026-11-14/queue-batch35-panel-screens.md](../../research/mission-2026-11-14/queue-batch35-panel-screens.md) (2 trace rows)
+  - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (1 trace rows)
+  - R-MIS-126 [research/mission-2026-11-14/direction-sponsor-financial-resilience.md](../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md) (1 trace rows)
+  - R-MIS-131 [research/mission-2026-11-14/firms-interested-in-daf-organizations.md](../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md) (1 trace rows)
+- **Approved evidence:** 55 trace rows over 42 documents (32 high, 9 medium-high, 12 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.05`.
 - **Principal arguments:**
   - DAF-08.05.01.01 Affiliated sponsors rely on affiliates for staff, systems and distribution (fact; medium)
   - DAF-08.05.01.02 Related-party disclosures are inconsistent across returns of the same group (observation; medium)
+  - DAF-08.05.01.03 Self-reported governance answers on returns do not discriminate among large sponsors (observation; medium)
   - DAF-08.05.02.01 A sponsor owns a platform that serves competing sponsors (fact; medium-high)
-  - DAF-08.05.02.02 Platform owners control the charities that hold their users' accounts (fact; medium-high)
+  - DAF-08.05.02.02 Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships (fact; medium-high)
+  - DAF-08.05.02.03 A charity prepaying for vendor-owned technology raises a private-benefit question (observation; medium-high)
   - DAF-08.05.03.01 A sponsor failed the public-support test and moved over a billion dollars to other sponsors (fact; medium-high)
   - DAF-08.05.03.02 A screen finds few other candidates (observation; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.06](../../report/outline/parts/DAF-03.md#DAF-03.06)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-042 Who owns the platforms (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -1488,22 +2032,34 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-08.06"></a>
 
 ## DAF-08.06 — The policy debate
-- **Wave:** 3 · **Expected length:** 1,700 words · **Status:** requires upstream chapters
+- **Wave:** 3 · **Expected length:** 1,700 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe reform proposals and the evidence around them.
 - **Scope:** DAF-08.06.01 Payout and transparency proposals; DAF-08.06.02 Public opinion and academic evidence; DAF-08.06.03 Lobbying and influence
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.06](../../report/outline/parts/DAF-08.md#DAF-08.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.06`.
+  - R-MIS-016 [research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md](../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md) (8 trace rows)
+  - R-MIS-015 [research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md](../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md) (8 trace rows)
+  - R-MIS-120 [research/mission-2026-11-14/direction-public-opinion-dafs.md](../../research/mission-2026-11-14/direction-public-opinion-dafs.md) (7 trace rows)
+  - R-MIS-017 [research/mission-2026-11-14/b39n3-canada-australia.md](../../research/mission-2026-11-14/b39n3-canada-australia.md) (6 trace rows)
+  - R-MIS-308 [research/mission-2026-11-14/validation-wave43c-report.md](../../research/mission-2026-11-14/validation-wave43c-report.md) (5 trace rows)
+  - R-MIS-109 [research/mission-2026-11-14/direction-international-comparison.md](../../research/mission-2026-11-14/direction-international-comparison.md) (4 trace rows)
+  - R-MIS-290 [research/mission-2026-11-14/validation-wave38a-report.md](../../research/mission-2026-11-14/validation-wave38a-report.md) (4 trace rows)
+  - R-MIS-119 [research/mission-2026-11-14/direction-policy-lobbying-obbba.md](../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md) (4 trace rows)
+  - R-MIS-262 [research/mission-2026-11-14/validation-wave24a-report.md](../../research/mission-2026-11-14/validation-wave24a-report.md) (3 trace rows)
+  - R-MIS-288 [research/mission-2026-11-14/validation-wave37b-report.md](../../research/mission-2026-11-14/validation-wave37b-report.md) (3 trace rows)
+  - R-MIS-012 [research/mission-2026-11-14/b3946-02-canada-carry-forward.md](../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md) (2 trace rows)
+  - R-MIS-013 [research/mission-2026-11-14/b3946-canada-followups.md](../../research/mission-2026-11-14/b3946-canada-followups.md) (2 trace rows)
+- **Approved evidence:** 84 trace rows over 34 documents (20 high, 37 medium-high, 25 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.06`.
 - **Principal arguments:**
-  - DAF-08.06.01.01 Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not (fact; medium)
+  - DAF-08.06.01.01 Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none (fact; medium)
   - DAF-08.06.01.02 Organised opposition dominates the comment record (observation; medium)
+  - DAF-08.06.01.03 In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level (fact; medium)
   - DAF-08.06.02.01 Advocate-run polls show majority support for a payout rule; the one probability survey points the other way (industry-claim; medium)
   - DAF-08.06.02.02 No causal evidence on crowd-out exists, and there is no academic work on the vendor layer (fact; medium)
-  - DAF-08.06.03.01 Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential (observation; medium)
+  - DAF-08.06.03.01 Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented (observation; medium)
   - DAF-08.06.03.02 Reform risk is latent and event-driven (inference; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-019](../evidence/contradictory-evidence.md#CON-019) Public support for a payout rule (disclosed)
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1512,7 +2068,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-006](research-gaps.md#GAP-006) (critical) Personal names remain in datasets and research notes proposed for exhibits; [GAP-028](research-gaps.md#GAP-028) (optional) International comparators covered briefly
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-08.07"></a>
@@ -1524,8 +2080,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-08.07](../../report/outline/parts/DAF-08.md#DAF-08.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.07`.
+  - R-MIS-015 [research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md](../../research/mission-2026-11-14/b39n1-03-b39n2-02-lobbying-and-breaches.md) (3 trace rows)
+  - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (2 trace rows)
+  - R-MIS-095 [research/mission-2026-11-14/daf-user-complaints-deep-research.md](../../research/mission-2026-11-14/daf-user-complaints-deep-research.md) (2 trace rows)
+  - R-MIS-130 [research/mission-2026-11-14/failed-daf-startups-deep-research.md](../../research/mission-2026-11-14/failed-daf-startups-deep-research.md) (2 trace rows)
+  - R-MIS-233 [research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md](../../research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md) (2 trace rows)
+  - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (2 trace rows)
+  - R-MIS-074 [research/mission-2026-11-14/b49-04-fraud-diversion-controls.md](../../research/mission-2026-11-14/b49-04-fraud-diversion-controls.md) (1 trace rows)
+  - R-MIS-210 [research/mission-2026-11-14/queue-batch37-controls-education.md](../../research/mission-2026-11-14/queue-batch37-controls-education.md) (1 trace rows)
+  - R-MIS-244 [research/mission-2026-11-14/sponsor-mortality-analysis.md](../../research/mission-2026-11-14/sponsor-mortality-analysis.md) (1 trace rows)
+  - R-TEV-014 [research/theoretical-enterprise-validation/12-failure-analysis/failure-analysis.md](../../research/theoretical-enterprise-validation/12-failure-analysis/failure-analysis.md) (1 trace rows)
+  - R-TEV-018 [research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md](../../research/theoretical-enterprise-validation/13-adversarial-reviews/raw/review-ux-redteam.md) (1 trace rows)
+  - R-AIN-037 [research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md](../../research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md) (1 trace rows)
+- **Approved evidence:** 42 trace rows over 35 documents (7 high, 12 medium-high, 21 medium, 2 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-08.07`.
 - **Principal arguments:**
   - DAF-08.07.01.01 Materialised losses are payee-detail fraud and intermediary failure, not eligibility error (observation; medium)
   - DAF-08.07.02.01 Concentration risk is under-measured because the largest dependencies are invisible in filings (inference; medium)
@@ -1547,20 +2114,32 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-09.01"></a>
 
 ## DAF-09.01 — Donors
-- **Wave:** 2 · **Expected length:** 1,500 words · **Status:** requires upstream chapters
+- **Wave:** 2 · **Expected length:** 1,500 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Report what is known about donors.
 - **Scope:** DAF-09.01.01 Who holds DAFs; DAF-09.01.02 How donors behave; DAF-09.01.03 What donors are offered
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.01](../../report/outline/parts/DAF-09.md#DAF-09.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.01`.
+  - R-MIS-102 [research/mission-2026-11-14/direction-donor-behaviour-crises.md](../../research/mission-2026-11-14/direction-donor-behaviour-crises.md) (5 trace rows)
+  - R-MIS-073 [research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md](../../research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md) (4 trace rows)
+  - R-MIS-022 [research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md](../../research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md) (4 trace rows)
+  - R-MIS-043 [research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md](../../research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md) (4 trace rows)
+  - R-MIS-044 [research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md](../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md) (4 trace rows)
+  - R-MIS-103 [research/mission-2026-11-14/direction-donor-feature-census.md](../../research/mission-2026-11-14/direction-donor-feature-census.md) (4 trace rows)
+  - R-MIS-263 [research/mission-2026-11-14/validation-wave24b-report.md](../../research/mission-2026-11-14/validation-wave24b-report.md) (3 trace rows)
+  - R-MIS-096 [research/mission-2026-11-14/direction-academic-literature.md](../../research/mission-2026-11-14/direction-academic-literature.md) (3 trace rows)
+  - R-MIS-048 [research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md](../../research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md) (3 trace rows)
+  - R-ROOT-030 [research/daf-market-demand-and-evidence-gaps-2026-11-11.md](../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md) (2 trace rows)
+  - R-MIS-287 [research/mission-2026-11-14/validation-wave37a-report.md](../../research/mission-2026-11-14/validation-wave37a-report.md) (2 trace rows)
+  - R-ROOT-019 [research/clarity-report-assumption-audit-2026-11-11.md](../../research/clarity-report-assumption-audit-2026-11-11.md) (2 trace rows)
+- **Approved evidence:** 57 trace rows over 29 documents (11 high, 14 medium-high, 29 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.01`.
 - **Principal arguments:**
   - DAF-09.01.01.01 Sponsors do not publish donor demographics (fact; low)
   - DAF-09.01.01.02 Survey evidence is from convenience samples, some sponsor-funded (industry-claim; low)
   - DAF-09.01.02.01 The median account pays out about 9% over three years, far below the aggregate rate (fact; medium)
   - DAF-09.01.02.02 Much of the gap between median account and aggregate payout is unexplained (estimate; medium)
   - DAF-09.01.03.01 Feature availability varies and over half the comparison cells could not be assessed publicly (observation; low-medium)
+  - DAF-09.01.03.02 Sponsors' tax pages and calculators contain errors and lag 2026 law (observation; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05)
 - **Required exhibits:** none
@@ -1570,7 +2149,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-011](research-gaps.md#GAP-011) (significant) Donor behaviour and demographics lack probability-sample evidence; [GAP-026](research-gaps.md#GAP-026) (desirable) Donor-feature matrix more than half unassessed
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-09.02"></a>
@@ -1582,26 +2161,39 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.02](../../report/outline/parts/DAF-09.md#DAF-09.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.02`.
+  - R-MIS-152 [research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md](../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md) (5 trace rows)
+  - R-COM-043 [research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md](../../research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md) (4 trace rows)
+  - R-ROOT-035 [research/daf-wealth-management-relationship-continuity-study-2026-11-11.md](../../research/daf-wealth-management-relationship-continuity-study-2026-11-11.md) (4 trace rows)
+  - R-ROOT-006 [research/batch-1a-relationship-retention-fee-waterfall-2026-11-12.md](../../research/batch-1a-relationship-retention-fee-waterfall-2026-11-12.md) (3 trace rows)
+  - R-MIS-201 [research/mission-2026-11-14/queue-batch34-escheat-terms.md](../../research/mission-2026-11-14/queue-batch34-escheat-terms.md) (3 trace rows)
+  - R-MIS-007 [research/mission-2026-11-14/analyst-and-education-landscape.md](../../research/mission-2026-11-14/analyst-and-education-landscape.md) (3 trace rows)
+  - R-ROOT-018 [research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md](../../research/charityvest-foundation-source-tiaa-financial-bridge-2026-11-11.md) (2 trace rows)
+  - R-MIS-131 [research/mission-2026-11-14/firms-interested-in-daf-organizations.md](../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md) (2 trace rows)
+  - R-MIS-192 [research/mission-2026-11-14/queue-batch31-fees-costs.md](../../research/mission-2026-11-14/queue-batch31-fees-costs.md) (2 trace rows)
+  - R-ROOT-054 [research/oneascent-onegive-charityvest-disclosed-incentives-2026-11-11.md](../../research/oneascent-onegive-charityvest-disclosed-incentives-2026-11-11.md) (2 trace rows)
+  - R-MIS-143 [research/mission-2026-11-14/g0702-b4531-national-990-reads.md](../../research/mission-2026-11-14/g0702-b4531-national-990-reads.md) (2 trace rows)
+  - R-COM-029 [research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md](../../research/commercial-opportunity/clarity-edf-analysis/assumption-tests.md) (2 trace rows)
+- **Approved evidence:** 73 trace rows over 48 documents (16 high, 22 medium-high, 30 medium, 2 low-medium, 3 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.02`.
 - **Principal arguments:**
   - DAF-09.02.01.01 Policies on adviser pay from charitable assets range from nothing to 200 basis points (fact; medium-high)
   - DAF-09.02.01.02 Sponsors pay wealth firms directly, in the millions of dollars (fact; medium-high)
   - DAF-09.02.01.03 Advisers are becoming the investment layer of the largest sponsor while running competing programmes (inference; medium-high)
   - DAF-09.02.02.01 Wealth firms offer DAFs through captive sponsors or white-label programmes (observation; medium)
   - DAF-09.02.02.02 One large firm's private sponsor is opaque in public data (fact; medium)
+  - DAF-09.02.02.03 Banks act as paid managers and custodians for other sponsors (observation; medium)
   - DAF-09.02.03.01 Evidence that DAFs improve retention is stated preference only (industry-claim; low)
   - DAF-09.02.03.02 The industry adviser survey is a sponsor-funded convenience sample (industry-claim; low)
+  - DAF-09.02.03.03 Adviser curricula omit payout, fees and portability (observation; low)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.03](../../report/outline/parts/DAF-04.md#DAF-04.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-038 Adviser-managed share of the largest sponsor's investments (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-011](research-gaps.md#GAP-011) (significant) Donor behaviour and demographics lack probability-sample evidence
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-09.03"></a>
@@ -1613,13 +2205,24 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.03](../../report/outline/parts/DAF-09.md#DAF-09.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.03`.
+  - R-MIS-098 [research/mission-2026-11-14/direction-cf-consolidation-fees.md](../../research/mission-2026-11-14/direction-cf-consolidation-fees.md) (3 trace rows)
+  - R-MIS-064 [research/mission-2026-11-14/b4501-04-tail-fee-pool-revision.md](../../research/mission-2026-11-14/b4501-04-tail-fee-pool-revision.md) (2 trace rows)
+  - R-MIS-070 [research/mission-2026-11-14/b45n33-long-tail-operating-cost.md](../../research/mission-2026-11-14/b45n33-long-tail-operating-cost.md) (2 trace rows)
+  - R-MIS-083 [research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md](../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md) (2 trace rows)
+  - R-MIS-318 [research/mission-2026-11-14/validation-wave48b-report.md](../../research/mission-2026-11-14/validation-wave48b-report.md) (2 trace rows)
+  - R-MIS-068 [research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md](../../research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md) (2 trace rows)
+  - R-MIS-069 [research/mission-2026-11-14/b45n33-02-01-tail-cf-fund-counts.md](../../research/mission-2026-11-14/b45n33-02-01-tail-cf-fund-counts.md) (2 trace rows)
+  - R-MIS-160 [research/mission-2026-11-14/gap1915-b4011-filing-frames.md](../../research/mission-2026-11-14/gap1915-b4011-filing-frames.md) (2 trace rows)
+  - R-MIS-057 [research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md](../../research/mission-2026-11-14/b4427b-0405-realised-tail-fees-all.md) (1 trace rows)
+  - R-MIS-067 [research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md](../../research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md) (1 trace rows)
+  - R-MIS-281 [research/mission-2026-11-14/validation-wave35a-report.md](../../research/mission-2026-11-14/validation-wave35a-report.md) (1 trace rows)
+  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (1 trace rows)
+- **Approved evidence:** 31 trace rows over 22 documents (5 high, 8 medium-high, 13 medium, 5 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.03`.
 - **Principal arguments:**
   - DAF-09.03.01.01 At the tail, cost of DAF administration exceeds realised DAF fees (estimate; medium)
   - DAF-09.03.01.02 DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead (observation; medium)
-  - DAF-09.03.02.01 Two dozen small community foundations filed exit returns in the period (fact; medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+  - DAF-09.03.02.01 Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel (fact; medium)
+- **Contradictory evidence:** [CON-013](../evidence/contradictory-evidence.md#CON-013) Cost of DAF administration at tail community foundations (open)
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03), [DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1628,7 +2231,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-019](research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-09.04"></a>
@@ -1640,10 +2243,21 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.04](../../report/outline/parts/DAF-09.md#DAF-09.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.04`.
+  - R-MIS-027 [research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md](../../research/mission-2026-11-14/b4026-06-01-faith-sponsors-outside-top50.md) (2 trace rows)
+  - R-MIS-198 [research/mission-2026-11-14/queue-batch33-market-structure.md](../../research/mission-2026-11-14/queue-batch33-market-structure.md) (2 trace rows)
+  - R-MIS-078 [research/mission-2026-11-14/b50-03-institutional-daf-programs.md](../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md) (1 trace rows)
+  - R-MIS-307 [research/mission-2026-11-14/validation-wave43b-report.md](../../research/mission-2026-11-14/validation-wave43b-report.md) (1 trace rows)
+  - R-MIS-028 [research/mission-2026-11-14/b4026-06-church-daf-recipients.md](../../research/mission-2026-11-14/b4026-06-church-daf-recipients.md) (1 trace rows)
+  - R-MIS-029 [research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md](../../research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md) (1 trace rows)
+  - R-MIS-166 [research/mission-2026-11-14/private-equity-daf-ecosystem-map.md](../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md) (1 trace rows)
+  - R-MIS-175 [research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md](../../research/mission-2026-11-14/quadrant-v11-blind-and-calibration.md) (1 trace rows)
+  - R-MIS-204 [research/mission-2026-11-14/queue-batch35-access-owners-faith.md](../../research/mission-2026-11-14/queue-batch35-access-owners-faith.md) (1 trace rows)
+  - R-MIS-223 [research/mission-2026-11-14/queue-give-interactive-displacement.md](../../research/mission-2026-11-14/queue-give-interactive-displacement.md) (1 trace rows)
+  - R-MIS-226 [research/mission-2026-11-14/queue-ledgers-behind-portals.md](../../research/mission-2026-11-14/queue-ledgers-behind-portals.md) (1 trace rows)
+  - R-MIS-256 [research/mission-2026-11-14/validation-wave18-report.md](../../research/mission-2026-11-14/validation-wave18-report.md) (1 trace rows)
+- **Approved evidence:** 17 trace rows over 15 documents (5 high, 6 medium-high, 6 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.04`.
 - **Principal arguments:**
-  - DAF-09.04.01.01 Faith-based sponsors cluster on particular platforms and include a platform owner (observation; medium)
+  - DAF-09.04.01.01 Faith-based sponsors are spread across several platforms; one owns a platform that serves others (observation; medium)
   - DAF-09.04.01.02 Some executives are reported by two related filers (fact; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.03](../../report/outline/parts/DAF-03.md#DAF-03.03)
@@ -1666,11 +2280,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.05](../../report/outline/parts/DAF-09.md#DAF-09.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.05`.
+  - R-MIS-046 [research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md](../../research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md) (7 trace rows)
+  - R-MIS-100 [research/mission-2026-11-14/direction-corporate-dafs.md](../../research/mission-2026-11-14/direction-corporate-dafs.md) (5 trace rows)
+  - R-MIS-072 [research/mission-2026-11-14/b49-02-matching-gifts-dafs.md](../../research/mission-2026-11-14/b49-02-matching-gifts-dafs.md) (5 trace rows)
+  - R-MIS-145 [research/mission-2026-11-14/g1913-processor-disbursement-rules.md](../../research/mission-2026-11-14/g1913-processor-disbursement-rules.md) (3 trace rows)
+  - R-MIS-020 [research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md](../../research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md) (2 trace rows)
+  - R-MIS-198 [research/mission-2026-11-14/queue-batch33-market-structure.md](../../research/mission-2026-11-14/queue-batch33-market-structure.md) (2 trace rows)
+  - R-MIS-284 [research/mission-2026-11-14/validation-wave36a-report.md](../../research/mission-2026-11-14/validation-wave36a-report.md) (2 trace rows)
+  - R-MIS-047 [research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md](../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md) (1 trace rows)
+  - R-FIS-003 [research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md](../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md) (1 trace rows)
+  - R-MIS-029 [research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md](../../research/mission-2026-11-14/b4026-0601-01-p0503-ojc-groundswell.md) (1 trace rows)
+  - R-MIS-040 [research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md](../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md) (1 trace rows)
+  - R-MIS-222 [research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md](../../research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md) (1 trace rows)
+- **Approved evidence:** 45 trace rows over 26 documents (15 high, 11 medium-high, 12 medium, 4 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.05`.
 - **Principal arguments:**
   - DAF-09.05.01.01 Workplace giving runs through pass-through charities controlled by platform owners (fact; medium)
   - DAF-09.05.01.02 Matching policies treat DAF gifts inconsistently (observation; medium)
+  - DAF-09.05.01.03 Corporate-advised funds are a small, share-funded niche distinct from workplace processors (fact; medium)
   - DAF-09.05.02.01 Thresholds, batching and redirection are written policy (fact; medium)
   - DAF-09.05.02.02 A widely quoted decline-rate improvement measures match requests, not charity vetting (industry-claim; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
@@ -1688,19 +2314,32 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-09.06"></a>
 
 ## DAF-09.06 — Institutions as buyers
-- **Wave:** 4 · **Expected length:** 900 words · **Status:** requires upstream chapters
+- **Wave:** 4 · **Expected length:** 900 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Describe how institutions buy DAF services and what is unknown about demand.
 - **Scope:** DAF-09.06.01 Who decides; DAF-09.06.02 Unserved institutions
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.06](../../report/outline/parts/DAF-09.md#DAF-09.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.06`.
+  - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (5 trace rows)
+  - R-CDP-032 [research/competitive-displacement/data/evidence/trackF-notes.md](../../research/competitive-displacement/data/evidence/trackF-notes.md) (3 trace rows)
+  - R-COM-027 [research/commercial-opportunity/buyer-segments/segment-analysis.md](../../research/commercial-opportunity/buyer-segments/segment-analysis.md) (2 trace rows)
+  - R-COM-034 [research/commercial-opportunity/evidence/phase0-repository-inventory.md](../../research/commercial-opportunity/evidence/phase0-repository-inventory.md) (2 trace rows)
+  - R-MIS-323 [research/mission-2026-11-14/validation-wave50b-report.md](../../research/mission-2026-11-14/validation-wave50b-report.md) (2 trace rows)
+  - R-MIS-078 [research/mission-2026-11-14/b50-03-institutional-daf-programs.md](../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md) (2 trace rows)
+  - R-CAC-035 [research/competitive-advantage-creation/data/evidence/adversarial/REV1-skeptical-institutional-buyer.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-skeptical-institutional-buyer.md) (2 trace rows)
+  - R-CDP-008 [research/competitive-displacement/07-institutional-switching-incentives.md](../../research/competitive-displacement/07-institutional-switching-incentives.md) (1 trace rows)
+  - R-CAD-002 [research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md](../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md) (1 trace rows)
+  - R-COM-060 [research/commercial-opportunity/servicing-economics/research-ledger.md](../../research/commercial-opportunity/servicing-economics/research-ledger.md) (1 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (1 trace rows)
+  - R-CAC-029 [research/competitive-advantage-creation/data/evidence/CD/notes.md](../../research/competitive-advantage-creation/data/evidence/CD/notes.md) (1 trace rows)
+- **Approved evidence:** 28 trace rows over 17 documents (4 high, 10 medium-high, 10 medium, 4 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.06`.
 - **Principal arguments:**
   - DAF-09.06.01.01 The decision often sits with a distribution owner rather than with operations (observation; low)
   - DAF-09.06.01.02 No buyer was interviewed in any of the research (fact; low)
   - DAF-09.06.02.01 A small share of large education and health charities show a DAF signal (fact; low-medium)
   - DAF-09.06.02.02 Demand among the rest is unmeasured (assumption; low-medium)
+  - DAF-09.06.02.03 Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor (fact; low-medium)
+  - DAF-09.06.02.04 Institutions that host DAFs set minimum shares for the host (observation; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07)
 - **Required exhibits:** none
@@ -1710,7 +2349,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-015](research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-09.07"></a>
@@ -1722,8 +2361,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-09.07](../../report/outline/parts/DAF-09.md#DAF-09.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.07`.
+  - R-DCP-002 [research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md](../../research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md) (8 trace rows)
+  - R-EDU-006 [research/education/dafcp-syllabus-findings.md](../../research/education/dafcp-syllabus-findings.md) (5 trace rows)
+  - R-DCP-003 [research/dafcp-investigation-2026-11-20/02-institutional-governance-and-funding.md](../../research/dafcp-investigation-2026-11-20/02-institutional-governance-and-funding.md) (4 trace rows)
+  - R-DCP-005 [research/dafcp-investigation-2026-11-20/04-industry-relationships-and-influence-map.md](../../research/dafcp-investigation-2026-11-20/04-industry-relationships-and-influence-map.md) (4 trace rows)
+  - R-DCP-006 [research/dafcp-investigation-2026-11-20/05-credential-comparison.md](../../research/dafcp-investigation-2026-11-20/05-credential-comparison.md) (3 trace rows)
+  - R-DCP-009 [research/dafcp-investigation-2026-11-20/08-clarity-assessment.md](../../research/dafcp-investigation-2026-11-20/08-clarity-assessment.md) (3 trace rows)
+  - R-DCP-010 [research/dafcp-investigation-2026-11-20/09-edf-assessment.md](../../research/dafcp-investigation-2026-11-20/09-edf-assessment.md) (3 trace rows)
+  - R-DCP-004 [research/dafcp-investigation-2026-11-20/03-curriculum-and-competency-audit.md](../../research/dafcp-investigation-2026-11-20/03-curriculum-and-competency-audit.md) (2 trace rows)
+  - R-EDU-001 [research/education/curriculum-coverage-matrix.md](../../research/education/curriculum-coverage-matrix.md) (2 trace rows)
+  - R-MIS-210 [research/mission-2026-11-14/queue-batch37-controls-education.md](../../research/mission-2026-11-14/queue-batch37-controls-education.md) (2 trace rows)
+  - R-MIS-007 [research/mission-2026-11-14/analyst-and-education-landscape.md](../../research/mission-2026-11-14/analyst-and-education-landscape.md) (2 trace rows)
+  - R-DCP-013 [research/dafcp-investigation-2026-11-20/12-open-questions-and-interview-targets.md](../../research/dafcp-investigation-2026-11-20/12-open-questions-and-interview-targets.md) (2 trace rows)
+- **Approved evidence:** 52 trace rows over 22 documents (11 high, 13 medium-high, 25 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-09.07`.
 - **Principal arguments:**
   - DAF-09.07.01.01 Nearly half the credential's named experts are sponsor-side, and one wrote the required text (fact; medium)
   - DAF-09.07.01.02 Sponsor influence is structurally enabled, not demonstrated (observation; medium)
@@ -1737,7 +2387,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-029](research-gaps.md#GAP-029) (optional) Missing education research files
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-10.01"></a>
@@ -1749,8 +2399,17 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.01`.
+  - R-MIS-087 [research/mission-2026-11-14/clarity-edf-application-guide.md](../../research/mission-2026-11-14/clarity-edf-application-guide.md) (2 trace rows)
+  - R-COM-021 [research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md](../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md) (1 trace rows)
+  - R-MIS-150 [research/mission-2026-11-14/gap19-clarity-edf-new-findings.md](../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md) (1 trace rows)
+  - R-MIS-180 [research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md](../../research/mission-2026-11-14/queue-agentic-controls-and-sponsor-audits.md) (1 trace rows)
+  - R-ROOT-001 [research/DAF-INDUSTRY-REPORT-2026-11.md](../../research/DAF-INDUSTRY-REPORT-2026-11.md) (1 trace rows)
+  - R-ROOT-019 [research/clarity-report-assumption-audit-2026-11-11.md](../../research/clarity-report-assumption-audit-2026-11-11.md) (1 trace rows)
+  - R-ROOT-037 [research/decision-intelligence-pilot-2026-11-11.md](../../research/decision-intelligence-pilot-2026-11-11.md) (1 trace rows)
+  - R-CAC-008 [research/competitive-advantage-creation/07-architectural-competitive-advantages.md](../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md) (1 trace rows)
+  - R-CAD-002 [research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md](../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md) (1 trace rows)
+  - R-CAD-004 [research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md](../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md) (1 trace rows)
+- **Approved evidence:** 11 trace rows over 10 documents (1 high, 1 medium-high, 5 medium, 2 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.01`.
 - **Principal arguments:**
   - DAF-10.01.01.01 Diagnoses are opened only on observed outcomes and carry claim states and confidence levels (fact; high)
   - DAF-10.01.01.02 The framework is the commissioning party's own; its labels are internal, not an industry standard (fact; high)
@@ -1777,8 +2436,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.02`.
+  - R-MIS-020 [research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md](../../research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md) (2 trace rows)
+  - R-MIS-209 [research/mission-2026-11-14/queue-batch36-metrics-rails.md](../../research/mission-2026-11-14/queue-batch36-metrics-rails.md) (2 trace rows)
+  - R-MIS-227 [research/mission-2026-11-14/queue-net-payout-fidelity-outliers.md](../../research/mission-2026-11-14/queue-net-payout-fidelity-outliers.md) (2 trace rows)
+  - R-MIS-040 [research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md](../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md) (2 trace rows)
+  - R-MIS-022 [research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md](../../research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md) (1 trace rows)
+  - R-MIS-080 [research/mission-2026-11-14/b51-01-sector-mix-trend.md](../../research/mission-2026-11-14/b51-01-sector-mix-trend.md) (1 trace rows)
+  - R-MIS-096 [research/mission-2026-11-14/direction-academic-literature.md](../../research/mission-2026-11-14/direction-academic-literature.md) (1 trace rows)
+  - R-MIS-112 [research/mission-2026-11-14/direction-long-tail-sponsors.md](../../research/mission-2026-11-14/direction-long-tail-sponsors.md) (1 trace rows)
+  - R-MIS-115 [research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md](../../research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md) (1 trace rows)
+  - R-MIS-123 [research/mission-2026-11-14/direction-recipients-impact-matching.md](../../research/mission-2026-11-14/direction-recipients-impact-matching.md) (1 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (1 trace rows)
+  - R-MIS-202 [research/mission-2026-11-14/queue-batch34-netting-filings.md](../../research/mission-2026-11-14/queue-batch34-netting-filings.md) (1 trace rows)
+- **Approved evidence:** 29 trace rows over 25 documents (6 high, 11 medium-high, 12 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.02`.
 - **Principal arguments:**
   - DAF-10.02.01.01 Gross grants, account counts and payout each exceed their netted or corrected equivalents (observation; medium-high)
   - DAF-10.02.02.01 Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them (inference; low-medium)
@@ -1809,13 +2479,24 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.03`.
+  - R-MIS-062 [research/mission-2026-11-14/b44n28-01-donor-info-defaults.md](../../research/mission-2026-11-14/b44n28-01-donor-info-defaults.md) (4 trace rows)
+  - R-MIS-023 [research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md](../../research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md) (4 trace rows)
+  - R-MIS-025 [research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md](../../research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md) (3 trace rows)
+  - R-MIS-117 [research/mission-2026-11-14/direction-nonprofit-side-experience.md](../../research/mission-2026-11-14/direction-nonprofit-side-experience.md) (3 trace rows)
+  - R-MIS-278 [research/mission-2026-11-14/validation-wave34a-report.md](../../research/mission-2026-11-14/validation-wave34a-report.md) (3 trace rows)
+  - R-MIS-293 [research/mission-2026-11-14/validation-wave39a-report.md](../../research/mission-2026-11-14/validation-wave39a-report.md) (3 trace rows)
+  - R-ROOT-024 [research/daf-cross-institution-reconciliation-evidence-2026-11-11.md](../../research/daf-cross-institution-reconciliation-evidence-2026-11-11.md) (3 trace rows)
+  - R-ROOT-030 [research/daf-market-demand-and-evidence-gaps-2026-11-11.md](../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md) (2 trace rows)
+  - R-MIS-059 [research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md](../../research/mission-2026-11-14/b4428-02-ren-private-label-defaults.md) (2 trace rows)
+  - R-MIS-101 [research/mission-2026-11-14/direction-data-standards-interoperability.md](../../research/mission-2026-11-14/direction-data-standards-interoperability.md) (2 trace rows)
+  - R-MIS-150 [research/mission-2026-11-14/gap19-clarity-edf-new-findings.md](../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md) (2 trace rows)
+  - R-ROOT-032 [research/daf-reconciliation-economics-scenario-model-2026-11-11.md](../../research/daf-reconciliation-economics-scenario-model-2026-11-11.md) (2 trace rows)
+- **Approved evidence:** 49 trace rows over 28 documents (2 high, 15 medium-high, 22 medium, 9 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.03`.
 - **Principal arguments:**
-  - DAF-10.03.01.01 Most sponsors withhold donor contact details by default and charities cannot identify DAF holders (observation; medium)
+  - DAF-10.03.01.01 Full donor contact is the documented default for only about a third of top-20 assets, and charities report being unable to identify DAF holders (observation; medium)
   - DAF-10.03.01.02 Charities pay intermediaries a premium for attribution (observation; medium)
   - DAF-10.03.02.01 The binding constraint is a missing data standard, a coordination gap, not a payments gap (inference; low-medium)
-  - DAF-10.03.02.02 Default withholding is sponsor policy, not law or donor choice (inference; low-medium)
+  - DAF-10.03.02.02 Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested (inference; low-medium)
   - DAF-10.03.02.03 Competing explanation: sponsors withhold to protect the donor relationship (hypothesis; low-medium)
   - DAF-10.03.03.01 A default-disclosure setting and an open remittance standard are the control points; both sit with sponsors (inference; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
@@ -1830,20 +2511,31 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-014](research-gaps.md#GAP-014) (significant) Recipient-side evidence is vendor-sourced
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.04"></a>
 
 ## DAF-10.04 — Accounts and platforms do not move
-- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** requires upstream chapters
+- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Diagnose the absence of routine portability.
 - **Scope:** DAF-10.04.01 Outcome and manifestations; DAF-10.04.02 Origin network and propagation; DAF-10.04.03 Control points and sufficiency
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.04`.
+  - R-CAD-012 [research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md](../../research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md) (3 trace rows)
+  - R-ROOT-072 [research/revenue-retention-and-switching-2026-11-11.md](../../research/revenue-retention-and-switching-2026-11-11.md) (3 trace rows)
+  - R-CAC-032 [research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md) (2 trace rows)
+  - R-CAD-011 [research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md) (2 trace rows)
+  - R-CAD-023 [research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md](../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md) (2 trace rows)
+  - R-CDP-014 [research/competitive-displacement/13-compounding-competitive-advantages.md](../../research/competitive-displacement/13-compounding-competitive-advantages.md) (2 trace rows)
+  - R-COM-037 [research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md](../../research/commercial-opportunity/market-validation/demand-signals-and-process-economics.md) (1 trace rows)
+  - R-FIS-003 [research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md](../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md) (1 trace rows)
+  - R-MIS-076 [research/mission-2026-11-14/b50-01-daf-litigation.md](../../research/mission-2026-11-14/b50-01-daf-litigation.md) (1 trace rows)
+  - R-MIS-088 [research/mission-2026-11-14/competitive-history-timelines.md](../../research/mission-2026-11-14/competitive-history-timelines.md) (1 trace rows)
+  - R-MIS-220 [research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md](../../research/mission-2026-11-14/queue-contract-data-rights-agent-controls.md) (1 trace rows)
+  - R-MIS-236 [research/mission-2026-11-14/queue-state-filings-transfer-terms.md](../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md) (1 trace rows)
+- **Approved evidence:** 34 trace rows over 26 documents (3 high, 9 medium-high, 18 medium, 2 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.04`.
 - **Principal arguments:**
   - DAF-10.04.01.01 No published transfer procedure, narrow exit terms, frozen cutovers and almost no switching among national programmes (observation; medium)
   - DAF-10.04.02.01 Switching cost is set by contract, audit continuity and distribution arrangements rather than by data (inference; low-medium)
@@ -1861,28 +2553,39 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.05"></a>
 
 ## DAF-10.05 — Review effort is disconnected from enforced risk
-- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** requires upstream chapters
+- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Diagnose the mismatch between review practice and enforcement.
 - **Scope:** DAF-10.05.01 Outcome and manifestations; DAF-10.05.02 Origin network and propagation; DAF-10.05.03 Control points and sufficiency
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.05`.
+  - R-MIS-136 [research/mission-2026-11-14/g0403-0104-m-detection-ofac.md](../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md) (5 trace rows)
+  - R-CAC-012 [research/competitive-advantage-creation/11-continuous-charity-intelligence.md](../../research/competitive-advantage-creation/11-continuous-charity-intelligence.md) (3 trace rows)
+  - R-CAD-007 [research/competitive-advantage/charity-network-and-onboarding/06-continuous-vetting.md](../../research/competitive-advantage/charity-network-and-onboarding/06-continuous-vetting.md) (3 trace rows)
+  - R-AIN-054 [research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md](../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md) (3 trace rows)
+  - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (2 trace rows)
+  - R-MIS-294 [research/mission-2026-11-14/validation-wave39b-report.md](../../research/mission-2026-11-14/validation-wave39b-report.md) (2 trace rows)
+  - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (2 trace rows)
+  - R-CAC-033 [research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md) (1 trace rows)
+  - R-CAC-097 [research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md](../../research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md) (1 trace rows)
+  - R-CDP-006 [research/competitive-displacement/05-charity-registry-economics.md](../../research/competitive-displacement/05-charity-registry-economics.md) (1 trace rows)
+  - R-MIS-035 [research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md](../../research/mission-2026-11-14/b40n1202-b43n26-03-non-bmf-recipients.md) (1 trace rows)
+  - R-MIS-036 [research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md](../../research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md) (1 trace rows)
+- **Approved evidence:** 46 trace rows over 33 documents (7 high, 7 medium-high, 21 medium, 9 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.05`.
 - **Principal arguments:**
-  - DAF-10.05.01.01 Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare (observation; low-medium)
+  - DAF-10.05.01.01 Periodic full re-verification and per-grant sign-off are standard published policy, though how widely they are practised is unmeasured, while enforcement is minimal and status change is rare (observation; low-medium)
   - DAF-10.05.01.02 Recorded losses arise from payee-detail fraud, which eligibility review does not address (observation; low-medium)
   - DAF-10.05.02.01 Audit expectation and fear of excise tax, more than statute, sustain exhaustive review (inference; low-medium)
   - DAF-10.05.02.02 Competing explanation: low enforcement reflects effective review; the counterfactual is unobserved (hypothesis; low-medium)
   - DAF-10.05.02.03 The unresolved proposed regulations discourage change (inference; low-medium)
   - DAF-10.05.03.01 Auditor acceptance of change-driven verification is the control point and is untested (inference; low-medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-022](../evidence/contradictory-evidence.md#CON-022) Is the 180-day re-verification cycle needed? (disclosed)
 - **Dependencies:** [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1894,27 +2597,38 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-002](research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, error rates; [GAP-027](research-gaps.md#GAP-027) (desirable) Auditor acceptance of change-driven verification untested
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.06"></a>
 
 ## DAF-10.06 — Dependencies and costs are hidden
-- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** requires upstream chapters
+- **Wave:** 5 · **Expected length:** 1,600 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Diagnose why key dependencies and costs are invisible.
 - **Scope:** DAF-10.06.01 Outcome and manifestations; DAF-10.06.02 Origin network and propagation; DAF-10.06.03 Control points and sufficiency
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.06`.
+  - R-MIS-026 [research/mission-2026-11-14/b4014-b4427-sponsor-economics.md](../../research/mission-2026-11-14/b4014-b4427-sponsor-economics.md) (3 trace rows)
+  - R-MIS-125 [research/mission-2026-11-14/direction-sponsor-executive-compensation.md](../../research/mission-2026-11-14/direction-sponsor-executive-compensation.md) (3 trace rows)
+  - R-MIS-083 [research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md](../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md) (2 trace rows)
+  - R-MIS-230 [research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md](../../research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md) (2 trace rows)
+  - R-MIS-250 [research/mission-2026-11-14/validation-wave12-report.md](../../research/mission-2026-11-14/validation-wave12-report.md) (2 trace rows)
+  - R-MIS-270 [research/mission-2026-11-14/validation-wave3-report.md](../../research/mission-2026-11-14/validation-wave3-report.md) (2 trace rows)
+  - R-MIS-299 [research/mission-2026-11-14/validation-wave40c-report.md](../../research/mission-2026-11-14/validation-wave40c-report.md) (2 trace rows)
+  - R-ROOT-074 [research/sponsor-governance-and-fee-transparency-2026-11-11.md](../../research/sponsor-governance-and-fee-transparency-2026-11-11.md) (2 trace rows)
+  - R-MIS-056 [research/mission-2026-11-14/b4427-03-b43n23-proxy-and-parent-marketing.md](../../research/mission-2026-11-14/b4427-03-b43n23-proxy-and-parent-marketing.md) (1 trace rows)
+  - R-MIS-112 [research/mission-2026-11-14/direction-long-tail-sponsors.md](../../research/mission-2026-11-14/direction-long-tail-sponsors.md) (1 trace rows)
+  - R-MIS-127 [research/mission-2026-11-14/direction-sponsor-marketing-spend.md](../../research/mission-2026-11-14/direction-sponsor-marketing-spend.md) (1 trace rows)
+  - R-MIS-192 [research/mission-2026-11-14/queue-batch31-fees-costs.md](../../research/mission-2026-11-14/queue-batch31-fees-costs.md) (1 trace rows)
+- **Approved evidence:** 48 trace rows over 38 documents (16 high, 16 medium-high, 16 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.06`.
 - **Principal arguments:**
   - DAF-10.06.01.01 Large administrator relationships, affiliate-borne costs and in-fund fees do not appear in sponsors' returns (observation; medium)
   - DAF-10.06.02.01 Return design leaves vendor and affiliate disclosure to the filer (inference; low-medium)
   - DAF-10.06.02.02 Affiliated structures place cost in the parent (inference; low-medium)
   - DAF-10.06.02.03 Competing explanation: inferred relationships are weaker than hosting evidence suggests (hypothesis; low-medium)
   - DAF-10.06.03.01 Disclosure of administrator and affiliate payments is the control point; it sits with filers and the regulator (inference; low-medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-003](../evidence/contradictory-evidence.md#CON-003) Largest administrator's share of DAF assets (disclosed)
 - **Dependencies:** [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -1926,7 +2640,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-003](research-gaps.md#GAP-003) (critical) No executed contract, price list or second source for the largest inferred vendor relationships
 - **Review requirements:** EDF reviewer; DAF industry expert; skeptical external reader
 
 <a id="DAF-10.07"></a>
@@ -1938,14 +2652,25 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.07`.
+  - R-COM-015 [research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md](../../research/commercial-opportunity/ai-native-capital-minimization/10-pricing-strategy-reassessment.md) (4 trace rows)
+  - R-COM-054 [research/commercial-opportunity/servicing-economics/08-adversarial-review.md](../../research/commercial-opportunity/servicing-economics/08-adversarial-review.md) (2 trace rows)
+  - R-ROOT-016 [research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md) (2 trace rows)
+  - R-AIN-019 [research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md](../../research/ai-native-daf-enterprise/02-business-capabilities/organization-model.md) (1 trace rows)
+  - R-AIN-054 [research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md](../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md) (1 trace rows)
+  - R-CAC-100 [research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md](../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md) (1 trace rows)
+  - R-CAD-021 [research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md](../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md) (1 trace rows)
+  - R-COM-048 [research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md](../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md) (1 trace rows)
+  - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (1 trace rows)
+  - R-MIS-161 [research/mission-2026-11-14/industry-incentives-structural-analysis.md](../../research/mission-2026-11-14/industry-incentives-structural-analysis.md) (1 trace rows)
+  - R-MIS-241 [research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md](../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md) (1 trace rows)
+  - R-ROOT-026 [research/daf-economics-and-distribution-2026-11-11.md](../../research/daf-economics-and-distribution-2026-11-11.md) (1 trace rows)
+- **Approved evidence:** 26 trace rows over 21 documents (4 medium-high, 9 medium, 8 low-medium, 5 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.07`.
 - **Principal arguments:**
   - DAF-10.07.01.01 Small programmes are unserved by outsourcers; high-balance accounts cross-subsidise; payout reduces the servicer's revenue (observation; low-medium)
   - DAF-10.07.02.01 Asset-based pricing is inherited from investment management through the adviser channel (inference; low-medium)
   - DAF-10.07.02.02 It persists because those who set price are paid on assets (inference; low-medium)
   - DAF-10.07.02.03 Competing explanation: asset pricing is what donors accept and understand (hypothesis; low-medium)
-  - DAF-10.07.03.01 Per-account or activity pricing is the control point; observed only at the software layer (inference; low-medium)
+  - DAF-10.07.03.01 Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges (inference; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01)
 - **Required exhibits:** none
@@ -1970,16 +2695,27 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.08`.
+  - R-AIN-054 [research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md](../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md) (3 trace rows)
+  - R-COM-006 [research/commercial-opportunity/ai-native-capital-minimization/01-conventional-assumption-register.md](../../research/commercial-opportunity/ai-native-capital-minimization/01-conventional-assumption-register.md) (3 trace rows)
+  - R-COM-050 [research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md](../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md) (3 trace rows)
+  - R-MIS-003 [research/mission-2026-11-14/ai-economics-replacement-analysis.md](../../research/mission-2026-11-14/ai-economics-replacement-analysis.md) (3 trace rows)
+  - R-MIS-161 [research/mission-2026-11-14/industry-incentives-structural-analysis.md](../../research/mission-2026-11-14/industry-incentives-structural-analysis.md) (3 trace rows)
+  - R-MIS-073 [research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md](../../research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md) (2 trace rows)
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (2 trace rows)
+  - R-AIN-072 [research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W3-disbursement-remittance.md](../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W3-disbursement-remittance.md) (2 trace rows)
+  - R-CAC-011 [research/competitive-advantage-creation/10-structural-cost-elimination.md](../../research/competitive-advantage-creation/10-structural-cost-elimination.md) (2 trace rows)
+  - R-CAC-097 [research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md](../../research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md) (2 trace rows)
+  - R-CDP-025 [research/competitive-displacement/24-final-recommendations.md](../../research/competitive-displacement/24-final-recommendations.md) (2 trace rows)
+  - R-MIS-023 [research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md](../../research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md) (2 trace rows)
+- **Approved evidence:** 86 trace rows over 67 documents (15 high, 18 medium-high, 40 medium, 12 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-10.08`.
 - **Principal arguments:**
-  - DAF-10.08.01.01 Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions (observation; medium)
-  - DAF-10.08.01.02 Human-only delegation and unscoped access are drafting and design choices (observation; medium)
+  - DAF-10.08.01.01 Periodic 180-day re-verification, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export, gross reporting, bars on paying pledges and sponsor-pool defaults at death are conventions; cheque payment is mixed, leaning habit (observation; medium)
+  - DAF-10.08.01.02 Unscoped access is a design choice; whether a software agent can hold advisory privileges is an open legal question (observation; medium)
   - DAF-10.08.02.01 Exclusive legal control, fund-manager liability and assurance obligations are binding (observation; medium)
   - DAF-10.08.02.02 Recipient enrolment limits the retreat from cheques; part of the community-foundation fee gap is structural cost (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-039 Convention or necessity (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -2005,7 +2741,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - DAF-10.09.01.02 Sponsor-level defaults on donor disclosure and payee verification are the most tractable (inference; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04), [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-040 Control points ranked (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -2024,8 +2760,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-11.01](../../report/outline/parts/DAF-11.md#DAF-11.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.01`.
+  - R-MIS-024 [research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md](../../research/mission-2026-11-14/b4013-03-02-daf-grant-record-schema.md) (4 trace rows)
+  - R-CAC-097 [research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md](../../research/competitive-advantage-creation/zero-based-economics/04-human-intervention-challenge.md) (2 trace rows)
+  - R-ZBE-016 [research/zero-based-operational-economics/15-charity-vetting-alternatives.md](../../research/zero-based-operational-economics/15-charity-vetting-alternatives.md) (2 trace rows)
+  - R-MIS-040 [research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md](../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md) (2 trace rows)
+  - R-MIS-101 [research/mission-2026-11-14/direction-data-standards-interoperability.md](../../research/mission-2026-11-14/direction-data-standards-interoperability.md) (2 trace rows)
+  - R-FIS-009 [research/file-ingestion-and-straight-through-processing/08-STP-OPPORTUNITIES.md](../../research/file-ingestion-and-straight-through-processing/08-STP-OPPORTUNITIES.md) (1 trace rows)
+  - R-AIN-067 [research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W1-recipient-verification.md](../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W1-recipient-verification.md) (1 trace rows)
+  - R-CAC-012 [research/competitive-advantage-creation/11-continuous-charity-intelligence.md](../../research/competitive-advantage-creation/11-continuous-charity-intelligence.md) (1 trace rows)
+  - R-CAC-076 [research/competitive-advantage-creation/data/model-outputs/tables/registry-modes.md](../../research/competitive-advantage-creation/data/model-outputs/tables/registry-modes.md) (1 trace rows)
+  - R-CAC-108 [research/competitive-advantage-creation/zero-based-economics/data/outputs/activity-register.md](../../research/competitive-advantage-creation/zero-based-economics/data/outputs/activity-register.md) (1 trace rows)
+  - R-CAD-007 [research/competitive-advantage/charity-network-and-onboarding/06-continuous-vetting.md](../../research/competitive-advantage/charity-network-and-onboarding/06-continuous-vetting.md) (1 trace rows)
+  - R-CAD-010 [research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md](../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md) (1 trace rows)
+- **Approved evidence:** 45 trace rows over 38 documents (5 high, 8 medium-high, 18 medium, 10 low-medium, 4 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.01`.
 - **Principal arguments:**
   - DAF-11.01.01.01 Change-driven verification, payee-verification controls and default donor disclosure are available without new law (recommendation; medium)
   - DAF-11.01.01.02 Reversible changes can be trialled; changes touching legal control need a guarded posture (recommendation; medium)
@@ -2043,7 +2790,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-027](research-gaps.md#GAP-027) (desirable) Auditor acceptance of change-driven verification untested
 - **Review requirements:** Clarity reviewer; prospective institutional customer; DAF industry expert
 
 <a id="DAF-11.02"></a>
@@ -2055,12 +2802,24 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-11.02](../../report/outline/parts/DAF-11.md#DAF-11.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.02`.
+  - R-CDP-012 [research/competitive-displacement/11-institutional-distribution.md](../../research/competitive-displacement/11-institutional-distribution.md) (3 trace rows)
+  - R-COM-048 [research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md](../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md) (3 trace rows)
+  - R-CAC-007 [research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md](../../research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md) (2 trace rows)
+  - R-CAC-008 [research/competitive-advantage-creation/07-architectural-competitive-advantages.md](../../research/competitive-advantage-creation/07-architectural-competitive-advantages.md) (2 trace rows)
+  - R-CAC-014 [research/competitive-advantage-creation/13-incumbent-response-model.md](../../research/competitive-advantage-creation/13-incumbent-response-model.md) (2 trace rows)
+  - R-CDP-014 [research/competitive-displacement/13-compounding-competitive-advantages.md](../../research/competitive-displacement/13-compounding-competitive-advantages.md) (2 trace rows)
+  - R-CDP-025 [research/competitive-displacement/24-final-recommendations.md](../../research/competitive-displacement/24-final-recommendations.md) (2 trace rows)
+  - R-MIS-118 [research/mission-2026-11-14/direction-patents-security.md](../../research/mission-2026-11-14/direction-patents-security.md) (2 trace rows)
+  - R-MIS-130 [research/mission-2026-11-14/failed-daf-startups-deep-research.md](../../research/mission-2026-11-14/failed-daf-startups-deep-research.md) (2 trace rows)
+  - R-CAC-018 [research/competitive-advantage-creation/17-clarity-and-edf-assessment.md](../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md) (2 trace rows)
+  - R-CAC-046 [research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md) (2 trace rows)
+  - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (1 trace rows)
+- **Approved evidence:** 52 trace rows over 39 documents (2 high, 6 medium-high, 30 medium, 12 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.02`.
 - **Principal arguments:**
-  - DAF-11.02.01.01 Distribution control, fixed assurance cost and migration friction are the barriers; data and rails are commodities (inference; medium)
-  - DAF-11.02.01.02 Only a few dozen sponsors are large enough to be meaningful platform customers (fact; medium)
+  - DAF-11.02.01.01 Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate (inference; medium)
+  - DAF-11.02.01.02 About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more (fact; medium)
   - DAF-11.02.02.01 Recent entrants relied on an established sponsor of record or services firm, or on a niche channel (observation; low-medium)
+  - DAF-11.02.02.02 Challengers may relocate cost rather than remove it (hypothesis; low-medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** [DAF-03.07](../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05)
 - **Required exhibits:** none
@@ -2076,20 +2835,32 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-11.03"></a>
 
 ## DAF-11.03 — Entry models compared
-- **Wave:** 7 · **Expected length:** 1,100 words · **Status:** requires upstream chapters
+- **Wave:** 7 · **Expected length:** 1,100 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Compare advisory, software, administration and sponsor models on evidence.
 - **Scope:** DAF-11.03.01 Four models; DAF-11.03.02 Demand evidence
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.03`.
+  - R-COM-030 [research/commercial-opportunity/competitive-landscape/competition-and-pricing.md](../../research/commercial-opportunity/competitive-landscape/competition-and-pricing.md) (5 trace rows)
+  - R-COM-016 [research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md](../../research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md) (3 trace rows)
+  - R-COM-036 [research/commercial-opportunity/executive-report.md](../../research/commercial-opportunity/executive-report.md) (3 trace rows)
+  - R-COM-045 [research/commercial-opportunity/service-offerings/offerings.md](../../research/commercial-opportunity/service-offerings/offerings.md) (3 trace rows)
+  - R-AIN-028 [research/ai-native-daf-enterprise/04-enterprise-apis/api-catalog.md](../../research/ai-native-daf-enterprise/04-enterprise-apis/api-catalog.md) (2 trace rows)
+  - R-AIN-047 [research/ai-native-daf-enterprise/10-market-and-business-model/capability-commercialization.md](../../research/ai-native-daf-enterprise/10-market-and-business-model/capability-commercialization.md) (2 trace rows)
+  - R-AIN-050 [research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md](../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md) (2 trace rows)
+  - R-AIN-092 [research/ai-native-daf-enterprise/workflow-innovation/05-api-opportunities/api-opportunity-catalog.md](../../research/ai-native-daf-enterprise/workflow-innovation/05-api-opportunities/api-opportunity-catalog.md) (2 trace rows)
+  - R-CAC-006 [research/competitive-advantage-creation/05-untapped-institutional-markets.md](../../research/competitive-advantage-creation/05-untapped-institutional-markets.md) (2 trace rows)
+  - R-CAC-013 [research/competitive-advantage-creation/12-institutional-distribution.md](../../research/competitive-advantage-creation/12-institutional-distribution.md) (2 trace rows)
+  - R-CAC-018 [research/competitive-advantage-creation/17-clarity-and-edf-assessment.md](../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md) (2 trace rows)
+  - R-COM-017 [research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md](../../research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md) (2 trace rows)
+- **Approved evidence:** 88 trace rows over 66 documents (9 high, 3 medium-high, 29 medium, 26 low-medium, 21 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.03`.
 - **Principal arguments:**
   - DAF-11.03.01.01 Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution (inference; low-medium)
   - DAF-11.03.01.02 The research's own packages reach conflicting recommendations between advisory and administration (observation; low-medium)
+  - DAF-11.03.01.03 An assessor paid by the vendors it rates has an independence conflict (observation; low-medium)
   - DAF-11.03.02.01 No buyer interview, tender or quoted price supports any model (fact; low)
   - DAF-11.03.02.02 Ability to pay was at first read as willingness; the research corrected this (observation; low)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-015](../evidence/contradictory-evidence.md#CON-015) Advisory or administration as the way in (disclosed)
 - **Dependencies:** [DAF-11.02](../../report/outline/parts/DAF-11.md#DAF-11.02)
 - **Required exhibits:** none
 - **Acceptance criteria:**
@@ -2098,7 +2869,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-001](research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-015](research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-11.04"></a>
@@ -2110,20 +2881,31 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** Product specifications, agent designs, governance records and prospect lists are excluded; named individuals in prospect notes must not appear.
 - **Outline detail:** [DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.04`.
+  - R-COM-021 [research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md](../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md) (8 trace rows)
+  - R-CAC-093 [research/competitive-advantage-creation/zero-based-economics/00-answers.md](../../research/competitive-advantage-creation/zero-based-economics/00-answers.md) (7 trace rows)
+  - R-COM-010 [research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md](../../research/commercial-opportunity/ai-native-capital-minimization/05-echelon-productivity-evaluation.md) (7 trace rows)
+  - R-COM-009 [research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md](../../research/commercial-opportunity/ai-native-capital-minimization/04-development-cost-reconstruction.md) (6 trace rows)
+  - R-COM-020 [research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md](../../research/commercial-opportunity/ai-native-capital-minimization/15-failure-and-resilience-analysis.md) (5 trace rows)
+  - R-AIN-094 [research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md](../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md) (5 trace rows)
+  - R-MIS-006 [research/mission-2026-11-14/ai-native-entrant-simulation.md](../../research/mission-2026-11-14/ai-native-entrant-simulation.md) (5 trace rows)
+  - R-COM-008 [research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md](../../research/commercial-opportunity/ai-native-capital-minimization/03-three-layer-economic-model.md) (4 trace rows)
+  - R-CAC-100 [research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md](../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md) (4 trace rows)
+  - R-COM-016 [research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md](../../research/commercial-opportunity/ai-native-capital-minimization/11-capital-minimization-strategies.md) (4 trace rows)
+  - R-AIN-035 [research/ai-native-daf-enterprise/07-technology-architecture/echelon-component-assessment.md](../../research/ai-native-daf-enterprise/07-technology-architecture/echelon-component-assessment.md) (3 trace rows)
+  - R-AIN-102 [research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md](../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md) (3 trace rows)
+- **Approved evidence:** 251 trace rows over 138 documents (35 high, 22 medium-high, 79 medium, 55 low-medium, 57 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.04`.
 - **Principal arguments:**
-  - DAF-11.04.01.01 The venture has no application code, customer or measured productivity; one person holds every role (fact; medium-high)
+  - DAF-11.04.01.01 The venture has a reference model but no production system, customer or measured productivity; one person holds every role (fact; medium-high)
   - DAF-11.04.01.02 The 20 basis-point price is an owner assumption above some observed comparators (assumption; medium-high)
-  - DAF-11.04.02.01 The governing zero-based model puts break-even near $1.85bn at 20 basis points and finds no fundamentally different company (estimate; low)
-  - DAF-11.04.02.02 A platform-supplier variant prices at tens of dollars per account with first-customer cost in the low hundreds of thousands, assuming an unpaid founder (estimate; low)
+  - DAF-11.04.02.01 The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company (estimate; low)
+  - DAF-11.04.02.02 Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital (estimate; low)
   - DAF-11.04.02.03 Two cost models in the corpus disagree and are not reconciled line by line (observation; low)
   - DAF-11.04.03.01 Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported (fact; medium-high)
   - DAF-11.04.03.02 The reviews are same-model-family self-criticism (fact; medium-high)
   - DAF-11.04.04.01 Entry economics turn on fixed obligations and distribution, and an entrant's design choices should be tested against measured operations before capital is committed (inference; low-medium)
-- **Contradictory evidence:** none registered at chapter level; see section entries.
+- **Contradictory evidence:** [CON-014](../evidence/contradictory-evidence.md#CON-014) Break-even assets for a staffed servicer at 20 basis points (disclosed); [CON-016](../evidence/contradictory-evidence.md#CON-016) Does AI-native operation give a cost advantage? (resolved)
 - **Dependencies:** [DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03)
-- **Required exhibits:** none
+- **Required exhibits:** EXH-035 Modelled break-even by price (labelled model) (ready-with-caveats)
 - **Acceptance criteria:**
   - Every page of the chapter carries the commercial-analysis label
   - No figure from this chapter is cited elsewhere as an industry fact
@@ -2132,7 +2914,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-015](research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
 - **Review requirements:** skeptical external reader; financial/economic analyst; research editor
 
 <a id="DAF-11.05"></a>
@@ -2144,8 +2926,17 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-11.05](../../report/outline/parts/DAF-11.md#DAF-11.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.05`.
+  - R-CAC-031 [research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md) (1 trace rows)
+  - R-CAD-011 [research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md](../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md) (1 trace rows)
+  - R-DOC-007 [docs/assurance-methodology.md](../../docs/assurance-methodology.md) (1 trace rows)
+  - R-MIS-097 [research/mission-2026-11-14/direction-ai-product-census.md](../../research/mission-2026-11-14/direction-ai-product-census.md) (1 trace rows)
+  - R-ROOT-015 [research/capabilities-2026-11-11.md](../../research/capabilities-2026-11-11.md) (1 trace rows)
+  - R-ROOT-033 [research/daf-technology-audit-and-provider-exits-2026-11-11.md](../../research/daf-technology-audit-and-provider-exits-2026-11-11.md) (1 trace rows)
+  - R-ROOT-043 [research/expanded-provider-diligence-2026.md](../../research/expanded-provider-diligence-2026.md) (1 trace rows)
+  - R-ROOT-046 [research/historical-daf-sponsor-technology-lifecycle-2011-2026.md](../../research/historical-daf-sponsor-technology-lifecycle-2011-2026.md) (1 trace rows)
+  - R-ROOT-058 [research/platform-evaluation-protocol.md](../../research/platform-evaluation-protocol.md) (1 trace rows)
+  - R-ROOT-074 [research/sponsor-governance-and-fee-transparency-2026-11-11.md](../../research/sponsor-governance-and-fee-transparency-2026-11-11.md) (1 trace rows)
+- **Approved evidence:** 10 trace rows over 10 documents (1 medium-high, 6 medium, 2 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-11.05`.
 - **Principal arguments:**
   - DAF-11.05.01.01 Ask for scoped assurance reports, exit and export terms, cutover history, the system of record, ownership and measured exception rates (recommendation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
@@ -2169,8 +2960,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-12.01](../../report/outline/parts/DAF-12.md#DAF-12.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-12.01`.
+  - R-MIS-119 [research/mission-2026-11-14/direction-policy-lobbying-obbba.md](../../research/mission-2026-11-14/direction-policy-lobbying-obbba.md) (3 trace rows)
+  - R-MIS-195 [research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md](../../research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md) (3 trace rows)
+  - R-MIS-047 [research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md](../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md) (3 trace rows)
+  - R-MIS-166 [research/mission-2026-11-14/private-equity-daf-ecosystem-map.md](../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md) (2 trace rows)
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (1 trace rows)
+  - R-MIS-005 [research/mission-2026-11-14/ai-governance-failure-modes.md](../../research/mission-2026-11-14/ai-governance-failure-modes.md) (1 trace rows)
+  - R-MIS-014 [research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md](../../research/mission-2026-11-14/b39n1-01-docket-2026-submissions.md) (1 trace rows)
+  - R-MIS-044 [research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md](../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md) (1 trace rows)
+  - R-MIS-241 [research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md](../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md) (1 trace rows)
+  - R-MIS-311 [research/mission-2026-11-14/validation-wave45a-report.md](../../research/mission-2026-11-14/validation-wave45a-report.md) (1 trace rows)
+  - R-ROOT-030 [research/daf-market-demand-and-evidence-gaps-2026-11-11.md](../../research/daf-market-demand-and-evidence-gaps-2026-11-11.md) (1 trace rows)
+  - R-CDP-012 [research/competitive-displacement/11-institutional-distribution.md](../../research/competitive-displacement/11-institutional-distribution.md) (1 trace rows)
+- **Approved evidence:** 37 trace rows over 30 documents (9 high, 9 medium-high, 11 medium, 6 low-medium, 2 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-12.01`.
 - **Principal arguments:**
   - DAF-12.01.01.01 Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes (hypothesis; low-medium)
   - DAF-12.01.02.01 Continued asset concentration through the adviser channel is the base case (hypothesis; low-medium)
@@ -2186,7 +2988,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-007](research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-12.02"></a>
@@ -2275,11 +3077,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.01`.
+  - R-CAD-002 [research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md](../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md) (2 trace rows)
+  - R-DOC-015 [docs/methodology.md](../../docs/methodology.md) (2 trace rows)
+  - R-MIS-001 [research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md](../../research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md) (2 trace rows)
+  - R-MIS-051 [research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md](../../research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md) (2 trace rows)
+  - R-MIS-246 [research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md](../../research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md) (2 trace rows)
+  - R-AIN-001 [research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md](../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md) (1 trace rows)
+  - R-CAC-030 [research/competitive-advantage-creation/data/evidence/EK/notes.md](../../research/competitive-advantage-creation/data/evidence/EK/notes.md) (1 trace rows)
+  - R-CDP-022 [research/competitive-displacement/21-evidence-gaps.md](../../research/competitive-displacement/21-evidence-gaps.md) (1 trace rows)
+  - R-COM-003 [research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md](../../research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md) (1 trace rows)
+  - R-COM-033 [research/commercial-opportunity/evidence/evidence-ledger.md](../../research/commercial-opportunity/evidence/evidence-ledger.md) (1 trace rows)
+  - R-COM-046 [research/commercial-opportunity/servicing-economics/00-source-baseline.md](../../research/commercial-opportunity/servicing-economics/00-source-baseline.md) (1 trace rows)
+  - R-DOC-009 [docs/classification-framework.md](../../docs/classification-framework.md) (1 trace rows)
+- **Approved evidence:** 42 trace rows over 37 documents (13 high, 7 medium-high, 21 medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.01`.
 - **Principal arguments:**
   - DAF-AP.01.01.01 The research used public sources only, graded by a stated hierarchy, with successive correction waves (fact; high)
   - DAF-AP.01.02.01 Pre-2021 history was deliberately deprioritised (fact; high)
+  - DAF-AP.01.02.02 The ranking of research tasks carried a commercial-impact term (fact; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -2301,8 +3115,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.02](../../report/outline/parts/DAF-AP.md#DAF-AP.02)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.02`.
+  - R-MIS-017 [research/mission-2026-11-14/b39n3-canada-australia.md](../../research/mission-2026-11-14/b39n3-canada-australia.md) (3 trace rows)
+  - R-CAD-005 [research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md](../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md) (2 trace rows)
+  - R-AIN-060 [research/ai-native-daf-enterprise/charity-vetting-ai/README.md](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md) (1 trace rows)
+  - R-AIN-096 [research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md](../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md) (1 trace rows)
+  - R-CAD-026 [research/competitive-advantage/charity-network-and-onboarding/25-source-register.md](../../research/competitive-advantage/charity-network-and-onboarding/25-source-register.md) (1 trace rows)
+  - R-CDP-003 [research/competitive-displacement/02-charity-intelligence-sources.md](../../research/competitive-displacement/02-charity-intelligence-sources.md) (1 trace rows)
+  - R-CDP-029 [research/competitive-displacement/data/evidence/trackA-notes.md](../../research/competitive-displacement/data/evidence/trackA-notes.md) (1 trace rows)
+  - R-DAT-002 [data/terms-snapshots/reports/2026-11-14-terms-diff.md](../../data/terms-snapshots/reports/2026-11-14-terms-diff.md) (1 trace rows)
+  - R-DCP-012 [research/dafcp-investigation-2026-11-20/11-source-and-evidence-register.md](../../research/dafcp-investigation-2026-11-20/11-source-and-evidence-register.md) (1 trace rows)
+  - R-FIS-004 [research/file-ingestion-and-straight-through-processing/03-DAF-INGESTION-WORKFLOW-INVENTORY.md](../../research/file-ingestion-and-straight-through-processing/03-DAF-INGESTION-WORKFLOW-INVENTORY.md) (1 trace rows)
+  - R-FIS-013 [research/file-ingestion-and-straight-through-processing/12-SOURCE-REGISTER.md](../../research/file-ingestion-and-straight-through-processing/12-SOURCE-REGISTER.md) (1 trace rows)
+  - R-MIS-012 [research/mission-2026-11-14/b3946-02-canada-carry-forward.md](../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md) (1 trace rows)
+- **Approved evidence:** 36 trace rows over 33 documents (18 high, 10 medium-high, 6 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.02`.
 - **Principal arguments:**
   - DAF-AP.02.01.01 Each exhibit dataset is listed with provenance and known defects (fact; medium-high)
   - DAF-AP.02.02.01 Reproduction notes exist for the main filing analyses (fact; medium)
@@ -2321,41 +3146,63 @@ One work package per chapter, generated from the canonical outline, traceability
 <a id="DAF-AP.03"></a>
 
 ## DAF-AP.03 — Validation history and corrections log
-- **Wave:** 1 · **Expected length:** 2,000 words · **Status:** can be written independently
+- **Wave:** 1 · **Expected length:** 2,000 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Record what was corrected, when and by what.
 - **Scope:** DAF-AP.03.01 Validation waves; DAF-AP.03.02 Superseded figures
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.03](../../report/outline/parts/DAF-AP.md#DAF-AP.03)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.03`.
+  - R-AIN-094 [research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md](../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md) (5 trace rows)
+  - R-CAC-021 [research/competitive-advantage-creation/20-adversarial-review.md](../../research/competitive-advantage-creation/20-adversarial-review.md) (4 trace rows)
+  - R-COM-035 [research/commercial-opportunity/evidence/validation-wave-co1-report.md](../../research/commercial-opportunity/evidence/validation-wave-co1-report.md) (4 trace rows)
+  - R-CDP-021 [research/competitive-displacement/20-adversarial-review.md](../../research/competitive-displacement/20-adversarial-review.md) (3 trace rows)
+  - R-MIS-084 [research/mission-2026-11-14/b52-01-terms-lifted-fetch.md](../../research/mission-2026-11-14/b52-01-terms-lifted-fetch.md) (3 trace rows)
+  - R-MIS-147 [research/mission-2026-11-14/gap19-11-consistency-pass.md](../../research/mission-2026-11-14/gap19-11-consistency-pass.md) (3 trace rows)
+  - R-MIS-156 [research/mission-2026-11-14/gap19-graph-consolidation.md](../../research/mission-2026-11-14/gap19-graph-consolidation.md) (3 trace rows)
+  - R-MIS-157 [research/mission-2026-11-14/gap19-second-source-pass.md](../../research/mission-2026-11-14/gap19-second-source-pass.md) (3 trace rows)
+  - R-MIS-241 [research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md](../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md) (3 trace rows)
+  - R-MIS-247 [research/mission-2026-11-14/validation-wave1-report.md](../../research/mission-2026-11-14/validation-wave1-report.md) (3 trace rows)
+  - R-MIS-251 [research/mission-2026-11-14/validation-wave13-report.md](../../research/mission-2026-11-14/validation-wave13-report.md) (3 trace rows)
+  - R-MIS-277 [research/mission-2026-11-14/validation-wave33b-report.md](../../research/mission-2026-11-14/validation-wave33b-report.md) (3 trace rows)
+- **Approved evidence:** 286 trace rows over 212 documents (119 high, 73 medium-high, 65 medium, 10 low-medium, 14 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.03`.
 - **Principal arguments:**
   - DAF-AP.03.01.01 Validation was internal re-checking by the same model family; no independent human review occurred (fact; high)
   - DAF-AP.03.01.02 Lists of corrections exist that were not applied to all affected documents (fact; high)
   - DAF-AP.03.02.01 A register of superseded figures and governing replacements is maintained (fact; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
-- **Required exhibits:** none
+- **Required exhibits:** EXH-041 How each kind of claim is evidenced (ready)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-004](research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-008](research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-009](research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.04"></a>
 
 ## DAF-AP.04 — Compliance, access and privacy notes
-- **Wave:** 1 · **Expected length:** 800 words · **Status:** can be written independently
+- **Wave:** 1 · **Expected length:** 800 words · **Status:** has a critical research gap; write with the stated limitation or after the gap closes
 - **Editorial objectives:** Disclose access-rule lapses and privacy handling.
 - **Scope:** DAF-AP.04.01 Access rules and withdrawn material; DAF-AP.04.02 Personal data
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.04](../../report/outline/parts/DAF-AP.md#DAF-AP.04)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.04`.
+  - R-MIS-048 [research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md](../../research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md) (2 trace rows)
+  - R-MIS-086 [research/mission-2026-11-14/citation-link-health-2026-11-19.md](../../research/mission-2026-11-14/citation-link-health-2026-11-19.md) (2 trace rows)
+  - R-MIS-089 [research/mission-2026-11-14/compliance-note-crtsh-robots.md](../../research/mission-2026-11-14/compliance-note-crtsh-robots.md) (2 trace rows)
+  - R-MIS-313 [research/mission-2026-11-14/validation-wave46a-report.md](../../research/mission-2026-11-14/validation-wave46a-report.md) (2 trace rows)
+  - R-COM-033 [research/commercial-opportunity/evidence/evidence-ledger.md](../../research/commercial-opportunity/evidence/evidence-ledger.md) (1 trace rows)
+  - R-EDU-005 [research/education/dafcp-study-source-register.md](../../research/education/dafcp-study-source-register.md) (1 trace rows)
+  - R-EDU-007 [research/education/owner-decision-robots-2026-11-20.md](../../research/education/owner-decision-robots-2026-11-20.md) (1 trace rows)
+  - R-MIS-049 [research/mission-2026-11-14/b4222-02-01-foundant-giving-hub.md](../../research/mission-2026-11-14/b4222-02-01-foundant-giving-hub.md) (1 trace rows)
+  - R-MIS-084 [research/mission-2026-11-14/b52-01-terms-lifted-fetch.md](../../research/mission-2026-11-14/b52-01-terms-lifted-fetch.md) (1 trace rows)
+  - R-MIS-085 [research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md](../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md) (1 trace rows)
+  - R-MIS-094 [research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md](../../research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md) (1 trace rows)
+  - R-MIS-116 [research/mission-2026-11-14/direction-nonprofit-donate-pages.md](../../research/mission-2026-11-14/direction-nonprofit-donate-pages.md) (1 trace rows)
+- **Approved evidence:** 33 trace rows over 29 documents (21 high, 3 medium-high, 4 medium, 3 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.04`.
 - **Principal arguments:**
   - DAF-AP.04.01.01 Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision (fact; high)
   - DAF-AP.04.02.01 Individual names remain in some datasets and must be redacted before use (fact; high)
@@ -2368,7 +3215,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-005](research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn; [GAP-006](research-gaps.md#GAP-006) (critical) Personal names remain in datasets and research notes proposed for exhibits
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.05"></a>
@@ -2380,8 +3227,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.05](../../report/outline/parts/DAF-AP.md#DAF-AP.05)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.05`.
+  - R-MIS-129 [research/mission-2026-11-14/evidence-quadrant-methodology.md](../../research/mission-2026-11-14/evidence-quadrant-methodology.md) (3 trace rows)
+  - R-MIS-144 [research/mission-2026-11-14/g1913-02-grant-count-denominators.md](../../research/mission-2026-11-14/g1913-02-grant-count-denominators.md) (2 trace rows)
+  - R-MIS-162 [research/mission-2026-11-14/monitoring-sweep-2026-11-19.md](../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md) (2 trace rows)
+  - R-MIS-247 [research/mission-2026-11-14/validation-wave1-report.md](../../research/mission-2026-11-14/validation-wave1-report.md) (2 trace rows)
+  - R-ROOT-042 [research/expanded-daf-ecosystem-2026-11-11.md](../../research/expanded-daf-ecosystem-2026-11-11.md) (2 trace rows)
+  - R-ROOT-049 [research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md](../../research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md) (2 trace rows)
+  - R-ROOT-057 [research/phase-1-four-provider-comparison-2026-11-12.md](../../research/phase-1-four-provider-comparison-2026-11-12.md) (2 trace rows)
+  - R-ROOT-080 [research/vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md](../../research/vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md) (2 trace rows)
+  - R-MIS-255 [research/mission-2026-11-14/validation-wave17-report.md](../../research/mission-2026-11-14/validation-wave17-report.md) (2 trace rows)
+  - R-CAD-004 [research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md](../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md) (1 trace rows)
+  - R-MIS-154 [research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md](../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md) (1 trace rows)
+  - R-MIS-178 [research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md](../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md) (1 trace rows)
+- **Approved evidence:** 36 trace rows over 26 documents (12 high, 9 medium-high, 12 medium, 2 low-medium, 1 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.05`.
 - **Principal arguments:**
   - DAF-AP.05.01.01 Profiles compile filed figures, platforms, rails and terms for each major sponsor (fact; medium-high)
   - DAF-AP.05.02.01 Profiles compile ownership, clients by evidence tier, terms and claims for each vendor (fact; medium)
@@ -2406,14 +3264,26 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.06](../../report/outline/parts/DAF-AP.md#DAF-AP.06)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.06`.
+  - R-AIN-043 [research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md](../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md) (3 trace rows)
+  - R-MIS-159 [research/mission-2026-11-14/gap19-state-law-50-state-check.md](../../research/mission-2026-11-14/gap19-state-law-50-state-check.md) (3 trace rows)
+  - R-CAC-042 [research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md](../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md) (2 trace rows)
+  - R-AIN-068 [research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md](../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md) (1 trace rows)
+  - R-CAC-107 [research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md](../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md) (1 trace rows)
+  - R-MIS-012 [research/mission-2026-11-14/b3946-02-canada-carry-forward.md](../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md) (1 trace rows)
+  - R-MIS-016 [research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md](../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md) (1 trace rows)
+  - R-MIS-017 [research/mission-2026-11-14/b39n3-canada-australia.md](../../research/mission-2026-11-14/b39n3-canada-australia.md) (1 trace rows)
+  - R-MIS-047 [research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md](../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md) (1 trace rows)
+  - R-AIN-002 [research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md](../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md) (1 trace rows)
+  - R-AIN-011 [research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md](../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md) (1 trace rows)
+  - R-CAC-105 [research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md](../../research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md) (1 trace rows)
+- **Approved evidence:** 26 trace rows over 21 documents (5 high, 8 medium-high, 11 medium, 1 low-medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.06`.
 - **Principal arguments:**
   - DAF-AP.06.01.01 Tables list federal provisions, pending rules and state instruments (fact; medium-high)
   - DAF-AP.06.02.01 A map classifies commonly assumed requirements as law, auditor expectation or convention (observation; medium)
+  - DAF-AP.06.02.02 Applicability of anti-money-laundering rules to standalone sponsors is not established (observation; medium)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
-- **Required exhibits:** none
+- **Required exhibits:** EXH-037 State instruments affecting DAFs (ready-with-caveats)
 - **Acceptance criteria:**
   - Every factual sentence is traceable to a finding id in `evidence/finding-register.csv`; claim class is preserved (an estimate is not written as a fact).
   - Figures carry period, unit, entity and denominator, and use the governing value where `evidence/contradictory-evidence.md` records a correction.
@@ -2432,8 +3302,19 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.07](../../report/outline/parts/DAF-AP.md#DAF-AP.07)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.07`.
+  - R-CAC-101 [research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md](../../research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md) (4 trace rows)
+  - R-MIS-003 [research/mission-2026-11-14/ai-economics-replacement-analysis.md](../../research/mission-2026-11-14/ai-economics-replacement-analysis.md) (3 trace rows)
+  - R-CAC-004 [research/competitive-advantage-creation/03-capital-requirements-reconstruction.md](../../research/competitive-advantage-creation/03-capital-requirements-reconstruction.md) (3 trace rows)
+  - R-CAC-094 [research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md](../../research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md) (3 trace rows)
+  - R-ZBE-002 [research/zero-based-operational-economics/01-methodology.md](../../research/zero-based-operational-economics/01-methodology.md) (3 trace rows)
+  - R-ZBE-004 [research/zero-based-operational-economics/03-cost-assumption-audit.md](../../research/zero-based-operational-economics/03-cost-assumption-audit.md) (3 trace rows)
+  - R-MIS-133 [research/mission-2026-11-14/g0401-0103-ai-bd-recut.md](../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md) (2 trace rows)
+  - R-MIS-138 [research/mission-2026-11-14/g0403-04-escaped-error-cost.md](../../research/mission-2026-11-14/g0403-04-escaped-error-cost.md) (2 trace rows)
+  - R-MIS-232 [research/mission-2026-11-14/queue-pe-lenders-labour-rates.md](../../research/mission-2026-11-14/queue-pe-lenders-labour-rates.md) (2 trace rows)
+  - R-MIS-240 [research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md](../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md) (2 trace rows)
+  - R-MIS-289 [research/mission-2026-11-14/validation-wave37c-report.md](../../research/mission-2026-11-14/validation-wave37c-report.md) (2 trace rows)
+  - R-MIS-305 [research/mission-2026-11-14/validation-wave42c-report.md](../../research/mission-2026-11-14/validation-wave42c-report.md) (2 trace rows)
+- **Approved evidence:** 121 trace rows over 93 documents (13 high, 12 medium-high, 39 medium, 18 low-medium, 35 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.07`.
 - **Principal arguments:**
   - DAF-AP.07.01.01 The model's priors, calibration attempts and withdrawn anchors are documented (fact; medium)
   - DAF-AP.07.02.01 The zero-based model governs; earlier models are superseded and must not be cited by component (fact; medium)
@@ -2447,7 +3328,7 @@ One work package per chapter, generated from the canonical outline, traceability
   - Registered contradictions and research gaps for the chapter are stated in the text, not omitted.
   - No Echelon, Unbound or Beneficium positioning outside Part 11's labelled case study and the appendices.
   - Terminology follows `editorial/editorial-standards.md`; cross-references use outline identifiers.
-- **Outstanding research:** none registered
+- **Outstanding research:** [GAP-020](research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
 - **Review requirements:** research editor; skeptical external reader
 
 <a id="DAF-AP.08"></a>
@@ -2459,11 +3340,23 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.08](../../report/outline/parts/DAF-AP.md#DAF-AP.08)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.08`.
+  - R-ROOT-036 [research/decision-intelligence-architecture-2026.md](../../research/decision-intelligence-architecture-2026.md) (2 trace rows)
+  - R-CAC-002 [research/competitive-advantage-creation/01-approved-strategic-baseline.md](../../research/competitive-advantage-creation/01-approved-strategic-baseline.md) (2 trace rows)
+  - R-AIN-054 [research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md](../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md) (1 trace rows)
+  - R-AIN-062 [research/ai-native-daf-enterprise/workflow-innovation/00-methodology/methodology.md](../../research/ai-native-daf-enterprise/workflow-innovation/00-methodology/methodology.md) (1 trace rows)
+  - R-AIN-100 [research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/framework-feedback-proposals.md](../../research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/framework-feedback-proposals.md) (1 trace rows)
+  - R-DOC-006 [docs/administration/05-adversarial-review-and-roadmap-v0.1.md](../../docs/administration/05-adversarial-review-and-roadmap-v0.1.md) (1 trace rows)
+  - R-MIS-087 [research/mission-2026-11-14/clarity-edf-application-guide.md](../../research/mission-2026-11-14/clarity-edf-application-guide.md) (1 trace rows)
+  - R-ROOT-037 [research/decision-intelligence-pilot-2026-11-11.md](../../research/decision-intelligence-pilot-2026-11-11.md) (1 trace rows)
+  - R-SRC-001 [src/DecisionIntelligence/README.md](../../src/DecisionIntelligence/README.md) (1 trace rows)
+  - R-AIN-058 [research/ai-native-daf-enterprise/PROGRESS-LEDGER.md](../../research/ai-native-daf-enterprise/PROGRESS-LEDGER.md) (1 trace rows)
+  - R-AIN-101 [research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md](../../research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md) (1 trace rows)
+  - R-CAC-023 [research/competitive-advantage-creation/22-evidence-gaps.md](../../research/competitive-advantage-creation/22-evidence-gaps.md) (1 trace rows)
+- **Approved evidence:** 44 trace rows over 42 documents (12 high, 3 medium-high, 13 medium, 1 low-medium, 6 low); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.08`.
 - **Principal arguments:**
   - DAF-AP.08.01.01 The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions (fact; high)
   - DAF-AP.08.02.01 Process documents are inventoried and dispositioned as apparatus (fact; high)
+  - DAF-AP.08.02.02 The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric (observation; high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.
 - **Dependencies:** none
 - **Required exhibits:** none
@@ -2485,8 +3378,8 @@ One work package per chapter, generated from the canonical outline, traceability
 - **Exclusions:** None recorded.
 - **Outline detail:** [DAF-AP.09](../../report/outline/parts/DAF-AP.md#DAF-AP.09)
 - **Required reading (most-cited research for this chapter):**
-
-- **Approved evidence:** 0 trace rows over 0 documents (no finding-level rows); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.09`.
+  - R-ROOT-012 [research/batch-2c-grant-approval-decision-system-benchmark-2026-11-12.md](../../research/batch-2c-grant-approval-decision-system-benchmark-2026-11-12.md) (1 trace rows)
+- **Approved evidence:** 1 trace rows over 1 documents (1 medium); filter `evidence/traceability-matrix.csv` on outline ids beginning `DAF-AP.09`.
 - **Principal arguments:**
   - DAF-AP.09.01.01 Terms follow the report vocabulary and the research's state glossary (fact; medium-high)
 - **Contradictory evidence:** none registered at chapter level; see section entries.

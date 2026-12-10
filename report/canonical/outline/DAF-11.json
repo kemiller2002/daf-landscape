@@ -323,8 +323,8 @@
    "What stops a new provider?"
   ],
   "arguments": [
-   "Distribution control, fixed assurance cost and migration friction are the barriers; data and rails are commodities",
-   "Only a few dozen sponsors are large enough to be meaningful platform customers"
+   "Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate",
+   "About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -341,10 +341,10 @@
  },
  {
   "id": "DAF-11.02.01.01",
-  "title": "Distribution control, fixed assurance cost and migration friction are the barriers; data and rails are commodities",
+  "title": "Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate",
   "purpose": "Establish, qualify or reject this inference within 'Barriers observed', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Distribution control, fixed assurance cost and migration friction are the barriers; data and rails are commodities"
+   "What evidence supports, qualifies or contradicts the claim: Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate"
   ],
   "arguments": [],
   "contradictory": "",
@@ -362,10 +362,10 @@
  },
  {
   "id": "DAF-11.02.01.02",
-  "title": "Only a few dozen sponsors are large enough to be meaningful platform customers",
+  "title": "About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more",
   "purpose": "Establish, qualify or reject this fact within 'Barriers observed', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Only a few dozen sponsors are large enough to be meaningful platform customers"
+   "What evidence supports, qualifies or contradicts the claim: About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more"
   ],
   "arguments": [],
   "contradictory": "",
@@ -389,7 +389,8 @@
    "How have recent entrants entered?"
   ],
   "arguments": [
-   "Recent entrants relied on an established sponsor of record or services firm, or on a niche channel"
+   "Recent entrants relied on an established sponsor of record or services firm, or on a niche channel",
+   "Challengers may relocate cost rather than remove it"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -416,10 +417,31 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 400,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.02.02",
+  "title": "Challengers may relocate cost rather than remove it",
+  "purpose": "Establish, qualify or reject this hypothesis within 'What has worked for entrants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Challengers may relocate cost rather than remove it"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -461,7 +483,8 @@
   ],
   "arguments": [
    "Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution",
-   "The research's own packages reach conflicting recommendations between advisory and administration"
+   "The research's own packages reach conflicting recommendations between advisory and administration",
+   "An assessor paid by the vendors it rates has an independence conflict"
   ],
   "contradictory": "The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other.",
   "strength": "low-medium",
@@ -488,7 +511,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
   "claim_class": "inference",
@@ -509,7 +532,28 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.01.03",
+  "title": "An assessor paid by the vendors it rates has an independence conflict",
+  "purpose": "Establish, qualify or reject this observation within 'Four models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates has an independence conflict"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
   "claim_class": "observation",
@@ -631,7 +675,7 @@
    "What was modelled, and what exists?"
   ],
   "arguments": [
-   "The venture has no application code, customer or measured productivity; one person holds every role",
+   "The venture has a reference model but no production system, customer or measured productivity; one person holds every role",
    "The 20 basis-point price is an owner assumption above some observed comparators"
   ],
   "contradictory": "",
@@ -649,10 +693,10 @@
  },
  {
   "id": "DAF-11.04.01.01",
-  "title": "The venture has no application code, customer or measured productivity; one person holds every role",
+  "title": "The venture has a reference model but no production system, customer or measured productivity; one person holds every role",
   "purpose": "Establish, qualify or reject this fact within 'The venture as analysed', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The venture has no application code, customer or measured productivity; one person holds every role"
+   "What evidence supports, qualifies or contradicts the claim: The venture has a reference model but no production system, customer or measured productivity; one person holds every role"
   ],
   "arguments": [],
   "contradictory": "",
@@ -697,8 +741,8 @@
    "What did the venture models find?"
   ],
   "arguments": [
-   "The governing zero-based model puts break-even near $1.85bn at 20 basis points and finds no fundamentally different company",
-   "A platform-supplier variant prices at tens of dollars per account with first-customer cost in the low hundreds of thousands, assuming an unpaid founder",
+   "The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company",
+   "Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital",
    "Two cost models in the corpus disagree and are not reconciled line by line"
   ],
   "contradictory": "Break-even estimates moved from $0.46bn to $2.65bn across revisions.",
@@ -716,10 +760,10 @@
  },
  {
   "id": "DAF-11.04.02.01",
-  "title": "The governing zero-based model puts break-even near $1.85bn at 20 basis points and finds no fundamentally different company",
+  "title": "The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company",
   "purpose": "Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The governing zero-based model puts break-even near $1.85bn at 20 basis points and finds no fundamentally different company"
+   "What evidence supports, qualifies or contradicts the claim: The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company"
   ],
   "arguments": [],
   "contradictory": "",
@@ -737,10 +781,10 @@
  },
  {
   "id": "DAF-11.04.02.02",
-  "title": "A platform-supplier variant prices at tens of dollars per account with first-customer cost in the low hundreds of thousands, assuming an unpaid founder",
+  "title": "Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital",
   "purpose": "Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A platform-supplier variant prices at tens of dollars per account with first-customer cost in the low hundreds of thousands, assuming an unpaid founder"
+   "What evidence supports, qualifies or contradicts the claim: Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital"
   ],
   "arguments": [],
   "contradictory": "",

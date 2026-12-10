@@ -72,7 +72,7 @@
   ],
   "arguments": [
    "Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals",
-   "One codebase underlies many branded national programmes"
+   "One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -110,10 +110,10 @@
  },
  {
   "id": "DAF-06.01.01.02",
-  "title": "One codebase underlies many branded national programmes",
-  "purpose": "Establish, qualify or reject this fact within 'Layers and build-or-buy', citing the mapped findings and stating its limits.",
+  "title": "One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified",
+  "purpose": "Establish, qualify or reject this observation within 'Layers and build-or-buy', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: One codebase underlies many branded national programmes"
+   "What evidence supports, qualifies or contradicts the claim: One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified"
   ],
   "arguments": [],
   "contradictory": "",
@@ -123,7 +123,7 @@
   "words": 350,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "fact",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -203,7 +203,7 @@
    "How do sponsors buy technology?"
   ],
   "arguments": [
-   "No public tender, analyst coverage or contract price was found for the period",
+   "No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates",
    "The absence may indicate relationship selling or weak demand; the evidence cannot say which"
   ],
   "contradictory": "",
@@ -221,10 +221,10 @@
  },
  {
   "id": "DAF-06.01.03.01",
-  "title": "No public tender, analyst coverage or contract price was found for the period",
+  "title": "No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates",
   "purpose": "Establish, qualify or reject this fact within 'How technology is bought', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No public tender, analyst coverage or contract price was found for the period"
+   "What evidence supports, qualifies or contradicts the claim: No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates"
   ],
   "arguments": [],
   "contradictory": "",
@@ -299,7 +299,8 @@
   ],
   "arguments": [
    "The large custodians publish no readable API reference",
-   "No sponsor is named as live on the checkout vendor's provider API"
+   "No sponsor is named as live on the checkout vendor's provider API",
+   "Adviser portfolio systems receive DAF data through a small number of named feeds"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -326,7 +327,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -347,10 +348,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.01.03",
+  "title": "Adviser portfolio systems receive DAF data through a small number of named feeds",
+  "purpose": "Establish, qualify or reject this observation within 'Published interfaces', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Adviser portfolio systems receive DAF data through a small number of named feeds"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -364,7 +386,7 @@
    "Do sponsors permit software to act for a donor?"
   ],
   "arguments": [
-   "Six of the top twenty sponsors restrict automated or third-party access",
+   "At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read",
    "No top-twenty document lets a donor appoint a software service",
    "Contract bans can be overridden by order form"
   ],
@@ -383,10 +405,10 @@
  },
  {
   "id": "DAF-06.02.02.01",
-  "title": "Six of the top twenty sponsors restrict automated or third-party access",
+  "title": "At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read",
   "purpose": "Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors restrict automated or third-party access"
+   "What evidence supports, qualifies or contradicts the claim: At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read"
   ],
   "arguments": [],
   "contradictory": "",
@@ -680,7 +702,8 @@
   ],
   "arguments": [
    "Where switching became routine there was a standard, a guarantee and a clock; DAFs have none",
-   "Switching cost is set by governance and contract rather than by difficulty of copying data"
+   "Switching cost is set by governance and contract rather than by difficulty of copying data",
+   "Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -707,7 +730,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -728,10 +751,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.03.03",
+  "title": "Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists",
+  "purpose": "Establish, qualify or reject this observation within 'What other industries did', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -839,7 +883,8 @@
   ],
   "arguments": [
    "Bank model-risk guidance was replaced in 2026 and excludes generative AI",
-   "Interagency third-party-risk guidance was proposed in 2026"
+   "Interagency third-party-risk guidance was proposed in 2026",
+   "No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -866,7 +911,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -887,7 +932,28 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.02.03",
+  "title": "No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations",
+  "purpose": "Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -934,7 +1000,7 @@
   ],
   "arguments": [
    "Of thirty products, two move DAF money, both with sponsor approval downstream",
-   "Large platforms ship no generative AI; hiring data agree",
+   "No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products",
    "No readable sponsor document describes AI in approval or money movement"
   ],
   "contradictory": "",
@@ -973,10 +1039,10 @@
  },
  {
   "id": "DAF-06.05.01.02",
-  "title": "Large platforms ship no generative AI; hiring data agree",
+  "title": "No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products",
   "purpose": "Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Large platforms ship no generative AI; hiring data agree"
+   "What evidence supports, qualifies or contradicts the claim: No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1211,7 +1277,7 @@
    "How much could AI save in grant operations?"
   ],
   "arguments": [
-   "The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied",
+   "For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross",
    "Every dollar pool rests on uncalibrated priors for handling time and error cost"
   ],
   "contradictory": "",
@@ -1229,10 +1295,10 @@
  },
  {
   "id": "DAF-06.06.01.01",
-  "title": "The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied",
+  "title": "For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross",
   "purpose": "Establish, qualify or reject this estimate within 'The value at stake', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied"
+   "What evidence supports, qualifies or contradicts the claim: For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1277,7 +1343,7 @@
    "Which operating designs does the model favour?"
   ],
   "arguments": [
-   "Under the model, flagging for human review dominates; assistance wins no back-office process",
+   "Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process",
    "The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates"
   ],
   "contradictory": "A correlated-realisation result contradicts the expectation stated earlier in the same chain.",
@@ -1295,10 +1361,10 @@
  },
  {
   "id": "DAF-06.06.02.01",
-  "title": "Under the model, flagging for human review dominates; assistance wins no back-office process",
+  "title": "Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process",
   "purpose": "Establish, qualify or reject this estimate within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Under the model, flagging for human review dominates; assistance wins no back-office process"
+   "What evidence supports, qualifies or contradicts the claim: Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1344,7 +1410,8 @@
   ],
   "arguments": [
    "A dozen decision classes need an accountable human under the regulatory map",
-   "AI value concentrates at the largest sponsors because fixed project cost does not scale down"
+   "AI value concentrates at the largest sponsors because fixed project cost does not scale down",
+   "Automation moves authority to those who write rules and set parameters"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1371,7 +1438,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
   "claim_class": "observation",
@@ -1392,7 +1459,28 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.03.03",
+  "title": "Automation moves authority to those who write rules and set parameters",
+  "purpose": "Establish, qualify or reject this inference within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Automation moves authority to those who write rules and set parameters"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "mixed",
   "claim_class": "inference",
@@ -1439,7 +1527,7 @@
   ],
   "arguments": [
    "No contract examined defines an AI agent as a role",
-   "Human-only delegation reflects drafting, not statute"
+   "Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1477,10 +1565,10 @@
  },
  {
   "id": "DAF-06.07.01.02",
-  "title": "Human-only delegation reflects drafting, not statute",
-  "purpose": "Establish, qualify or reject this observation within 'No role in contract', citing the mapped findings and stating its limits.",
+  "title": "Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open",
+  "purpose": "Establish, qualify or reject this hypothesis within 'No role in contract', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Human-only delegation reflects drafting, not statute"
+   "What evidence supports, qualifies or contradicts the claim: Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1490,7 +1578,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "hypothesis",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

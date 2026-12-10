@@ -115,7 +115,8 @@
    "What was deliberately left out?"
   ],
   "arguments": [
-   "Pre-2021 history was deliberately deprioritised"
+   "Pre-2021 history was deliberately deprioritised",
+   "The ranking of research tasks carried a commercial-impact term"
   ],
   "contradictory": "",
   "strength": "high",
@@ -142,7 +143,28 @@
   "strength": "high",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 150,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01.02.02",
+  "title": "The ranking of research tasks carried a commercial-impact term",
+  "purpose": "Establish, qualify or reject this fact within 'Scope decisions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
   "readiness": "ready",
   "scope": "method-and-apparatus",
   "claim_class": "fact",
@@ -702,7 +724,8 @@
    "Which assumed requirements apply?"
   ],
   "arguments": [
-   "A map classifies commonly assumed requirements as law, auditor expectation or convention"
+   "A map classifies commonly assumed requirements as law, auditor expectation or convention",
+   "Applicability of anti-money-laundering rules to standalone sponsors is not established"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -729,7 +752,28 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 1000,
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06.02.02",
+  "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established",
+  "purpose": "Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -974,7 +1018,8 @@
    "What process documents exist?"
   ],
   "arguments": [
-   "Process documents are inventoried and dispositioned as apparatus"
+   "Process documents are inventoried and dispositioned as apparatus",
+   "The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric"
   ],
   "contradictory": "",
   "strength": "high",
@@ -1001,10 +1046,31 @@
   "strength": "high",
   "limitations": "",
   "depends_on": [],
-  "words": 400,
+  "words": 200,
   "readiness": "ready",
   "scope": "method-and-apparatus",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08.02.02",
+  "title": "The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric",
+  "purpose": "Establish, qualify or reject this observation within 'Process documents', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

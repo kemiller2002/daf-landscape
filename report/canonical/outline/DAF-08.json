@@ -508,8 +508,9 @@
    "Does any state regulate DAF payout or reporting?"
   ],
   "arguments": [
-   "No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists",
-   "A reported state DAF reporting law and form do not exist"
+   "No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists",
+   "A reported state DAF reporting law and form do not exist",
+   "States touch DAFs through tax credits and disclosure rather than mandates"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -526,17 +527,17 @@
  },
  {
   "id": "DAF-08.03.01.01",
-  "title": "No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists",
+  "title": "No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists",
   "purpose": "Establish, qualify or reject this fact within 'No general mandate', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists"
+   "What evidence supports, qualifies or contradicts the claim: No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -557,10 +558,31 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.01.03",
+  "title": "States touch DAFs through tax credits and disclosure rather than mandates",
+  "purpose": "Establish, qualify or reject this observation within 'No general mandate', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: States touch DAFs through tax credits and disclosure rather than mandates"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -575,7 +597,8 @@
   ],
   "arguments": [
    "Two states regulate a sponsor as a platform if it lists charities to non-account-holders",
-   "State platform and disclosure law is the nearer regulatory exposure for new products"
+   "State platform and disclosure law is the nearer regulatory exposure for new products",
+   "State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -602,7 +625,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -623,10 +646,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.02.03",
+  "title": "State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others",
+  "purpose": "Establish, qualify or reject this observation within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -865,8 +909,10 @@
    "What do sponsor agreements give a donor?"
   ],
   "arguments": [
-   "Terms examined give no data ownership, export right or transfer right",
-   "Loss from unauthorised access is placed on the donor"
+   "Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export",
+   "Loss from unauthorised access is placed on the donor",
+   "Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period",
+   "Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -883,17 +929,17 @@
  },
  {
   "id": "DAF-08.04.02.01",
-  "title": "Terms examined give no data ownership, export right or transfer right",
+  "title": "Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export",
   "purpose": "Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Terms examined give no data ownership, export right or transfer right"
+   "What evidence supports, qualifies or contradicts the claim: Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -914,10 +960,52 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 100,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.02.03",
+  "title": "Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period",
+  "purpose": "Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.02.04",
+  "title": "Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response",
+  "purpose": "Establish, qualify or reject this observation within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -961,7 +1049,8 @@
   ],
   "arguments": [
    "Affiliated sponsors rely on affiliates for staff, systems and distribution",
-   "Related-party disclosures are inconsistent across returns of the same group"
+   "Related-party disclosures are inconsistent across returns of the same group",
+   "Self-reported governance answers on returns do not discriminate among large sponsors"
   ],
   "contradictory": "One sponsor's related-organisation schedule conflicts with payments reported by its overseas affiliate.",
   "strength": "medium",
@@ -988,7 +1077,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1009,7 +1098,28 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.01.03",
+  "title": "Self-reported governance answers on returns do not discriminate among large sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Affiliation and independence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Self-reported governance answers on returns do not discriminate among large sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1027,7 +1137,8 @@
   ],
   "arguments": [
    "A sponsor owns a platform that serves competing sponsors",
-   "Platform owners control the charities that hold their users' accounts"
+   "Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships",
+   "A charity prepaying for vendor-owned technology raises a private-benefit question"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1054,7 +1165,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1065,20 +1176,41 @@
  },
  {
   "id": "DAF-08.05.02.02",
-  "title": "Platform owners control the charities that hold their users' accounts",
+  "title": "Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships",
   "purpose": "Establish, qualify or reject this fact within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Platform owners control the charities that hold their users' accounts"
+   "What evidence supports, qualifies or contradicts the claim: Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.02.03",
+  "title": "A charity prepaying for vendor-owned technology raises a private-benefit question",
+  "purpose": "Establish, qualify or reject this observation within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A charity prepaying for vendor-owned technology raises a private-benefit question"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1188,8 +1320,9 @@
    "What reforms are proposed, and what do other countries do?"
   ],
   "arguments": [
-   "Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not",
-   "Organised opposition dominates the comment record"
+   "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none",
+   "Organised opposition dominates the comment record",
+   "In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1206,17 +1339,17 @@
  },
  {
   "id": "DAF-08.06.01.01",
-  "title": "Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not",
+  "title": "Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none",
   "purpose": "Establish, qualify or reject this fact within 'Payout and transparency proposals', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not"
+   "What evidence supports, qualifies or contradicts the claim: Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1237,10 +1370,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.01.03",
+  "title": "In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level",
+  "purpose": "Establish, qualify or reject this fact within 'Payout and transparency proposals', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1320,7 +1474,7 @@
    "Who funds the debate?"
   ],
   "arguments": [
-   "Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential",
+   "Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented",
    "Reform risk is latent and event-driven"
   ],
   "contradictory": "",
@@ -1338,10 +1492,10 @@
  },
  {
   "id": "DAF-08.06.03.01",
-  "title": "Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential",
+  "title": "Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented",
   "purpose": "Establish, qualify or reject this observation within 'Lobbying and influence', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential"
+   "What evidence supports, qualifies or contradicts the claim: Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented"
   ],
   "arguments": [],
   "contradictory": "",

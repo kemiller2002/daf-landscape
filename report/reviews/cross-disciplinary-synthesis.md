@@ -4,4 +4,233 @@
 
 Each entry is an **inference** drawn by combining research from more than one document or discipline. None is an independently established fact; each lists its constituent evidence, reasoning, limitations and competing explanations. Source: `report/canonical/syntheses.json`.
 
+<a id="SYN-001"></a>
 
+## SYN-001 — Headline size, payout and account statistics all overstate activity in the same direction, because inter-sponsor transfers and near-empty accounts are counted as activity.
+
+**Disciplines combined:** market measurement, accounting, incentives
+
+**Constituent evidence:**
+
+- [R-MIS-202-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-netting-filings.md#L60-L67) (estimate, medium-high): Netting sponsor-to-sponsor DAF transfers removes $5.52bn, $6.40bn, $4.05bn and $8.03bn (central tier, FY2021-24) from both grants and contributions: 7.4-12.1% of corrected grants and 6.2-8.7% of corrected contributions; bounds are $3.32-6.…
+- [R-MIS-227-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-net-payout-fidelity-outliers.md#L112-L122) (direct-observation, medium-high): Pooled FY2021-24, excluding donation processors, aggregate DAF payout is 23.9% gross and 21.5% net of grants to national sponsors (tier A), 20.8% net of grants to national sponsors, processors and community foundations (tier B), and 19.0% …
+- [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84) (inference, medium-high): Even under A1, 1.80m Givinga and PPGF accounts make up 69.6% of FY2024 accounts while holding 0.03% of market DAF assets; the document recommends never citing the corrected account total alone for per-account averages or growth.
+- [R-MIS-206-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-panel-screens.md#L93-L108) (estimate, high): Three micro-account processors hold 76.2% of corrected FY2024 DAF accounts (Givinga 1,421,011 with only $12.4m of grants, AOGF 720,545, PayPal Giving Fund 380,644); without them the market has 787,283 accounts.
+- [R-MIS-115-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-daf-benchmarks.md#L148-L175) (estimate, medium-high): Using un-netted DAFRC grants overstates DAFs' role: $64.6bn implies 16.5% of individual giving, about 1.6 points of which is sponsor-to-sponsor transfer that never reaches an operating charity.
+
+**Reasoning:** Netting removes several billion dollars from grants and contributions; three processors hold most accounts and almost no assets; un-netted figures inflate DAFs' share of giving. Each defect alone is a caveat; together they bias every per-account and payout comparison the same way.
+
+**Limitations:** Netting ranges are wide and attachment-only filers hide part of the flow.
+
+**Competing explanations:** The conventions may persist by inertia rather than interest; some transfers reflect genuine donor movement between sponsors rather than circulation.
+
+**Used in:** [DAF-10.02](../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-02.05](../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-03.01.01](../../report/outline/parts/DAF-03.md#DAF-03.01.01)
+
+<a id="SYN-002"></a>
+
+## SYN-002 — On the grant side the binding constraint is a missing data standard for who gave and to whom, not the movement of money.
+
+**Disciplines combined:** payments, data standards, nonprofit operations
+
+**Constituent evidence:**
+
+- [R-MIS-101-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-data-standards-interoperability.md#L22) (direct-observation, medium-high): No open, multi-sponsor DAF grant-request standard was found: DAF Direct is a closed widget with three sponsors (Fidelity Charitable, DAFgiving360, BNY Mellon Charitable) and no public API or spec, and Chariot's DAFpay sponsor guide is docu…
+- [R-MIS-117-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-side-experience.md#L89-L105) (industry-reported-claim, medium-high): The "anonymity" problem is mostly thin sponsor defaults, not donor choice: only 36% of sponsors default to sending full contact information, 35% default to fund name only and 1% to anonymous; Fidelity reports 4% anonymous grants; 72% of do…
+- [R-MIS-116-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-donate-pages.md#L115-L135) (direct-observation, medium-high): Only 36% of scanned donate pages display the charity's own EIN, the identifier a donor needs to recommend a grant through a sponsor portal.
+- [R-MIS-121-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-recipient-compliance-screen.md#L25-L43) (inference, medium): $0.82bn (0.90%) of grant dollars go to 6,338 EINs found in neither Pub 78 nor the BMF with no explanatory label, and a further $0.64bn sits on lines with a blank or placeholder EIN; both are most consistent with EIN reporting errors.
+- [R-MIS-208-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md#L323-L328) (estimate, medium-high): With fees not covered by the donor, DAFpay costs the nonprofit more than card on all five platforms with a quantified comparison: per $1,000, Bloomerang $48.50 vs $39.80, Donorbox $45.00 vs $38.30-$39.80, Funraise and BetterWorld $39.00 vs…
+- [R-MIS-224-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L163-L196) (estimate, low-medium): Modelled all-in nonprofit cost per $1,000 DAF grant is about $1.2-$2.4 on electronic sponsor rails, about $5-$8 (up to ~$24) for paper checks, and about $32 for DAFpay at default terms; checks cost roughly 3-5x an electronic grant.
+
+**Reasoning:** Money moves cheaply by ACH; yet most sponsors withhold donor details by default, no open grant-request standard exists, identifiers on grant records are defective, and charities pay a checkout intermediary more than card for attribution.
+
+**Limitations:** Nonprofit-side evidence comes largely from a payments vendor; reconciliation cost is unmeasured.
+
+**Competing explanations:** Sponsors may withhold to protect donors' wishes; charities' own data practices (unpublished EINs) contribute.
+
+**Used in:** [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04.01](../../report/outline/parts/DAF-05.md#DAF-05.04.01)
+
+<a id="SYN-003"></a>
+
+## SYN-003 — The industry prices on assets but incurs cost on accounts and grants, which explains why small programmes go unserved and why automation savings need not lower prices.
+
+**Disciplines combined:** pricing, cost accounting, market structure
+
+**Constituent evidence:**
+
+- [R-COM-047-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91) (estimate, medium-high): Fully staffed outsourced DAF administration is observed at about 15-40 bps of average assets, or about $390-815 per account-year; the per-account figure is more stable than the bps figure, which falls as average balance rises.
+- [R-COM-048-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L96-L110) (direct-observation, medium-high): Sponsors averaging under $10k per account hold 61% of reported DAF accounts but 0.1% of assets (almost all workplace and processor programmes), while sponsors averaging $250k-5M hold about 90% of assets with about 30% of accounts.
+- [R-COM-051-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/05-financial-model-and-sensitivity.md#L92-L109) (estimate, medium): Because servicer cost follows accounts and activity rather than assets, a tariff of 10 bps plus $150 per account earns the same as 20 bps at a $150k balance but loses $0.37M instead of $0.82M after a 30% market fall.
+- [R-CDP-011-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L83-L92) (estimate, low): Average balance and fixed cost dominate break-even; labour efficiency is second-order. At a $100k average balance AI-native needs $5.1B at 20 bps; the industry-wide average balance is about $141k.
+- [R-COM-053-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/07-market-entry-strategy.md#L84-L89) (inference, medium): Under asset-only fees a servicer earns less when payout rises although its work rises, has reason to refuse legitimate complex gifts, and floors push small funds toward closure.
+- [R-MIS-112-F10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L270-L295) (estimate, low-medium): The whole tail's admin-fee pool is small: about $49-74m a year on realised rates (range $38.5m-$92.5m) against a $138m list-price ceiling; only 7 of 60 sampled tail sponsors publish a rate (0-200 bps at $100k; CF median 150 bps, n=6).
+
+**Reasoning:** Observed administration prices are stable per account, not per dollar; most accounts sit in low-balance books; modelled cost follows activity. Asset-priced incumbents keep savings as margin and earn less when payout rises.
+
+**Limitations:** Cost-side evidence is modelled; observed prices come from few filings.
+
+**Competing explanations:** Asset pricing may simply be what donors and advisers accept; cross-subsidy may be intended.
+
+**Used in:** [DAF-10.07](../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-07.05.01](../../report/outline/parts/DAF-07.md#DAF-07.05.01), [DAF-02.06.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01)
+
+<a id="SYN-004"></a>
+
+## SYN-004 — Concentration and dependency are greater than sponsor-level statistics show, because the largest dependencies are relationships that filings do not require anyone to disclose.
+
+**Disciplines combined:** market structure, disclosure, operational risk
+
+**Constituent evidence:**
+
+- [R-MIS-230-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-givingpoint-fidelity-stack.md#L143-L163) (direct-observation, medium-high): What NPT pays Ren is unknown: no NPT-family filing names Ren, Stellar or iPhi; the plausible ceiling is NPT's Part IX information-technology line, $5.87m in FY2025 (up 61% from $3.65m).
+- [R-MIS-238-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L186-L201) (direct-observation, medium-high): NPT's GivingPoint is hosted and built by Ren (login redirect from an iPhi host, shared Ren load balancer, Ren Jira links, a Ren-hosted 'NPT iPhi' status page), yet no Ren payment appears in NPT's Form 990; Ren therefore underpins the #2, #…
+- [R-MIS-156-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123) (estimate, medium): DAFRC sponsors with at least one confirmed Ren/Stellar/iPhi technology or administration link hold 32.2% of FY2024 DAF assets ($105.62bn, 54 sponsors), a floor; 31.6% on sources dated 2024+; 35.0% including historical links; NPT alone is $…
+- [R-MIS-125-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (direct-observation, high): Ten of the 12 affiliated-commercial sponsors in the top 50 report no paid top officer on their own Form 990 in TY2024 (Fidelity Charitable, GS DAPF, MS GIFT, Renaissance and others); staff are employees of the parent or administrator under…
+- [R-MIS-126-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L324-L339) (direct-observation, high): DAF fee income is almost invisible on the Form 990 because the fee is an internal transfer: program-service revenue is $0 at all 15 affiliated-commercial sponsors, and labelled fee lines cover only 2.7-13.5% of operating cost by group.
+- [R-ROOT-064-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-five-year-fee-sharing-and-portability-2026-11-12.md#L6-L20) (established-fact, high): Audited RCF payments to Ren: 2020 $7,514,718 (95% share); 2021 $10,880,690 (95%); 2022 $13,490,137 (95%); 2023 $15,543,682 (98%); 2024 $19,225,546 (98%): 2.56x over four years, about 26.5% compound annual growth.
+
+**Reasoning:** HHI at sponsor level is low, yet several of the largest programmes share an administrator or codebase, one sponsor passes nearly all fundholder fees to its administrator, and affiliated sponsors' costs sit in parents.
+
+**Limitations:** The largest inferred relationship has hosting evidence only.
+
+**Competing explanations:** Shared hosting may not imply operational dependence; sponsors may hold undisclosed contingency arrangements.
+
+**Used in:** [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-03.02.03](../../report/outline/parts/DAF-03.md#DAF-03.02.03), [DAF-08.07.02](../../report/outline/parts/DAF-08.md#DAF-08.07.02)
+
+<a id="SYN-005"></a>
+
+## SYN-005 — Review effort is set by audit expectation and habit rather than by enforced risk, while the losses that occur come from payee-detail fraud that eligibility review does not address.
+
+**Disciplines combined:** regulation, operations, fraud
+
+**Constituent evidence:**
+
+- [R-MIS-136-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0104-m-detection-ofac.md#L115-L121) (direct-observation, high): The IRS examined 666-1,383 Form 990/990-EZ/990-N returns a year in FY2021-FY2025, equal to 0.12%-0.29% of e-filed 990 and 990-EZ returns and 0.04%-0.10% of recognized 501(c)(3) organizations; counting all TE/GE EO filings examined, coverag…
+- [R-MIS-136-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0104-m-detection-ofac.md#L37-L38) (direct-observation, high): No OFAC civil penalty or finding of violation from 2021 to 2026 YTD names a charity, foundation, DAF sponsor or donor platform (87 release rows read); eight involve payment processors or similar and seven involve crypto exchanges or wallet…
+- [R-CAD-007-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/06-continuous-vetting.md#L37-L51) (direct-observation, high): Between the 2026-06 and 2026-07 EO BMF snapshots, 236,750 501(c)(3) organisations changed at least one field: 189,577 (80%) only financial/filing fields, 46,768 only name/address, and only 405 (0.17% of changed; 0.024% of all c3) changed a…
+- [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46) (established-fact, medium-high): No IRS rule requires a 180-day re-review of grantee charities: reliance under Rev. Proc. 2018-32 turns on status at the time of each grant, so the 180-day cycle is a sponsor or platform policy choice and removing it is a saving against a s…
+- [R-CAD-010-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md#L72-L76) (established-fact, medium): Documented grant losses follow one pattern, bank-detail substitution after compromise of a real grantee's email or portal login: Margaret A. Cargill Foundation lost a $1m first payment of a $2m grant in 2023; One Treasure Island lost a $65…
+- [R-MIS-233-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-processor-economics-vendor-profiles.md#L139-L143) (inference, medium): The fraud pattern that is disclosed in sponsor filings is payment redirection, not card fraud, making payee-change and callback controls the relevant control for grant disbursement or agent-initiated payments.
+- [R-ZBE-033](../../research/zero-based-operational-economics/data/evidence/control-obligations-notes.md): Evidence notes on which DAF-administration controls are compelled by statute, regulation, contract, auditor expectation or internal policy; what must stay with the sponsor; and the minimum set of ind…
+
+**Reasoning:** Examination coverage is a fraction of 1%; eligibility-relevant status change is rare; periodic re-verification is policy; documented losses follow bank-detail substitution and intermediary failure.
+
+**Limitations:** No observed review data; low enforcement could be the result of thorough review.
+
+**Competing explanations:** Exhaustive review may be rational insurance against a low-probability sanctions or reputational event.
+
+**Used in:** [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02), [DAF-08.07.03](../../report/outline/parts/DAF-08.md#DAF-08.07.03)
+
+<a id="SYN-006"></a>
+
+## SYN-006 — Incumbents are protected by distribution, contract and assurance, not by data or technology, so technical improvement changes cost more readily than market share.
+
+**Disciplines combined:** competition, contract, technology
+
+**Constituent evidence:**
+
+- [R-CAD-003-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md#L20) (direct-observation, high): IRS baseline alone matches Ren's directory claim: EO BMF (2026-11-09) has 1,984,891 unique EINs (1,659,108 in 501(c)(3)); Pub 78 (2026-11-11) has 1,437,288 EINs. That Ren's 1.8M+ is not proprietary coverage is an inference (medium-high): s…
+- [R-CAD-023-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L342-L351) (hypothesis, medium): The critical challenge accepted as an unrefuted hypothesis: no public evidence shows a DAF sponsor choosing or leaving a vendor because of its charity network or onboarding; distribution and incentive alignment (white-label sponsor entitie…
+- [R-CDP-008-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/07-institutional-switching-incentives.md#L9) (direct-observation, medium): About 20 community-foundation re-platforming events were found, with Foundant the most common destination.
+- [R-CAD-012-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L116-L126) (inference, high): DAFs have none of the enablers of ACATS/CASS: no rule obliges a platform vendor or sponsor to export on any clock, there is no central utility or standard format, and sponsor-to-sponsor transfers are discretionary grants (Fidelity Charitab…
+- [R-CDP-014-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L5-L7) (inference, medium): None of fourteen candidate platform assets is a genuine network effect: customer data may not be pooled across sponsors without contractual rights and the public data that can be pooled is available to everyone.
+- [R-COM-012-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L43-L50) (estimate, low-medium): The non-personnel floor is about $0.65M a year whatever the headcount (audit, tax, SOC 2, SOC 1, penetration testing; cyber, E&O, D&O and crime insurance; vCISO, compliance consultant, counsel, bookkeeping; cloud and data; sales events). A…
+- [R-CAD-011-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L34-L36) (direct-observation, high): Every cutover found froze operations: grant-processing holds ran from 4 days (ImpactAssets, planned) to ~2 weeks (Lehigh Valley), 3.5 weeks (AEF) and ~5.5 weeks (GWCF after a slip); all six donor notices reviewed required users to re-regis…
+
+**Reasoning:** Charity directories rest on free public files; payment rails are shared; yet almost no national programme has switched administrator, exit terms are narrow, cutovers freeze operations, and fee-sharing ties distribution to the incumbent.
+
+**Limitations:** No win/loss interviews; small switching counts.
+
+**Competing explanations:** Low switching may reflect satisfaction or the absence of a better offer.
+
+**Used in:** [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04), [DAF-03.07.04](../../report/outline/parts/DAF-03.md#DAF-03.07.04), [DAF-11.02.01](../../report/outline/parts/DAF-11.md#DAF-11.02.01)
+
+<a id="SYN-007"></a>
+
+## SYN-007 — Most of the saving attributed to AI in DAF operations comes from workflow redesign and exception prevention; AI itself contributes a small share and its modelled value depends on unaudited assumptions.
+
+**Disciplines combined:** AI, operations, economics
+
+**Constituent evidence:**
+
+- [R-CDP-011-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56) (estimate, low): Of a roughly $194 per account-year saving from conventional to AI-native, deterministic workflow gives about $124, exception-only design $39, prevention $20 and AI on residual exceptions $11, about 6%.
+- [R-MIS-133-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L226-L236) (established-fact, high): Two US inspector-general audits are the only 2021+ public evidence with denominators on realized vs planned savings from conventional automation: HUD OIG (2023) found 1,015 hours saved, 7% of HUD's estimate (15% if every finished bot ran; …
+- [R-MIS-148-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L77-L99) (established-fact, high): Published field evidence on AI assistance shows modest time savings: production customer-support AI about 9-15% per case (5,172-5,179 agents), general-purpose tool users about 3-5.4% of work hours, UK DWP civil servants 19 minutes a day ag…
+- [R-AIN-094-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L112-L117) (direct-observation, medium-high): The apparent control advantage of AI-native approval is built in by assumed recall parameters: with AI recall set equal to human catch, AI-native lets 651 defects escape against 646 for rules plus manual review; with a one-minute spot chec…
+- [R-AIN-060](../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): Deep dive on AI in charity and grant vetting: ten vetting tasks classified, two new experiments on public data (recipient-name resolution on 18,222 labelled Schedule I lines; OFAC fuzzy screening of …
+- [R-COM-050-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54) (estimate, low-medium): Modelled servicer handling per account-year at market mix is about 260 minutes conventionally (range 109-692), 124 with AI added to the same workflow, 51 after AI-native redesign and 34 with elimination; AI alone roughly halves conventiona…
+- [R-MIS-133-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L61-L72) (estimate, low-medium): In the re-run model, AI as an assistant on every case is the most likely gross winner in no process at any archetype under any B/D realization variant; its mean rank-first probability at a large national rises only from 0.2% to 1.5-4.3%.
+
+**Reasoning:** Models attribute about 6% of the saving to AI; deterministic matching already resolves about three-quarters of names; field studies show modest time savings; audited automation realised a fraction of plans; the modelled control advantage vanishes at equal recall.
+
+**Limitations:** All DAF-specific figures are modelled by same-family agents.
+
+**Competing explanations:** Rapid improvement in models could change the balance; incumbents may already be more automated than assumed.
+
+**Used in:** [DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-06.05.03](../../report/outline/parts/DAF-06.md#DAF-06.05.03), [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03)
+
+<a id="SYN-008"></a>
+
+## SYN-008 — Software agents already act on DAF accounts through routes that sponsor terms forbid or do not contemplate, and the loss from any error falls on the donor.
+
+**Disciplines combined:** contract law, security, payments
+
+**Constituent evidence:**
+
+- [R-MIS-207-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L78-L93) (direct-observation, high): No top-20 sponsor delegation route admits a software service on published terms: Vanguard's interested parties 'must be individuals', and the Goldman and SVCF routes depend on unpublished sponsor discretion.
+- [R-MIS-205-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-agents-analysts-rails.md#L58-L83) (direct-observation, high): Daffy is the only DAF platform whose money-moving API is wrapped by third parties: eight wrappers expose it and at least five document a write action that commits fund money; each stores the donor's API key, and Daffy documents no key scop…
+- [R-MIS-235-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-sponsor-terms-data-clauses.md#L73-L88) (established-fact, high): Credential sharing is barred or discouraged at every national sponsor whose donor terms are public, and losses from shared credentials fall on the donor everywhere checked (instructions entered with the credentials are deemed the donor's o…
+- [R-MIS-231-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-payment-rails-cluster.md#L143-L153) (direct-observation, medium-high): No sponsor is publicly documented as live on Chariot's provider-side OAuth 'Create Grant' API; DAFpay's volume runs through a 'compatible flow' in which the donor authenticates to the sponsor and DAFpay manages credential verification and …
+- [R-MIS-229-F09](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-npt-dafgiving360-misc.md#L207-L221) (direct-observation, medium-high): No public DAF contract read (Daffy Member Agreement, Endaoment T&C, Chariot Nonprofit Terms and Provider Addendum) defines an AI agent as a role; Chariot now runs an OAuth-scoped MCP server for nonprofit gift-processing data, not for grant…
+- [R-MIS-183-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-assurance-everyorg-givinga-monitoring.md#L60-L80) (direct-observation, medium-high): None of 13 DAF/philanthropy vendors publishes a scoped SOC report: five state a SOC 2 Type 2 without public period or scope (Foundant, Give Interactive, Chariot, Blackbaud, Benevity), three rest on marketing claims (Ren, TIFIN Give, Candid…
+
+**Reasoning:** No top-twenty sponsor lets a donor appoint software; the checkout rail runs on donor credentials; wrappers hold unscoped keys; terms place loss on the donor; no assurance report covers the controls.
+
+**Limitations:** Half of the top-twenty terms unread; legal conclusions are not counsel's; some clauses need clearance.
+
+**Competing explanations:** Sponsors may tolerate the practice informally under unpublished agreements.
+
+**Used in:** [DAF-06.07.03](../../report/outline/parts/DAF-06.md#DAF-06.07.03), [DAF-05.04.02](../../report/outline/parts/DAF-05.md#DAF-05.04.02), [DAF-06.02.03](../../report/outline/parts/DAF-06.md#DAF-06.02.03)
+
+<a id="SYN-009"></a>
+
+## SYN-009 — The friction charities attribute to DAFs arises mainly in the processor and checkout layer, whose rules and fees differ from those of DAF sponsors.
+
+**Disciplines combined:** payments, market measurement, nonprofit operations
+
+**Constituent evidence:**
+
+- [R-MIS-145-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-processor-disbursement-rules.md#L178-L180) (established-fact, high): Donation processors hold small balances by rule while DAF sponsors record none: Benevity pays an unenrolled charity by check only once platform-wide donations reach $100 and sweeps balances of $20+ about once every twelve months; For Good'…
+- [R-MIS-151-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-complaints-with-denominators.md#L23-L25) (direct-observation, medium): 42 of 46 new complaint or mixed records concern five donation processors (AOGF/Benevity, PayPal Giving Fund, Blackbaud Giving Fund, Dechomai, Network for Good), and 27 of the 46 come from nonprofits.
+- [R-MIS-147-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-11-consistency-pass.md#L490-L494) (inference, medium): The drafted consolidated section lists as governing headline readings, among others: 79.5% of DAFRC's 3.59m FY2024 accounts sit in 22 donation processors holding 0.9% of assets; FY2024 payout 25.9% aggregate, 22.8% net of DAF-to-DAF transf…
+- [R-MIS-228-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-nonprofit-side-panel.md#L73-L88) (established-fact, high): DAF sponsors and their payout rails charge nonprofits nothing to receive a grant; the exceptions are intermediaries: Benevity/AOGF (2.99% Cause Support Fee capped at $500 plus a manual check fee of the higher of $35 or 8%, capped at $125, …
+- [R-MIS-198-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L313-L323) (estimate, medium): Each large giving-software owner is tied to a pass-through DAF charity (Blackbaud-BBGF, Bonterra-NFG/CAF America as vendor/customer links, Benevity-AOGF, PayPal-PPGF); those five sponsors made about $4.32bn of FY2024 DAF grants on filed re…
+
+**Reasoning:** Processors batch, threshold, redirect and charge; sponsors pay per grant without fees; most 'accounts' and most recent complaints sit at processors.
+
+**Limitations:** Complaint data are sparse and cannot be normalised.
+
+**Competing explanations:** Sponsor cheque payment and withheld donor data also cause friction that complaint venues may not capture.
+
+**Used in:** [DAF-05.04.03](../../report/outline/parts/DAF-05.md#DAF-05.04.03), [DAF-04.07.01](../../report/outline/parts/DAF-04.md#DAF-04.07.01), [DAF-09.05.02](../../report/outline/parts/DAF-09.md#DAF-09.05.02)
+
+<a id="SYN-010"></a>
+
+## SYN-010 — Public filings understate the cost and overstate the independence of the largest sponsors, which biases comparisons with community foundations.
+
+**Disciplines combined:** accounting, governance, economics
+
+**Constituent evidence:**
+
+- [R-MIS-125-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L254-L283) (direct-observation, high): Ten of the 12 affiliated-commercial sponsors in the top 50 report no paid top officer on their own Form 990 in TY2024 (Fidelity Charitable, GS DAPF, MS GIFT, Renaissance and others); staff are employees of the parent or administrator under…
+- [R-MIS-125-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L285-L293) (direct-observation, high): Parent-firm pay of sponsor officers never appears as related-organisation compensation: Part VII column E is $0 at every affiliated-commercial sponsor in every year, so that pay is simply absent from public filings.
+- [R-MIS-126-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L240-L296) (direct-observation, medium-high): At national sponsors DAF assets are 99-100% of net assets, and several show zero or negative non-DAF net assets (NPT -$93m, Morgan Stanley GIFT, Renaissance, Greater Horizons, CAF America); Fidelity Charitable's non-DAF net assets equal it…
+- [R-MIS-197-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-infund-costs.md#L254-L262) (estimate, medium-high): Fidelity's all-in cost is about 50-52 bps per invested dollar as a floor (Part IX operating cost including 11f of 37.6 bps plus 13.9 bps in-fund), because 47% of investments sit in adviser-managed accounts whose fund costs are unpublished.
+- [R-COM-047-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L57) (direct-observation, high): Donor-facing fee schedules overstate what the administrator earns: Fidelity's donor fee starts at 60 bps but the affiliate's realised take is 23.7 bps of average assets; MS GIFT donors pay 27 bps on small accounts but Ren realises 18.5 bps…
+- [R-MIS-098-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (direct-observation, high): Across 34 top-100 community foundations publishing a full 2021+ DAF fee schedule (43.0% of top-100 CF DAF assets), the median effective admin fee is 100 bps at $100k, 100 bps at $1m and 67 bps at $10m (IQR 100-131, 100-125, 47-85); DAF-ass…
+
+**Reasoning:** Affiliated sponsors report no employees or paid officers; in-fund and wrap fees sit outside expense statements; realised administrator yield differs from schedules; community foundations book full staff cost.
+
+**Limitations:** Parent-borne cost is inferred from fee lines.
+
+**Competing explanations:** Scale economies at nationals are real and explain part of the gap.
+
+**Used in:** [DAF-07.02.01](../../report/outline/parts/DAF-07.md#DAF-07.02.01), [DAF-07.03.01](../../report/outline/parts/DAF-07.md#DAF-07.03.01), [DAF-08.05.01](../../report/outline/parts/DAF-08.md#DAF-08.05.01)

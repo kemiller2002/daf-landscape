@@ -66,7 +66,7 @@
 
 - The research used public sources only, graded by a stated hierarchy, with successive correction waves
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -80,7 +80,47 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive correction waves
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low).
+
+**Supporting research:**
+
+- R-CAD-002 [01-research-methodology.md](../../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md): [§ Summary, L7–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md#L7-L9) (R-CAD-002-F01, method, high); [§ 3. Evidence classes, L43–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md#L43-L62) (R-CAD-002-F02, method, high)
+- R-DOC-015 [methodology.md](../../../docs/methodology.md): [§ Evidence hierarchy, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/methodology.md#L9-L17) (R-DOC-015-F01, supports, high); [§ Quantitative claims, L76–84](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/methodology.md#L76-L84) (R-DOC-015-F02, method, high)
+- R-MIS-001 [00-baseline-inventory-and-mission-plan.md](../../../research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md): [§ 1. Repository state at mission start (verified by `git` and…, L9–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L9-L17) (R-MIS-001-F01, context, high); [§ 4. Prioritization method, L79–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/00-baseline-inventory-and-mission-plan.md#L79-L85) (R-MIS-001-F04, qualifies, medium)
+- R-MIS-051 [b4301-05-methodology-s7-clarification.md](../../../research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md): [§ 1. Results in brief, L28–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md#L28-L34) (R-MIS-051-F01, method, medium); [§ Proposed rule (§7b), L161–168](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4301-05-methodology-s7-clarification.md#L161-L168) (R-MIS-051-F03, method, medium)
+- R-MIS-246 [thoroughness-gap-audit-2026-11-19.md](../../../research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md): [§ 4.2 Key source more than 12 months old, where newer data pr…, L165–180](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md#L165-L180) (R-MIS-246-F06, qualifies, medium-high); [§ 6. Prioritised plan (public sources only), L264–271](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/thoroughness-gap-audit-2026-11-19.md#L264-L271) (R-MIS-246-F07, supports, medium-high)
+- R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): [§ 1.2 Counts computed by command (2026-11-20), L40–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L40-L61) (R-AIN-001-F01, context, high)
+- R-CAC-030 [notes.md](../../../research/competitive-advantage-creation/data/evidence/EK/notes.md): [§ EK working notes (2026-11-26), L3–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/EK/notes.md#L3-L5) (R-CAC-030-F01, qualifies, medium)
+- R-CDP-022 [21-evidence-gaps.md](../../../research/competitive-displacement/21-evidence-gaps.md): [§ 3. Sources not verified in this session, L38–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/21-evidence-gaps.md#L38-L42) (R-CDP-022-F03, qualifies, medium)
+- R-COM-003 [2026-11-25-servicing-economics-agent-mission.md](../../../research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md): [§ 1. Price and scope, L9–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-25-servicing-economics-agent-mission.md#L9-L18) (R-COM-003-F01, method, low)
+- R-COM-033 [evidence-ledger.md](../../../research/commercial-opportunity/evidence/evidence-ledger.md): [§ Inaccessible sources, L26–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/evidence-ledger.md#L26-L44) (R-COM-033-F02, context, medium)
+- R-COM-046 [00-source-baseline.md](../../../research/commercial-opportunity/servicing-economics/00-source-baseline.md): [§ Evidence handling, L59–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/00-source-baseline.md#L59-L63) (R-COM-046-F03, method, high)
+- R-DOC-009 [classification-framework.md](../../../docs/classification-framework.md): [§ Allowed values, L54–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/classification-framework.md#L54-L59) (R-DOC-009-F03, method, medium-high)
+- R-FIS-002 [01-METHODOLOGY.md](../../../research/file-ingestion-and-straight-through-processing/01-METHODOLOGY.md): [§ Streams, L13–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/01-METHODOLOGY.md#L13-L30) (R-FIS-002-F01, method, medium-high)
+- R-GOV-002 [README.md](../../../README.md): [§ Initial coverage, L69–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/README.md#L69) (R-GOV-002-F01, context, medium-high)
+- …and 19 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.01.01.01`.
+
+**Original external evidence:**
+
+- shell/python counts over the repo
+- Agent web research log 2026-11-26
+- document self-description
+- owner brief
+- ledger
+- document
+- researcher framework
+- repository methodology
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-030-F01 (qualifies): Evidence about incumbent fee cuts and capabilities in this package (Fidelity Charitable and Schwab 2020 releases, Vanguard's 45% reduction, Chariot and Daffy docs, Blackbaud trust center, NPT institutions page, Foundation Source-Vennfi) was read from search-i…
+- R-CDP-022-F03 (qualifies): Unverified items include Ren's scale and partner counts, Ren's actual SOC status and scope, the UBS programme's sponsor, and several sources read only through secondary copies (ProPublica licence, Alkami 10-K, OpenSanctions price).
+- R-MIS-001-F04 (qualifies): Research tasks were ranked by eiv = importance x P(changes a conclusion) x evidence gap x commercial impact x source availability / effort, with a 0.6 multiplier for open dependencies and a 1.25 breadth bonus for mostly-uninvestigated segments; the rule that …
+- R-MIS-063-F07 (qualifies): Four of 60 CF hosts answered the research crawler with bot-verification pages and one disallowed all crawling; two linked fee schedules could not be read — illustrating access friction even for nominally public fee information.
+- R-MIS-067-F06 (qualifies): Seven of 60 sampled sponsor hosts returned HTTP 403 to a generic research user agent although, for five, robots.txt allows all agents — a server-level block rather than a robots disallow.
+- R-MIS-088-F10 (qualifies): Most scale metrics in the timeline are self-reported and Wayback captures were recorded as existence pointers without reading content.
+- R-MIS-093-F02 (qualifies): Five entities still have most checklist cells not investigated: Candid / IRS BMF, OneAscent, Pave, SEI and TIAA.
+- R-MIS-147-F02 (qualifies): The citation audit flags 225 lines (201 report, 24 synthesis): 9 need a citation, 207 are supported only by an internal pointer and 9 are false positives; the audit's regex leaves the most consequential sections almost unflagged.
 
 <a id="DAF-AP.01.02"></a>
 
@@ -95,8 +135,9 @@
 **Expected findings and arguments:**
 
 - Pre-2021 history was deliberately deprioritised
+- The ranking of research tasks carried a commercial-impact term
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (1 high, 3 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -109,6 +150,30 @@
 **Questions answered:**
 
 - What evidence supports, qualifies or contradicts the claim: Pre-2021 history was deliberately deprioritised
+
+**Claim class:** fact. **Evidence strength:** high (1 high, 3 medium).
+
+**Supporting research:**
+
+- R-DAT-001 [queue-proposals-README.md](../../../data/mission-2026-11-14/queue-proposals-README.md): [§ Research queue proposals, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/mission-2026-11-14/queue-proposals-README.md#L16) (R-DAT-001-F01, supports, medium)
+- R-EDU-001 [curriculum-coverage-matrix.md](../../../research/education/curriculum-coverage-matrix.md): [§ 2. Matrix, L34–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/curriculum-coverage-matrix.md#L34-L93) (R-EDU-001-F02, supports, medium)
+- R-EDU-002 [curriculum-industry-gap-analysis.md](../../../research/education/curriculum-industry-gap-analysis.md): [§ Category 1: the repository's own research gaps, L15–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/curriculum-industry-gap-analysis.md#L15-L28) (R-EDU-002-F01, context, medium)
+- R-MIS-129 [evidence-quadrant-methodology.md](../../../research/mission-2026-11-14/evidence-quadrant-methodology.md): [§ 8. Recency rule (owner direction, 2026-11-14) — binding fro…, L148–152](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L148-L152) (R-MIS-129-F06, supports, high)
+
+**Original external evidence:**
+
+- document text
+- curriculum-coverage-matrix.csv
+
+<a id="DAF-AP.01.02.02"></a>
+
+#### DAF-AP.01.02.02 — The ranking of research tasks carried a commercial-impact term
+
+**Editorial purpose:** Establish, qualify or reject this fact within 'Scope decisions', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term
 
 **Claim class:** fact. **Evidence strength:** high (no finding-level rows).
 
@@ -144,7 +209,7 @@
 
 - Each exhibit dataset is listed with provenance and known defects
 
-**Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -158,7 +223,40 @@
 
 - What evidence supports, qualifies or contradicts the claim: Each exhibit dataset is listed with provenance and known defects
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-017 [b39n3-canada-australia.md](../../../research/mission-2026-11-14/b39n3-canada-australia.md): [§ Headline findings, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L21) (R-MIS-017-F01, method, high); [§ Headline findings, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L22) (R-MIS-017-F02, method, medium-high); [§ 2.6 Panel continuity 2024 → 2025 [C], L209–215](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L209-L215) (R-MIS-017-F11, method, medium-high)
+- R-CAD-005 [04-authoritative-charity-data-inventory.md](../../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md): [§ Summary, L25–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md#L25) (R-CAD-005-F05, context, high); [§ 1. US federal sources: verified detail, L81–86](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md#L81-L86) (R-CAD-005-F10, context, high)
+- R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 3. Experiment V1: recipient resolution on public Schedule I…, L76–79](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L76-L79) (R-AIN-060-F03, qualifies, medium-high)
+- R-AIN-096 [recipient-overlap-evidence.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md): [§ Coverage, L59–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/recipient-overlap-evidence.md#L59-L67) (R-AIN-096-F05, context, high)
+- R-CAD-026 [25-source-register.md](../../../research/competitive-advantage/charity-network-and-onboarding/25-source-register.md): document-level reference
+- R-CDP-003 [02-charity-intelligence-sources.md](../../../research/competitive-displacement/02-charity-intelligence-sources.md): [§ 2. What the new sources change, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/02-charity-intelligence-sources.md#L39) (R-CDP-003-F04, context, medium)
+- R-CDP-029 [trackA-notes.md](../../../research/competitive-displacement/data/evidence/trackA-notes.md): [§ 2. Corrections and extensions to prior research, L62–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackA-notes.md#L62) (R-CDP-029-F05, context, medium)
+- R-DAT-002 [2026-11-14-terms-diff.md](../../../data/terms-snapshots/reports/2026-11-14-terms-diff.md): [§ Terms monitor diff report: 2026-11-14, L3–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/data/terms-snapshots/reports/2026-11-14-terms-diff.md#L3-L25) (R-DAT-002-F01, context, high)
+- R-DCP-012 [11-source-and-evidence-register.md](../../../research/dafcp-investigation-2026-11-20/11-source-and-evidence-register.md): [§ 2. Composition, L26–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/11-source-and-evidence-register.md#L26-L39) (R-DCP-012-F01, context, medium-high)
+- R-FIS-004 [03-DAF-INGESTION-WORKFLOW-INVENTORY.md](../../../research/file-ingestion-and-straight-through-processing/03-DAF-INGESTION-WORKFLOW-INVENTORY.md): [§ 03 — DAF ingestion workflow inventory, L25–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/03-DAF-INGESTION-WORKFLOW-INVENTORY.md#L25-L39) (R-FIS-004-F01, context, low-medium)
+- R-FIS-013 [12-SOURCE-REGISTER.md](../../../research/file-ingestion-and-straight-through-processing/12-SOURCE-REGISTER.md): [§ 12 — Source register, L6–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/12-SOURCE-REGISTER.md#L6-L11) (R-FIS-013-F01, context, high)
+- R-MIS-012 [b3946-02-canada-carry-forward.md](../../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md): [§ Headline findings, L24–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b3946-02-canada-carry-forward.md#L24-L40) (R-MIS-012-F06, method, high)
+- R-MIS-013 [b3946-canada-followups.md](../../../research/mission-2026-11-14/b3946-canada-followups.md): [§ 3.1 Counts [C], L218–256](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b3946-canada-followups.md#L218-L256) (R-MIS-013-F04, method, medium-high)
+- R-MIS-018 [b39n4-01-sector-join-all-sponsors.md](../../../research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md): [§ 2. Coverage [F], L109–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n4-01-sector-join-all-sponsors.md#L109-L117) (R-MIS-018-F15, method, high)
+- …and 11 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.02.01.01`.
+
+**Original external evidence:**
+
+- v1-label-consistency.csv
+- e-file XML
+- IRS TEOS page vs file headers (DAT-003/006)
+- IRS 990 XML indexes DAT-006
+- secondary reports of outage
+- Aspen Institute comment letter
+- terms monitor output
+- evidence-register.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-060-F03 (qualifies): Sponsors' own filed recipient identities are imperfect: 8.9% of sampled filed EINs are not current BMF records (revoked or terminated organisations, government units, errors) and 2.5% of the rest carry a BMF name sharing no distinguishing word with the filed …
 
 <a id="DAF-AP.02.02"></a>
 
@@ -174,7 +272,7 @@
 
 - Reproduction notes exist for the main filing analyses
 
-**Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (7 high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -188,7 +286,34 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reproduction notes exist for the main filing analyses
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (7 high, 1 medium).
+
+**Supporting research:**
+
+- R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ 4.12 Reversibility, L319–328](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L319-L328) (R-CAC-018-F07, qualifies, medium)
+- R-MIS-193 [queue-batch31-filings-feeds.md](../../../research/mission-2026-11-14/queue-batch31-filings-feeds.md): [§ 1.1 Retrieval [F], L48–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-filings-feeds.md#L48-L54) (R-MIS-193-F08, method, high)
+- R-MIS-206 [queue-batch35-panel-screens.md](../../../research/mission-2026-11-14/queue-batch35-panel-screens.md): [§ 4. P-B34A-01: 2026 TEOS fill, L162–185](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch35-panel-screens.md#L162-L185) (R-MIS-206-F06, method, high)
+- R-MIS-239 [queue-watchlist-and-vendor-moves.md](../../../research/mission-2026-11-14/queue-watchlist-and-vendor-moves.md): [§ 1. The watchlist, L37–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-watchlist-and-vendor-moves.md#L37-L69) (R-MIS-239-F06, method, high)
+- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ Results, L9–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L9-L16) (R-MIS-241-F08, supports, high)
+- R-MIS-330 [validation-wave9-report.md](../../../research/mission-2026-11-14/validation-wave9-report.md): [§ V9-07: the Bonterra loans, checked against EDGAR, L48–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave9-report.md#L48-L52) (R-MIS-330-F07, qualifies, high)
+- R-MIS-332 [vendor-footprint-990-harvest.md](../../../research/mission-2026-11-14/vendor-footprint-990-harvest.md): [§ 1. Bottom line, L7–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/vendor-footprint-990-harvest.md#L7-L10) (R-MIS-332-F05, method, high)
+- R-ZBE-029 [README.md](../../../research/zero-based-operational-economics/README.md): [§ Rules followed, L71–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/README.md#L71-L73) (R-ZBE-029-F01, supports, high)
+
+**Original external evidence:**
+
+- IRS release practice (P3-DEC-HI004)
+- IRS TEOS index and zips
+- IRS 2026_TEOS_XML_05B.zip
+- scripts/mission_watchlist.py; data/mission-2026-11-14/watchlist.csv
+- validation-register-wave2b.csv; scripts/mission_daf_metrics.py rerun
+- Script rerun
+- IRS e-file index; 837 parsed XML returns
+- README
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-018-F07 (qualifies): Not archiving IRS and sanctions releases is the least reversible choice identified: sources overwrite history, so replay evidence cannot be recreated later.
+- R-MIS-330-F07 (qualifies): scripts/mission_bdc_loans.py is reproducible (both output CSVs byte-identical on fresh rerun; hits=1284, 189 BDC filings) but its design (earliest-plus-latest filing selection; row-joining heuristic) produces the Golub and New Mountain errors.
 
 <a id="DAF-AP.03"></a>
 
@@ -223,9 +348,15 @@
 - Validation was internal re-checking by the same model family; no independent human review occurred
 - Lists of corrections exist that were not applied to all affected documents
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** none registered.
+**Supporting research:**
+
+- R-MIS-124 [direction-sponsor-accessibility-service.md](../../../research/mission-2026-11-14/direction-sponsor-accessibility-service.md): document-level reference
+
+**Recommended exhibits:** EXH-041 How each kind of claim is evidenced (bar chart)
+
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review; [GAP-009](../../planning/research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 
 <a id="DAF-AP.03.01.01"></a>
 
@@ -237,7 +368,40 @@
 
 - What evidence supports, qualifies or contradicts the claim: Validation was internal re-checking by the same model family; no independent human review occurred
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (67 high, 11 medium-high, 10 medium).
+
+**Supporting research:**
+
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 2. Summary verdict table, L36–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L36-L90) (R-AIN-094-F01, context, medium-high)
+- R-CAC-021 [20-adversarial-review.md](../../../research/competitive-advantage-creation/20-adversarial-review.md): [§ Answer in brief, L25–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L25-L30) (R-CAC-021-F01, supports, medium-high); [§ 5. What the review did not test, L142–146](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L142-L146) (R-CAC-021-F06, qualifies, medium)
+- R-MIS-241 [red-team-wave2b-graph-data-incentives.md](../../../research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md): [§ 4. Edge sample (15 random `confirmed` edges, seed 20261114), L152–174](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L152-L174) (R-MIS-241-F07, method, medium); [§ Results, L9–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2b-graph-data-incentives.md#L9-L16) (R-MIS-241-F08, method, high)
+- R-MIS-277 [validation-wave33b-report.md](../../../research/mission-2026-11-14/validation-wave33b-report.md): [§ Summary counts, L41–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33b-report.md#L41-L54) (R-MIS-277-F01, method, high); [§ 2. Consistency pass (gap19-11), L111–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33b-report.md#L111) (R-MIS-277-F09, supports, high)
+- R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): [§ 1.2 Counts computed by command (2026-11-20), L40–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L40-L61) (R-AIN-001-F01, context, high)
+- R-CAC-092 [research-ledger.md](../../../research/competitive-advantage-creation/research-ledger.md): [L5–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/research-ledger.md#L5-L18) (R-CAC-092-F01, supports, medium)
+- R-CAD-002 [01-research-methodology.md](../../../research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md): [§ Summary, L7–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/01-research-methodology.md#L7-L9) (R-CAD-002-F01, supports, high)
+- R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Summary, L11–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L11-L20) (R-CAD-023-F01, supports, medium)
+- R-CDP-002 [01-existing-research-synthesis.md](../../../research/competitive-displacement/01-existing-research-synthesis.md): [§ 4. Method for Phase II, L48–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/01-existing-research-synthesis.md#L48-L53) (R-CDP-002-F04, supports, high)
+- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 2. Dispositions, L25–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L25-L33) (R-CDP-021-F01, supports, medium)
+- R-CDP-022 [21-evidence-gaps.md](../../../research/competitive-displacement/21-evidence-gaps.md): [§ 4. Model limitations, L44–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/21-evidence-gaps.md#L44-L50) (R-CDP-022-F04, supports, high)
+- R-COM-035 [validation-wave-co1-report.md](../../../research/commercial-opportunity/evidence/validation-wave-co1-report.md): [§ Summary, L11–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/validation-wave-co1-report.md#L11-L18) (R-COM-035-F01, supports, high)
+- R-DCP-001 [00-README.md](../../../research/dafcp-investigation-2026-11-20/00-README.md): [§ Relationship to earlier repository work, L87–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/00-README.md#L87-L96) (R-DCP-001-F01, context, medium)
+- R-FIS-016 [RESEARCH-LEDGER.md](../../../research/file-ingestion-and-straight-through-processing/RESEARCH-LEDGER.md): [§ Adversarial review R3 and resulting revisions, L28–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/RESEARCH-LEDGER.md#L28-L47) (R-FIS-016-F01, supports, high)
+- …and 71 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.03.01.01`.
+
+**Original external evidence:**
+
+- shell/python counts over the repo
+- verdicts.csv
+- adversarial-challenges register
+- RECON notes
+- Ledger entries
+- document self-description
+- data/adversarial-findings-A/B/X.csv
+- adversarial-challenges.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-021-F06 (qualifies): Still unverified after review: the Nacha 31 December audit deadline rests on secondary sources (Nacha's page confirms only that the audit is annual); the Blackbaud-YourCause price is rounded to ~$157M; the status of programmes hosted by BNY Mellon Charitable …
 
 <a id="DAF-AP.03.01.02"></a>
 
@@ -249,7 +413,36 @@
 
 - What evidence supports, qualifies or contradicts the claim: Lists of corrections exist that were not applied to all affected documents
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
+
+**Supporting research:**
+
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 6. Contradictions found, L425–448](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L425-L448) (R-AIN-094-F07, supports, high)
+- R-COM-035 [validation-wave-co1-report.md](../../../research/commercial-opportunity/evidence/validation-wave-co1-report.md): [§ Overreach list (executive-report.md and offerings.md), L46–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/validation-wave-co1-report.md#L46-L60) (R-COM-035-F06, context, high)
+- R-COM-044 [research-backlog.md](../../../research/commercial-opportunity/research-backlog.md): [§ 1. Backlog, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/research-backlog.md#L21) (R-COM-044-F01, context, medium)
+- R-MIS-010 [strategic-synthesis-pre-wave30.md](../../../research/mission-2026-11-14/archive/strategic-synthesis-pre-wave30.md): [§ A. What the DAF industry believes that may be wrong, L19–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/archive/strategic-synthesis-pre-wave30.md#L19-L21) (R-MIS-010-F02, supports, medium)
+- R-MIS-084 [b52-01-terms-lifted-fetch.md](../../../research/mission-2026-11-14/b52-01-terms-lifted-fetch.md): [§ 4. Proposed corrections (for the validator; not applied), L197–240](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b52-01-terms-lifted-fetch.md#L197-L240) (R-MIS-084-F06, supports, high)
+- R-MIS-086 [citation-link-health-2026-11-19.md](../../../research/mission-2026-11-14/citation-link-health-2026-11-19.md): [§ Dead links in the headline documents, L36–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/citation-link-health-2026-11-19.md#L36-L61) (R-MIS-086-F02, context, high)
+- R-MIS-092 [consolidation-changelog.md](../../../research/mission-2026-11-14/consolidation-changelog.md): [§ 4. Conflicts not resolved (left visible in the text), L179–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog.md#L179-L187) (R-MIS-092-F04, supports, medium-high)
+- R-MIS-147 [gap19-11-consistency-pass.md](../../../research/mission-2026-11-14/gap19-11-consistency-pass.md): [§ 7. Results and limits, L570–571](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-11-consistency-pass.md#L570-L571) (R-MIS-147-F01, supports, medium-high)
+- R-MIS-154 [gap19-fee-and-delivery-refresh.md](../../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md): [§ 4. Proposed Find/Replace corrections (not applied), L159–184](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L159-L184) (R-MIS-154-F09, supports, medium-high)
+- R-MIS-157 [gap19-second-source-pass.md](../../../research/mission-2026-11-14/gap19-second-source-pass.md): [§ 3. Find/Replace corrections, L56–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-second-source-pass.md#L56-L119) (R-MIS-157-F14, supports, medium-high)
+- R-MIS-251 [validation-wave13-report.md](../../../research/mission-2026-11-14/validation-wave13-report.md): [§ Part B: consolidation integrity, L27–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave13-report.md#L27-L39) (R-MIS-251-F06, supports, high)
+- R-MIS-273 [validation-wave31b-report.md](../../../research/mission-2026-11-14/validation-wave31b-report.md): [§ Headline, L23–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave31b-report.md#L23-L38) (R-MIS-273-F01, supports, high)
+- R-MIS-277 [validation-wave33b-report.md](../../../research/mission-2026-11-14/validation-wave33b-report.md): [§ 2. Consistency pass (gap19-11), L108–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33b-report.md#L108-L110) (R-MIS-277-F10, supports, high)
+- R-MIS-282 [validation-wave35b-report.md](../../../research/mission-2026-11-14/validation-wave35b-report.md): [§ Findings: Ren private-label defaults, L73–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35b-report.md#L73-L80) (R-MIS-282-F06, supports, high)
+- …and 6 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.03.01.02`.
+
+**Original external evidence:**
+
+- cross-document check
+- validator review
+- IRS Form 990 versus certificate-transparency inference
+- Scripted quote check against fetched pages
+- HEAD and GET 404 results; archive.org availability API
+- editorial audit
+- grep recount of both files
+- Document section 4
 
 <a id="DAF-AP.03.02"></a>
 
@@ -265,9 +458,9 @@
 
 - A register of superseded figures and governing replacements is maintained
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-008](../../planning/research-gaps.md#GAP-008) (significant) Unresolved conflicts between filed figures; [GAP-009](../../planning/research-gaps.md#GAP-009) (significant) Correction lists not applied across the corpus
 
 <a id="DAF-AP.03.02.01"></a>
 
@@ -279,7 +472,36 @@
 
 - What evidence supports, qualifies or contradicts the claim: A register of superseded figures and governing replacements is maintained
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
+
+**Supporting research:**
+
+- R-MIS-090 [consolidation-changelog-wave21.md](../../../research/mission-2026-11-14/consolidation-changelog-wave21.md): [§ 4. Corrections recorded (part c), L43–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog-wave21.md#L43) (R-MIS-090-F01, context, medium-high); [§ 4. Corrections recorded (part c), L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog-wave21.md#L44) (R-MIS-090-F02, context, medium-high); [§ 4. Corrections recorded (part c), L45–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/consolidation-changelog-wave21.md#L45-L48) (R-MIS-090-F03, context, medium)
+- R-ZBE-036 [original-cost-trace-notes.md](../../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md): [§ 1.7 fully-loaded 2.33B, L143–145](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md#L143-L145) (R-ZBE-036-F01, context, high); [§ 1.4 infra-25: how a placeholder became "infrastructure", L95–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md#L95-L106) (R-ZBE-036-F02, supports, high); [§ 5. What would have to be true for $1.9B to stand, L246–246](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md#L246) (R-ZBE-036-F03, context, low-medium)
+- R-CAC-021 [20-adversarial-review.md](../../../research/competitive-advantage-creation/20-adversarial-review.md): [§ 6.2 Verdict, L159–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L159-L164) (R-CAC-021-F02, context, medium); [§ Answer in brief, L31–37](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/20-adversarial-review.md#L31-L37) (R-CAC-021-F03, context, medium-high)
+- R-CAD-005 [04-authoritative-charity-data-inventory.md](../../../research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md): [§ Adversarial review response (ADVA-04/05/06/16), L245–250](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md#L245-L250) (R-CAD-005-F03, context, high); [§ Summary, L23–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/04-authoritative-charity-data-inventory.md#L23-L24) (R-CAD-005-F04, context, high)
+- R-CAD-021 [20-economic-analysis.md](../../../research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md): [§ 2. Track A: charity infrastructure costs, L187–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L187-L205) (R-CAD-021-F03, context, low); [§ Summary, L37–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/20-economic-analysis.md#L37-L41) (R-CAD-021-F04, context, low)
+- R-CDP-006 [05-charity-registry-economics.md](../../../research/competitive-displacement/05-charity-registry-economics.md): [§ Answer in brief, L7–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L7-L8) (R-CDP-006-F01, context, medium); [§ Answer in brief, L10–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L10) (R-CDP-006-F02, context, low)
+- R-CDP-021 [20-adversarial-review.md](../../../research/competitive-displacement/20-adversarial-review.md): [§ 3. Model changes (revision 2), L39–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58) (R-CDP-021-F02, context, low); [§ 4. Conclusions that changed, L60–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L60-L72) (R-CDP-021-F04, context, medium)
+- R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Model defects, L24–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L24-L95) (R-COM-021-F02, context, medium); [§ ADV2 summary verdict, L74–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L74) (R-COM-021-F06, context, low)
+- R-COM-035 [validation-wave-co1-report.md](../../../research/commercial-opportunity/evidence/validation-wave-co1-report.md): [§ Summary, L21–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/validation-wave-co1-report.md#L21) (R-COM-035-F04, context, medium-high); [§ Summary, L30–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/validation-wave-co1-report.md#L30) (R-COM-035-F07, context, medium-high)
+- R-MIS-045 [b41n17-g0505-unlisted-recipients.md](../../../research/mission-2026-11-14/b41n17-g0505-unlisted-recipients.md): [§ 0. Answers in brief, L23–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n17-g0505-unlisted-recipients.md#L23) (R-MIS-045-F03, context, medium); [§ 0. Answers in brief, L35–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n17-g0505-unlisted-recipients.md#L35-L39) (R-MIS-045-F04, context, high)
+- R-MIS-067 [b45n33-01-long-tail-fee-census.md](../../../research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md): [§ 2.1 Publication rates, L95–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md#L95-L103) (R-MIS-067-F01, context, medium); [§ 2.2 Published schedules (2021+ or live), L111–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md#L111-L125) (R-MIS-067-F03, context, medium)
+- R-MIS-112 [direction-long-tail-sponsors.md](../../../research/mission-2026-11-14/direction-long-tail-sponsors.md): [§ 3.6 Vendor and fee, L220–241](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L220-L241) (R-MIS-112-F08, context, medium); [§ 5. What an AI-native platform could offer this tail ([I], i…, L270–295](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-long-tail-sponsors.md#L270-L295) (R-MIS-112-F10, context, low-medium)
+- R-MIS-126 [direction-sponsor-financial-resilience.md](../../../research/mission-2026-11-14/direction-sponsor-financial-resilience.md): [§ 1.5 Surplus / deficit measures (all [C]), L172–182](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L172-L182) (R-MIS-126-F12, supports, medium-high); [§ 1.6 Quality screens, L184–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-financial-resilience.md#L184-L203) (R-MIS-126-F15, context, high)
+- R-MIS-153 [gap19-exception-load-proxy.md](../../../research/mission-2026-11-14/gap19-exception-load-proxy.md): [§ Regeneration note (after validation wave 32A) — governing, L400–409](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L400-L409) (R-MIS-153-F01, context, medium-high); [§ 0. Answers in brief, L45–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L45-L46) (R-MIS-153-F05, context, medium)
+- …and 134 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.03.02.01`.
+
+**Original external evidence:**
+
+- governing corrections in report section 11 and synthesis section 0
+- F# Economics model regenerated outputs
+- document
+- e2-approval-architectures.csv
+- document; adversarial review section 5
+- adversarial review; experiments; 09 economics
+- IRS diffs and Schedule I replay vs Phase II Registry.fs inputs
+- Model revisions 1-3
 
 <a id="DAF-AP.04"></a>
 
@@ -313,9 +535,9 @@
 
 - Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-005](../../planning/research-gaps.md#GAP-005) (critical) Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn
 
 <a id="DAF-AP.04.01.01"></a>
 
@@ -327,7 +549,36 @@
 
 - What evidence supports, qualifies or contradicts the claim: Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium).
+
+**Supporting research:**
+
+- R-MIS-048 [b4222-02-01-01-foundant-docs-ncf-donate.md](../../../research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md): [§ 3. Limits and process notes, L77–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L77-L78) (R-MIS-048-F04, supports, medium-high); [§ 3. Limits and process notes, L76–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-01-foundant-docs-ncf-donate.md#L76-L78) (R-MIS-048-F07, supports, high)
+- R-MIS-086 [citation-link-health-2026-11-19.md](../../../research/mission-2026-11-14/citation-link-health-2026-11-19.md): [§ Summary, L15–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/citation-link-health-2026-11-19.md#L15-L35) (R-MIS-086-F01, supports, high); [§ Headline-document URLs that could not be confirmed (robots,…, L72–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/citation-link-health-2026-11-19.md#L72-L91) (R-MIS-086-F04, context, medium)
+- R-MIS-089 [compliance-note-crtsh-robots.md](../../../research/mission-2026-11-14/compliance-note-crtsh-robots.md): [§ Compliance note: crt.sh robots.txt (2026-11-15), L3–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/compliance-note-crtsh-robots.md#L3-L9) (R-MIS-089-F01, supports, high); [§ Correction (2026-11-15, after validation wave 23) — governi…, L34–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/compliance-note-crtsh-robots.md#L34-L55) (R-MIS-089-F02, supports, high)
+- R-MIS-313 [validation-wave46a-report.md](../../../research/mission-2026-11-14/validation-wave46a-report.md): [§ Study 2: Foundant docs / NCF donate button, L66–74](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46a-report.md#L66-L74) (R-MIS-313-F05, supports, high); [§ NCF Program Agreement provenance (owner decision), L108–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave46a-report.md#L108-L164) (R-MIS-313-F06, supports, high)
+- R-COM-033 [evidence-ledger.md](../../../research/commercial-opportunity/evidence/evidence-ledger.md): [§ Inaccessible sources, L26–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/evidence-ledger.md#L26-L44) (R-COM-033-F02, context, medium)
+- R-EDU-005 [dafcp-study-source-register.md](../../../research/education/dafcp-study-source-register.md): [§ Corrections (2026-11-20) — governing, L62–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/dafcp-study-source-register.md#L62-L66) (R-EDU-005-F02, supports, medium-high)
+- R-EDU-007 [owner-decision-robots-2026-11-20.md](../../../research/education/owner-decision-robots-2026-11-20.md): [L3–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/owner-decision-robots-2026-11-20.md#L3-L27) (R-EDU-007-F01, supports, high)
+- R-MIS-049 [b4222-02-01-foundant-giving-hub.md](../../../research/mission-2026-11-14/b4222-02-01-foundant-giving-hub.md): [§ Why it was withdrawn, L9–13](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4222-02-01-foundant-giving-hub.md#L9-L13) (R-MIS-049-F01, supports, high)
+- R-MIS-084 [b52-01-terms-lifted-fetch.md](../../../research/mission-2026-11-14/b52-01-terms-lifted-fetch.md): [§ 1. Owner decision (2026-11-20), L28–41](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b52-01-terms-lifted-fetch.md#L28-L41) (R-MIS-084-F05, supports, high)
+- R-MIS-085 [breadth-community-faith-infrastructure-emerging.md](../../../research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md): [§ 1. Executive findings, L26–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L26-L29) (R-MIS-085-F03, context, medium)
+- R-MIS-094 [crtsh-resourcing-2026-11-19.md](../../../research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md): [§ 1. Summary, L26–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/crtsh-resourcing-2026-11-19.md#L26-L58) (R-MIS-094-F01, supports, medium-high)
+- R-MIS-116 [direction-nonprofit-donate-pages.md](../../../research/mission-2026-11-14/direction-nonprofit-donate-pages.md): [§ 2. Coverage [C], L96–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-nonprofit-donate-pages.md#L96-L109) (R-MIS-116-F08, context, high)
+- R-MIS-154 [gap19-fee-and-delivery-refresh.md](../../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md): [§ 1.2 Other pre-2021 fee, terms and rail rows, L72–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L72-L73) (R-MIS-154-F08, context, medium)
+- R-MIS-162 [monitoring-sweep-2026-11-19.md](../../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md): [§ Per-item results, L63–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/monitoring-sweep-2026-11-19.md#L63-L73) (R-MIS-162-F04, context, low-medium)
+- …and 10 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.04.01.01`.
+
+**Original external evidence:**
+
+- ledger
+- repository process record
+- owner decision record
+- Robots re-read 2026-11-20; validation wave 46A
+- Validation wave 46A report; NCF terms-and-disclosures page
+- robots.txt read 2026-11-20
+- Repository shared rules as recorded in this document
+- Google Public DNS CNAME lookups; portal page title
 
 <a id="DAF-AP.04.02"></a>
 
@@ -343,9 +594,9 @@
 
 - Individual names remain in some datasets and must be redacted before use
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-006](../../planning/research-gaps.md#GAP-006) (critical) Personal names remain in datasets and research notes proposed for exhibits
 
 <a id="DAF-AP.04.02.01"></a>
 
@@ -357,7 +608,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: Individual names remain in some datasets and must be redacted before use
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (2 high, 1 low-medium).
+
+**Supporting research:**
+
+- R-COM-041 [sponsors-notes.md](../../../research/commercial-opportunity/prospect-profiles/sponsors-notes.md): document-level reference
+- R-COM-042 [vendors-investors-other-notes.md](../../../research/commercial-opportunity/prospect-profiles/vendors-investors-other-notes.md): document-level reference
+- R-MIS-045 [b41n17-g0505-unlisted-recipients.md](../../../research/mission-2026-11-14/b41n17-g0505-unlisted-recipients.md): [§ 3.2 Blank-EIN pool ($431.8m net, 5,011 lines, 3,857 keys) […, L159–168](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n17-g0505-unlisted-recipients.md#L159-L168) (R-MIS-045-F09, supports, low-medium)
+- R-MIS-308 [validation-wave43c-report.md](../../../research/mission-2026-11-14/validation-wave43c-report.md): [§ Counts by result, L21–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave43c-report.md#L21-L27) (R-MIS-308-F07, supports, high)
+- R-MIS-320 [validation-wave49b-report.md](../../../research/mission-2026-11-14/validation-wave49b-report.md): [§ 3. Findings, L89–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave49b-report.md#L89-L93) (R-MIS-320-F07, supports, high)
+
+**Original external evidence:**
+
+- Sponsor Schedule I FY2023-24
+- validation-register-wave43c.csv
+- Heuristic scan of CSV
 
 <a id="DAF-AP.05"></a>
 
@@ -391,7 +656,7 @@
 
 - Profiles compile filed figures, platforms, rails and terms for each major sponsor
 
-**Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 3,000 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (5 high, 7 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 3,000 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -405,7 +670,40 @@
 
 - What evidence supports, qualifies or contradicts the claim: Profiles compile filed figures, platforms, rails and terms for each major sponsor
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (5 high, 7 medium-high, 8 medium).
+
+**Supporting research:**
+
+- R-MIS-144 [g1913-02-grant-count-denominators.md](../../../research/mission-2026-11-14/g1913-02-grant-count-denominators.md): [§ 3. Results: grant counts, L89–110](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L89-L110) (R-MIS-144-F01, supports, medium-high); [§ 4.3 Zero-record upper bounds and the average-grant check, L167–184](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-02-grant-count-denominators.md#L167-L184) (R-MIS-144-F07, context, medium)
+- R-MIS-247 [validation-wave1-report.md](../../../research/mission-2026-11-14/validation-wave1-report.md): [§ Discrepancies (all), L65–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave1-report.md#L65-L67) (R-MIS-247-F09, supports, high); [§ Discrepancies (all), L52–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave1-report.md#L52-L54) (R-MIS-247-F10, context, high)
+- R-ROOT-049 [national-philanthropic-trust-financial-technology-audit-2026-11-11.md](../../../research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md): [§ Executive findings, L5–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md#L5) (R-ROOT-049-F01, supports, medium-high); [§ Executive findings, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/national-philanthropic-trust-financial-technology-audit-2026-11-11.md#L9) (R-ROOT-049-F03, context, medium-high)
+- R-ROOT-080 [vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md](../../../research/vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md): [§ Source-backed economic facts, L5–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md#L5) (R-ROOT-080-F01, supports, high); [§ Source-backed economic facts, L6–6](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/vanguard-charitable-economic-and-experience-deep-dive-2026-11-11.md#L6) (R-ROOT-080-F02, context, medium-high)
+- R-CAD-004 [03-competitor-capability-matrix.md](../../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md): [§ 2. Coverage numbers, normalized by unit, L26–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md#L26-L33) (R-CAD-004-F03, context, medium)
+- R-MIS-154 [gap19-fee-and-delivery-refresh.md](../../../research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md): [§ 1.2 Other pre-2021 fee, terms and rail rows, L72–73](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-fee-and-delivery-refresh.md#L72-L73) (R-MIS-154-F08, qualifies, medium)
+- R-MIS-162 [monitoring-sweep-2026-11-19.md](../../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md): [§ Headline, L20–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/monitoring-sweep-2026-11-19.md#L20-L26) (R-MIS-162-F02, context, high)
+- R-MIS-178 [quantitative-datasets-and-data-dictionary.md](../../../research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md): [§ 5. Grant processing and AI-adoption evidence (self-reported…, L136–146](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/quantitative-datasets-and-data-dictionary.md#L136-L146) (R-MIS-178-F09, context, medium)
+- R-MIS-285 [validation-wave36b-report.md](../../../research/mission-2026-11-14/validation-wave36b-report.md): [§ Study 2: AI routing and per-grant exceptions, L93–107](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36b-report.md#L93-L107) (R-MIS-285-F10, context, medium-high)
+- R-ROOT-009 [batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md](../../../research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md): [§ NPT, L18–28](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-1d-vanguard-npt-dafgiving360-fee-audit-2026-11-12.md#L18-L28) (R-ROOT-009-F03, context, medium-high)
+- R-ROOT-028 [daf-grant-exception-unit-economics-evidence-and-sensitivity-2026-11-12.md](../../../research/daf-grant-exception-unit-economics-evidence-and-sensitivity-2026-11-12.md): [§ Source baselines, L8–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-grant-exception-unit-economics-evidence-and-sensitivity-2026-11-12.md#L8-L11) (R-ROOT-028-F02, context, medium)
+- R-ROOT-032 [daf-reconciliation-economics-scenario-model-2026-11-11.md](../../../research/daf-reconciliation-economics-scenario-model-2026-11-11.md): [§ Verified scale inputs, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-reconciliation-economics-scenario-model-2026-11-11.md#L5-L7) (R-ROOT-032-F01, context, medium)
+- R-ROOT-040 [edward-jones-ren-second-pass-pricing-private-daf-2026-11-12.md](../../../research/edward-jones-ren-second-pass-pricing-private-daf-2026-11-12.md): [§ Primary-source findings, L11–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/edward-jones-ren-second-pass-pricing-private-daf-2026-11-12.md#L11) (R-ROOT-040-F03, supports, medium-high)
+- R-ROOT-042 [expanded-daf-ecosystem-2026-11-11.md](../../../research/expanded-daf-ecosystem-2026-11-11.md): [§ 5. Major sponsors as commercial benchmarks, not comparable …, L60–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-daf-ecosystem-2026-11-11.md#L60-L72) (R-ROOT-042-F06, context, medium)
+- …and 2 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.05.01.01`.
+
+**Original external evidence:**
+
+- sponsor annual reports/FAQs (vendor claims); Form 990 for NPT, RCF, For Good
+- Sponsor reports, releases, Form 990 Part III; grant-count-denominators-2026-11-20.csv
+- DAFRC FY2024 grant dollars (with R1 corrections) / stated grant counts
+- gspf.goldman.com robots.txt; AEF engage site (2026-11-19)
+- IRS TEOS batch 10A objects 202622879349301322 (990) and 202642879339300829 (990-T)
+- Sponsor giving reports and press releases
+- IRS e-file object 202503109349303645, Schedule D Part I
+- NPT annual report; NPT Form 990 TY2024
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-154-F08 (qualifies): The Goldman Sachs Philanthropy Fund fee rows in the repository rest on a 2008 programme circular that could not be refreshed because the host disallows robots, and AEF has no public fee schedule newer than a 2012 survey figure of 0.70%.
 
 <a id="DAF-AP.05.02"></a>
 
@@ -421,7 +719,7 @@
 
 - Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -435,7 +733,34 @@
 
 - What evidence supports, qualifies or contradicts the claim: Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low).
+
+**Supporting research:**
+
+- R-MIS-129 [evidence-quadrant-methodology.md](../../../research/mission-2026-11-14/evidence-quadrant-methodology.md): [§ 1. Market areas (each scored separately; never compare acro…, L12–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L12-L22) (R-MIS-129-F01, method, high); [§ 4. Computation (`scripts/mission_quadrants.py`), L56–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L56-L67) (R-MIS-129-F02, method, high); [§ 3. Evidence admissibility (a score needs at least one of th…, L49–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L49-L54) (R-MIS-129-F03, method, high)
+- R-MIS-255 [validation-wave17-report.md](../../../research/mission-2026-11-14/validation-wave17-report.md): [§ Verdicts, L51–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L51) (R-MIS-255-F07, context, high); [§ Verdicts, L50–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L50) (R-MIS-255-F08, context, high)
+- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, supports, medium-high)
+- R-CAD-003 [02-ren-network-decomposition.md](../../../research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md): [§ 5. How the network grows, L113–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md#L113-L119) (R-CAD-003-F09, context, medium)
+- R-MIS-162 [monitoring-sweep-2026-11-19.md](../../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md): [§ Per-item results, L95–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/monitoring-sweep-2026-11-19.md#L95) (R-MIS-162-F03, context, medium)
+- R-MIS-248 [validation-wave10-report.md](../../../research/mission-2026-11-14/validation-wave10-report.md): [§ Verdicts, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave10-report.md#L14) (R-MIS-248-F07, context, high)
+- R-MIS-260 [validation-wave22-report.md](../../../research/mission-2026-11-14/validation-wave22-report.md): [§ Verdicts, L45–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave22-report.md#L45) (R-MIS-260-F02, context, high)
+- R-ROOT-033 [daf-technology-audit-and-provider-exits-2026-11-11.md](../../../research/daf-technology-audit-and-provider-exits-2026-11-11.md): [§ GivingTech DAFtech, L58–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-technology-audit-and-provider-exits-2026-11-11.md#L58) (R-ROOT-033-F09, context, medium)
+- R-ROOT-034 [daf-vendor-dns-cname-reconnaissance-2026-11-11.md](../../../research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md): [§ Repeatable public-DNS workflow, L35–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md#L35-L42) (R-ROOT-034-F04, method, medium)
+- R-ROOT-042 [expanded-daf-ecosystem-2026-11-11.md](../../../research/expanded-daf-ecosystem-2026-11-11.md): [§ 4. GivingTech DAFtech: an emerging operational-platform can…, L52–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-daf-ecosystem-2026-11-11.md#L52-L56) (R-ROOT-042-F11, context, low)
+- R-ROOT-057 [phase-1-four-provider-comparison-2026-11-12.md](../../../research/phase-1-four-provider-comparison-2026-11-12.md): [§ TIFIN Give, L17–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/phase-1-four-provider-comparison-2026-11-12.md#L17) (R-ROOT-057-F03, context, low-medium)
+- R-ROOT-068 [ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md](../../../research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md): [§ Entity mapping, L41–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md#L41-L46) (R-ROOT-068-F02, context, medium-high)
+- R-ROOT-070 [ren-tifin-chariot-deep-dive-2026-11-11.md](../../../research/ren-tifin-chariot-deep-dive-2026-11-11.md): [§ 5. Scale, adoption, and claims that cannot be fairly ranked, L99–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-tifin-chariot-deep-dive-2026-11-11.md#L99-L100) (R-ROOT-070-F05, context, low-medium)
+
+**Original external evidence:**
+
+- Business Wire releases; Blackbaud 10-K
+- REN-039 acquisition notice; app.js strings observed
+- Foundation Source press release 2026-11-18 (PR Newswire)
+- nrstpa.com; CBU 2025 annual report
+- SEC Form D XMLs (ten filings)
+- Clearlake 13F; Blackbaud 2026 DEF 14A and Q3-2026 10-Q
+- SEC Form D and submissions JSON
+- GivingTech product pages [TA12,TA13]; data/provider-technology-evidence-matrix-2026.csv
 
 <a id="DAF-AP.06"></a>
 
@@ -469,7 +794,9 @@
 
 - Tables list federal provisions, pending rules and state instruments
 
-**Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
+
+**Recommended exhibits:** EXH-037 State instruments affecting DAFs (map)
 
 **Additional research required:** none registered.
 
@@ -483,7 +810,29 @@
 
 - What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium).
+
+**Supporting research:**
+
+- R-MIS-159 [gap19-state-law-50-state-check.md](../../../research/mission-2026-11-14/gap19-state-law-50-state-check.md): [§ 1. Headline answer, L17–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L17-L18) (R-MIS-159-F03, supports, medium); [§ 4. Findings, L122–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L122-L125) (R-MIS-159-F04, supports, medium-high); [§ 4. Findings, L126–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L126-L128) (R-MIS-159-F05, context, medium)
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, supports, medium-high)
+- R-AIN-068 [W10-compliance-evidence.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md): [§ W10: compliance evidence, audit, filings and state registra…, L5–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md#L5-L11) (R-AIN-068-F02, context, medium)
+- R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 4. Assurance, L52–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L52-L54) (R-CAC-107-F05, supports, medium)
+- R-MIS-012 [b3946-02-canada-carry-forward.md](../../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md): [§ 1.3 Law (primary text), L71–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b3946-02-canada-carry-forward.md#L71-L75) (R-MIS-012-F07, context, high)
+- R-MIS-016 [b39n3-0406-canada-netting-dq.md](../../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md): [§ 1.3 DQ rules (primary sources), L61–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L61-L78) (R-MIS-016-F13, context, high)
+- R-MIS-017 [b39n3-canada-australia.md](../../../research/mission-2026-11-14/b39n3-canada-australia.md): [§ 1.2 Canada, L66–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L66-L78) (R-MIS-017-F13, context, medium-high)
+- R-MIS-047 [b41n18-02-corporate-floor-pull-forward.md](../../../research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md): [§ 1. The statute (P.L. 119-21 §70426), verified, L40–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-02-corporate-floor-pull-forward.md#L40-L58) (R-MIS-047-F08, context, high)
+
+**Original external evidence:**
+
+- IRC; REG rows
+- REG-053, REG-054
+- 31 CFR 501.601; Phase II event model
+- ITA s.149.1(1),(20),(21); CRA dictionary 1.4.5
+- Income Tax Act s.149.1 (current to 2026-10-29); Regulations s.3701; CRA data dictionary v2.0
+- CRA open-data dictionary v2.0; T3010 guide quoted via Blumberg-Pasha
+- P.L. 119-21 section 70426 (govinfo, 139 Stat. 237-238); 26 USC 170(a)(2), (b)(2), (d)(2)
+- state-daf-law-50-state-check CSV
 
 <a id="DAF-AP.06.02"></a>
 
@@ -498,8 +847,9 @@
 **Expected findings and arguments:**
 
 - A map classifies commonly assumed requirements as law, auditor expectation or convention
+- Applicability of anti-money-laundering rules to standalone sponsors is not established
 
-**Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 5 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,000 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -512,6 +862,50 @@
 **Questions answered:**
 
 - What evidence supports, qualifies or contradicts the claim: A map classifies commonly assumed requirements as law, auditor expectation or convention
+
+**Claim class:** observation. **Evidence strength:** medium (2 high, 5 medium-high, 7 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 13. Commonly assumed requirements that do not legally apply…, L211–230](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230) (R-AIN-043-F04, supports, medium-high)
+- R-CAC-042 [REV3-compliance-specialist.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md): [§ Challenges, L40–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md#L40) (R-CAC-042-F02, supports, medium-high); [§ Challenges, L51–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV3-compliance-specialist.md#L51-L59) (R-CAC-042-F05, supports, medium)
+- R-AIN-002 [activity-classification.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md): [§ Basis of each inherited activity (the mission's six-way tes…, L7–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md#L7-L15) (R-AIN-002-F01, context, low-medium)
+- R-AIN-011 [G-compliance-and-legal.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md): [§ 3 Legal and risk constraints, L56–68](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md#L56-L68) (R-AIN-011-F02, supports, medium)
+- R-CAC-105 [12-evidence-gaps.md](../../../research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md): [§ Legal uncertainties kept open, L17–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md#L17-L21) (R-CAC-105-F03, qualifies, medium)
+- R-COM-011 [06-workload-driven-staffing.md](../../../research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md): [§ Part 3: Handling-time targets, lower bound, tails and peaks, L92–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/06-workload-driven-staffing.md#L92-L97) (R-COM-011-F04, supports, medium)
+- R-COM-050 [04-activity-cost-and-capacity.md](../../../research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md): [§ ACT-9 December peak and absence capacity, L279–279](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L279) (R-COM-050-F08, supports, medium)
+- R-MIS-033 [b40n1202-b43n26-01-schedule-a-excess.md](../../../research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md): [§ 3. Interpretation limits, L145–145](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n1202-b43n26-01-schedule-a-excess.md#L145) (R-MIS-033-F05, context, medium-high)
+- R-MIS-044 [b41n16-b42n20-daf-tax-guidance.md](../../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md): [§ 0. Answers in brief, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L26) (R-MIS-044-F01, supports, high)
+- R-MIS-072 [b49-02-matching-gifts-dafs.md](../../../research/mission-2026-11-14/b49-02-matching-gifts-dafs.md): [§ 2.4 IRS position (primary texts), L130–138](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L130-L138) (R-MIS-072-F03, supports, medium-high)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 9. Synthesis: structural versus habit, L389–401](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L389-L401) (R-MIS-161-F12, supports, medium)
+- R-ZBE-005 [04-operational-activity-inventory.md](../../../research/zero-based-operational-economics/04-operational-activity-inventory.md): [§ 1. Coverage, L7–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/04-operational-activity-inventory.md#L7-L17) (R-ZBE-005-F01, supports, medium)
+- R-ZBE-007 [06-human-control-obligations.md](../../../research/zero-based-operational-economics/06-human-control-obligations.md): [§ 1. The decisive distinction: law versus expectation, L13–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/06-human-control-obligations.md#L13-L14) (R-ZBE-007-F02, supports, medium-high)
+- R-ZBE-030 [CONVENTIONS.md](../../../research/zero-based-operational-economics/data/CONVENTIONS.md): [§ Data conventions (zero-based operational economics), L5–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/data/CONVENTIONS.md#L5-L14) (R-ZBE-030-F01, method, high)
+
+**Original external evidence:**
+
+- design-time enumeration from repo workflow studies; legacy-activity-classification.csv
+- authors' reading of the regulatory applicability map
+- statutes and guidance per REG rows
+- 26 USC 4966 text
+- Reviewer judgment
+- Gap list
+- 31 CFR 501 reporting period; IRC §170(f)(8) timing (via internal clauses)
+- analysis of deduction timing rules
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-105-F03 (qualifies): Open legal questions kept unresolved: the platform's third-party sender or service-provider role under Nacha rules; redistribution rights for shared charity data; whether screening against CSL, UK sanctions, SAM and FAC lists is legally required.
+
+<a id="DAF-AP.06.02.02"></a>
+
+#### DAF-AP.06.02.02 — Applicability of anti-money-laundering rules to standalone sponsors is not established
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
 
@@ -549,7 +943,7 @@
 
 - The model's priors, calibration attempts and withdrawn anchors are documented
 
-**Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** echelon-commercial (labelled).
 
 **Additional research required:** none registered.
 
@@ -563,7 +957,36 @@
 
 - What evidence supports, qualifies or contradicts the claim: The model's priors, calibration attempts and withdrawn anchors are documented
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (3 high, 3 medium-high, 7 medium, 4 low-medium, 6 low).
+
+**Supporting research:**
+
+- R-MIS-003 [ai-economics-replacement-analysis.md](../../../research/mission-2026-11-14/ai-economics-replacement-analysis.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L14) (R-MIS-003-F01, method, medium); [§ 1. Executive findings, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L16) (R-MIS-003-F03, context, low); [§ Red-team corrections (wave 2A, 2026-11-14) — governing, L244–248](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L244-L248) (R-MIS-003-F04, method, medium)
+- R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (A) Confidence-band evidence (P-G0401-01), L28–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L28-L33) (R-MIS-133-F01, method, medium); [§ 5. What changes in earlier conclusions, L308–313](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L308-L313) (R-MIS-133-F10, supports, medium)
+- R-MIS-138 [g0403-04-escaped-error-cost.md](../../../research/mission-2026-11-14/g0403-04-escaped-error-cost.md): [§ 3.1 Dollars and handling units per escaped error [C], L139–159](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-04-escaped-error-cost.md#L139-L159) (R-MIS-138-F01, method, medium-high); [§ 4.1 Process m from the excise regime [C on I], L189–199](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-04-escaped-error-cost.md#L189-L199) (R-MIS-138-F03, method, low-medium)
+- R-MIS-232 [queue-pe-lenders-labour-rates.md](../../../research/mission-2026-11-14/queue-pe-lenders-labour-rates.md): [§ P-COST-02: labour rates, L91–91](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L91) (R-MIS-232-F07, method, medium); [§ P-COST-02: labour rates, L92–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L92-L94) (R-MIS-232-F08, method, medium)
+- R-MIS-289 [validation-wave37c-report.md](../../../research/mission-2026-11-14/validation-wave37c-report.md): [§ Counts, L17–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L17-L25) (R-MIS-289-F01, method, high); [§ Evidence for each parameter, L40–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L40-L48) (R-MIS-289-F02, supports, medium-high)
+- R-MIS-305 [validation-wave42c-report.md](../../../research/mission-2026-11-14/validation-wave42c-report.md): [§ Findings, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave42c-report.md#L24-L25) (R-MIS-305-F02, method, low); [§ Counts, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave42c-report.md#L9) (R-MIS-305-F04, context, high)
+- R-MIS-004 [ai-economics-v2-observed-costs.md](../../../research/mission-2026-11-14/ai-economics-v2-observed-costs.md): [§ 1. Bottom line, L28–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-v2-observed-costs.md#L28-L33) (R-MIS-004-F01, method, low-medium)
+- R-MIS-082 [b51-03-grant-size-distribution.md](../../../research/mission-2026-11-14/b51-03-grant-size-distribution.md): document-level reference
+- R-MIS-136 [g0403-0104-m-detection-ofac.md](../../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md): [§ 5.1 Composite and process m [C+I], L199–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0104-m-detection-ofac.md#L199-L211) (R-MIS-136-F09, method, low)
+- R-MIS-137 [g0403-0105-04-routing-realization-and-correlation.md](../../../research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md): [§ (B) Correlated realization (P-G0403-01-04), L50–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L50-L67) (R-MIS-137-F05, method, low)
+- R-MIS-148 [gap19-ai-calibration.md](../../../research/mission-2026-11-14/gap19-ai-calibration.md): [§ 1. Bottom line, L38–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-ai-calibration.md#L38-L44) (R-MIS-148-F03, method, medium)
+- R-MIS-217 [queue-bdc-fix-labour-benevity.md](../../../research/mission-2026-11-14/queue-bdc-fix-labour-benevity.md): [§ 1. Key findings, L53–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-fix-labour-benevity.md#L53-L67) (R-MIS-217-F04, method, low)
+- R-MIS-240 [red-team-wave2a-ai-and-entrant.md](../../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md): [§ HIGH-1. "AI ranks last in all 16 processes" is true by cons…, L28–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L28-L36) (R-MIS-240-F02, method, medium-high)
+- R-MIS-291 [validation-wave38b-report.md](../../../research/mission-2026-11-14/validation-wave38b-report.md): [§ Central m = 2.4 (V38B-12, -13): arithmetic confirmed; frami…, L78–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L78-L96) (R-MIS-291-F09, supports, low-medium)
+- …and 3 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.07.01.01`.
+
+**Original external evidence:**
+
+- Anthropic pricing page; BLS May 2025 medians x ECEC wage share
+- scenario model ai-process-economics.csv
+- Form 990 Part IX FY2024 x assumed process share phi ~ triangular(0.05,0.15,0.35)
+- Eddin et al. arXiv 2112.07508 full text; computation in note §2.1
+- internal-model composite; m-detection-ofac-2026-11-19.csv
+- internal-model Gaussian copula
+- FinCEN consent orders; penalty / stated SAR count
+- §4966 rate x repo grant anchors / model handling cost
 
 <a id="DAF-AP.07.02"></a>
 
@@ -579,9 +1002,9 @@
 
 - The zero-based model governs; earlier models are superseded and must not be cited by component
 
-**Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** echelon-commercial (labelled).
 
-**Additional research required:** none registered.
+**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Two venture cost models not reconciled line by line
 
 <a id="DAF-AP.07.02.01"></a>
 
@@ -593,7 +1016,41 @@
 
 - What evidence supports, qualifies or contradicts the claim: The zero-based model governs; earlier models are superseded and must not be cited by component
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
+
+**Supporting research:**
+
+- R-CAC-101 [08-prior-estimate-challenges.md](../../../research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md): [§ PRI-01 — $2.5M annual administration fixed cost, L12–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md#L12-L30) (R-CAC-101-F01, supports, medium); [§ PRI-03 — $147 annual variable cost per account, L42–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md#L42-L54) (R-CAC-101-F02, context, medium); [§ PRI-05 — $125k customer acquisition cost, L69–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md#L69-L75) (R-CAC-101-F03, context, low-medium); [§ PRI-08 — $1.0–1.5M partner pilot budget (cumulative), L102–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md#L102-L108) (R-CAC-101-F04, context, medium)
+- R-CAC-004 [03-capital-requirements-reconstruction.md](../../../research/competitive-advantage-creation/03-capital-requirements-reconstruction.md): [§ 2. ER-7 decomposition at the trough (month 51, base), L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/03-capital-requirements-reconstruction.md#L26-L35) (R-CAC-004-F01, method, medium); [§ 1. Figures reconstructed, L9–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/03-capital-requirements-reconstruction.md#L9-L21) (R-CAC-004-F02, qualifies, medium); [§ 1. Figures reconstructed, L18–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/03-capital-requirements-reconstruction.md#L18-L19) (R-CAC-004-F04, context, medium)
+- R-CAC-094 [01-method-and-scope.md](../../../research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md): [§ Ground rules, L7–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md#L7-L26) (R-CAC-094-F01, method, medium-high); [§ Obligation tiers (mandatory versus contractual), L47–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md#L47-L53) (R-CAC-094-F02, method, medium); [§ Economic entities and cost views, L35–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/01-method-and-scope.md#L35-L40) (R-CAC-094-F03, method, medium)
+- R-ZBE-002 [01-methodology.md](../../../research/zero-based-operational-economics/01-methodology.md): [§ 4. The model, L39–77](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/01-methodology.md#L39-L77) (R-ZBE-002-F01, method, medium); [§ 4.5 Break-even, L81–81](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/01-methodology.md#L81) (R-ZBE-002-F02, method, medium); [§ 5. Evidence standards, L92–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/01-methodology.md#L92-L95) (R-ZBE-002-F03, context, high)
+- R-ZBE-004 [03-cost-assumption-audit.md](../../../research/zero-based-operational-economics/03-cost-assumption-audit.md): [§ 1. Overstatements (ranked by effect on the original operati…, L9–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/03-cost-assumption-audit.md#L9-L22) (R-ZBE-004-F01, context, medium); [§ 2. Understatements and omissions, L26–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/03-cost-assumption-audit.md#L26-L39) (R-ZBE-004-F02, context, medium); [§ 3. Classification of the original costs, L43–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/03-cost-assumption-audit.md#L43-L56) (R-ZBE-004-F04, context, medium)
+- R-CAC-003 [02-existing-unbound-economics.md](../../../research/competitive-advantage-creation/02-existing-unbound-economics.md): [§ Answer in brief, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L26) (R-CAC-003-F01, context, medium); [§ Answer in brief, L24–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/02-existing-unbound-economics.md#L24) (R-CAC-003-F02, context, low)
+- R-CAC-019 [18-economic-model-methodology.md](../../../research/competitive-advantage-creation/18-economic-model-methodology.md): [§ 4.1 Phase II ER-7 (agent AB's questions, report 03 section …, L46–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/18-economic-model-methodology.md#L46-L60) (R-CAC-019-F01, method, medium); [§ 1. Structure and conventions, L7–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/18-economic-model-methodology.md#L7-L21) (R-CAC-019-F04, method, medium)
+- R-COM-025 [results.md](../../../research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md): [§ 1. Previous study baseline (reproduced, unchanged), L5–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L5-L19) (R-COM-025-F01, method, low); [§ 6. Ratio-based (previous Model B) vs workload-driven (F5) s…, L132–142](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/model/out/results.md#L132-L142) (R-COM-025-F05, context, low)
+- R-ZBE-003 [02-existing-model-reconstruction.md](../../../research/zero-based-operational-economics/02-existing-model-reconstruction.md): [§ 1. The formula, L7–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/02-existing-model-reconstruction.md#L7-L15) (R-ZBE-003-F01, context, high); [§ 6. Reconstruction verdict, L61–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/02-existing-model-reconstruction.md#L61) (R-ZBE-003-F04, supports, medium)
+- R-ZBE-010 [09-operational-simulation-design.md](../../../research/zero-based-operational-economics/09-operational-simulation-design.md): [§ 1. What is simulated, L12–12](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/09-operational-simulation-design.md#L12) (R-ZBE-010-F01, context, low); [§ 2. Queue mechanics, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/09-operational-simulation-design.md#L26) (R-ZBE-010-F03, method, medium)
+- R-CAC-001 [00-executive-summary.md](../../../research/competitive-advantage-creation/00-executive-summary.md): [§ Post-ratification update (2026-11-27), L29–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/00-executive-summary.md#L29-L34) (R-CAC-001-F04, context, low)
+- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 3.1 Break-even accounts under price and partner-share press…, L64–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L64-L76) (R-CAC-014-F07, context, low-medium)
+- R-CAC-016 [15-shared-infrastructure-economics.md](../../../research/competitive-advantage-creation/15-shared-infrastructure-economics.md): [§ GAP-HI010: is registry engineering already inside Phase II'…, L72–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/15-shared-infrastructure-economics.md#L72-L89) (R-CAC-016-F03, method, medium)
+- R-CAC-027 [26-final-recommendations.md](../../../research/competitive-advantage-creation/26-final-recommendations.md): [§ Post-ratification update (2026-11-27), L13–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/26-final-recommendations.md#L13-L26) (R-CAC-027-F01, supports, medium-high)
+- …and 39 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.07.02.01`.
+
+**Original external evidence:**
+
+- Phase III F# model revision 3
+- Replica of Phase II Routes.fs reproducing ER-7 exactly
+- Phase III model revision 3 (key-figures.md, bases.md)
+- Python replica of Routes.fs matching Phase II outputs exactly
+- Component subtraction from Phase II report 22 and PR #87 report 11
+- PR #87 (SRC-002 report 04)
+- Reconstruction of Phase II results.md s2b
+- Code trace of Phase II Enterprise.fs / Registry.fs
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-004-F02 (qualifies): Phase II's G1 $1.0-1.5M cumulative figure has no line-item derivation and is not reproducible; the full evidence budget's low end is ~$95k short of its stated $0.35M; PR #87 Gate 1/2 stated ranges do not match component sums ($45-240k vs stated $0.12-0.15M; $…
+- R-CAC-107-F01 (qualifies): Volume parameters contradict across the corpus's own models: grants per account-year are 7.1 (synthetic year), 8 (work inventory), 9 (event model; observed 5.6-18.5) or 10 (servicing economics); assets per account are $250k in model inputs against an industry…
 
 <a id="DAF-AP.07.03"></a>
 
@@ -609,7 +1066,7 @@
 
 - The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
-**Evidence strength:** low (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** low (4 high, 3 medium-high, 5 medium, 6 low-medium, 10 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
 
 **Additional research required:** none registered.
 
@@ -623,7 +1080,36 @@
 
 - What evidence supports, qualifies or contradicts the claim: The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
-**Claim class:** fact. **Evidence strength:** low (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** low (4 high, 3 medium-high, 5 medium, 6 low-medium, 10 low).
+
+**Supporting research:**
+
+- R-AIN-023 [wf-contributions.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md): [§ WF-01 Routine cash contribution → routine domestic grant (r…, L24–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md#L24-L40) (R-AIN-023-F01, context, low-medium); [§ WF-01 Routine cash contribution → routine domestic grant (r…, L86–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md#L86-L90) (R-AIN-023-F04, context, low)
+- R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 3. The five most serious objections, L94–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L94-L100) (R-AIN-094-F02, supports, medium-high); [§ 5. Experiment audit, L409–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L409-L423) (R-AIN-094-F08, supports, medium-high)
+- R-TEV-013 [scenario-library.md](../../../research/theoretical-enterprise-validation/11-scenarios/scenario-library.md): [§ 3.3 Security and external dependencies: not saturated, and …, L69–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/11-scenarios/scenario-library.md#L69-L80) (R-TEV-013-F01, context, medium-high); [§ 3.3 Security and external dependencies: not saturated, and …, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/11-scenarios/scenario-library.md#L80) (R-TEV-013-F02, supports, high)
+- R-AIN-004 [capability-map.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/capability-map.md): [§ Capability table, L71–104](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/capability-map.md#L71-L104) (R-AIN-004-F01, context, low-medium)
+- R-AIN-022 [wf-accounting-reporting.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-accounting-reporting.md): [§ WF-19 Continuous reconciliation and break resolution, L18–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-accounting-reporting.md#L18-L47) (R-AIN-022-F02, context, low)
+- R-AIN-029 [api-completeness.md](../../../research/ai-native-daf-enterprise/04-enterprise-apis/api-completeness.md): [§ What was missing and was added (2026-11-21), L15–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/04-enterprise-apis/api-completeness.md#L15-L34) (R-AIN-029-F01, context, medium)
+- R-AIN-031 [agent-catalog.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-catalog.md): [§ 1. Agents by category, L7–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-catalog.md#L7-L27) (R-AIN-031-F01, context, low-medium)
+- R-AIN-040 [control-framework.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md): [§ 4. Dual control thresholds, L52–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md#L52-L62) (R-AIN-040-F02, context, low)
+- R-AIN-044 [security-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/security-architecture.md): [§ Update (2026-11-21): partner-federated identity and MFA (DD…, L96–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/security-architecture.md#L96-L106) (R-AIN-044-F03, context, medium)
+- R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Financial and staffing models, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L14) (R-AIN-045-F01, supports, high)
+- R-AIN-050 [models-A-B-C-D-comparison.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md): [§ 8. Reconciliation with the financial model (added 2026-11-2…, L121–134](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md#L121-L134) (R-AIN-050-F02, context, medium)
+- R-AIN-051 [digital-twin.md](../../../research/ai-native-daf-enterprise/11-scenarios-and-validation/digital-twin.md): [§ 3. Results at 100,000 accounts (seed 42), L33–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/11-scenarios-and-validation/digital-twin.md#L33-L49) (R-AIN-051-F01, context, low)
+- R-AIN-052 [scenarios.md](../../../research/ai-native-daf-enterprise/11-scenarios-and-validation/scenarios.md): [§ Architecture validation through scenarios, L3–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/11-scenarios-and-validation/scenarios.md#L3-L9) (R-AIN-052-F01, supports, high)
+- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): [§ 4.1 What the executive report must soften or drop, L243–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md#L243-L249) (R-AIN-054-F01, supports, high)
+- …and 11 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.07.03.01`.
+
+**Original external evidence:**
+
+- design derivation from outcome model
+- [T] design targets
+- inferred from repo workflow studies; processor rules document $100 check thresholds and monthly batches
+- [T] targets
+- internal coverage CSVs and tests
+- agent-catalog.csv
+- design
+- DD-021
 
 <a id="DAF-AP.08"></a>
 
@@ -657,7 +1143,7 @@
 
 - The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -671,7 +1157,32 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (3 high, 3 medium, 2 low).
+
+**Supporting research:**
+
+- R-ROOT-036 [decision-intelligence-architecture-2026.md](../../../research/decision-intelligence-architecture-2026.md): [§ 2. The candidate analytical pipeline, L52–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/decision-intelligence-architecture-2026.md#L52-L60) (R-ROOT-036-F02, method, medium); [§ 6. Build sequence: thin application, not a new framework or…, L116–118](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/decision-intelligence-architecture-2026.md#L116-L118) (R-ROOT-036-F03, context, low)
+- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): document-level reference
+- R-AIN-062 [methodology.md](../../../research/ai-native-daf-enterprise/workflow-innovation/00-methodology/methodology.md): [§ 5. Maturity ladder (never skipped, never overstated), L50–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/00-methodology/methodology.md#L50-L60) (R-AIN-062-F01, context, high)
+- R-AIN-100 [framework-feedback-proposals.md](../../../research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/framework-feedback-proposals.md): [§ Proposals to the Echelon AI-Native Enterprise Design Framew…, L3–3](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/framework-feedback-proposals.md#L3) (R-AIN-100-F01, context, high)
+- R-DOC-006 [05-adversarial-review-and-roadmap-v0.1.md](../../../docs/administration/05-adversarial-review-and-roadmap-v0.1.md): [§ Policy versus law distinction, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/docs/administration/05-adversarial-review-and-roadmap-v0.1.md#L35) (R-DOC-006-F02, method, medium)
+- R-MIS-087 [clarity-edf-application-guide.md](../../../research/mission-2026-11-14/clarity-edf-application-guide.md): [§ Structural constraint vs historical habit (the mission's in…, L54–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/clarity-edf-application-guide.md#L54-L60) (R-MIS-087-F01, supports, medium)
+- R-ROOT-037 [decision-intelligence-pilot-2026-11-11.md](../../../research/decision-intelligence-pilot-2026-11-11.md): [§ What these three pilots demonstrate, L140–142](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/decision-intelligence-pilot-2026-11-11.md#L140-L142) (R-ROOT-037-F04, context, low)
+- R-SRC-001 [README.md](../../../src/DecisionIntelligence/README.md): [§ Data contract, L17–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/src/DecisionIntelligence/README.md#L17-L23) (R-SRC-001-F01, qualifies, high)
+
+**Original external evidence:**
+
+- document
+- repository inspection
+- owner specification
+- owner frameworks (Clarity, EDF v0.3)
+- method statement
+- document statement
+- tool README
+
+**Contradictory and qualifying evidence:** 
+
+- R-SRC-001-F01 (qualifies): The tool checks structured evidence consistency for three pre-reviewed conclusions and explicitly cannot establish that a publication is true, that an audit was transcribed faithfully, or that a conclusion follows from the evidence; it is not a tax engine, pr…
 
 <a id="DAF-AP.08.02"></a>
 
@@ -686,8 +1197,9 @@
 **Expected findings and arguments:**
 
 - Process documents are inventoried and dispositioned as apparatus
+- The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Evidence strength:** high (no finding-level rows). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
+**Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -701,7 +1213,48 @@
 
 - What evidence supports, qualifies or contradicts the claim: Process documents are inventoried and dispositioned as apparatus
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
+
+**Supporting research:**
+
+- R-CAC-002 [01-approved-strategic-baseline.md](../../../research/competitive-advantage-creation/01-approved-strategic-baseline.md): [§ 1. Approved decisions (owner, 2026-11-26), L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L7-L24) (R-CAC-002-F01, context, medium); [§ 2. Later owner decisions (2026-11-26), L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/01-approved-strategic-baseline.md#L26-L35) (R-CAC-002-F02, context, medium)
+- R-AIN-058 [PROGRESS-LEDGER.md](../../../research/ai-native-daf-enterprise/PROGRESS-LEDGER.md): [§ Status by deliverable (2026-11-20), L12–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/PROGRESS-LEDGER.md#L12-L34) (R-AIN-058-F01, context, high)
+- R-AIN-101 [implementation-roadmap.md](../../../research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md): [§ Wave 0: now, no partner needed (public data and synthetic w…, L7–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md#L7-L14) (R-AIN-101-F01, context, medium-high)
+- R-CAC-023 [22-evidence-gaps.md](../../../research/competitive-advantage-creation/22-evidence-gaps.md): [§ Answer in brief, L7–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/22-evidence-gaps.md#L7-L24) (R-CAC-023-F05, context, medium)
+- R-CAC-092 [research-ledger.md](../../../research/competitive-advantage-creation/research-ledger.md): [L5–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/research-ledger.md#L5-L18) (R-CAC-092-F01, supports, medium)
+- R-CDP-019 [18-transitus-implications.md](../../../research/competitive-displacement/18-transitus-implications.md): [§ Post-merge correction (2026-11-26, Stage I), L29–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/18-transitus-implications.md#L29-L34) (R-CDP-019-F02, context, medium)
+- R-CDP-026 [25-owner-approval-record.md](../../../research/competitive-displacement/25-owner-approval-record.md): document-level reference
+- R-CDP-036 [results.md](../../../research/competitive-displacement/model/out/results.md): document-level reference
+- R-CDP-037 [research-ledger.md](../../../research/competitive-displacement/research-ledger.md): document-level reference
+- R-COM-001 [2026-11-20-research-agenda.md](../../../research/commercial-opportunity/2026-11-20-research-agenda.md): [§ Guardrails, L10–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-20-research-agenda.md#L10-L45) (R-COM-001-F01, context, low)
+- R-COM-002 [2026-11-25-capital-minimization-agent-mission.md](../../../research/commercial-opportunity/2026-11-25-capital-minimization-agent-mission.md): [L13–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/2026-11-25-capital-minimization-agent-mission.md#L13-L21) (R-COM-002-F01, context, low)
+- R-COM-005 [00-source-baseline.md](../../../research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md): [§ Passes, L17–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md#L17-L35) (R-COM-005-F04, context, high)
+- R-COM-026 [research-ledger.md](../../../research/commercial-opportunity/ai-native-capital-minimization/research-ledger.md): [§ Open items, L3–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/research-ledger.md#L3-L24) (R-COM-026-F01, context, medium)
+- R-COM-033 [evidence-ledger.md](../../../research/commercial-opportunity/evidence/evidence-ledger.md): [§ Commercial-opportunity evidence ledger, L5–13](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/evidence-ledger.md#L5-L13) (R-COM-033-F01, context, medium)
+- …and 20 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.08.02.01`.
+
+**Original external evidence:**
+
+- workstream ledger
+- document
+- Owner approval record (Phase II report 25, decision-approvals.csv)
+- Owner statements quoted
+- Gap register
+- Ledger entries
+- Transitus decision records
+- owner research brief (no external evidence)
+
+<a id="DAF-AP.08.02.02"></a>
+
+#### DAF-AP.08.02.02 — The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
+
+**Editorial purpose:** Establish, qualify or reject this observation within 'Process documents', citing the mapped findings and stating its limits.
+
+**Questions answered:**
+
+- What evidence supports, qualifies or contradicts the claim: The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
+
+**Claim class:** observation. **Evidence strength:** high (no finding-level rows).
 
 <a id="DAF-AP.09"></a>
 
@@ -733,7 +1286,7 @@
 
 - Terms follow the report vocabulary and the research's state glossary
 
-**Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
 **Additional research required:** none registered.
 
@@ -747,4 +1300,12 @@
 
 - What evidence supports, qualifies or contradicts the claim: Terms follow the report vocabulary and the research's state glossary
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (1 medium).
+
+**Supporting research:**
+
+- R-ROOT-012 [batch-2c-grant-approval-decision-system-benchmark-2026-11-12.md](../../../research/batch-2c-grant-approval-decision-system-benchmark-2026-11-12.md): [§ Decision state machine, L14–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-2c-grant-approval-decision-system-benchmark-2026-11-12.md#L14-L16) (R-ROOT-012-F01, context, medium)
+
+**Original external evidence:**
+
+- Researcher design informed by Ren and Chariot public documentation

@@ -203,7 +203,8 @@
    "What features do sponsors offer donors?"
   ],
   "arguments": [
-   "Feature availability varies and over half the comparison cells could not be assessed publicly"
+   "Feature availability varies and over half the comparison cells could not be assessed publicly",
+   "Sponsors' tax pages and calculators contain errors and lag 2026 law"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -230,7 +231,28 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 400,
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.03.02",
+  "title": "Sponsors' tax pages and calculators contain errors and lag 2026 law",
+  "purpose": "Establish, qualify or reject this observation within 'What donors are offered', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors' tax pages and calculators contain errors and lag 2026 law"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -365,7 +387,8 @@
   ],
   "arguments": [
    "Wealth firms offer DAFs through captive sponsors or white-label programmes",
-   "One large firm's private sponsor is opaque in public data"
+   "One large firm's private sponsor is opaque in public data",
+   "Banks act as paid managers and custodians for other sponsors"
   ],
   "contradictory": "A reported asset figure for one firm's programme is unverifiable.",
   "strength": "medium",
@@ -392,7 +415,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -413,10 +436,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.02.03",
+  "title": "Banks act as paid managers and custodians for other sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Banks act as paid managers and custodians for other sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -431,7 +475,8 @@
   ],
   "arguments": [
    "Evidence that DAFs improve retention is stated preference only",
-   "The industry adviser survey is a sponsor-funded convenience sample"
+   "The industry adviser survey is a sponsor-funded convenience sample",
+   "Adviser curricula omit payout, fees and portability"
   ],
   "contradictory": "",
   "strength": "low",
@@ -458,7 +503,7 @@
   "strength": "low",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "industry-claim",
@@ -479,10 +524,31 @@
   "strength": "low",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.03.03",
+  "title": "Adviser curricula omit payout, fees and portability",
+  "purpose": "Establish, qualify or reject this observation within 'Evidence on adviser demand', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Adviser curricula omit payout, fees and portability"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -590,7 +656,7 @@
    "Are small community foundations leaving?"
   ],
   "arguments": [
-   "Two dozen small community foundations filed exit returns in the period"
+   "Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -607,10 +673,10 @@
  },
  {
   "id": "DAF-09.03.02.01",
-  "title": "Two dozen small community foundations filed exit returns in the period",
+  "title": "Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel",
   "purpose": "Establish, qualify or reject this fact within 'Exits and consolidation', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Two dozen small community foundations filed exit returns in the period"
+   "What evidence supports, qualifies or contradicts the claim: Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel"
   ],
   "arguments": [],
   "contradictory": "",
@@ -659,7 +725,7 @@
    "How are faith-based sponsors organised and served?"
   ],
   "arguments": [
-   "Faith-based sponsors cluster on particular platforms and include a platform owner",
+   "Faith-based sponsors are spread across several platforms; one owns a platform that serves others",
    "Some executives are reported by two related filers"
   ],
   "contradictory": "",
@@ -677,10 +743,10 @@
  },
  {
   "id": "DAF-09.04.01.01",
-  "title": "Faith-based sponsors cluster on particular platforms and include a platform owner",
+  "title": "Faith-based sponsors are spread across several platforms; one owns a platform that serves others",
   "purpose": "Establish, qualify or reject this observation within 'Structure and platforms', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Faith-based sponsors cluster on particular platforms and include a platform owner"
+   "What evidence supports, qualifies or contradicts the claim: Faith-based sponsors are spread across several platforms; one owns a platform that serves others"
   ],
   "arguments": [],
   "contradictory": "",
@@ -753,7 +819,8 @@
   ],
   "arguments": [
    "Workplace giving runs through pass-through charities controlled by platform owners",
-   "Matching policies treat DAF gifts inconsistently"
+   "Matching policies treat DAF gifts inconsistently",
+   "Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -780,7 +847,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -801,10 +868,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.01.03",
+  "title": "Corporate-advised funds are a small, share-funded niche distinct from workplace processors",
+  "purpose": "Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small, share-funded niche distinct from workplace processors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -978,7 +1066,9 @@
   ],
   "arguments": [
    "A small share of large education and health charities show a DAF signal",
-   "Demand among the rest is unmeasured"
+   "Demand among the rest is unmeasured",
+   "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+   "Institutions that host DAFs set minimum shares for the host"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1005,7 +1095,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 100,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1026,10 +1116,52 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 100,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.02.03",
+  "title": "Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor",
+  "purpose": "Establish, qualify or reject this fact within 'Unserved institutions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.02.04",
+  "title": "Institutions that host DAFs set minimum shares for the host",
+  "purpose": "Establish, qualify or reject this observation within 'Unserved institutions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Institutions that host DAFs set minimum shares for the host"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

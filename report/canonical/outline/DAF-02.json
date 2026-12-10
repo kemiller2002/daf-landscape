@@ -134,8 +134,10 @@
    "Which products are reported as DAFs by choice rather than by necessity?"
   ],
   "arguments": [
-   "Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed",
-   "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance"
+   "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
+   "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance",
+   "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
+   "Giving circles and institutionally hosted funds sit at the definitional edge"
   ],
   "contradictory": "Whether Every.org-style giving credits are DAFs is unresolved in the research.",
   "strength": "medium-high",
@@ -152,17 +154,17 @@
  },
  {
   "id": "DAF-02.01.02.01",
-  "title": "Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed",
+  "title": "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed"
+   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -183,7 +185,49 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.02.03",
+  "title": "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.02.04",
+  "title": "Giving circles and institutionally hosted funds sit at the definitional edge",
+  "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Giving circles and institutionally hosted funds sit at the definitional edge"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -359,7 +403,8 @@
   "arguments": [
    "Contributions track market conditions and tax-law changes",
    "Part of reported growth is the same dollars circulating between sponsors",
-   "From 2026 the non-itemiser deduction excludes gifts to DAFs"
+   "From 2026 the non-itemiser deduction excludes gifts to DAFs",
+   "A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type"
   ],
   "contradictory": "DAFRC and Urban Institute FY2024 contribution totals differ.",
   "strength": "medium",
@@ -386,7 +431,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -407,7 +452,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "inference",
@@ -428,7 +473,28 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.02.04",
+  "title": "A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type",
+  "purpose": "Establish, qualify or reject this fact within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -765,7 +831,7 @@
    "How much of reported granting is a transfer to another DAF sponsor?"
   ],
   "arguments": [
-   "Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions",
+   "Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier",
    "Transfers are large and lumpy, and a single filing line can conceal many transfers",
    "Private foundations pay material sums into DAF sponsors"
   ],
@@ -784,10 +850,10 @@
  },
  {
   "id": "DAF-02.04.02.01",
-  "title": "Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions",
+  "title": "Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier",
   "purpose": "Establish, qualify or reject this estimate within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions"
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1105,7 +1171,8 @@
   ],
   "arguments": [
    "Corrected FY2024 assets are about $323bn against a published $328bn",
-   "Netted FY2024 grants are about $58bn against about $66bn gross"
+   "Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction",
+   "One large self-reported filer is unaudited and excluded from market totals"
   ],
   "contradictory": "An anomalous filed NPT FY2023 value persists in published tables.",
   "strength": "high",
@@ -1132,7 +1199,7 @@
   "strength": "high",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1143,20 +1210,41 @@
  },
  {
   "id": "DAF-02.05.03.02",
-  "title": "Netted FY2024 grants are about $58bn against about $66bn gross",
+  "title": "Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction",
   "purpose": "Establish, qualify or reject this estimate within 'Assets, contributions and grants', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Netted FY2024 grants are about $58bn against about $66bn gross"
+   "What evidence supports, qualifies or contradicts the claim: Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "high",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready",
   "scope": "independent-industry",
   "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.03.03",
+  "title": "One large self-reported filer is unaudited and excluded from market totals",
+  "purpose": "Establish, qualify or reject this fact within 'Assets, contributions and grants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One large self-reported filer is unaudited and excluded from market totals"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1287,7 +1375,7 @@
   ],
   "arguments": [
    "Administrative and advisory fees are charged mainly on assets",
-   "Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment"
+   "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1325,10 +1413,10 @@
  },
  {
   "id": "DAF-02.06.01.02",
-  "title": "Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment",
+  "title": "Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less",
   "purpose": "Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment"
+   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less"
   ],
   "arguments": [],
   "contradictory": "",

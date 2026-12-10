@@ -459,7 +459,7 @@
    "What does the recipient fail to learn, and what does it cost?"
   ],
   "arguments": [
-   "Most sponsors withhold donor contact details by default and charities cannot identify DAF holders",
+   "Full donor contact is the documented default for only about a third of top-20 assets, and charities report being unable to identify DAF holders",
    "Charities pay intermediaries a premium for attribution"
   ],
   "contradictory": "",
@@ -477,10 +477,10 @@
  },
  {
   "id": "DAF-10.03.01.01",
-  "title": "Most sponsors withhold donor contact details by default and charities cannot identify DAF holders",
+  "title": "Full donor contact is the documented default for only about a third of top-20 assets, and charities report being unable to identify DAF holders",
   "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Most sponsors withhold donor contact details by default and charities cannot identify DAF holders"
+   "What evidence supports, qualifies or contradicts the claim: Full donor contact is the documented default for only about a third of top-20 assets, and charities report being unable to identify DAF holders"
   ],
   "arguments": [],
   "contradictory": "",
@@ -526,7 +526,7 @@
   ],
   "arguments": [
    "The binding constraint is a missing data standard, a coordination gap, not a payments gap",
-   "Default withholding is sponsor policy, not law or donor choice",
+   "Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested",
    "Competing explanation: sponsors withhold to protect the donor relationship"
   ],
   "contradictory": "",
@@ -565,10 +565,10 @@
  },
  {
   "id": "DAF-10.03.02.02",
-  "title": "Default withholding is sponsor policy, not law or donor choice",
+  "title": "Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested",
   "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Default withholding is sponsor policy, not law or donor choice"
+   "What evidence supports, qualifies or contradicts the claim: Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested"
   ],
   "arguments": [],
   "contradictory": "",
@@ -885,7 +885,7 @@
    "Is review effort proportionate to the risks that materialise?"
   ],
   "arguments": [
-   "Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare",
+   "Periodic full re-verification and per-grant sign-off are standard published policy, though how widely they are practised is unmeasured, while enforcement is minimal and status change is rare",
    "Recorded losses arise from payee-detail fraud, which eligibility review does not address"
   ],
   "contradictory": "",
@@ -903,10 +903,10 @@
  },
  {
   "id": "DAF-10.05.01.01",
-  "title": "Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare",
+  "title": "Periodic full re-verification and per-grant sign-off are standard published policy, though how widely they are practised is unmeasured, while enforcement is minimal and status change is rare",
   "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare"
+   "What evidence supports, qualifies or contradicts the claim: Periodic full re-verification and per-grant sign-off are standard published policy, though how widely they are practised is unmeasured, while enforcement is minimal and status change is rare"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1465,7 +1465,7 @@
    "Where could the outcome be changed, by whom, and is the evidence sufficient?"
   ],
   "arguments": [
-   "Per-account or activity pricing is the control point; observed only at the software layer"
+   "Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1482,10 +1482,10 @@
  },
  {
   "id": "DAF-10.07.03.01",
-  "title": "Per-account or activity pricing is the control point; observed only at the software layer",
+  "title": "Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges",
   "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Per-account or activity pricing is the control point; observed only at the software layer"
+   "What evidence supports, qualifies or contradicts the claim: Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1542,8 +1542,8 @@
    "Which practices persist without legal necessity?"
   ],
   "arguments": [
-   "Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions",
-   "Human-only delegation and unscoped access are drafting and design choices"
+   "Periodic 180-day re-verification, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export, gross reporting, bars on paying pledges and sponsor-pool defaults at death are conventions; cheque payment is mixed, leaning habit",
+   "Unscoped access is a design choice; whether a software agent can hold advisory privileges is an open legal question"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1560,10 +1560,10 @@
  },
  {
   "id": "DAF-10.08.01.01",
-  "title": "Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions",
+  "title": "Periodic 180-day re-verification, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export, gross reporting, bars on paying pledges and sponsor-pool defaults at death are conventions; cheque payment is mixed, leaning habit",
   "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions"
+   "What evidence supports, qualifies or contradicts the claim: Periodic 180-day re-verification, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export, gross reporting, bars on paying pledges and sponsor-pool defaults at death are conventions; cheque payment is mixed, leaning habit"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1581,10 +1581,10 @@
  },
  {
   "id": "DAF-10.08.01.02",
-  "title": "Human-only delegation and unscoped access are drafting and design choices",
+  "title": "Unscoped access is a design choice; whether a software agent can hold advisory privileges is an open legal question",
   "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Human-only delegation and unscoped access are drafting and design choices"
+   "What evidence supports, qualifies or contradicts the claim: Unscoped access is a design choice; whether a software agent can hold advisory privileges is an open legal question"
   ],
   "arguments": [],
   "contradictory": "",

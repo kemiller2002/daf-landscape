@@ -137,7 +137,7 @@
    "How does a wealth firm or employer get a DAF programme?"
   ],
   "arguments": [
-   "Sub-scale wealth firms white-label through a sponsor of record rather than form their own",
+   "Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own",
    "Published template contracts show what a programme sponsor commits to"
   ],
   "contradictory": "",
@@ -155,10 +155,10 @@
  },
  {
   "id": "DAF-04.01.02.01",
-  "title": "Sub-scale wealth firms white-label through a sponsor of record rather than form their own",
+  "title": "Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own",
   "purpose": "Establish, qualify or reject this observation within 'Bringing on a programme or a book', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Sub-scale wealth firms white-label through a sponsor of record rather than form their own"
+   "What evidence supports, qualifies or contradicts the claim: Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own"
   ],
   "arguments": [],
   "contradictory": "",
@@ -436,7 +436,8 @@
   ],
   "arguments": [
    "In-fund and wrap fees sit outside the sponsor's expense statement",
-   "One large sponsor's pools trail benchmarks by about the embedded fee"
+   "One large sponsor's pools trail benchmarks by about the embedded fee",
+   "Only a minority of the top twenty sponsors publish pool returns against benchmarks"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -463,7 +464,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -484,10 +485,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.01.03",
+  "title": "Only a minority of the top twenty sponsors publish pool returns against benchmarks",
+  "purpose": "Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Only a minority of the top twenty sponsors publish pool returns against benchmarks"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -502,7 +524,8 @@
   ],
   "arguments": [
    "At the largest sponsor nearly half of investments are adviser-managed and the share is rising",
-   "At another large sponsor the share is known only within a wide bound"
+   "At another large sponsor the share is known only within a wide bound",
+   "Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -529,7 +552,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -550,10 +573,31 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.02.03",
+  "title": "Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock",
+  "purpose": "Establish, qualify or reject this observation within 'Adviser-managed accounts', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -645,7 +689,8 @@
   ],
   "arguments": [
    "Approval combines eligibility checks, policy checks and release controls, described in a staged workflow",
-   "Approval cadence is published by few sponsors and stated inconsistently by one"
+   "Approval cadence is published by few sponsors and stated inconsistently by one",
+   "Unpaid grants fall into distinct classes with different causes"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -672,7 +717,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -693,10 +738,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 350,
+  "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.01.03",
+  "title": "Unpaid grants fall into distinct classes with different causes",
+  "purpose": "Establish, qualify or reject this observation within 'The approval workflow', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Unpaid grants fall into distinct classes with different causes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -886,7 +952,7 @@
    "How much do sponsors verify the same charities?"
   ],
   "arguments": [
-   "Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds",
+   "Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared",
    "A shared record would avoid about half of pair verifications, with benefit depending heavily on join order"
   ],
   "contradictory": "",
@@ -904,10 +970,10 @@
  },
  {
   "id": "DAF-04.04.04.01",
-  "title": "Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds",
+  "title": "Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared",
   "purpose": "Establish, qualify or reject this fact within 'Shared recipients across sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds"
+   "What evidence supports, qualifies or contradicts the claim: Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared"
   ],
   "arguments": [],
   "contradictory": "",
@@ -985,7 +1051,9 @@
   "arguments": [
    "A third of the largest sponsor's grants still go by cheque",
    "Cheque-only or cheque-default payment at some programmes is a programme choice",
-   "The announced move to electronic-only payment at the largest sponsor is not in force"
+   "The announced move to electronic-only payment at the largest sponsor is not in force",
+   "Community foundations holding a large block of DAF assets document cheque payment",
+   "A small number of providers supply electronic grant payment to sponsors"
   ],
   "contradictory": "The effective date of the electronic-only rule is secondary-sourced.",
   "strength": "medium-high",
@@ -1012,7 +1080,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1033,7 +1101,7 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1054,7 +1122,49 @@
   "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
-  "words": 250,
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01.04",
+  "title": "Community foundations holding a large block of DAF assets document cheque payment",
+  "purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community foundations holding a large block of DAF assets document cheque payment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01.05",
+  "title": "A small number of providers supply electronic grant payment to sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Rails in use', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A small number of providers supply electronic grant payment to sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1071,7 +1181,7 @@
    "How long does a grant take to arrive?"
   ],
   "arguments": [
-   "No sponsor publishes a timing commitment",
+   "No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times",
    "Measured timing data are published by the seller of a competing rail"
   ],
   "contradictory": "",
@@ -1089,10 +1199,10 @@
  },
  {
   "id": "DAF-04.05.02.01",
-  "title": "No sponsor publishes a timing commitment",
+  "title": "No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times",
   "purpose": "Establish, qualify or reject this fact within 'Timing', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes a timing commitment"
+   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1226,7 +1336,8 @@
   ],
   "arguments": [
    "Paying grants by 31 December is a service expectation, not a legal deadline",
-   "Evidence on seasonality is dated press coverage"
+   "Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage",
+   "In the research's model, deferring December execution is the largest cost lever and needs no AI"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1253,7 +1364,7 @@
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
   "claim_class": "fact",
@@ -1264,20 +1375,41 @@
  },
  {
   "id": "DAF-04.05.04.02",
-  "title": "Evidence on seasonality is dated press coverage",
-  "purpose": "Establish, qualify or reject this industry-claim within 'The year-end peak', citing the mapped findings and stating its limits.",
+  "title": "Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage",
+  "purpose": "Establish, qualify or reject this observation within 'The year-end peak', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Evidence on seasonality is dated press coverage"
+   "What evidence supports, qualifies or contradicts the claim: Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
   "limitations": "",
   "depends_on": [],
-  "words": 200,
+  "words": 150,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "industry-claim",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.04.03",
+  "title": "In the research's model, deferring December execution is the largest cost lever and needs no AI",
+  "purpose": "Establish, qualify or reject this estimate within 'The year-end peak', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In the research's model, deferring December execution is the largest cost lever and needs no AI"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -1384,7 +1516,7 @@
    "What can and cannot be learned from a sponsor's filings?"
   ],
   "arguments": [
-   "Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading",
+   "Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading",
    "Some filings fail their own roll-forward or contain apparent filer errors"
   ],
   "contradictory": "",
@@ -1402,10 +1534,10 @@
  },
  {
   "id": "DAF-04.06.02.01",
-  "title": "Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading",
+  "title": "Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading",
   "purpose": "Establish, qualify or reject this fact within 'What sponsors report, and what their filings omit', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading"
+   "What evidence supports, qualifies or contradicts the claim: Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1544,7 +1676,8 @@
   ],
   "arguments": [
    "Recorded failures stem from deterministic data plumbing and third-party vendors",
-   "Grant delay is the leading complaint category and most recent records concern processors"
+   "Grant delay is the leading complaint category and most recent records concern processors",
+   "Most complaint records concern fixable service matters, but the most serious are structural"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1571,7 +1704,7 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "observation",
@@ -1592,10 +1725,31 @@
   "strength": "medium",
   "limitations": "",
   "depends_on": [],
-  "words": 300,
+  "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
   "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.01.03",
+  "title": "Most complaint records concern fixable service matters, but the most serious are structural",
+  "purpose": "Establish, qualify or reject this observation within 'Recorded failures', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most complaint records concern fixable service matters, but the most serious are structural"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

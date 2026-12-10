@@ -4,23 +4,305 @@
 
 Gaps found while building the outline. A gap is recorded where the outline needs something the repository cannot support; nothing here was filled by new research. Source: `report/canonical/gaps.json`.
 
-- Critical publication blockers: 0
-- Significant weaknesses: 0
-- Desirable improvements: 0
-- Optional future research: 0
+- Critical publication blockers: 6
+- Significant weaknesses: 14
+- Desirable improvements: 7
+- Optional future research: 2
 
 ## Critical publication blockers
 
+<a id="GAP-001"></a>
 
+### GAP-001 — No primary interviews with any market participant
+
+- **Affected outline items:** [DAF-03.07.04](../../report/outline/parts/DAF-03.md#DAF-03.07.04), [DAF-09.06.01](../../report/outline/parts/DAF-09.md#DAF-09.06.01), [DAF-11.03.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02), [DAF-10.04](../../report/outline/parts/DAF-10.md#DAF-10.04), [DAF-09.01.01](../../report/outline/parts/DAF-09.md#DAF-09.01.01)
+- **Existing evidence:** Public documents, filings, published terms and web observation only; persona-based reasoning in two packages.
+- **Unanswered question:** Why do sponsors stay with or leave administrators, what do buyers value, and how do operations staff actually work?
+- **Recommended investigation:** Structured interviews with at least: 6 sponsor operations leads across segments, 4 community-foundation CFOs, 4 advisers, 6 nonprofit development or finance staff, 3 vendor executives; win/loss interviews for the 44 recorded switch events.
+- **Stated limitation if unresolved:** This report draws on public documents only. No sponsor, vendor, adviser, donor or nonprofit was interviewed, so statements about motives, satisfaction and purchase decisions are inferences.
+
+<a id="GAP-002"></a>
+
+### GAP-002 — No measured operating data: exception rates, handling times, review routing, error rates
+
+- **Affected outline items:** [DAF-04.04.03](../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.03.03](../../report/outline/parts/DAF-07.md#DAF-07.03.03), [DAF-06.06.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01), [DAF-06.06.02](../../report/outline/parts/DAF-06.md#DAF-06.06.02), [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-05.06.01](../../report/outline/parts/DAF-05.md#DAF-05.06.01), [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03)
+- **Existing evidence:** A recipient-based review-need proxy from Schedule I; modelled minutes; field studies from other sectors; audited public-sector automation outcomes.
+- **Unanswered question:** What share of grants is routed to manual review, how long does each activity take, and what are error and override rates?
+- **Recommended investigation:** Obtain operating data from at least two sponsors under confidentiality, or run a time-and-motion study; obtain nonprofit-side reconciliation time from a sample of finance teams.
+- **Stated limitation if unresolved:** No sponsor publishes, and this research did not obtain, measured exception rates or handling times. Every cost-to-serve and automation figure is modelled, and the 'review-need' share is a screen of recipients, not an observed rate.
+
+<a id="GAP-003"></a>
+
+### GAP-003 — No executed contract, price list or second source for the largest inferred vendor relationships
+
+- **Affected outline items:** [DAF-03.05.02](../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-07.04.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-03.06.03](../../report/outline/parts/DAF-03.md#DAF-03.06.03), [DAF-04.08.02](../../report/outline/parts/DAF-04.md#DAF-04.08.02)
+- **Existing evidence:** Form 990 contractor lines, audited related-party notes for one sponsor, template agreements, DNS and hosting observation, vendor marketing.
+- **Unanswered question:** What do administrators actually charge, and is the largest national programme administered or only hosted by the largest administrator?
+- **Recommended investigation:** Seek confirmation from the parties; request state-filed contracts and audit notes; examine FY2025 and FY2026 contractor schedules; obtain one executed agreement under confidentiality.
+- **Stated limitation if unresolved:** Vendor market shares are evidence-tiered floors. The largest single relationship in the estimate rests on hosting evidence alone, and no executed contract or price list was seen.
+
+<a id="GAP-004"></a>
+
+### GAP-004 — All validation was performed by AI agents of one model family; no independent human or expert review
+
+- **Affected outline items:** [DAF-AP.03.01](../../report/outline/parts/DAF-AP.md#DAF-AP.03.01), [DAF-01.01.02](../../report/outline/parts/DAF-01.md#DAF-01.01.02), [DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01), [DAF-04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02)
+- **Existing evidence:** Over fifty internal validation waves that re-read sources and recorded corrections; adversarial reviews by the same model family.
+- **Unanswered question:** Do the findings survive review by independent human experts in DAF operations, tax law and nonprofit accounting?
+- **Recommended investigation:** Commission independent review: a tax-exempt-organisations lawyer for Parts 2, 8 and 10; a sponsor operations practitioner for Parts 4 to 6; an economist for Part 7; a statistician for the Schedule I analyses.
+- **Stated limitation if unresolved:** Research, validation and this editorial architecture were produced by AI systems of one model family. 'Validated' means re-checked by such a system against the cited source, not reviewed by an independent human expert.
+
+<a id="GAP-005"></a>
+
+### GAP-005 — Material read from hosts whose access rules disallow automated agents has not been cleared or withdrawn
+
+- **Affected outline items:** [DAF-AP.04.01](../../report/outline/parts/DAF-AP.md#DAF-AP.04.01), [DAF-05.04.02](../../report/outline/parts/DAF-05.md#DAF-05.04.02), [DAF-06.02.02](../../report/outline/parts/DAF-06.md#DAF-06.02.02)
+- **Existing evidence:** Compliance notes in the research record lapses (robots.txt and site terms); some material was withdrawn; an owner decision of 2026-11-20 resolved part; one sponsor's Program Agreement clauses cited in dozens of files remain uncleared.
+- **Unanswered question:** Which cited material must be withdrawn, re-obtained by a permitted route or cleared by the owner before publication?
+- **Recommended investigation:** Owner decision on each open item; re-obtain clauses by manual reading where terms allow; remove or replace findings that cannot be cleared; record the outcome in the compliance appendix.
+- **Stated limitation if unresolved:** Some source material was retrieved from websites whose access rules disallow automated retrieval. Material not cleared by the publication date is withdrawn and the affected findings are marked.
+
+<a id="GAP-006"></a>
+
+### GAP-006 — Personal names remain in datasets and research notes proposed for exhibits
+
+- **Affected outline items:** [DAF-AP.04.02](../../report/outline/parts/DAF-AP.md#DAF-AP.04.02), [DAF-02.04.02](../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-08.06.03](../../report/outline/parts/DAF-08.md#DAF-08.06.03)
+- **Existing evidence:** Validators flagged individual donor names in a private-foundation-to-DAF flow file, in lobbying material and in URL slugs of a log; prospect notes name individuals.
+- **Unanswered question:** Which datasets and passages contain names of private individuals, and have they been redacted?
+- **Recommended investigation:** Run a redaction pass over every dataset attached to an exhibit and every quoted passage; exclude prospect notes; record the pass in the compliance appendix.
+- **Stated limitation if unresolved:** Datasets underlying two exhibits contained names of private individuals at the research date; they are published only in redacted, aggregated form.
 
 ## Significant weaknesses
 
+<a id="GAP-007"></a>
 
+### GAP-007 — FY2025 and FY2026 filings incomplete
+
+- **Affected outline items:** [DAF-03.01.02](../../report/outline/parts/DAF-03.md#DAF-03.01.02), [DAF-12.01.03](../../report/outline/parts/DAF-12.md#DAF-12.01.03), [DAF-03.02.02](../../report/outline/parts/DAF-03.md#DAF-03.02.02)
+- **Existing evidence:** Four largest sponsors' FY2025 figures; 26 of the top 50 not indexed at the research date.
+- **Unanswered question:** Do FY2025 totals confirm the corrected FY2024 picture, the concentration trend and post-2025 contribution behaviour?
+- **Recommended investigation:** Re-run the league table and netting when FY2025 returns are indexed; repeat for FY2026.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-008"></a>
+
+### GAP-008 — Unresolved conflicts between filed figures
+
+- **Affected outline items:** [DAF-02.04.02](../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.05.01](../../report/outline/parts/DAF-05.md#DAF-05.05.01), [DAF-03.03.02](../../report/outline/parts/DAF-03.md#DAF-03.03.02), [DAF-AP.03.02](../../report/outline/parts/DAF-AP.md#DAF-AP.03.02)
+- **Existing evidence:** Conflicting values recorded for a large sponsor-to-university grant, one sponsor's grant count, one sponsor's foreign-grant basis and the sponsor of record of a wealth-firm programme.
+- **Unanswered question:** Which value is correct in each recorded conflict?
+- **Recommended investigation:** Re-read the filed XML and audited statements for each item; record the governing value in the superseded-figures register.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-009"></a>
+
+### GAP-009 — Correction lists not applied across the corpus
+
+- **Affected outline items:** [DAF-AP.03.02](../../report/outline/parts/DAF-AP.md#DAF-AP.03.02), [DAF-AP.03.01](../../report/outline/parts/DAF-AP.md#DAF-AP.03.01)
+- **Existing evidence:** Validation documents list corrections that were never applied to all affected files; older documents carry superseded figures.
+- **Unanswered question:** Which documents still carry superseded figures that a writer could pick up?
+- **Recommended investigation:** Writers cite governing findings from the finding register only; optionally apply the outstanding correction lists to the research corpus.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-010"></a>
+
+### GAP-010 — Pre-2021 history not researched
+
+- **Affected outline items:** [DAF-02.02.01](../../report/outline/parts/DAF-02.md#DAF-02.02.01)
+- **Existing evidence:** Owner scope rule set the research window at 2021 onward; only incidental history exists.
+- **Unanswered question:** What history is needed to explain present structure, and what are the primary sources?
+- **Recommended investigation:** Short sourced history from statute, Treasury and JCT reports, and the standard literature.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-011"></a>
+
+### GAP-011 — Donor behaviour and demographics lack probability-sample evidence
+
+- **Affected outline items:** [DAF-09.01.01](../../report/outline/parts/DAF-09.md#DAF-09.01.01), [DAF-09.01.02](../../report/outline/parts/DAF-09.md#DAF-09.01.02), [DAF-09.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.03)
+- **Existing evidence:** Sponsor reports, convenience-sample surveys (some sponsor-funded), account-level payout from a research dataset.
+- **Unanswered question:** Who holds DAFs, why, and how do they behave over time?
+- **Recommended investigation:** Locate academic account-level datasets; commission or license a probability survey; otherwise disclose.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-012"></a>
+
+### GAP-012 — Onboarding, contribution intake, non-cash assets, investments and fund accounting are thinly evidenced
+
+- **Affected outline items:** [DAF-04.01](../../report/outline/parts/DAF-04.md#DAF-04.01), [DAF-04.02.02](../../report/outline/parts/DAF-04.md#DAF-04.02.02), [DAF-04.03.03](../../report/outline/parts/DAF-04.md#DAF-04.03.03), [DAF-04.06.01](../../report/outline/parts/DAF-04.md#DAF-04.06.01)
+- **Existing evidence:** Published sponsor terms and pages; one intake study from public documents; vendor lists.
+- **Unanswered question:** How do these lifecycle stages work in practice and what do they cost?
+- **Recommended investigation:** Targeted desk research on sponsor guides and audit notes plus practitioner interviews (see GAP-001).
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-013"></a>
+
+### GAP-013 — Grant timing, void, reissue and fraud rates unpublished
+
+- **Affected outline items:** [DAF-04.05.02](../../report/outline/parts/DAF-04.md#DAF-04.05.02), [DAF-04.05.03](../../report/outline/parts/DAF-04.md#DAF-04.05.03), [DAF-05.07.01](../../report/outline/parts/DAF-05.md#DAF-05.07.01)
+- **Existing evidence:** Vendor-published timing study; void rates where itemised in filings; a handful of fraud disclosures.
+- **Unanswered question:** How long do grants take by rail, and how often do they fail?
+- **Recommended investigation:** Request data from sponsors; analyse nonprofit bank-receipt data from a partner; otherwise disclose vendor provenance.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-014"></a>
+
+### GAP-014 — Recipient-side evidence is vendor-sourced
+
+- **Affected outline items:** [DAF-05.03.01](../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-05.06.01](../../report/outline/parts/DAF-05.md#DAF-05.06.01), [DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-05.01.03](../../report/outline/parts/DAF-05.md#DAF-05.01.03)
+- **Existing evidence:** Studies published by a payments vendor and partners; filings-based matched sample.
+- **Unanswered question:** What do nonprofits experience and what does DAF revenue cost them to process?
+- **Recommended investigation:** Neutral nonprofit survey or interviews; time study of reconciliation.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-015"></a>
+
+### GAP-015 — No buyer or demand evidence for any entry model
+
+- **Affected outline items:** [DAF-11.03.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02), [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02), [DAF-09.06.02](../../report/outline/parts/DAF-09.md#DAF-09.06.02)
+- **Existing evidence:** Spend medians, absence of tenders, modelled economics; the research itself corrected an ability-to-pay reading.
+- **Unanswered question:** Would any segment buy advisory, software or administration from a new provider, at what price?
+- **Recommended investigation:** Buyer discovery interviews; pilot pricing conversations; treat all demand statements as hypotheses until then.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-016"></a>
+
+### GAP-016 — Open legal questions without counsel's opinion
+
+- **Affected outline items:** [DAF-08.03.04](../../report/outline/parts/DAF-08.md#DAF-08.03.04), [DAF-08.01.04](../../report/outline/parts/DAF-08.md#DAF-08.01.04), [DAF-04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02), [DAF-05.04.02](../../report/outline/parts/DAF-05.md#DAF-05.04.02), [DAF-02.01.02](../../report/outline/parts/DAF-02.md#DAF-02.01.02)
+- **Existing evidence:** Desk readings of statute, regulations and terms; a regulatory applicability map with points marked unconfirmed.
+- **Unanswered question:** Money-transmission status of shared infrastructure; earmarking and public support; classification of giving credits; enforceability of credential warranties; which controls are legally required.
+- **Recommended investigation:** Obtain written counsel's review of the legal chapters and the applicability map.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-017"></a>
+
+### GAP-017 — Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
+
+- **Affected outline items:** [DAF-06.02.02](../../report/outline/parts/DAF-06.md#DAF-06.02.02), [DAF-08.04.02](../../report/outline/parts/DAF-08.md#DAF-08.04.02), [DAF-06.03.01](../../report/outline/parts/DAF-06.md#DAF-06.03.01)
+- **Existing evidence:** Terms for about ten of the top twenty sponsors; one sponsor's 2026 documents inaccessible throughout.
+- **Unanswered question:** Do the unread terms change the findings on access restrictions, export and loss allocation?
+- **Recommended investigation:** Manual reading of the remaining terms by a permitted route.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-018"></a>
+
+### GAP-018 — General ledgers and systems of record unknown for most community-foundation assets
+
+- **Affected outline items:** [DAF-03.05.03](../../report/outline/parts/DAF-03.md#DAF-03.05.03), [DAF-04.06.01](../../report/outline/parts/DAF-04.md#DAF-04.06.01)
+- **Existing evidence:** Ledger identified for about a fifth of portal-layer assets.
+- **Unanswered question:** Which ledgers do large community foundations run?
+- **Recommended investigation:** Job postings, audit notes, vendor case studies and direct enquiry.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-019"></a>
+
+### GAP-019 — Tail-cost estimates conflict and rest on few fee schedules
+
+- **Affected outline items:** [DAF-03.04.02](../../report/outline/parts/DAF-03.md#DAF-03.04.02), [DAF-09.03.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01)
+- **Existing evidence:** Two estimates of tail community-foundation cost on different bases; realised fees from a handful of schedules.
+- **Unanswered question:** What does DAF administration cost a small community foundation, on one stated basis?
+- **Recommended investigation:** Reconcile the two estimates in one table; widen the fee-schedule sample.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-020"></a>
+
+### GAP-020 — Two venture cost models not reconciled line by line
+
+- **Affected outline items:** [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02), [DAF-AP.07.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02), [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02)
+- **Existing evidence:** A platform-supplier cost model and a later zero-based model that states it governs; totals agree by offsetting errors.
+- **Unanswered question:** Which inputs differ and why?
+- **Recommended investigation:** Line-by-line reconciliation, or cite only the governing model with ranges.
+- **Stated limitation if unresolved:** None recorded.
 
 ## Desirable improvements
 
+<a id="GAP-021"></a>
 
+### GAP-021 — Customer-acquisition cost unpublished in every segment
+
+- **Affected outline items:** [DAF-07.02.04](../../report/outline/parts/DAF-07.md#DAF-07.02.04)
+- **Existing evidence:** Advertising lines and indirect evidence.
+- **Unanswered question:** What does it cost to acquire an account?
+- **Recommended investigation:** Interviews; analysis of digital-first sponsors' filings over time.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-022"></a>
+
+### GAP-022 — Composition of large sponsor-to-sponsor transfer lines unknown
+
+- **Affected outline items:** [DAF-02.04.02](../../report/outline/parts/DAF-02.md#DAF-02.04.02)
+- **Existing evidence:** One line per recipient on Schedule I.
+- **Unanswered question:** How many transfers and of what kind lie behind each large line?
+- **Recommended investigation:** Sponsor enquiry; FY2025 counterpart analysis.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-023"></a>
+
+### GAP-023 — Vendor ownership and financial condition partly unknown
+
+- **Affected outline items:** [DAF-03.06.01](../../report/outline/parts/DAF-03.md#DAF-03.06.01), [DAF-03.06.02](../../report/outline/parts/DAF-03.md#DAF-03.06.02)
+- **Existing evidence:** Lenders' public filings; one vendor's owner unconfirmed.
+- **Unanswered question:** Who owns each vendor and how is it financed?
+- **Recommended investigation:** Corporate registry searches; direct enquiry.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-024"></a>
+
+### GAP-024 — Seasonality evidence is dated
+
+- **Affected outline items:** [DAF-04.05.04](../../report/outline/parts/DAF-04.md#DAF-04.05.04)
+- **Existing evidence:** Press coverage from 2015 and sponsor statements.
+- **Unanswered question:** How concentrated is grant volume at year end today?
+- **Recommended investigation:** Sponsor reports and interviews.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-025"></a>
+
+### GAP-025 — Docket letters and one state unchecked
+
+- **Affected outline items:** [DAF-08.01.02](../../report/outline/parts/DAF-08.md#DAF-08.01.02), [DAF-08.03.01](../../report/outline/parts/DAF-08.md#DAF-08.03.01)
+- **Existing evidence:** Docket index; 50 of 51 jurisdictions checked.
+- **Unanswered question:** What do the 2026 docket letters say, and does the remaining state have a DAF rule?
+- **Recommended investigation:** Manual retrieval.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-026"></a>
+
+### GAP-026 — Donor-feature matrix more than half unassessed
+
+- **Affected outline items:** [DAF-09.01.03](../../report/outline/parts/DAF-09.md#DAF-09.01.03), [DAF-03.08.02](../../report/outline/parts/DAF-03.md#DAF-03.08.02)
+- **Existing evidence:** Public pages only.
+- **Unanswered question:** What do donors actually get at each sponsor?
+- **Recommended investigation:** Authenticated walkthroughs with donor consent.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-027"></a>
+
+### GAP-027 — Auditor acceptance of change-driven verification untested
+
+- **Affected outline items:** [DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-11.01.01](../../report/outline/parts/DAF-11.md#DAF-11.01.01)
+- **Existing evidence:** Legal reading that periodic re-verification is policy.
+- **Unanswered question:** Would auditors accept change-driven monitoring?
+- **Recommended investigation:** Enquiry of two audit firms with DAF sponsor clients.
+- **Stated limitation if unresolved:** None recorded.
 
 ## Optional future research
 
+<a id="GAP-028"></a>
 
+### GAP-028 — International comparators covered briefly
+
+- **Affected outline items:** [DAF-08.06.01](../../report/outline/parts/DAF-08.md#DAF-08.06.01)
+- **Existing evidence:** Notes on Canada, Australia and the UK.
+- **Unanswered question:** What can be learned from other jurisdictions' experience of payout floors?
+- **Recommended investigation:** Literature review.
+- **Stated limitation if unresolved:** None recorded.
+
+<a id="GAP-029"></a>
+
+### GAP-029 — Missing education research files
+
+- **Affected outline items:** [DAF-09.07.01](../../report/outline/parts/DAF-09.md#DAF-09.07.01)
+- **Existing evidence:** Five documents linked from the education research do not exist in the repository.
+- **Unanswered question:** Were these documents written?
+- **Recommended investigation:** Ask the owner; remove the links if not.
+- **Stated limitation if unresolved:** None recorded.

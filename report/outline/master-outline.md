@@ -4,7 +4,7 @@
 
 Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https://github.com/kemiller2002/daf-landscape/commit/d09da332d9d6ae49f395832d0a635d30a07e2758) (2026-12-10).
 
-13 parts, 84 chapters, 229 sections and 439 analytical arguments; about 139,500 words. Every item links to its detailed entry, which carries purpose, questions, evidence links, contradictory evidence, limitations, dependencies, exhibits, length and readiness. The machine-readable form is [outline.json](outline.json); both are generated from `report/canonical/`.
+13 parts, 84 chapters, 229 sections and 489 analytical arguments; about 139,500 words. Every item links to its detailed entry, which carries purpose, questions, evidence links, contradictory evidence, limitations, dependencies, exhibits, length and readiness. The machine-readable form is [outline.json](outline.json); both are generated from `report/canonical/`.
 
 ## Contents
 
@@ -41,8 +41,10 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-02.01.01.01](../../report/outline/parts/DAF-02.md#DAF-02.01.01.01) — A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only
       - [DAF-02.01.01.02](../../report/outline/parts/DAF-02.md#DAF-02.01.01.02) — Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy
     - [DAF-02.01.02](../../report/outline/parts/DAF-02.md#DAF-02.01.02) — Boundary cases: what is counted as a DAF and what is not · evidence medium-high · ready-with-caveats
-      - [DAF-02.01.02.01](../../report/outline/parts/DAF-02.md#DAF-02.01.02.01) — Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed
+      - [DAF-02.01.02.01](../../report/outline/parts/DAF-02.md#DAF-02.01.02.01) — Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed
       - [DAF-02.01.02.02](../../report/outline/parts/DAF-02.md#DAF-02.01.02.02) — Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance
+      - [DAF-02.01.02.03](../../report/outline/parts/DAF-02.md#DAF-02.01.02.03) — Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors
+      - [DAF-02.01.02.04](../../report/outline/parts/DAF-02.md#DAF-02.01.02.04) — Giving circles and institutionally hosted funds sit at the definitional edge
     - [DAF-02.01.03](../../report/outline/parts/DAF-02.md#DAF-02.01.03) — Vocabulary used in this report · evidence medium-high · ready
       - [DAF-02.01.03.01](../../report/outline/parts/DAF-02.md#DAF-02.01.03.01) — Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings
       - [DAF-02.01.03.02](../../report/outline/parts/DAF-02.md#DAF-02.01.03.02) — The report adopts a nine-role classification and a staged workflow vocabulary from the research
@@ -54,6 +56,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-02.02.02.01](../../report/outline/parts/DAF-02.md#DAF-02.02.02.01) — Contributions track market conditions and tax-law changes
       - [DAF-02.02.02.02](../../report/outline/parts/DAF-02.md#DAF-02.02.02.02) — Part of reported growth is the same dollars circulating between sponsors
       - [DAF-02.02.02.03](../../report/outline/parts/DAF-02.md#DAF-02.02.02.03) — From 2026 the non-itemiser deduction excludes gifts to DAFs
+      - [DAF-02.02.02.04](../../report/outline/parts/DAF-02.md#DAF-02.02.02.04) — A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type
 - **[DAF-02.03](../../report/outline/parts/DAF-02.md#DAF-02.03) — Participants and roles** (2,100 words)
     - [DAF-02.03.01](../../report/outline/parts/DAF-02.md#DAF-02.03.01) — Nine roles · evidence medium-high · ready
       - [DAF-02.03.01.01](../../report/outline/parts/DAF-02.md#DAF-02.03.01.01) — The roles are separable and are bought separately by large sponsors
@@ -69,7 +72,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-02.04.01.01](../../report/outline/parts/DAF-02.md#DAF-02.04.01.01) — A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
       - [DAF-02.04.01.02](../../report/outline/parts/DAF-02.md#DAF-02.04.01.02) — Intake is pooled receipt followed by attribution to a fund
     - [DAF-02.04.02](../../report/outline/parts/DAF-02.md#DAF-02.04.02) — Circulation between sponsors · evidence medium-high · ready-with-caveats
-      - [DAF-02.04.02.01](../../report/outline/parts/DAF-02.md#DAF-02.04.02.01) — Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions
+      - [DAF-02.04.02.01](../../report/outline/parts/DAF-02.md#DAF-02.04.02.01) — Sponsor-to-sponsor transfers remove roughly $4bn to $9bn a year from both grants and contributions, depending on the netting tier
       - [DAF-02.04.02.02](../../report/outline/parts/DAF-02.md#DAF-02.04.02.02) — Transfers are large and lumpy, and a single filing line can conceal many transfers
       - [DAF-02.04.02.03](../../report/outline/parts/DAF-02.md#DAF-02.04.02.03) — Private foundations pay material sums into DAF sponsors
     - [DAF-02.04.03](../../report/outline/parts/DAF-02.md#DAF-02.04.03) — Where the money ends up · evidence medium-high · ready-with-caveats
@@ -85,7 +88,8 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-02.05.02.02](../../report/outline/parts/DAF-02.md#DAF-02.05.02.02) — Corrected counts range from about 3.3 million to under 1 million depending on what is excluded
     - [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03) — Assets, contributions and grants · evidence high · ready
       - [DAF-02.05.03.01](../../report/outline/parts/DAF-02.md#DAF-02.05.03.01) — Corrected FY2024 assets are about $323bn against a published $328bn
-      - [DAF-02.05.03.02](../../report/outline/parts/DAF-02.md#DAF-02.05.03.02) — Netted FY2024 grants are about $58bn against about $66bn gross
+      - [DAF-02.05.03.02](../../report/outline/parts/DAF-02.md#DAF-02.05.03.02) — Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction
+      - [DAF-02.05.03.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03.03) — One large self-reported filer is unaudited and excluded from market totals
     - [DAF-02.05.04](../../report/outline/parts/DAF-02.md#DAF-02.05.04) — Payout · evidence high · ready
       - [DAF-02.05.04.01](../../report/outline/parts/DAF-02.md#DAF-02.05.04.01) — The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely
       - [DAF-02.05.04.02](../../report/outline/parts/DAF-02.md#DAF-02.05.04.02) — The median account pays out far less than the aggregate rate implies
@@ -93,7 +97,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
 - **[DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06) — Incentives: who is paid for what** (1,300 words)
     - [DAF-02.06.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01) — Asset-based fees and what they reward · evidence medium · ready-with-caveats
       - [DAF-02.06.01.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01.01) — Administrative and advisory fees are charged mainly on assets
-      - [DAF-02.06.01.02](../../report/outline/parts/DAF-02.md#DAF-02.06.01.02) — Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment
+      - [DAF-02.06.01.02](../../report/outline/parts/DAF-02.md#DAF-02.06.01.02) — Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
     - [DAF-02.06.02](../../report/outline/parts/DAF-02.md#DAF-02.06.02) — Who pays on the grant side · evidence medium-high · ready-with-caveats
       - [DAF-02.06.02.01](../../report/outline/parts/DAF-02.md#DAF-02.06.02.01) — Sponsors do not charge recipients; processors and checkout intermediaries do
       - [DAF-02.06.02.02](../../report/outline/parts/DAF-02.md#DAF-02.06.02.02) — Recipients pay intermediaries for donor identity rather than for payment
@@ -105,13 +109,13 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-03.01.01.01](../../report/outline/parts/DAF-03.md#DAF-03.01.01.01) — Corrected and netted series differ materially from published headline series
       - [DAF-03.01.01.02](../../report/outline/parts/DAF-03.md#DAF-03.01.01.02) — Netted grant growth is lower than gross grant growth
     - [DAF-03.01.02](../../report/outline/parts/DAF-03.md#DAF-03.01.02) — FY2025: what early filings show · evidence medium · needs-research
-      - [DAF-03.01.02.01](../../report/outline/parts/DAF-03.md#DAF-03.01.02.01) — The four largest sponsors have filed FY2025 figures; about half the top 50 had not been indexed at the research date
+      - [DAF-03.01.02.01](../../report/outline/parts/DAF-03.md#DAF-03.01.02.01) — FY2025 figures for the largest sponsors are filed; coverage of the top fifty was partial at the first refresh and was extended by a later recovery of missing returns
     - [DAF-03.01.03](../../report/outline/parts/DAF-03.md#DAF-03.01.03) — DAFs within US giving · evidence medium · ready-with-caveats
       - [DAF-03.01.03.01](../../report/outline/parts/DAF-03.md#DAF-03.01.03.01) — DAF grants are roughly a tenth of US giving, and un-netted figures overstate the share
 - **[DAF-03.02](../../report/outline/parts/DAF-03.md#DAF-03.02) — Concentration** (1,900 words)
     - [DAF-03.02.01](../../report/outline/parts/DAF-03.md#DAF-03.02.01) — The league table · evidence high · ready
       - [DAF-03.02.01.01](../../report/outline/parts/DAF-03.md#DAF-03.02.01.01) — The top 50 sponsors hold roughly 85% of assets and the largest about a fifth
-      - [DAF-03.02.01.02](../../report/outline/parts/DAF-03.md#DAF-03.02.01.02) — Three commercially affiliated sponsors hold over 40% of assets
+      - [DAF-03.02.01.02](../../report/outline/parts/DAF-03.md#DAF-03.02.01.02) — The three largest sponsors hold about 46% of assets; the three largest commercially affiliated ones about 40%
     - [DAF-03.02.02](../../report/outline/parts/DAF-03.md#DAF-03.02.02) — Concentration measures and trend · evidence high · ready
       - [DAF-03.02.02.01](../../report/outline/parts/DAF-03.md#DAF-03.02.02.01) — Asset concentration is rising while grant concentration is falling
       - [DAF-03.02.02.02](../../report/outline/parts/DAF-03.md#DAF-03.02.02.02) — HHI is low by antitrust convention despite a high CR3
@@ -125,8 +129,8 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-03.03.02.01](../../report/outline/parts/DAF-03.md#DAF-03.03.02.01) — Independent nationals act as sponsor of record for many branded programmes
       - [DAF-03.03.02.02](../../report/outline/parts/DAF-03.md#DAF-03.03.02.02) — NPT is the main net receiver of inter-sponsor transfers
     - [DAF-03.03.03](../../report/outline/parts/DAF-03.md#DAF-03.03.03) — Community foundations · evidence medium-high · ready-with-caveats
-      - [DAF-03.03.03.01](../../report/outline/parts/DAF-03.md#DAF-03.03.03.01) — Community foundations keep most grant dollars in-state, unlike nationals
-      - [DAF-03.03.03.02](../../report/outline/parts/DAF-03.md#DAF-03.03.03.02) — The median community foundation runs a few dozen accounts
+      - [DAF-03.03.03.01](../../report/outline/parts/DAF-03.md#DAF-03.03.03.01) — The median community foundation keeps over four-fifths of grant dollars in-state (about two-thirds on a pooled basis), against under a tenth for nationals
+      - [DAF-03.03.03.02](../../report/outline/parts/DAF-03.md#DAF-03.03.03.02) — The median tail community foundation runs a few dozen accounts; the median among the top fifty runs over a thousand
     - [DAF-03.03.04](../../report/outline/parts/DAF-03.md#DAF-03.03.04) — Faith-based, single-issue and other sponsors · evidence medium · ready-with-caveats
       - [DAF-03.03.04.01](../../report/outline/parts/DAF-03.md#DAF-03.03.04.01) — Faith-based sponsors show distinct platform choices and ownership links to vendors
     - [DAF-03.03.05](../../report/outline/parts/DAF-03.md#DAF-03.03.05) — Workplace processors and pass-through charities · evidence high · ready
@@ -144,12 +148,13 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-03.05.01](../../report/outline/parts/DAF-03.md#DAF-03.05.01) — Administrators and platforms: who they are · evidence medium-high · ready-with-caveats
       - [DAF-03.05.01.01](../../report/outline/parts/DAF-03.md#DAF-03.05.01.01) — The vendor market splits between full administration for national programmes and portal or ledger software for community foundations
       - [DAF-03.05.01.02](../../report/outline/parts/DAF-03.md#DAF-03.05.01.02) — Foundant leads community foundations by client count
+      - [DAF-03.05.01.03](../../report/outline/parts/DAF-03.md#DAF-03.05.01.03) — Some community foundations run general-purpose platforms as their system of record
     - [DAF-03.05.02](../../report/outline/parts/DAF-03.md#DAF-03.05.02) — Evidenced share against claimed share · evidence medium · ready-with-caveats
-      - [DAF-03.05.02.01](../../report/outline/parts/DAF-03.md#DAF-03.05.02.01) — The largest administrator's evidenced footprint is roughly 28% to 32% of DAF assets, against claims of 60% or more
+      - [DAF-03.05.02.01](../../report/outline/parts/DAF-03.md#DAF-03.05.02.01) — The largest administrator is named as a paid contractor by sponsors holding about 9% to 15% of DAF assets and is linked on any confirmed evidence to about 32%, against its own claims of half to over 60%
       - [DAF-03.05.02.02](../../report/outline/parts/DAF-03.md#DAF-03.05.02.02) — Part of that footprint rests on hosting evidence alone
       - [DAF-03.05.02.03](../../report/outline/parts/DAF-03.md#DAF-03.05.02.03) — Vendor scale claims are mutually inconsistent and lack a denominator
     - [DAF-03.05.03](../../report/outline/parts/DAF-03.md#DAF-03.05.03) — Portal is not ledger · evidence medium-high · ready-with-caveats
-      - [DAF-03.05.03.01](../../report/outline/parts/DAF-03.md#DAF-03.05.03.01) — Tenants of one portal product run another vendor's ledger wherever the ledger can be identified
+      - [DAF-03.05.03.01](../../report/outline/parts/DAF-03.md#DAF-03.05.03.01) — Tenants of one portal product run another vendor's ledger in almost every case where the ledger can be identified
       - [DAF-03.05.03.02](../../report/outline/parts/DAF-03.md#DAF-03.05.03.02) — The ledger is unknown for most portal-layer assets
     - [DAF-03.05.04](../../report/outline/parts/DAF-03.md#DAF-03.05.04) — Recipient-side and payment vendors · evidence medium · ready-with-caveats
       - [DAF-03.05.04.01](../../report/outline/parts/DAF-03.md#DAF-03.05.04.01) — Checkout, processor and charity-data vendors form a separate layer with different owners and incentives
@@ -157,9 +162,11 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-03.06.01](../../report/outline/parts/DAF-03.md#DAF-03.06.01) — Ownership of platforms · evidence medium-high · ready-with-caveats
       - [DAF-03.06.01.01](../../report/outline/parts/DAF-03.md#DAF-03.06.01.01) — One platform is almost wholly owned by a competing sponsor and loss-making
       - [DAF-03.06.01.02](../../report/outline/parts/DAF-03.md#DAF-03.06.01.02) — Another vendor's owner cannot be confirmed from public documents
+      - [DAF-03.06.01.03](../../report/outline/parts/DAF-03.md#DAF-03.06.01.03) — Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor
     - [DAF-03.06.02](../../report/outline/parts/DAF-03.md#DAF-03.06.02) — Debt and financial stress · evidence medium · ready-with-caveats
       - [DAF-03.06.02.01](../../report/outline/parts/DAF-03.md#DAF-03.06.02.01) — One vendor's loan was amended to payment-in-kind interest and later refinanced
       - [DAF-03.06.02.02](../../report/outline/parts/DAF-03.md#DAF-03.06.02.02) — The main alternatives to the largest administrator each carry a continuity risk of their own
+      - [DAF-03.06.02.03](../../report/outline/parts/DAF-03.md#DAF-03.06.02.03) — Other vendors' visible debt is at or near par, and several have no visible debt
     - [DAF-03.06.03](../../report/outline/parts/DAF-03.md#DAF-03.06.03) — Revenue concentration at vendors · evidence medium-high · ready-with-caveats
       - [DAF-03.06.03.01](../../report/outline/parts/DAF-03.md#DAF-03.06.03.01) — A related sponsor passes nearly all individual-fundholder administrative fees to its administrator
       - [DAF-03.06.03.02](../../report/outline/parts/DAF-03.md#DAF-03.06.03.02) — Observable administrator revenue is concentrated in a few programmes
@@ -167,18 +174,20 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-03.07.01](../../report/outline/parts/DAF-03.md#DAF-03.07.01) — Entrants since 2021 · evidence medium · ready-with-caveats
       - [DAF-03.07.01.01](../../report/outline/parts/DAF-03.md#DAF-03.07.01.01) — Tracked entrants show no documented shutdown, with several of unknown status
       - [DAF-03.07.01.02](../../report/outline/parts/DAF-03.md#DAF-03.07.01.02) — One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it
+      - [DAF-03.07.01.03](../../report/outline/parts/DAF-03.md#DAF-03.07.01.03) — Much apparent sponsor entry is a data-coverage effect
     - [DAF-03.07.02](../../report/outline/parts/DAF-03.md#DAF-03.07.02) — Exits · evidence medium-high · ready-with-caveats
-      - [DAF-03.07.02.01](../../report/outline/parts/DAF-03.md#DAF-03.07.02.01) — The annual sponsor exit rate is under 1%, lower on documented exits only
+      - [DAF-03.07.02.01](../../report/outline/parts/DAF-03.md#DAF-03.07.02.01) — Estimates of the annual sponsor exit rate run from about 0.2% to about 1.5% by count depending on the test; about 0.9% is the central corrected figure
       - [DAF-03.07.02.02](../../report/outline/parts/DAF-03.md#DAF-03.07.02.02) — The largest recorded exit followed a failed public-support test, not commercial failure
       - [DAF-03.07.02.03](../../report/outline/parts/DAF-03.md#DAF-03.07.02.03) — Balances moved to other sponsors on exit
     - [DAF-03.07.03](../../report/outline/parts/DAF-03.md#DAF-03.07.03) — Platform switching · evidence medium · ready-with-caveats
-      - [DAF-03.07.03.01](../../report/outline/parts/DAF-03.md#DAF-03.07.03.01) — Switching is concentrated among community and faith foundations and mostly toward one vendor
-      - [DAF-03.07.03.02](../../report/outline/parts/DAF-03.md#DAF-03.07.03.02) — Almost no national programme has switched administrator in the period
+      - [DAF-03.07.03.01](../../report/outline/parts/DAF-03.md#DAF-03.07.03.01) — Portal switching is concentrated among community and faith foundations and mostly toward one vendor; ledger moves go to general-purpose platforms
+      - [DAF-03.07.03.02](../../report/outline/parts/DAF-03.md#DAF-03.07.03.02) — Almost no national programme has switched administrator in the period, though portal migrations occur
       - [DAF-03.07.03.03](../../report/outline/parts/DAF-03.md#DAF-03.07.03.03) — Most switch records state no reason
     - [DAF-03.07.04](../../report/outline/parts/DAF-03.md#DAF-03.07.04) — Why displacement is rare · evidence low-medium · needs-research
       - [DAF-03.07.04.01](../../report/outline/parts/DAF-03.md#DAF-03.07.04.01) — Distribution and fee-sharing arrangements, not technology, are the binding barrier
       - [DAF-03.07.04.02](../../report/outline/parts/DAF-03.md#DAF-03.07.04.02) — Migration cost and audit continuity bind self-administered sponsors
       - [DAF-03.07.04.03](../../report/outline/parts/DAF-03.md#DAF-03.07.04.03) — Those who feel operating pain often do not control the purchase
+      - [DAF-03.07.04.04](../../report/outline/parts/DAF-03.md#DAF-03.07.04.04) — Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition
 - **[DAF-03.08](../../report/outline/parts/DAF-03.md#DAF-03.08) — How sponsors compete** (1,700 words)
     - [DAF-03.08.01](../../report/outline/parts/DAF-03.md#DAF-03.08.01) — Distribution · evidence medium · ready-with-caveats
       - [DAF-03.08.01.01](../../report/outline/parts/DAF-03.md#DAF-03.08.01.01) — Adviser channels add providers rather than replace them
@@ -188,7 +197,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-03.08.02.02](../../report/outline/parts/DAF-03.md#DAF-03.08.02.02) — Much of the donor-feature matrix could not be assessed from public sources
     - [DAF-03.08.03](../../report/outline/parts/DAF-03.md#DAF-03.08.03) — Service quality: what can and cannot be compared · evidence medium-high · ready
       - [DAF-03.08.03.01](../../report/outline/parts/DAF-03.md#DAF-03.08.03.01) — Rankings from complaint data flip with the denominator chosen
-      - [DAF-03.08.03.02](../../report/outline/parts/DAF-03.md#DAF-03.08.03.02) — No sponsor publishes service standards or a timing commitment
+      - [DAF-03.08.03.02](../../report/outline/parts/DAF-03.md#DAF-03.08.03.02) — No sponsor publishes binding service standards; a few publish indicative turnaround times
 
 ### [DAF-04](../../report/outline/parts/DAF-04.md#DAF-04) — Operating a donor-advised fund (13,600 words)
 
@@ -197,7 +206,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-04.01.01.01](../../report/outline/parts/DAF-04.md#DAF-04.01.01.01) — Published minimums and opening terms vary by sponsor segment
       - [DAF-04.01.01.02](../../report/outline/parts/DAF-04.md#DAF-04.01.01.02) — Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys
     - [DAF-04.01.02](../../report/outline/parts/DAF-04.md#DAF-04.01.02) — Bringing on a programme or a book · evidence medium · ready-with-caveats
-      - [DAF-04.01.02.01](../../report/outline/parts/DAF-04.md#DAF-04.01.02.01) — Sub-scale wealth firms white-label through a sponsor of record rather than form their own
+      - [DAF-04.01.02.01](../../report/outline/parts/DAF-04.md#DAF-04.01.02.01) — Sub-scale wealth firms mostly white-label through a sponsor of record rather than form their own
       - [DAF-04.01.02.02](../../report/outline/parts/DAF-04.md#DAF-04.01.02.02) — Published template contracts show what a programme sponsor commits to
 - **[DAF-04.02](../../report/outline/parts/DAF-04.md#DAF-04.02) — Contributions and non-cash assets** (1,600 words)
     - [DAF-04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.02.01) — Cash and securities intake · evidence medium · ready-with-caveats
@@ -212,15 +221,18 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-04.03.01](../../report/outline/parts/DAF-04.md#DAF-04.03.01) — Pools, custody and in-fund cost · evidence medium · ready-with-caveats
       - [DAF-04.03.01.01](../../report/outline/parts/DAF-04.md#DAF-04.03.01.01) — In-fund and wrap fees sit outside the sponsor's expense statement
       - [DAF-04.03.01.02](../../report/outline/parts/DAF-04.md#DAF-04.03.01.02) — One large sponsor's pools trail benchmarks by about the embedded fee
+      - [DAF-04.03.01.03](../../report/outline/parts/DAF-04.md#DAF-04.03.01.03) — Only a minority of the top twenty sponsors publish pool returns against benchmarks
     - [DAF-04.03.02](../../report/outline/parts/DAF-04.md#DAF-04.03.02) — Adviser-managed accounts · evidence medium-high · ready-with-caveats
       - [DAF-04.03.02.01](../../report/outline/parts/DAF-04.md#DAF-04.03.02.01) — At the largest sponsor nearly half of investments are adviser-managed and the share is rising
       - [DAF-04.03.02.02](../../report/outline/parts/DAF-04.md#DAF-04.03.02.02) — At another large sponsor the share is known only within a wide bound
+      - [DAF-04.03.02.03](../../report/outline/parts/DAF-04.md#DAF-04.03.02.03) — Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock
     - [DAF-04.03.03](../../report/outline/parts/DAF-04.md#DAF-04.03.03) — Impact and alternative pools · evidence low-medium · ready-with-caveats
       - [DAF-04.03.03.01](../../report/outline/parts/DAF-04.md#DAF-04.03.03.01) — Impact pools exist at a minority of sponsors with heterogeneous terms
 - **[DAF-04.04](../../report/outline/parts/DAF-04.md#DAF-04.04) — From recommendation to approval** (3,200 words)
     - [DAF-04.04.01](../../report/outline/parts/DAF-04.md#DAF-04.04.01) — The approval workflow · evidence medium · ready-with-caveats
       - [DAF-04.04.01.01](../../report/outline/parts/DAF-04.md#DAF-04.04.01.01) — Approval combines eligibility checks, policy checks and release controls, described in a staged workflow
       - [DAF-04.04.01.02](../../report/outline/parts/DAF-04.md#DAF-04.04.01.02) — Approval cadence is published by few sponsors and stated inconsistently by one
+      - [DAF-04.04.01.03](../../report/outline/parts/DAF-04.md#DAF-04.04.01.03) — Unpaid grants fall into distinct classes with different causes
     - [DAF-04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02) — What the law requires and what sponsors add · evidence medium · ready-with-caveats
       - [DAF-04.04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.04.02.01) — The legal checks attach at approval and release; periodic re-verification is policy
       - [DAF-04.04.02.02](../../report/outline/parts/DAF-04.md#DAF-04.04.02.02) — Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute
@@ -230,15 +242,17 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-04.04.03.02](../../report/outline/parts/DAF-04.md#DAF-04.04.03.02) — This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time
       - [DAF-04.04.03.03](../../report/outline/parts/DAF-04.md#DAF-04.04.03.03) — Identity defects, not eligibility law, drive most of the non-routine volume
     - [DAF-04.04.04](../../report/outline/parts/DAF-04.md#DAF-04.04.04) — Shared recipients across sponsors · evidence medium-high · ready-with-caveats
-      - [DAF-04.04.04.01](../../report/outline/parts/DAF-04.md#DAF-04.04.04.01) — Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds
+      - [DAF-04.04.04.01](../../report/outline/parts/DAF-04.md#DAF-04.04.04.01) — Among 48 of the top 50 sponsors in FY2023, most grant lines and dollars go to charities that another of them also funds, though only about two-fifths of recipients are shared
       - [DAF-04.04.04.02](../../report/outline/parts/DAF-04.md#DAF-04.04.04.02) — A shared record would avoid about half of pair verifications, with benefit depending heavily on join order
 - **[DAF-04.05](../../report/outline/parts/DAF-04.md#DAF-04.05) — Grant payment** (2,300 words)
     - [DAF-04.05.01](../../report/outline/parts/DAF-04.md#DAF-04.05.01) — Rails in use · evidence medium-high · ready-with-caveats
       - [DAF-04.05.01.01](../../report/outline/parts/DAF-04.md#DAF-04.05.01.01) — A third of the largest sponsor's grants still go by cheque
       - [DAF-04.05.01.02](../../report/outline/parts/DAF-04.md#DAF-04.05.01.02) — Cheque-only or cheque-default payment at some programmes is a programme choice
       - [DAF-04.05.01.03](../../report/outline/parts/DAF-04.md#DAF-04.05.01.03) — The announced move to electronic-only payment at the largest sponsor is not in force
+      - [DAF-04.05.01.04](../../report/outline/parts/DAF-04.md#DAF-04.05.01.04) — Community foundations holding a large block of DAF assets document cheque payment
+      - [DAF-04.05.01.05](../../report/outline/parts/DAF-04.md#DAF-04.05.01.05) — A small number of providers supply electronic grant payment to sponsors
     - [DAF-04.05.02](../../report/outline/parts/DAF-04.md#DAF-04.05.02) — Timing · evidence low-medium · needs-research
-      - [DAF-04.05.02.01](../../report/outline/parts/DAF-04.md#DAF-04.05.02.01) — No sponsor publishes a timing commitment
+      - [DAF-04.05.02.01](../../report/outline/parts/DAF-04.md#DAF-04.05.02.01) — No sponsor publishes a binding or measured timing commitment; several publish indicative turnaround times
       - [DAF-04.05.02.02](../../report/outline/parts/DAF-04.md#DAF-04.05.02.02) — Measured timing data are published by the seller of a competing rail
     - [DAF-04.05.03](../../report/outline/parts/DAF-04.md#DAF-04.05.03) — Voids, reissues and uncashed cheques · evidence medium · ready-with-caveats
       - [DAF-04.05.03.01](../../report/outline/parts/DAF-04.md#DAF-04.05.03.01) — Where a rule is published the grant returns to the donor's fund after about 90 days
@@ -246,13 +260,14 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-04.05.03.03](../../report/outline/parts/DAF-04.md#DAF-04.05.03.03) — Voids run at a fraction of 1% where itemised
     - [DAF-04.05.04](../../report/outline/parts/DAF-04.md#DAF-04.05.04) — The year-end peak · evidence low-medium · needs-research
       - [DAF-04.05.04.01](../../report/outline/parts/DAF-04.md#DAF-04.05.04.01) — Paying grants by 31 December is a service expectation, not a legal deadline
-      - [DAF-04.05.04.02](../../report/outline/parts/DAF-04.md#DAF-04.05.04.02) — Evidence on seasonality is dated press coverage
+      - [DAF-04.05.04.02](../../report/outline/parts/DAF-04.md#DAF-04.05.04.02) — Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage
+      - [DAF-04.05.04.03](../../report/outline/parts/DAF-04.md#DAF-04.05.04.03) — In the research's model, deferring December execution is the largest cost lever and needs no AI
 - **[DAF-04.06](../../report/outline/parts/DAF-04.md#DAF-04.06) — Accounting, reconciliation and reporting** (1,600 words)
     - [DAF-04.06.01](../../report/outline/parts/DAF-04.md#DAF-04.06.01) — Fund accounting and the system of record · evidence low-medium · needs-research
       - [DAF-04.06.01.01](../../report/outline/parts/DAF-04.md#DAF-04.06.01.01) — Fund accounting requires reconciling pooled cash and investments to individual fund balances
       - [DAF-04.06.01.02](../../report/outline/parts/DAF-04.md#DAF-04.06.01.02) — General ledgers at many large community foundations cannot be identified from public sources
     - [DAF-04.06.02](../../report/outline/parts/DAF-04.md#DAF-04.06.02) — What sponsors report, and what their filings omit · evidence medium-high · ready
-      - [DAF-04.06.02.01](../../report/outline/parts/DAF-04.md#DAF-04.06.02.01) — Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading
+      - [DAF-04.06.02.01](../../report/outline/parts/DAF-04.md#DAF-04.06.02.01) — Attachment-only Schedule I filings hide between about $1.7bn and $2.6bn of grants a year from machine reading
       - [DAF-04.06.02.02](../../report/outline/parts/DAF-04.md#DAF-04.06.02.02) — Some filings fail their own roll-forward or contain apparent filer errors
     - [DAF-04.06.03](../../report/outline/parts/DAF-04.md#DAF-04.06.03) — Audit and assurance of operations · evidence medium · ready-with-caveats
       - [DAF-04.06.03.01](../../report/outline/parts/DAF-04.md#DAF-04.06.03.01) — Several large sponsors publish no audit notes
@@ -261,6 +276,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-04.07.01](../../report/outline/parts/DAF-04.md#DAF-04.07.01) — Recorded failures · evidence medium · ready-with-caveats
       - [DAF-04.07.01.01](../../report/outline/parts/DAF-04.md#DAF-04.07.01.01) — Recorded failures stem from deterministic data plumbing and third-party vendors
       - [DAF-04.07.01.02](../../report/outline/parts/DAF-04.md#DAF-04.07.01.02) — Grant delay is the leading complaint category and most recent records concern processors
+      - [DAF-04.07.01.03](../../report/outline/parts/DAF-04.md#DAF-04.07.01.03) — Most complaint records concern fixable service matters, but the most serious are structural
     - [DAF-04.07.02](../../report/outline/parts/DAF-04.md#DAF-04.07.02) — Accessibility and service levels · evidence low-medium · ready-with-caveats
       - [DAF-04.07.02.01](../../report/outline/parts/DAF-04.md#DAF-04.07.02.01) — Published service levels are rare
       - [DAF-04.07.02.02](../../report/outline/parts/DAF-04.md#DAF-04.07.02.02) — Automated accessibility scans find defects on sponsor sites
@@ -276,22 +292,26 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
 
 - **[DAF-05.01](../../report/outline/parts/DAF-05.md#DAF-05.01) — Who receives DAF grants** (1,900 words)
     - [DAF-05.01.01](../../report/outline/parts/DAF-05.md#DAF-05.01.01) — Sector and concentration · evidence medium-high · ready-with-caveats
-      - [DAF-05.01.01.01](../../report/outline/parts/DAF-05.md#DAF-05.01.01.01) — Education leads; religion's share has risen and human services' has fallen
+      - [DAF-05.01.01.01](../../report/outline/parts/DAF-05.md#DAF-05.01.01.01) — Education leads; sector-share trends differ by sponsor panel and period and are stated with both
       - [DAF-05.01.01.02](../../report/outline/parts/DAF-05.md#DAF-05.01.01.02) — Recipient concentration is falling
-      - [DAF-05.01.01.03](../../report/outline/parts/DAF-05.md#DAF-05.01.01.03) — Grants of $1m or more are about 2% of lines and two-thirds of dollars
+      - [DAF-05.01.01.03](../../report/outline/parts/DAF-05.md#DAF-05.01.01.03) — Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000
+      - [DAF-05.01.01.04](../../report/outline/parts/DAF-05.md#DAF-05.01.01.04) — Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available
     - [DAF-05.01.02](../../report/outline/parts/DAF-05.md#DAF-05.01.02) — Geography · evidence medium-high · ready
       - [DAF-05.01.02.01](../../report/outline/parts/DAF-05.md#DAF-05.01.02.01) — Five states receive half of dollars
-      - [DAF-05.01.02.02](../../report/outline/parts/DAF-05.md#DAF-05.01.02.02) — Community foundations keep most dollars in-state
+      - [DAF-05.01.02.02](../../report/outline/parts/DAF-05.md#DAF-05.01.02.02) — Community foundations keep most dollars in-state on both median and pooled measures
     - [DAF-05.01.03](../../report/outline/parts/DAF-05.md#DAF-05.01.03) — How much recipients depend on DAFs · evidence medium · ready-with-caveats
-      - [DAF-05.01.03.01](../../report/outline/parts/DAF-05.md#DAF-05.01.03.01) — DAF grants are about 9% of total and 14% of private contributions at recipients in the matched sample
+      - [DAF-05.01.03.01](../../report/outline/parts/DAF-05.md#DAF-05.01.03.01) — In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower
       - [DAF-05.01.03.02](../../report/outline/parts/DAF-05.md#DAF-05.01.03.02) — Higher recipient-side figures come from a payments vendor's study
 - **[DAF-05.02](../../report/outline/parts/DAF-05.md#DAF-05.02) — Charity information** (2,600 words)
     - [DAF-05.02.01](../../report/outline/parts/DAF-05.md#DAF-05.02.01) — Public eligibility data and its gaps · evidence high · ready
       - [DAF-05.02.01.01](../../report/outline/parts/DAF-05.md#DAF-05.02.01.01) — No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list
       - [DAF-05.02.01.02](../../report/outline/parts/DAF-05.md#DAF-05.02.01.02) — Status facts are public; control, equivalency and state registration are not
+      - [DAF-05.02.01.03](../../report/outline/parts/DAF-05.md#DAF-05.02.01.03) — Dated history of the IRS status files is publicly available
     - [DAF-05.02.02](../../report/outline/parts/DAF-05.md#DAF-05.02.02) — A directory is not an advantage · evidence medium-high · ready
       - [DAF-05.02.02.01](../../report/outline/parts/DAF-05.md#DAF-05.02.02.01) — Incumbent directories sit inside the same public universe of about two million records
       - [DAF-05.02.02.02](../../report/outline/parts/DAF-05.md#DAF-05.02.02.02) — No candidate data asset creates a network effect; only an adopted standard would
+      - [DAF-05.02.02.03](../../report/outline/parts/DAF-05.md#DAF-05.02.02.03) — Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units
+      - [DAF-05.02.02.04](../../report/outline/parts/DAF-05.md#DAF-05.02.02.04) — Commercial charity-data licences mostly bar AI or automated-decision use
     - [DAF-05.02.03](../../report/outline/parts/DAF-05.md#DAF-05.02.03) — How often status changes · evidence high · ready
       - [DAF-05.02.03.01](../../report/outline/parts/DAF-05.md#DAF-05.02.03.01) — Only a tiny fraction of monthly record changes bear on eligibility
       - [DAF-05.02.03.02](../../report/outline/parts/DAF-05.md#DAF-05.02.03.02) — Grants to already-revoked recipients are a negligible share of dollars
@@ -302,9 +322,10 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-05.02.04.03](../../report/outline/parts/DAF-05.md#DAF-05.02.04.03) — One in three 'recently ruled' grantees is not a new organisation
 - **[DAF-05.03](../../report/outline/parts/DAF-05.md#DAF-05.03) — What the recipient sees** (1,700 words)
     - [DAF-05.03.01](../../report/outline/parts/DAF-05.md#DAF-05.03.01) — Donor identity and acknowledgment · evidence medium · ready-with-caveats
-      - [DAF-05.03.01.01](../../report/outline/parts/DAF-05.md#DAF-05.03.01.01) — Only about a third of sponsors send full donor contact details by default
-      - [DAF-05.03.01.02](../../report/outline/parts/DAF-05.md#DAF-05.03.01.02) — Most nonprofits report being unable to tell which donors hold a DAF
+      - [DAF-05.03.01.01](../../report/outline/parts/DAF-05.md#DAF-05.03.01.01) — Full donor contact is the documented default at sponsors holding about a third of top-20 assets; withholding is documented for about a sixth and the default is undocumented for nearly half
+      - [DAF-05.03.01.02](../../report/outline/parts/DAF-05.md#DAF-05.03.01.02) — Surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF
       - [DAF-05.03.01.03](../../report/outline/parts/DAF-05.md#DAF-05.03.01.03) — Fund-name-only remittance is a sponsor default, not a legal requirement
+      - [DAF-05.03.01.04](../../report/outline/parts/DAF-05.md#DAF-05.03.01.04) — Most grants carry no stated purpose; 'restricted' means only that a purpose was entered
     - [DAF-05.03.02](../../report/outline/parts/DAF-05.md#DAF-05.03.02) — Anonymity across rails · evidence medium · ready-with-caveats
       - [DAF-05.03.02.01](../../report/outline/parts/DAF-05.md#DAF-05.03.02.01) — Anonymity does not carry end to end on the checkout rail
     - [DAF-05.03.03](../../report/outline/parts/DAF-05.md#DAF-05.03.03) — The missing grant-request standard · evidence medium-high · ready
@@ -313,7 +334,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
 - **[DAF-05.04](../../report/outline/parts/DAF-05.md#DAF-05.04) — Intermediary rails and what they cost** (2,400 words)
     - [DAF-05.04.01](../../report/outline/parts/DAF-05.md#DAF-05.04.01) — The checkout rail · evidence medium · ready-with-caveats
       - [DAF-05.04.01.01](../../report/outline/parts/DAF-05.md#DAF-05.04.01.01) — The rail operates on donor credentials rather than sponsor APIs
-      - [DAF-05.04.01.02](../../report/outline/parts/DAF-05.md#DAF-05.04.01.02) — Without donor-covered fees it costs a charity more than card on the platforms compared
+      - [DAF-05.04.01.02](../../report/outline/parts/DAF-05.md#DAF-05.04.01.02) — At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled
       - [DAF-05.04.01.03](../../report/outline/parts/DAF-05.md#DAF-05.04.01.03) — The vendor's fee-free usage share and electronic share are self-reported
     - [DAF-05.04.02](../../report/outline/parts/DAF-05.md#DAF-05.04.02) — Terms, warranties and who bears loss · evidence medium · ready-with-caveats
       - [DAF-05.04.02.01](../../report/outline/parts/DAF-05.md#DAF-05.04.02.01) — Several top sponsors' terms bar credential sharing or automated access
@@ -325,14 +346,16 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-05.04.03.03](../../report/outline/parts/DAF-05.md#DAF-05.04.03.03) — The friction nonprofits report sits in the processor layer, not at DAF sponsors
 - **[DAF-05.05](../../report/outline/parts/DAF-05.md#DAF-05.05) — International, fiscally sponsored and unlisted recipients** (1,600 words)
     - [DAF-05.05.01](../../report/outline/parts/DAF-05.md#DAF-05.05.01) — Grants abroad · evidence medium · ready-with-caveats
-      - [DAF-05.05.01.01](../../report/outline/parts/DAF-05.md#DAF-05.05.01.01) — Direct foreign grants are about 2% of dollars; about 5% reaches foreign purposes including intermediaries
+      - [DAF-05.05.01.01](../../report/outline/parts/DAF-05.md#DAF-05.05.01.01) — Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced
       - [DAF-05.05.01.02](../../report/outline/parts/DAF-05.md#DAF-05.05.01.02) — Sponsors' reported legal method and their filings do not always agree
     - [DAF-05.05.02](../../report/outline/parts/DAF-05.md#DAF-05.05.02) — Churches, subordinates and fiscal sponsors · evidence medium-high · ready
-      - [DAF-05.05.02.01](../../report/outline/parts/DAF-05.md#DAF-05.05.02.01) — Churches and group-ruling subordinates dominate the 'not listed' count
+      - [DAF-05.05.02.01](../../report/outline/parts/DAF-05.md#DAF-05.05.02.01) — Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead
       - [DAF-05.05.02.02](../../report/outline/parts/DAF-05.md#DAF-05.05.02.02) — Projects are filed under host identifiers
     - [DAF-05.05.03](../../report/outline/parts/DAF-05.md#DAF-05.05.03) — Sanctions screening · evidence medium-high · ready-with-caveats
       - [DAF-05.05.03.01](../../report/outline/parts/DAF-05.md#DAF-05.05.03.01) — Fuzzy screening of recipient names yields a small number of alerts, most removable by a deterministic rule
       - [DAF-05.05.03.02](../../report/outline/parts/DAF-05.md#DAF-05.05.03.02) — No public penalty in the period names a charity or donor platform
+      - [DAF-05.05.03.03](../../report/outline/parts/DAF-05.md#DAF-05.05.03.03) — Screening against one sanctions list omits other free consolidated lists
+      - [DAF-05.05.03.04](../../report/outline/parts/DAF-05.md#DAF-05.05.03.04) — Documented screening harm is over-screening rather than missed matches
 - **[DAF-05.06](../../report/outline/parts/DAF-05.md#DAF-05.06) — Recipient-side operations and cost** (1,100 words)
     - [DAF-05.06.01](../../report/outline/parts/DAF-05.md#DAF-05.06.01) — Reconciliation burden · evidence low-medium · needs-research
       - [DAF-05.06.01.01](../../report/outline/parts/DAF-05.md#DAF-05.06.01.01) — Staff reconciliation time is the main recipient-side cost and is unmeasured
@@ -340,10 +363,13 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-05.06.02](../../report/outline/parts/DAF-05.md#DAF-05.06.02) — Receiving terms · evidence medium · ready-with-caveats
       - [DAF-05.06.02.01](../../report/outline/parts/DAF-05.md#DAF-05.06.02.01) — Enrolment to receive electronic payment is a real constraint on moving off cheques
       - [DAF-05.06.02.02](../../report/outline/parts/DAF-05.md#DAF-05.06.02.02) — Some routes require a portal registration to be paid
+      - [DAF-05.06.02.03](../../report/outline/parts/DAF-05.md#DAF-05.06.02.03) — Sponsors and recipients apply inconsistent rules on pledges and donor benefits
 - **[DAF-05.07](../../report/outline/parts/DAF-05.md#DAF-05.07) — Fraud and loss on the grant side** (1,200 words)
     - [DAF-05.07.01](../../report/outline/parts/DAF-05.md#DAF-05.07.01) — Payee substitution · evidence medium · ready-with-caveats
-      - [DAF-05.07.01.01](../../report/outline/parts/DAF-05.md#DAF-05.07.01.01) — Documented losses follow one pattern, substitution of bank details
+      - [DAF-05.07.01.01](../../report/outline/parts/DAF-05.md#DAF-05.07.01.01) — Documented diversions in adjacent grantmaking most often involve substituted bank details; none was found at a DAF sponsor
       - [DAF-05.07.01.02](../../report/outline/parts/DAF-05.md#DAF-05.07.01.02) — Fraud disclosures in returns are extremely rare
+      - [DAF-05.07.01.03](../../report/outline/parts/DAF-05.md#DAF-05.07.01.03) — Cheque fraud is a large reported category across the banking system
+      - [DAF-05.07.01.04](../../report/outline/parts/DAF-05.md#DAF-05.07.01.04) — No sponsor publishes a mandatory callback or payee-change control, and no verification method proves both account ownership and authority
     - [DAF-05.07.02](../../report/outline/parts/DAF-05.md#DAF-05.07.02) — Platform insolvency · evidence medium · ready-with-caveats
       - [DAF-05.07.02.01](../../report/outline/parts/DAF-05.md#DAF-05.07.02.01) — An intermediary's failure left tens of millions of dollars owed to nonprofits
       - [DAF-05.07.02.02](../../report/outline/parts/DAF-05.md#DAF-05.07.02.02) — Insolvency of an intermediary is a larger recorded loss than fraud
@@ -355,19 +381,20 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
 - **[DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01) — The technology stack** (1,700 words)
     - [DAF-06.01.01](../../report/outline/parts/DAF-06.md#DAF-06.01.01) — Layers and build-or-buy · evidence medium · ready-with-caveats
       - [DAF-06.01.01.01](../../report/outline/parts/DAF-06.md#DAF-06.01.01.01) — Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals
-      - [DAF-06.01.01.02](../../report/outline/parts/DAF-06.md#DAF-06.01.01.02) — One codebase underlies many branded national programmes
+      - [DAF-06.01.01.02](../../report/outline/parts/DAF-06.md#DAF-06.01.01.02) — One administrator's platform family underlies many branded national programmes; whether it is a single codebase is unverified
     - [DAF-06.01.02](../../report/outline/parts/DAF-06.md#DAF-06.01.02) — What sponsors spend · evidence medium-high · ready-with-caveats
       - [DAF-06.01.02.01](../../report/outline/parts/DAF-06.md#DAF-06.01.02.01) — Observed core-platform payments run from low six figures per sponsor
       - [DAF-06.01.02.02](../../report/outline/parts/DAF-06.md#DAF-06.01.02.02) — Community-foundation IT spend rises steeply with DAF assets
     - [DAF-06.01.03](../../report/outline/parts/DAF-06.md#DAF-06.01.03) — How technology is bought · evidence medium · ready-with-caveats
-      - [DAF-06.01.03.01](../../report/outline/parts/DAF-06.md#DAF-06.01.03.01) — No public tender, analyst coverage or contract price was found for the period
+      - [DAF-06.01.03.01](../../report/outline/parts/DAF-06.md#DAF-06.01.03.01) — No public tender, analyst coverage or executed contract price was found for the period; one vendor's regulatory filing and one partner price list disclose rates
       - [DAF-06.01.03.02](../../report/outline/parts/DAF-06.md#DAF-06.01.03.02) — The absence may indicate relationship selling or weak demand; the evidence cannot say which
 - **[DAF-06.02](../../report/outline/parts/DAF-06.md#DAF-06.02) — Integration and access** (1,700 words)
     - [DAF-06.02.01](../../report/outline/parts/DAF-06.md#DAF-06.02.01) — Published interfaces · evidence medium · ready-with-caveats
       - [DAF-06.02.01.01](../../report/outline/parts/DAF-06.md#DAF-06.02.01.01) — The large custodians publish no readable API reference
       - [DAF-06.02.01.02](../../report/outline/parts/DAF-06.md#DAF-06.02.01.02) — No sponsor is named as live on the checkout vendor's provider API
+      - [DAF-06.02.01.03](../../report/outline/parts/DAF-06.md#DAF-06.02.01.03) — Adviser portfolio systems receive DAF data through a small number of named feeds
     - [DAF-06.02.02](../../report/outline/parts/DAF-06.md#DAF-06.02.02) — Restrictions on automated access · evidence medium · ready-with-caveats
-      - [DAF-06.02.02.01](../../report/outline/parts/DAF-06.md#DAF-06.02.02.01) — Six of the top twenty sponsors restrict automated or third-party access
+      - [DAF-06.02.02.01](../../report/outline/parts/DAF-06.md#DAF-06.02.02.01) — At least four of the ten largest sponsors bar credential sharing or automated access, and six of the top twenty on another count; half the top twenty's terms were not read
       - [DAF-06.02.02.02](../../report/outline/parts/DAF-06.md#DAF-06.02.02.02) — No top-twenty document lets a donor appoint a software service
       - [DAF-06.02.02.03](../../report/outline/parts/DAF-06.md#DAF-06.02.02.03) — Contract bans can be overridden by order form
     - [DAF-06.02.03](../../report/outline/parts/DAF-06.md#DAF-06.02.03) — Unsanctioned access in practice · evidence medium · ready-with-caveats
@@ -383,6 +410,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-06.03.03](../../report/outline/parts/DAF-06.md#DAF-06.03.03) — What other industries did · evidence medium · ready-with-caveats
       - [DAF-06.03.03.01](../../report/outline/parts/DAF-06.md#DAF-06.03.03.01) — Where switching became routine there was a standard, a guarantee and a clock; DAFs have none
       - [DAF-06.03.03.02](../../report/outline/parts/DAF-06.md#DAF-06.03.03.02) — Switching cost is set by governance and contract rather than by difficulty of copying data
+      - [DAF-06.03.03.03](../../report/outline/parts/DAF-06.md#DAF-06.03.03.03) — Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists
 - **[DAF-06.04](../../report/outline/parts/DAF-06.md#DAF-06.04) — Security and assurance** (900 words)
     - [DAF-06.04.01](../../report/outline/parts/DAF-06.md#DAF-06.04.01) — Assurance reports · evidence medium · ready-with-caveats
       - [DAF-06.04.01.01](../../report/outline/parts/DAF-06.md#DAF-06.04.01.01) — No vendor publishes a scoped assurance report, and stated report types are inconsistent
@@ -390,10 +418,11 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-06.04.02](../../report/outline/parts/DAF-06.md#DAF-06.04.02) — Third-party risk expectations · evidence medium · ready-with-caveats
       - [DAF-06.04.02.01](../../report/outline/parts/DAF-06.md#DAF-06.04.02.01) — Bank model-risk guidance was replaced in 2026 and excludes generative AI
       - [DAF-06.04.02.02](../../report/outline/parts/DAF-06.md#DAF-06.04.02.02) — Interagency third-party-risk guidance was proposed in 2026
+      - [DAF-06.04.02.03](../../report/outline/parts/DAF-06.md#DAF-06.04.02.03) — No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
 - **[DAF-06.05](../../report/outline/parts/DAF-06.md#DAF-06.05) — AI in DAF operations today** (1,800 words)
     - [DAF-06.05.01](../../report/outline/parts/DAF-06.md#DAF-06.05.01) — Product census · evidence medium · ready-with-caveats
       - [DAF-06.05.01.01](../../report/outline/parts/DAF-06.md#DAF-06.05.01.01) — Of thirty products, two move DAF money, both with sponsor approval downstream
-      - [DAF-06.05.01.02](../../report/outline/parts/DAF-06.md#DAF-06.05.01.02) — Large platforms ship no generative AI; hiring data agree
+      - [DAF-06.05.01.02](../../report/outline/parts/DAF-06.md#DAF-06.05.01.02) — No large platform documents generative AI in DAF approval or money movement; two ship or are testing it elsewhere in their products
       - [DAF-06.05.01.03](../../report/outline/parts/DAF-06.md#DAF-06.05.01.03) — No readable sponsor document describes AI in approval or money movement
     - [DAF-06.05.02](../../report/outline/parts/DAF-06.md#DAF-06.05.02) — Evidence from outside the sector · evidence medium-high · ready
       - [DAF-06.05.02.01](../../report/outline/parts/DAF-06.md#DAF-06.05.02.01) — Field studies show single-digit to low-teens time savings
@@ -404,18 +433,19 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-06.05.03.02](../../report/outline/parts/DAF-06.md#DAF-06.05.03.02) — Most of the saving attributed to AI comes from workflow redesign and exception prevention
 - **[DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06) — AI economics and limits** (1,700 words)
     - [DAF-06.06.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01) — The value at stake · evidence low · ready-with-caveats
-      - [DAF-06.06.01.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01.01) — The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied
+      - [DAF-06.06.01.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01.01) — For a large national sponsor the modelled gross value of AI assistance in review is about $445,000 a year, with no incremental value at the median once redesign is counted; routing reaches roughly $1.1m to $1.4m gross
       - [DAF-06.06.01.02](../../report/outline/parts/DAF-06.md#DAF-06.06.01.02) — Every dollar pool rests on uncalibrated priors for handling time and error cost
     - [DAF-06.06.02](../../report/outline/parts/DAF-06.md#DAF-06.06.02) — Where AI wins and where it does not · evidence low · ready-with-caveats
-      - [DAF-06.06.02.01](../../report/outline/parts/DAF-06.md#DAF-06.06.02.01) — Under the model, flagging for human review dominates; assistance wins no back-office process
+      - [DAF-06.06.02.01](../../report/outline/parts/DAF-06.md#DAF-06.06.02.01) — Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process
       - [DAF-06.06.02.02](../../report/outline/parts/DAF-06.md#DAF-06.06.02.02) — The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
     - [DAF-06.06.03](../../report/outline/parts/DAF-06.md#DAF-06.06.03) — Decisions that need an accountable human · evidence medium · ready-with-caveats
       - [DAF-06.06.03.01](../../report/outline/parts/DAF-06.md#DAF-06.06.03.01) — A dozen decision classes need an accountable human under the regulatory map
       - [DAF-06.06.03.02](../../report/outline/parts/DAF-06.md#DAF-06.06.03.02) — AI value concentrates at the largest sponsors because fixed project cost does not scale down
+      - [DAF-06.06.03.03](../../report/outline/parts/DAF-06.md#DAF-06.06.03.03) — Automation moves authority to those who write rules and set parameters
 - **[DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07) — Agents and delegated giving** (1,500 words)
     - [DAF-06.07.01](../../report/outline/parts/DAF-06.md#DAF-06.07.01) — No role in contract · evidence medium · ready-with-caveats
       - [DAF-06.07.01.01](../../report/outline/parts/DAF-06.md#DAF-06.07.01.01) — No contract examined defines an AI agent as a role
-      - [DAF-06.07.01.02](../../report/outline/parts/DAF-06.md#DAF-06.07.01.02) — Human-only delegation reflects drafting, not statute
+      - [DAF-06.07.01.02](../../report/outline/parts/DAF-06.md#DAF-06.07.01.02) — Human-only delegation may reflect drafting rather than statute; the legal status of a software agent is open
     - [DAF-06.07.02](../../report/outline/parts/DAF-06.md#DAF-06.07.02) — Products and their evidence · evidence low-medium · ready-with-caveats
       - [DAF-06.07.02.01](../../report/outline/parts/DAF-06.md#DAF-06.07.02.01) — No agentic giving product has independent outcome evidence and none touches sponsor approval
       - [DAF-06.07.02.02](../../report/outline/parts/DAF-06.md#DAF-06.07.02.02) — One product has no documented control
@@ -427,11 +457,11 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
 
 - **[DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01) — What donors pay** (1,900 words)
     - [DAF-07.01.01](../../report/outline/parts/DAF-07.md#DAF-07.01.01) — Published administrative fees · evidence high · ready
-      - [DAF-07.01.01.01](../../report/outline/parts/DAF-07.md#DAF-07.01.01.01) — Community foundations charge a median of about 100 basis points at $100,000, a multiple of the nationals that widens with balance
+      - [DAF-07.01.01.01](../../report/outline/parts/DAF-07.md#DAF-07.01.01.01) — Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance
       - [DAF-07.01.01.02](../../report/outline/parts/DAF-07.md#DAF-07.01.01.02) — Community-foundation fee medians did not change over the tracking period
     - [DAF-07.01.02](../../report/outline/parts/DAF-07.md#DAF-07.01.02) — The all-in stack · evidence medium · ready-with-caveats
       - [DAF-07.01.02.01](../../report/outline/parts/DAF-07.md#DAF-07.01.02.01) — All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser
-      - [DAF-07.01.02.02](../../report/outline/parts/DAF-07.md#DAF-07.01.02.02) — No sponsor publishes a numeric cap on adviser fees
+      - [DAF-07.01.02.02](../../report/outline/parts/DAF-07.md#DAF-07.01.02.02) — Few sponsors publish a numeric cap on adviser fees; where one is published it is 1%
       - [DAF-07.01.02.03](../../report/outline/parts/DAF-07.md#DAF-07.01.02.03) — Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF
     - [DAF-07.01.03](../../report/outline/parts/DAF-07.md#DAF-07.01.03) — Headline against realised fees · evidence medium-high · ready-with-caveats
       - [DAF-07.01.03.01](../../report/outline/parts/DAF-07.md#DAF-07.01.03.01) — Realised administrative yield is well below the first-tier schedule rate at the sponsors examined
@@ -441,31 +471,32 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-07.02.01.02](../../report/outline/parts/DAF-07.md#DAF-07.02.01.02) — Most affiliated sponsors report no paid top officer; affiliate pay never appears
       - [DAF-07.02.01.03](../../report/outline/parts/DAF-07.md#DAF-07.02.01.03) — Cost benchmarks that compare affiliated nationals with community foundations are biased
     - [DAF-07.02.02](../../report/outline/parts/DAF-07.md#DAF-07.02.02) — Payments to affiliates and channels · evidence medium-high · ready-with-caveats
-      - [DAF-07.02.02.01](../../report/outline/parts/DAF-07.md#DAF-07.02.02.01) — Affiliated sponsors' cost sits in fees paid to affiliates, at tens of basis points
-      - [DAF-07.02.02.02](../../report/outline/parts/DAF-07.md#DAF-07.02.02.02) — Captive and channel payments exceed administration payments at the programmes examined
+      - [DAF-07.02.02.01](../../report/outline/parts/DAF-07.md#DAF-07.02.02.01) — Affiliated sponsors' cost sits in fees paid to affiliates, from under 2 to about 50 basis points
+      - [DAF-07.02.02.02](../../report/outline/parts/DAF-07.md#DAF-07.02.02.02) — The balance between payments to affiliates or advisers and payments to administrators differs by programme; at the one wealth-firm programme where both are visible the administrator is paid more
     - [DAF-07.02.03](../../report/outline/parts/DAF-07.md#DAF-07.02.03) — Reserves and resilience · evidence medium · ready-with-caveats
       - [DAF-07.02.03.01](../../report/outline/parts/DAF-07.md#DAF-07.02.03.01) — Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress
       - [DAF-07.02.03.02](../../report/outline/parts/DAF-07.md#DAF-07.02.03.02) — Months of cover vary from years to negative
     - [DAF-07.02.04](../../report/outline/parts/DAF-07.md#DAF-07.02.04) — Marketing and acquisition spend · evidence medium · ready-with-caveats
-      - [DAF-07.02.04.01](../../report/outline/parts/DAF-07.md#DAF-07.02.04.01) — Reported advertising is negligible at affiliated sponsors, and growth occurs without it
+      - [DAF-07.02.04.01](../../report/outline/parts/DAF-07.md#DAF-07.02.04.01) — Reported advertising is small at most affiliated sponsors, with one exception in the millions of dollars, and growth occurs without it
       - [DAF-07.02.04.02](../../report/outline/parts/DAF-07.md#DAF-07.02.04.02) — Digital-first sponsors route acquisition cost through other lines
 - **[DAF-07.03](../../report/outline/parts/DAF-07.md#DAF-07.03) — Cost structure and staffing** (1,600 words)
     - [DAF-07.03.01](../../report/outline/parts/DAF-07.md#DAF-07.03.01) — Cost by segment · evidence medium · ready-with-caveats
       - [DAF-07.03.01.01](../../report/outline/parts/DAF-07.md#DAF-07.03.01.01) — Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times
-      - [DAF-07.03.01.02](../../report/outline/parts/DAF-07.md#DAF-07.03.01.02) — Community-foundation cost rises less than proportionately with size
+      - [DAF-07.03.01.02](../../report/outline/parts/DAF-07.md#DAF-07.03.01.02) — Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
       - [DAF-07.03.01.03](../../report/outline/parts/DAF-07.md#DAF-07.03.01.03) — Nationals that run in-house show operating cost in the low tens of basis points
+      - [DAF-07.03.01.04](../../report/outline/parts/DAF-07.md#DAF-07.03.01.04) — Total sponsor operating cost is about two-thirds of 1% of assets, and cost per grant ranges from tens to hundreds of dollars
     - [DAF-07.03.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02) — Labour · evidence medium · ready-with-caveats
-      - [DAF-07.03.02.01](../../report/outline/parts/DAF-07.md#DAF-07.03.02.01) — Fourteen of the top fifty sponsors report zero employees
+      - [DAF-07.03.02.01](../../report/outline/parts/DAF-07.md#DAF-07.03.02.01) — Fourteen or fifteen of the top fifty sponsors, depending on the test, report zero employees
       - [DAF-07.03.02.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02.02) — Loaded labour rates differ by sponsor size, which changes any automation case
     - [DAF-07.03.03](../../report/outline/parts/DAF-07.md#DAF-07.03.03) — What is not measured · evidence high · ready
       - [DAF-07.03.03.01](../../report/outline/parts/DAF-07.md#DAF-07.03.03.01) — No time study of any DAF activity has been published; every model minute in the research is an assumption
 - **[DAF-07.04](../../report/outline/parts/DAF-07.md#DAF-07.04) — The price of administration and software** (1,700 words)
     - [DAF-07.04.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01) — Staffed administration · evidence medium-high · ready-with-caveats
-      - [DAF-07.04.01.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01.01) — Observed staffed administration runs roughly 15 to 40 basis points, or several hundred dollars per account-year
+      - [DAF-07.04.01.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01.01) — Observed staffed administration runs from about 13 to about 40 basis points across programmes, or roughly $400 to $800 per account-year
       - [DAF-07.04.01.02](../../report/outline/parts/DAF-07.md#DAF-07.04.01.02) — The per-account figure is more stable than the basis-point figure
-      - [DAF-07.04.01.03](../../report/outline/parts/DAF-07.md#DAF-07.04.01.03) — The anchor observation is one wealth-firm programme with no employees paying its administrator about $15m
+      - [DAF-07.04.01.03](../../report/outline/parts/DAF-07.md#DAF-07.04.01.03) — Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
     - [DAF-07.04.02](../../report/outline/parts/DAF-07.md#DAF-07.04.02) — Software licences · evidence medium · ready-with-caveats
-      - [DAF-07.04.02.01](../../report/outline/parts/DAF-07.md#DAF-07.04.02.01) — Software-only licences are observed at single-digit basis points with an apparent six-figure floor
+      - [DAF-07.04.02.01](../../report/outline/parts/DAF-07.md#DAF-07.04.02.01) — Software-only licences are observed at single-digit basis points; the apparent price floor rests on few observations
       - [DAF-07.04.02.02](../../report/outline/parts/DAF-07.md#DAF-07.04.02.02) — Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums
     - [DAF-07.04.03](../../report/outline/parts/DAF-07.md#DAF-07.04.03) — Processor and intermediary take · evidence medium-high · ready-with-caveats
       - [DAF-07.04.03.01](../../report/outline/parts/DAF-07.md#DAF-07.04.03.01) — One workplace platform takes over $50m a year from its pass-through charity
@@ -476,12 +507,13 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-07.05.01.02](../../report/outline/parts/DAF-07.md#DAF-07.05.01.02) — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
       - [DAF-07.05.01.03](../../report/outline/parts/DAF-07.md#DAF-07.05.01.03) — At the industry's mean balance no administration mode is comfortable on basis-point pricing
     - [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02) — Fixed obligations and minimum scale · evidence low · ready-with-caveats
-      - [DAF-07.05.02.01](../../report/outline/parts/DAF-07.md#DAF-07.05.02.01) — Legal and assurance obligations and indivisible dual control, not software, set the floor
-      - [DAF-07.05.02.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02.02) — Modelled break-even for a staffed servicer at 20 basis points is of the order of $1.5bn to $2.5bn of assets
+      - [DAF-07.05.02.01](../../report/outline/parts/DAF-07.md#DAF-07.05.02.01) — Engineering upkeep, assurance obligations and indivisible dual control, not hosting or variable processing, set the floor
+      - [DAF-07.05.02.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02.02) — Modelled break-even assets range from about $0.3bn to $2.7bn across the research's models, depending on scope, price and whether founders are paid; staffed-servicer models at 20 basis points cluster between $1.4bn and $2.7bn
     - [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03) — What automation changes · evidence low · ready-with-caveats
       - [DAF-07.05.03.01](../../report/outline/parts/DAF-07.md#DAF-07.05.03.01) — Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving
       - [DAF-07.05.03.02](../../report/outline/parts/DAF-07.md#DAF-07.05.03.02) — Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin
       - [DAF-07.05.03.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03.03) — The research finds no order-of-magnitude advantage over a well-run incumbent
+      - [DAF-07.05.03.04](../../report/outline/parts/DAF-07.md#DAF-07.05.03.04) — Licensing a platform transfers work to the sponsor rather than removing it
 
 ### [DAF-08](../../report/outline/parts/DAF-08.md#DAF-08) — Regulation, governance and risk (10,600 words)
 
@@ -506,11 +538,13 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-08.02.02.02](../../report/outline/parts/DAF-08.md#DAF-08.02.02.02) — The exposure is a low-probability, high-severity tail
 - **[DAF-08.03](../../report/outline/parts/DAF-08.md#DAF-08.03) — State law** (1,700 words)
     - [DAF-08.03.01](../../report/outline/parts/DAF-08.md#DAF-08.03.01) — No general mandate · evidence medium-high · ready-with-caveats
-      - [DAF-08.03.01.01](../../report/outline/parts/DAF-08.md#DAF-08.03.01.01) — No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists
+      - [DAF-08.03.01.01](../../report/outline/parts/DAF-08.md#DAF-08.03.01.01) — No general state DAF payout, reporting or donor-intent mandate was found; one narrow exception exists
       - [DAF-08.03.01.02](../../report/outline/parts/DAF-08.md#DAF-08.03.01.02) — A reported state DAF reporting law and form do not exist
+      - [DAF-08.03.01.03](../../report/outline/parts/DAF-08.md#DAF-08.03.01.03) — States touch DAFs through tax credits and disclosure rather than mandates
     - [DAF-08.03.02](../../report/outline/parts/DAF-08.md#DAF-08.03.02) — Platform and solicitation law · evidence medium · ready-with-caveats
       - [DAF-08.03.02.01](../../report/outline/parts/DAF-08.md#DAF-08.03.02.01) — Two states regulate a sponsor as a platform if it lists charities to non-account-holders
       - [DAF-08.03.02.02](../../report/outline/parts/DAF-08.md#DAF-08.03.02.02) — State platform and disclosure law is the nearer regulatory exposure for new products
+      - [DAF-08.03.02.03](../../report/outline/parts/DAF-08.md#DAF-08.03.02.03) — State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others
     - [DAF-08.03.03](../../report/outline/parts/DAF-08.md#DAF-08.03.03) — Unclaimed property · evidence medium · ready-with-caveats
       - [DAF-08.03.03.01](../../report/outline/parts/DAF-08.md#DAF-08.03.03.01) — No enforcement history on escheat of grant cheques was found
       - [DAF-08.03.03.02](../../report/outline/parts/DAF-08.md#DAF-08.03.03.02) — The 90-day void matches a model-statute defence but is not a legal requirement
@@ -522,27 +556,32 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-08.04.01.02](../../report/outline/parts/DAF-08.md#DAF-08.04.01.02) — The leading fee case is limited to disclosed, agreed fees
       - [DAF-08.04.01.03](../../report/outline/parts/DAF-08.md#DAF-08.04.01.03) — One donor-standing case was pending at the research date
     - [DAF-08.04.02](../../report/outline/parts/DAF-08.md#DAF-08.04.02) — Contract terms that allocate risk · evidence medium · ready-with-caveats
-      - [DAF-08.04.02.01](../../report/outline/parts/DAF-08.md#DAF-08.04.02.01) — Terms examined give no data ownership, export right or transfer right
+      - [DAF-08.04.02.01](../../report/outline/parts/DAF-08.md#DAF-08.04.02.01) — Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export
       - [DAF-08.04.02.02](../../report/outline/parts/DAF-08.md#DAF-08.04.02.02) — Loss from unauthorised access is placed on the donor
+      - [DAF-08.04.02.03](../../report/outline/parts/DAF-08.md#DAF-08.04.02.03) — Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period
+      - [DAF-08.04.02.04](../../report/outline/parts/DAF-08.md#DAF-08.04.02.04) — Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response
 - **[DAF-08.05](../../report/outline/parts/DAF-08.md#DAF-08.05) — Governance and control of sponsors** (1,500 words)
     - [DAF-08.05.01](../../report/outline/parts/DAF-08.md#DAF-08.05.01) — Affiliation and independence · evidence medium · ready-with-caveats
       - [DAF-08.05.01.01](../../report/outline/parts/DAF-08.md#DAF-08.05.01.01) — Affiliated sponsors rely on affiliates for staff, systems and distribution
       - [DAF-08.05.01.02](../../report/outline/parts/DAF-08.md#DAF-08.05.01.02) — Related-party disclosures are inconsistent across returns of the same group
+      - [DAF-08.05.01.03](../../report/outline/parts/DAF-08.md#DAF-08.05.01.03) — Self-reported governance answers on returns do not discriminate among large sponsors
     - [DAF-08.05.02](../../report/outline/parts/DAF-08.md#DAF-08.05.02) — Vendor ownership of, and by, sponsors · evidence medium-high · ready-with-caveats
       - [DAF-08.05.02.01](../../report/outline/parts/DAF-08.md#DAF-08.05.02.01) — A sponsor owns a platform that serves competing sponsors
-      - [DAF-08.05.02.02](../../report/outline/parts/DAF-08.md#DAF-08.05.02.02) — Platform owners control the charities that hold their users' accounts
+      - [DAF-08.05.02.02](../../report/outline/parts/DAF-08.md#DAF-08.05.02.02) — Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships
+      - [DAF-08.05.02.03](../../report/outline/parts/DAF-08.md#DAF-08.05.02.03) — A charity prepaying for vendor-owned technology raises a private-benefit question
     - [DAF-08.05.03](../../report/outline/parts/DAF-08.md#DAF-08.05.03) — The public-support cliff · evidence medium-high · ready-with-caveats
       - [DAF-08.05.03.01](../../report/outline/parts/DAF-08.md#DAF-08.05.03.01) — A sponsor failed the public-support test and moved over a billion dollars to other sponsors
       - [DAF-08.05.03.02](../../report/outline/parts/DAF-08.md#DAF-08.05.03.02) — A screen finds few other candidates
 - **[DAF-08.06](../../report/outline/parts/DAF-08.md#DAF-08.06) — The policy debate** (1,700 words)
     - [DAF-08.06.01](../../report/outline/parts/DAF-08.md#DAF-08.06.01) — Payout and transparency proposals · evidence medium · ready-with-caveats
-      - [DAF-08.06.01.01](../../report/outline/parts/DAF-08.md#DAF-08.06.01.01) — Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not
+      - [DAF-08.06.01.01](../../report/outline/parts/DAF-08.md#DAF-08.06.01.01) — Two comparable jurisdictions impose payout floors on similar vehicles at entity level, not on individual funds; the US and UK impose none
       - [DAF-08.06.01.02](../../report/outline/parts/DAF-08.md#DAF-08.06.01.02) — Organised opposition dominates the comment record
+      - [DAF-08.06.01.03](../../report/outline/parts/DAF-08.md#DAF-08.06.01.03) — In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level
     - [DAF-08.06.02](../../report/outline/parts/DAF-08.md#DAF-08.06.02) — Public opinion and academic evidence · evidence medium · ready-with-caveats
       - [DAF-08.06.02.01](../../report/outline/parts/DAF-08.md#DAF-08.06.02.01) — Advocate-run polls show majority support for a payout rule; the one probability survey points the other way
       - [DAF-08.06.02.02](../../report/outline/parts/DAF-08.md#DAF-08.06.02.02) — No causal evidence on crowd-out exists, and there is no academic work on the vendor layer
     - [DAF-08.06.03](../../report/outline/parts/DAF-08.md#DAF-08.06.03) — Lobbying and influence · evidence medium · ready-with-caveats
-      - [DAF-08.06.03.01](../../report/outline/parts/DAF-08.md#DAF-08.06.03.01) — Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential
+      - [DAF-08.06.03.01](../../report/outline/parts/DAF-08.md#DAF-08.06.03.01) — Sponsors and their trade bodies fund lobbying and, in part, the main industry dataset; they supply faculty and sponsorship around the sector's credential, though no direct funding of it was documented
       - [DAF-08.06.03.02](../../report/outline/parts/DAF-08.md#DAF-08.06.03.02) — Reform risk is latent and event-driven
 - **[DAF-08.07](../../report/outline/parts/DAF-08.md#DAF-08.07) — System risk register** (1,500 words)
     - [DAF-08.07.01](../../report/outline/parts/DAF-08.md#DAF-08.07.01) — Operational and fraud risk · evidence medium · ready-with-caveats
@@ -565,6 +604,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-09.01.02.02](../../report/outline/parts/DAF-09.md#DAF-09.01.02.02) — Much of the gap between median account and aggregate payout is unexplained
     - [DAF-09.01.03](../../report/outline/parts/DAF-09.md#DAF-09.01.03) — What donors are offered · evidence low-medium · ready-with-caveats
       - [DAF-09.01.03.01](../../report/outline/parts/DAF-09.md#DAF-09.01.03.01) — Feature availability varies and over half the comparison cells could not be assessed publicly
+      - [DAF-09.01.03.02](../../report/outline/parts/DAF-09.md#DAF-09.01.03.02) — Sponsors' tax pages and calculators contain errors and lag 2026 law
 - **[DAF-09.02](../../report/outline/parts/DAF-09.md#DAF-09.02) — Advisers and wealth firms** (1,600 words)
     - [DAF-09.02.01](../../report/outline/parts/DAF-09.md#DAF-09.02.01) — The adviser's economic position · evidence medium-high · ready-with-caveats
       - [DAF-09.02.01.01](../../report/outline/parts/DAF-09.md#DAF-09.02.01.01) — Policies on adviser pay from charitable assets range from nothing to 200 basis points
@@ -573,23 +613,26 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-09.02.02](../../report/outline/parts/DAF-09.md#DAF-09.02.02) — Wealth-firm programmes · evidence medium · ready-with-caveats
       - [DAF-09.02.02.01](../../report/outline/parts/DAF-09.md#DAF-09.02.02.01) — Wealth firms offer DAFs through captive sponsors or white-label programmes
       - [DAF-09.02.02.02](../../report/outline/parts/DAF-09.md#DAF-09.02.02.02) — One large firm's private sponsor is opaque in public data
+      - [DAF-09.02.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.02.03) — Banks act as paid managers and custodians for other sponsors
     - [DAF-09.02.03](../../report/outline/parts/DAF-09.md#DAF-09.02.03) — Evidence on adviser demand · evidence low · needs-research
       - [DAF-09.02.03.01](../../report/outline/parts/DAF-09.md#DAF-09.02.03.01) — Evidence that DAFs improve retention is stated preference only
       - [DAF-09.02.03.02](../../report/outline/parts/DAF-09.md#DAF-09.02.03.02) — The industry adviser survey is a sponsor-funded convenience sample
+      - [DAF-09.02.03.03](../../report/outline/parts/DAF-09.md#DAF-09.02.03.03) — Adviser curricula omit payout, fees and portability
 - **[DAF-09.03](../../report/outline/parts/DAF-09.md#DAF-09.03) — Community foundations as institutions** (900 words)
     - [DAF-09.03.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01) — Economics and operations · evidence medium · ready-with-caveats
       - [DAF-09.03.01.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01.01) — At the tail, cost of DAF administration exceeds realised DAF fees
       - [DAF-09.03.01.02](../../report/outline/parts/DAF-09.md#DAF-09.03.01.02) — DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead
     - [DAF-09.03.02](../../report/outline/parts/DAF-09.md#DAF-09.03.02) — Exits and consolidation · evidence medium · ready-with-caveats
-      - [DAF-09.03.02.01](../../report/outline/parts/DAF-09.md#DAF-09.03.02.01) — Two dozen small community foundations filed exit returns in the period
+      - [DAF-09.03.02.01](../../report/outline/parts/DAF-09.md#DAF-09.03.02.01) — Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel
 - **[DAF-09.04](../../report/outline/parts/DAF-09.md#DAF-09.04) — Faith-based and single-issue sponsors** (500 words)
     - [DAF-09.04.01](../../report/outline/parts/DAF-09.md#DAF-09.04.01) — Structure and platforms · evidence medium · ready-with-caveats
-      - [DAF-09.04.01.01](../../report/outline/parts/DAF-09.md#DAF-09.04.01.01) — Faith-based sponsors cluster on particular platforms and include a platform owner
+      - [DAF-09.04.01.01](../../report/outline/parts/DAF-09.md#DAF-09.04.01.01) — Faith-based sponsors are spread across several platforms; one owns a platform that serves others
       - [DAF-09.04.01.02](../../report/outline/parts/DAF-09.md#DAF-09.04.01.02) — Some executives are reported by two related filers
 - **[DAF-09.05](../../report/outline/parts/DAF-09.md#DAF-09.05) — Workplace and corporate giving** (900 words)
     - [DAF-09.05.01](../../report/outline/parts/DAF-09.md#DAF-09.05.01) — Programme structure · evidence medium · ready-with-caveats
       - [DAF-09.05.01.01](../../report/outline/parts/DAF-09.md#DAF-09.05.01.01) — Workplace giving runs through pass-through charities controlled by platform owners
       - [DAF-09.05.01.02](../../report/outline/parts/DAF-09.md#DAF-09.05.01.02) — Matching policies treat DAF gifts inconsistently
+      - [DAF-09.05.01.03](../../report/outline/parts/DAF-09.md#DAF-09.05.01.03) — Corporate-advised funds are a small, share-funded niche distinct from workplace processors
     - [DAF-09.05.02](../../report/outline/parts/DAF-09.md#DAF-09.05.02) — Effects on recipients · evidence medium · ready-with-caveats
       - [DAF-09.05.02.01](../../report/outline/parts/DAF-09.md#DAF-09.05.02.01) — Thresholds, batching and redirection are written policy
       - [DAF-09.05.02.02](../../report/outline/parts/DAF-09.md#DAF-09.05.02.02) — A widely quoted decline-rate improvement measures match requests, not charity vetting
@@ -600,6 +643,8 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-09.06.02](../../report/outline/parts/DAF-09.md#DAF-09.06.02) — Unserved institutions · evidence low-medium · needs-research
       - [DAF-09.06.02.01](../../report/outline/parts/DAF-09.md#DAF-09.06.02.01) — A small share of large education and health charities show a DAF signal
       - [DAF-09.06.02.02](../../report/outline/parts/DAF-09.md#DAF-09.06.02.02) — Demand among the rest is unmeasured
+      - [DAF-09.06.02.03](../../report/outline/parts/DAF-09.md#DAF-09.06.02.03) — Most banks, credit unions and advisory firms cannot sponsor and need a partner sponsor
+      - [DAF-09.06.02.04](../../report/outline/parts/DAF-09.md#DAF-09.06.02.04) — Institutions that host DAFs set minimum shares for the host
 - **[DAF-09.07](../../report/outline/parts/DAF-09.md#DAF-09.07) — Professional education and credentials** (600 words)
     - [DAF-09.07.01](../../report/outline/parts/DAF-09.md#DAF-09.07.01) — The credential · evidence medium · ready-with-caveats
       - [DAF-09.07.01.01](../../report/outline/parts/DAF-09.md#DAF-09.07.01.01) — Nearly half the credential's named experts are sponsor-side, and one wrote the required text
@@ -626,11 +671,11 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-10.02.03.01](../../report/outline/parts/DAF-10.md#DAF-10.02.03.01) — Netted reporting by the dataset compiler or by the largest sponsors would correct most of the overstatement
 - **[DAF-10.03](../../report/outline/parts/DAF-10.md#DAF-10.03) — The recipient does not know who gave** (1,600 words)
     - [DAF-10.03.01](../../report/outline/parts/DAF-10.md#DAF-10.03.01) — Outcome and manifestations · evidence medium · ready-with-caveats
-      - [DAF-10.03.01.01](../../report/outline/parts/DAF-10.md#DAF-10.03.01.01) — Most sponsors withhold donor contact details by default and charities cannot identify DAF holders
+      - [DAF-10.03.01.01](../../report/outline/parts/DAF-10.md#DAF-10.03.01.01) — Full donor contact is the documented default for only about a third of top-20 assets, and charities report being unable to identify DAF holders
       - [DAF-10.03.01.02](../../report/outline/parts/DAF-10.md#DAF-10.03.01.02) — Charities pay intermediaries a premium for attribution
     - [DAF-10.03.02](../../report/outline/parts/DAF-10.md#DAF-10.03.02) — Origin network and propagation · evidence low-medium · ready-with-caveats
       - [DAF-10.03.02.01](../../report/outline/parts/DAF-10.md#DAF-10.03.02.01) — The binding constraint is a missing data standard, a coordination gap, not a payments gap
-      - [DAF-10.03.02.02](../../report/outline/parts/DAF-10.md#DAF-10.03.02.02) — Default withholding is sponsor policy, not law or donor choice
+      - [DAF-10.03.02.02](../../report/outline/parts/DAF-10.md#DAF-10.03.02.02) — Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested
       - [DAF-10.03.02.03](../../report/outline/parts/DAF-10.md#DAF-10.03.02.03) — Competing explanation: sponsors withhold to protect the donor relationship
     - [DAF-10.03.03](../../report/outline/parts/DAF-10.md#DAF-10.03.03) — Control points and sufficiency · evidence low-medium · ready-with-caveats
       - [DAF-10.03.03.01](../../report/outline/parts/DAF-10.md#DAF-10.03.03.01) — A default-disclosure setting and an open remittance standard are the control points; both sit with sponsors
@@ -644,7 +689,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-10.04.03.01](../../report/outline/parts/DAF-10.md#DAF-10.04.03.01) — A transfer standard with a time limit, as in other industries, is the control point; no body currently owns it
 - **[DAF-10.05](../../report/outline/parts/DAF-10.md#DAF-10.05) — Review effort is disconnected from enforced risk** (1,600 words)
     - [DAF-10.05.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01) — Outcome and manifestations · evidence low-medium · ready-with-caveats
-      - [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01) — Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare
+      - [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01) — Periodic full re-verification and per-grant sign-off are standard published policy, though how widely they are practised is unmeasured, while enforcement is minimal and status change is rare
       - [DAF-10.05.01.02](../../report/outline/parts/DAF-10.md#DAF-10.05.01.02) — Recorded losses arise from payee-detail fraud, which eligibility review does not address
     - [DAF-10.05.02](../../report/outline/parts/DAF-10.md#DAF-10.05.02) — Origin network and propagation · evidence low-medium · ready-with-caveats
       - [DAF-10.05.02.01](../../report/outline/parts/DAF-10.md#DAF-10.05.02.01) — Audit expectation and fear of excise tax, more than statute, sustain exhaustive review
@@ -669,11 +714,11 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-10.07.02.02](../../report/outline/parts/DAF-10.md#DAF-10.07.02.02) — It persists because those who set price are paid on assets
       - [DAF-10.07.02.03](../../report/outline/parts/DAF-10.md#DAF-10.07.02.03) — Competing explanation: asset pricing is what donors accept and understand
     - [DAF-10.07.03](../../report/outline/parts/DAF-10.md#DAF-10.07.03) — Control points and sufficiency · evidence low-medium · ready-with-caveats
-      - [DAF-10.07.03.01](../../report/outline/parts/DAF-10.md#DAF-10.07.03.01) — Per-account or activity pricing is the control point; observed only at the software layer
+      - [DAF-10.07.03.01](../../report/outline/parts/DAF-10.md#DAF-10.07.03.01) — Per-account or activity pricing is the control point; in the US it is rare at sponsor level and appears in administration only as minimums and activity charges
 - **[DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08) — Convention and necessity** (1,200 words)
     - [DAF-10.08.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01) — Practices that are habit · evidence medium · ready-with-caveats
-      - [DAF-10.08.01.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01.01) — Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions
-      - [DAF-10.08.01.02](../../report/outline/parts/DAF-10.md#DAF-10.08.01.02) — Human-only delegation and unscoped access are drafting and design choices
+      - [DAF-10.08.01.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01.01) — Periodic 180-day re-verification, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export, gross reporting, bars on paying pledges and sponsor-pool defaults at death are conventions; cheque payment is mixed, leaning habit
+      - [DAF-10.08.01.02](../../report/outline/parts/DAF-10.md#DAF-10.08.01.02) — Unscoped access is a design choice; whether a software agent can hold advisory privileges is an open legal question
     - [DAF-10.08.02](../../report/outline/parts/DAF-10.md#DAF-10.08.02) — Constraints that are real · evidence medium · ready-with-caveats
       - [DAF-10.08.02.01](../../report/outline/parts/DAF-10.md#DAF-10.08.02.01) — Exclusive legal control, fund-manager liability and assurance obligations are binding
       - [DAF-10.08.02.02](../../report/outline/parts/DAF-10.md#DAF-10.08.02.02) — Recipient enrolment limits the retreat from cheques; part of the community-foundation fee gap is structural cost
@@ -697,24 +742,26 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-11.01.04.01](../../report/outline/parts/DAF-11.md#DAF-11.01.04.01) — Netted statistics, disclosure of administrator payments and machine-readable grant schedules would close the main measurement gaps
 - **[DAF-11.02](../../report/outline/parts/DAF-11.md#DAF-11.02) — Barriers to entry and displacement** (1,000 words)
     - [DAF-11.02.01](../../report/outline/parts/DAF-11.md#DAF-11.02.01) — Barriers observed · evidence medium · ready-with-caveats
-      - [DAF-11.02.01.01](../../report/outline/parts/DAF-11.md#DAF-11.02.01.01) — Distribution control, fixed assurance cost and migration friction are the barriers; data and rails are commodities
-      - [DAF-11.02.01.02](../../report/outline/parts/DAF-11.md#DAF-11.02.01.02) — Only a few dozen sponsors are large enough to be meaningful platform customers
+      - [DAF-11.02.01.01](../../report/outline/parts/DAF-11.md#DAF-11.02.01.01) — Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate
+      - [DAF-11.02.01.02](../../report/outline/parts/DAF-11.md#DAF-11.02.01.02) — About three dozen sponsors have several thousand accounts, of which roughly ten to seventeen are plausible platform buyers; about 160 hold $100m or more
     - [DAF-11.02.02](../../report/outline/parts/DAF-11.md#DAF-11.02.02) — What has worked for entrants · evidence low-medium · ready-with-caveats
       - [DAF-11.02.02.01](../../report/outline/parts/DAF-11.md#DAF-11.02.02.01) — Recent entrants relied on an established sponsor of record or services firm, or on a niche channel
+      - [DAF-11.02.02.02](../../report/outline/parts/DAF-11.md#DAF-11.02.02.02) — Challengers may relocate cost rather than remove it
 - **[DAF-11.03](../../report/outline/parts/DAF-11.md#DAF-11.03) — Entry models compared** (1,100 words)
     - [DAF-11.03.01](../../report/outline/parts/DAF-11.md#DAF-11.03.01) — Four models · evidence low-medium · ready-with-caveats
       - [DAF-11.03.01.01](../../report/outline/parts/DAF-11.md#DAF-11.03.01.01) — Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution
       - [DAF-11.03.01.02](../../report/outline/parts/DAF-11.md#DAF-11.03.01.02) — The research's own packages reach conflicting recommendations between advisory and administration
+      - [DAF-11.03.01.03](../../report/outline/parts/DAF-11.md#DAF-11.03.01.03) — An assessor paid by the vendors it rates has an independence conflict
     - [DAF-11.03.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02) — Demand evidence · evidence low · needs-research
       - [DAF-11.03.02.01](../../report/outline/parts/DAF-11.md#DAF-11.03.02.01) — No buyer interview, tender or quoted price supports any model
       - [DAF-11.03.02.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02.02) — Ability to pay was at first read as willingness; the research corrected this
 - **[DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04) — Labelled case study: the commissioning party's venture analysis** (2,100 words)
     - [DAF-11.04.01](../../report/outline/parts/DAF-11.md#DAF-11.04.01) — The venture as analysed · evidence medium-high · ready
-      - [DAF-11.04.01.01](../../report/outline/parts/DAF-11.md#DAF-11.04.01.01) — The venture has no application code, customer or measured productivity; one person holds every role
+      - [DAF-11.04.01.01](../../report/outline/parts/DAF-11.md#DAF-11.04.01.01) — The venture has a reference model but no production system, customer or measured productivity; one person holds every role
       - [DAF-11.04.01.02](../../report/outline/parts/DAF-11.md#DAF-11.04.01.02) — The 20 basis-point price is an owner assumption above some observed comparators
     - [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02) — What the models concluded · evidence low · ready-with-caveats
-      - [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01) — The governing zero-based model puts break-even near $1.85bn at 20 basis points and finds no fundamentally different company
-      - [DAF-11.04.02.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02.02) — A platform-supplier variant prices at tens of dollars per account with first-customer cost in the low hundreds of thousands, assuming an unpaid founder
+      - [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01) — The staffed-servicer models put break-even at 20 basis points between about $1.4bn and $2.7bn depending on scope, and find no fundamentally different company
+      - [DAF-11.04.02.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02.02) — Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
       - [DAF-11.04.02.03](../../report/outline/parts/DAF-11.md#DAF-11.04.02.03) — Two cost models in the corpus disagree and are not reconciled line by line
     - [DAF-11.04.03](../../report/outline/parts/DAF-11.md#DAF-11.04.03) — What the self-review found · evidence medium-high · ready
       - [DAF-11.04.03.01](../../report/outline/parts/DAF-11.md#DAF-11.04.03.01) — Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
@@ -757,6 +804,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.01.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01.01.01) — The research used public sources only, graded by a stated hierarchy, with successive correction waves
     - [DAF-AP.01.02](../../report/outline/parts/DAF-AP.md#DAF-AP.01.02) — Scope decisions · evidence high · ready
       - [DAF-AP.01.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01.02.01) — Pre-2021 history was deliberately deprioritised
+      - [DAF-AP.01.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.01.02.02) — The ranking of research tasks carried a commercial-impact term
 - **[DAF-AP.02](../../report/outline/parts/DAF-AP.md#DAF-AP.02) — Data dictionary and reproducibility** (2,000 words)
     - [DAF-AP.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.02.01) — Datasets · evidence medium-high · ready-with-caveats
       - [DAF-AP.02.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.02.01.01) — Each exhibit dataset is listed with provenance and known defects
@@ -783,6 +831,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.01.01) — Tables list federal provisions, pending rules and state instruments
     - [DAF-AP.06.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02) — Applicability map · evidence medium · ready-with-caveats
       - [DAF-AP.06.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.01) — A map classifies commonly assumed requirements as law, auditor expectation or convention
+      - [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02) — Applicability of anti-money-laundering rules to standalone sponsors is not established
 - **[DAF-AP.07](../../report/outline/parts/DAF-AP.md#DAF-AP.07) — Model documentation** (3,500 words)
     - [DAF-AP.07.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01) — AI-economics model · evidence medium · ready-with-caveats
       - [DAF-AP.07.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01.01) — The model's priors, calibration attempts and withdrawn anchors are documented
@@ -795,6 +844,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.08.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.08.01.01) — The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions
     - [DAF-AP.08.02](../../report/outline/parts/DAF-AP.md#DAF-AP.08.02) — Process documents · evidence high · ready
       - [DAF-AP.08.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.08.02.01) — Process documents are inventoried and dispositioned as apparatus
+      - [DAF-AP.08.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.08.02.02) — The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 - **[DAF-AP.09](../../report/outline/parts/DAF-AP.md#DAF-AP.09) — Glossary** (1,200 words)
     - [DAF-AP.09.01](../../report/outline/parts/DAF-AP.md#DAF-AP.09.01) — Terms · evidence medium-high · ready-with-caveats
       - [DAF-AP.09.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.09.01.01) — Terms follow the report vocabulary and the research's state glossary

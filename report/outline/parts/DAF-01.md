@@ -134,7 +134,9 @@
 
 **Research limitations:** Derived from the gap register.
 
-**Additional research required:** none registered.
+**Recommended exhibits:** EXH-041 How each kind of claim is evidenced (bar chart)
+
+**Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
 
 <a id="DAF-01.01.02.01"></a>
 
