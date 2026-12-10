@@ -556,7 +556,7 @@
    "DAF-02.01.02.01"
   ],
   "chapter": "DAF-02.01",
-  "subject": "American Online Giving Foundation (Benevity) and Givinga Foundation",
+  "subject": "American Online Giving Foundation (Benevity) and Goodstack Impact Foundation US",
   "category": "defamation-or-misleading",
   "claim": "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
   "supporting": [
@@ -3581,7 +3581,7 @@
   ],
   "harm": "Implies vendors withhold history unless paid.",
   "strength": "medium",
-  "mitigation": "Reword to the observed fact: paid export is a term of the public templates and one conversion carried 33 months; cite both.",
+  "mitigation": "Reword to the observed fact: the history carried over was negotiated in the conversions found (two, seven and 26 years), and paid export is a term of the public templates; cite each.",
   "residual": "Executed terms.",
   "disposition": "rewrite"
  },
