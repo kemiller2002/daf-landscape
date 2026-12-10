@@ -1,0 +1,377 @@
+{"ref": "R-CAD-001-F07", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Package verdict table: 'large directory is a competitive advantage' disproven; ACH support does not imply a reusable charity network"}
+{"ref": "R-CAD-001-F07", "outline_id": "DAF-11.02.01.01", "relation": "qualifies", "note": "Onboarding friction as reason sponsors stay is 'not supported by public evidence', so migration friction is a weaker barrier than distribution"}
+{"ref": "R-CAD-002-F01", "outline_id": "DAF-AP.01.01.01", "relation": "method", "note": "Eleven parallel AI research agents plus adversarial wave seeing drafts only; public sources, no logins or outreach"}
+{"ref": "R-CAD-002-F01", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Adversarial reviewers were AI agents, not independent humans"}
+{"ref": "R-CAD-002-F02", "outline_id": "DAF-AP.01.01.01", "relation": "method", "note": "Six evidence classes; absence reported as 'not publicly documented'; assets, ARR and AUM never divided into each other for share"}
+{"ref": "R-CAD-002-F02", "outline_id": "DAF-10.01.02.02", "relation": "context", "note": "Source of the absence-of-documentation rule applied when rejecting candidate weaknesses"}
+{"ref": "R-CAD-002-F03", "outline_id": "DAF-09.06.01.02", "relation": "supports", "note": "No vendor demonstration, contract, statement of work or customer interview was available"}
+{"ref": "R-CAD-002-F03", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "Timelines and prices are mostly vendor claims or procurement records; no contract or interview"}
+{"ref": "R-CAD-003-F01", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "Ren's four network numbers (1.8M+, 140,000, 93,000, 25+) measure different layers; no count of claimed profiles or verified accounts published"}
+{"ref": "R-CAD-003-F02", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "BMF 1,984,891 EINs and Pub 78 1,437,288 match Ren's 1.8M+ claim; provenance is inference, not fact"}
+{"ref": "R-CAD-003-F03", "outline_id": "DAF-04.04.04.01", "relation": "qualifies", "note": "AEF and MS GIFT share only 4,085 of 26,019 distinct recipient EINs: by EIN count, recipient sets are mostly sponsor-specific"}
+{"ref": "R-CAD-003-F03", "outline_id": "DAF-05.02.04.01", "relation": "supports", "note": "About 7% of three sponsors' recipient EINs absent from current BMF and 16% from Pub 78 (upper bound, year mismatch)"}
+{"ref": "R-CAD-003-F04", "outline_id": "DAF-05.02.02.01", "relation": "context", "note": "All Ren charity claim routes key off IRS records; address corrections do not flow across programmes"}
+{"ref": "R-CAD-003-F05", "outline_id": "DAF-05.06.02.01", "relation": "context", "note": "Ren ACH enrolment methods (Plaid, micro-deposit, statement review); bank-change re-verification not publicly documented"}
+{"ref": "R-CAD-003-F06", "outline_id": "DAF-05.06.02.01", "relation": "supports", "note": "When AEF moved to Ren, charities stayed on cheques until they re-entered and re-verified bank details"}
+{"ref": "R-CAD-003-F06", "outline_id": "DAF-04.08.01.02", "relation": "supports", "note": "Only 33 months of grant history migrated in the AEF move; ACH enrolments probably not portable (inference)"}
+{"ref": "R-CAD-003-F07", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "After review, platform lock-in and white-label distribution ranked primary; verified-payee layer secondary and not shown to win sponsors"}
+{"ref": "R-CAD-003-F07", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Corrects original draft that ranked the payee network as the main moat"}
+{"ref": "R-CAD-003-F08", "outline_id": "DAF-05.05.01.01", "relation": "context", "note": "RCF policy: $50,000 minimum and about $4,000 typical cost for direct grants to unregistered foreign organisations; BMF holds 2,453 non-US EINs"}
+{"ref": "R-CAD-003-F09", "outline_id": "DAF-AP.05.02.01", "relation": "context", "note": "Ren's charity layer descends from Pinkaloo (acquired March 2021), so charity-side history is about five years old"}
+{"ref": "R-CAD-003-F10", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Directory and enrichment reproducible or purchasable; claimed accounts, verified payees and delivery history are accumulated and non-portable"}
+{"ref": "R-CAD-003-F10", "outline_id": "DAF-11.02.01.01", "relation": "qualifies", "note": "Accumulated payee enrolments and delivery history are not commodities even though directory data is"}
+{"ref": "R-CAD-004-F01", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Published universes from 1M+ to 10M+; all US counts rest on the same BMF and Pub 78 base"}
+{"ref": "R-CAD-004-F02", "outline_id": "DAF-03.05.04.01", "relation": "supports", "note": "Only Chariot and PayPal Grant Payments documented as multi-sponsor verified-payee rails; others tied to own payer"}
+{"ref": "R-CAD-004-F02", "outline_id": "DAF-05.06.02.01", "relation": "supports", "note": "Fidelity, Ren and Benevity enrolments are tied to their own payer, so enrolment is repeated per payer"}
+{"ref": "R-CAD-004-F03", "outline_id": "DAF-04.05.01.01", "relation": "supports", "note": "Fidelity reports 67% of grants by EFT (about 227,000 recipients, 2025); counts are vendor claims in mixed years and units"}
+{"ref": "R-CAD-004-F03", "outline_id": "DAF-AP.05.01.01", "relation": "context", "note": "Recipients paid per year by sponsor: Vanguard 66,785; NPT over 41,000; RCF over 40,000; Blackbaud Giving Fund over 123,000"}
+{"ref": "R-CAD-004-F04", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Coverage acquired four ways: IRS bulk plus rules, Candid licence, payer-funded self-enrolment, acquisition"}
+{"ref": "R-CAD-004-F05", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Cross-payer vetting reuse already exists (CAF America 1-3 years, Chariot once for all partners, PayPal); reuse is table stakes"}
+{"ref": "R-CAD-004-F06", "outline_id": "DAF-04.01.02.01", "relation": "context", "note": "Published onboarding claims: NPT 14-16 weeks, GivingTech 8 weeks; none covers migrating an existing sponsor's history"}
+{"ref": "R-CAD-004-F07", "outline_id": "DAF-06.05.01.02", "relation": "qualifies", "note": "Agent/MCP access to charity directories already ships (Benevity, Candid, Pledge, Daffy): search-layer AI exists even if money-movement AI does not"}
+{"ref": "R-CAD-004-F07", "outline_id": "DAF-06.07.02.01", "relation": "context", "note": "Shipping agent integrations are directory search, none touching sponsor approval"}
+{"ref": "R-CAD-004-F08", "outline_id": "DAF-05.04.03.02", "relation": "supports", "note": "Benevity 2.99% cause support fee capped at $500; ForGood 1.5% on Every.org route"}
+{"ref": "R-CAD-004-F08", "outline_id": "DAF-02.06.02.01", "relation": "supports", "note": "Processor fees charged to nonprofits on closed corporate-giving rails, not DAF-sponsor rails"}
+{"ref": "R-CAD-004-F09", "outline_id": "DAF-10.01.02.02", "relation": "context", "note": "Versioned, replayable eligibility decisions not publicly documented at any competitor; treated as hypothesis, not proof of absence"}
+{"ref": "R-CAD-005-F01", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "Federal eligibility core is free and scriptable: about 6.3 million rows a month across BMF, Pub 78, revocation, 990-N, OFAC"}
+{"ref": "R-CAD-005-F02", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "Pub 78 lists 0 of 237,380 group-ruling subordinates; 242,141 BMF c3 EINs absent from Pub 78 (125,381 church-coded)"}
+{"ref": "R-CAD-005-F02", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "Churches and subordinates account for most BMF c3 EINs absent from Pub 78"}
+{"ref": "R-CAD-005-F03", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "31,579 EINs with open auto-revocation still on BMF; 71% look re-recognised, about 9,213 unexplained"}
+{"ref": "R-CAD-005-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Supersedes earlier 31,616 / 19,699 figures"}
+{"ref": "R-CAD-005-F04", "outline_id": "DAF-05.02.03.03", "relation": "supports", "note": "All 38,826 August-2026 postings landed 88 days after effective date; August batch is about 70% of a year's postings"}
+{"ref": "R-CAD-005-F04", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "88 days is a one-batch artefact, not a general median; other 2026 postings p50 115 days"}
+{"ref": "R-CAD-005-F05", "outline_id": "DAF-AP.02.01.01", "relation": "context", "note": "IRS page labels do not match file timestamps; freshness must come from Last-Modified, content dates and hash"}
+{"ref": "R-CAD-005-F06", "outline_id": "DAF-05.02.03.03", "relation": "context", "note": "Published IRS cadences: Pub 78 and revocation monthly, 990-N weekly; OFAC unscheduled (10 action dates in 26 days)"}
+{"ref": "R-CAD-005-F07", "outline_id": "DAF-05.02.02.01", "relation": "qualifies", "note": "Federal data public domain, but Candid, Charity Navigator and ProPublica are licence-bound; Candid API from $2,750 a year"}
+{"ref": "R-CAD-005-F08", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "State charity data: only California, Colorado, Connecticut scriptable; four states manual; about 45 jurisdictions unverified"}
+{"ref": "R-CAD-005-F09", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "Public data cannot establish church status, subordinate membership, governmental units, supporting-organisation control, bank ownership or foreign equivalency"}
+{"ref": "R-CAD-005-F10", "outline_id": "DAF-AP.02.01.01", "relation": "context", "note": "AWS irs990 dataset frozen since 2021; apps.irs.gov index CSVs show schema drift"}
+{"ref": "R-CAD-006-F01", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "A Pub 78-only check falsely rejects about 14% of c3 organisations (237,380 subordinates)"}
+{"ref": "R-CAD-006-F01", "outline_id": "DAF-05.02.04.02", "relation": "supports", "note": "36,932 normalised names shared by 235,926 organisations; 102,050 shared street+ZIP keys; counts de-duplicated after review"}
+{"ref": "R-CAD-006-F01", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "Hard identity cases are a large share of the c3 population, independent of eligibility law"}
+{"ref": "R-CAD-006-F02", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "Rev. Proc. 2018-32 reliance does not apply to group-exemption subordinates regardless of BMF listing; central organisation determines inclusion"}
+{"ref": "R-CAD-006-F02", "outline_id": "DAF-08.01.01.02", "relation": "context", "note": "Reliance covers only official or recognised popular name (s6.01, s6.03)"}
+{"ref": "R-CAD-006-F03", "outline_id": "DAF-05.02.04.02", "relation": "context", "note": "EIN is permanent to its entity but a post-merger corporation needs a new one: strong but not sufficient identity key"}
+{"ref": "R-CAD-006-F04", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "293,661 church-coded BMF rows, 125,381 not in Pub 78; 14,772 religious-name recipient EINs ($1.35bn) in no IRS file"}
+{"ref": "R-CAD-006-F05", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "Reliance keys on public posting date; grants before posting by unaware grantors stay protected (s4.02)"}
+{"ref": "R-CAD-006-F05", "outline_id": "DAF-05.02.03.03", "relation": "qualifies", "note": "Median 89-day lag for 2025 is an August-batch artefact, per the document's own caveat"}
+{"ref": "R-CAD-006-F07", "outline_id": "DAF-05.02.04.01", "relation": "qualifies", "note": "Four disregarded-entity EINs of one listed 501(c)(3) received $1.59bn and appear as 'not in BMF': not a true identity defect"}
+{"ref": "R-CAD-006-F09", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "$75k a year registry run cost quoted here is superseded ($316k, then $90-170k range)"}
+{"ref": "R-CAD-007-F01", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "Of 236,750 c3 records changed in one month, 405 (0.17%) touched an eligibility field; about 90 truly adverse. Single month"}
+{"ref": "R-CAD-007-F01", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Material status change is 0.024% of all c3 records in the month observed"}
+{"ref": "R-CAD-007-F02", "outline_id": "DAF-05.02.03.03", "relation": "supports", "note": "Auto-revocations posted: 60,101 (2023), 66,286 (2024), 58,831 (2025), 53,120 (2026 to Nov); about 70% in August"}
+{"ref": "R-CAD-007-F03", "outline_id": "DAF-05.02.03.02", "relation": "context", "note": "66% of 184,830 reinstatements are retroactive; prospective ones have a median gap of 944 days"}
+{"ref": "R-CAD-007-F04", "outline_id": "DAF-05.02.03.02", "relation": "supports", "note": "Of 170,569 top-50 recipient EINs, 141 revoked before the grant year, 272 during, 1,092 after: about 0.3% a year (EIN count, not dollars)"}
+{"ref": "R-CAD-007-F04", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Revocation incidence among actual grantees is about 0.3% a year"}
+{"ref": "R-CAD-007-F05", "outline_id": "DAF-05.05.03.01", "relation": "context", "note": "OFAC changed the SDN list on 112-132 days a year 2023-26; about 6 of 5,600 2023 additions had a US address (low confidence)"}
+{"ref": "R-CAD-007-F06", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "Naive any-change review would create about 585 times the work of a direction-aware materiality table"}
+{"ref": "R-CAD-007-F06", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Change-driven verification needs direction-aware materiality: 148 of 305 foundation-code changes were favourable"}
+{"ref": "R-CAD-007-F07", "outline_id": "DAF-04.04.02.01", "relation": "qualifies", "note": "After revocation, reliance needs a subsequent listing or letter, not the reinstatement column; counsel question open"}
+{"ref": "R-CAD-007-F08", "outline_id": "DAF-10.05.01.01", "relation": "qualifies", "note": "Modelled only: change-driven load about 2,021 cases a year versus 130,000 reviews under a 180-day cycle; no measured exception rate"}
+{"ref": "R-CAD-007-F09", "outline_id": "DAF-10.08.01.01", "relation": "context", "note": "A wall-clock 'stale data' rule would hold payments whenever the IRS publishes late; stale should mean behind latest publication"}
+{"ref": "R-CAD-008-F01", "outline_id": "DAF-03.05.04.01", "relation": "supports", "note": "'Networked partners' are three structures: partner-account rails, pass-through intermediary charities, and sponsor-owned enrolment"}
+{"ref": "R-CAD-008-F02", "outline_id": "DAF-06.02.01.02", "relation": "context", "note": "Chariot Disbursements is the only partner with a public grantmaker API; grantmaker funds its own account at Column N.A."}
+{"ref": "R-CAD-008-F02", "outline_id": "DAF-05.06.02.02", "relation": "supports", "note": "Unclaimed charities get five business days and three emails to claim before a cheque is mailed"}
+{"ref": "R-CAD-008-F03", "outline_id": "DAF-05.06.02.02", "relation": "supports", "note": "Chariot recipients must receive into a Chariot Deposit Account ('cannot bring your own bank account') with officer identity check including SSN"}
+{"ref": "R-CAD-008-F04", "outline_id": "DAF-03.05.04.01", "relation": "context", "note": "PayPal Grant Payments claims over 200,000 confirmed charities (2022), used by Vanguard Charitable and NPT; no public grantmaker API"}
+{"ref": "R-CAD-008-F05", "outline_id": "DAF-05.06.02.01", "relation": "supports", "note": "Nobody publishes verified-destination coverage; 'supports ACH' must not be read as a reusable destination network"}
+{"ref": "R-CAD-008-F05", "outline_id": "DAF-05.04.01.03", "relation": "supports", "note": "Fidelity's 67% EFT share and PayPal's 2022 count are self-reported; Chariot publishes no claimed-account count"}
+{"ref": "R-CAD-008-F06", "outline_id": "DAF-05.07.03.01", "relation": "supports", "note": "Nacha Phase 2 (19 June 2026): originators, TPSPs and third-party senders must identify entries authorised under False Pretenses"}
+{"ref": "R-CAD-008-F07", "outline_id": "DAF-05.06.02.01", "relation": "supports", "note": "Account-ownership checks are cheap but per-inquirer; no reusable credential a charity can present to several sponsors"}
+{"ref": "R-CAD-008-F08", "outline_id": "DAF-03.05.04.01", "relation": "context", "note": "A claimed Chariot account has a routing number a sponsor could pay by its own ACH, capping Chariot's pricing power over sponsors"}
+{"ref": "R-CAD-008-F09", "outline_id": "DAF-05.04.01.02", "relation": "supports", "note": "DAFpay default charge to nonprofits is 2.9%"}
+{"ref": "R-CAD-008-F09", "outline_id": "DAF-03.05.04.01", "relation": "supports", "note": "Chariot sells to nonprofits and to competing sponsors, is VC-backed and depends on one bank: different incentives from sponsors"}
+{"ref": "R-CAD-008-F10", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "Ren public MSA returns only 'Customer Materials'; no express duty to export bank confirmations or payment instructions"}
+{"ref": "R-CAD-009-F01", "outline_id": "DAF-05.06.02.01", "relation": "supports", "note": "Grant-triggered enrolment exists industry-wide (Chariot hold, Ren cheque codes, AEF QR codes); Fidelity reached 67% EFT without a mandate"}
+{"ref": "R-CAD-009-F02", "outline_id": "DAF-04.05.02.02", "relation": "supports", "note": "Cheque-paying DAFs averaged 7-162 days from initiation to payment in Chariot's one-recipient study"}
+{"ref": "R-CAD-009-F02", "outline_id": "DAF-05.06.01.01", "relation": "qualifies", "note": "Recipient step counts by rail are desk counts, not measured staff time"}
+{"ref": "R-CAD-009-F03", "outline_id": "DAF-04.04.04.01", "relation": "supports", "note": "Recipients funded by six or more top-50 sponsors took 51-63% of three sponsors' itemised dollars"}
+{"ref": "R-CAD-009-F03", "outline_id": "DAF-05.01.01.02", "relation": "context", "note": "Top 1,000 recipients took 67% of AEF's itemised FY2023 dollars (Raymond James 68%, T. Rowe Price 88%): level, not trend"}
+{"ref": "R-CAD-009-F04", "outline_id": "DAF-10.08.02.02", "relation": "supports", "note": "Modelled: 23-65 months to reach 67% electronic at 10% conversion per invitation; conversion rate is an assumption"}
+{"ref": "R-CAD-009-F06", "outline_id": "DAF-10.08.02.02", "relation": "supports", "note": "Fidelity's 67% after years of EFT implies about 10% conversion per grant; 15-37% of grants still paper after three years"}
+{"ref": "R-CAD-009-F06", "outline_id": "DAF-04.05.01.03", "relation": "context", "note": "Calibration suggests cheques do not disappear on any realistic enrolment path"}
+{"ref": "R-CAD-010-F01", "outline_id": "DAF-05.07.01.01", "relation": "supports", "note": "Cargill Foundation $1m (2023), One Treasure Island $650k (2020), 2026 Commerce OIG alert: all bank-detail substitution. None is a DAF sponsor"}
+{"ref": "R-CAD-010-F01", "outline_id": "DAF-10.05.01.02", "relation": "supports", "note": "Documented losses are payee-detail substitution after email or portal compromise"}
+{"ref": "R-CAD-010-F02", "outline_id": "DAF-05.07.01.02", "relation": "context", "note": "FBI IC3 2025: 662 'Charity' complaints, $7.9m losses, against $3.05bn business-email-compromise losses"}
+{"ref": "R-CAD-010-F03", "outline_id": "DAF-08.07.01.01", "relation": "context", "note": "FinCEN: 15,417 mail-theft check-fraud reports, over $688m in six months; cheque grants remain exposed"}
+{"ref": "R-CAD-010-F04", "outline_id": "DAF-05.07.03.01", "relation": "supports", "note": "Nacha Phase 2 covers ODFIs, non-consumer originators, third-party senders and TPSPs, reviewed annually; application to DAF platforms is inference"}
+{"ref": "R-CAD-010-F04", "outline_id": "DAF-07.05.02.01", "relation": "context", "note": "Mandatory fraud monitoring is a fixed obligation for any originator or service provider"}
+{"ref": "R-CAD-010-F05", "outline_id": "DAF-11.01.01.01", "relation": "qualifies", "note": "No verification method proves both account ownership and requester authority; payee controls reduce, not remove, substitution risk"}
+{"ref": "R-CAD-010-F06", "outline_id": "DAF-05.07.01.01", "relation": "context", "note": "No top-20 sponsor publishes a mandatory callback before a charity bank change; absence of publication, not of control"}
+{"ref": "R-CAD-010-F07", "outline_id": "DAF-05.07.01.02", "relation": "supports", "note": "DOJ screen of 118,050 press releases (2021-26) found 0 DAF grant diversions; no public prevalence data"}
+{"ref": "R-CAD-010-F07", "outline_id": "DAF-10.05.01.02", "relation": "qualifies", "note": "No DAF-specific diversion is documented; the loss pattern is drawn from foundations and federal grantees"}
+{"ref": "R-CAD-010-F08", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Sharing bank destinations across sponsors creates correlated risk for small benefit ($1.35-4 per owner match, assumed)"}
+{"ref": "R-CAD-010-F09", "outline_id": "DAF-08.07.01.01", "relation": "context", "note": "BMF is published as unsigned CSV with no checksum, so a spoofed feed could alter status at scale"}
+{"ref": "R-CAD-011-F01", "outline_id": "DAF-04.01.02.01", "relation": "context", "note": "New-programme launch claims: days (shared sponsor), Ren 90-120 days and about $50,000, NPT 14-16 weeks, akoyaGO 13-17 weeks"}
+{"ref": "R-CAD-011-F01", "outline_id": "DAF-04.08.01.01", "relation": "context", "note": "No DAF vendor publishes a timeline or price for converting an existing book"}
+{"ref": "R-CAD-011-F02", "outline_id": "DAF-04.08.01.01", "relation": "context", "note": "Conversions took 3-6 months at community foundations, about 8.5 months for AEF, 18+ months at Arizona CF; self-reported"}
+{"ref": "R-CAD-011-F03", "outline_id": "DAF-04.08.01.01", "relation": "supports", "note": "Grant holds of 4 days (ImpactAssets), about 2 weeks (Lehigh Valley), 3.5 weeks (AEF), about 5.5 weeks (GWCF); all six notices forced re-registration"}
+{"ref": "R-CAD-011-F03", "outline_id": "DAF-08.07.02.02", "relation": "supports", "note": "Every cutover found froze operations and reset credentials"}
+{"ref": "R-CAD-011-F04", "outline_id": "DAF-04.08.01.02", "relation": "supports", "note": "History carried: AEF 2 years self-service; GWCF 7 years; Arizona CF 26 years"}
+{"ref": "R-CAD-011-F04", "outline_id": "DAF-04.08.02.02", "relation": "supports", "note": "Deep history (7 and 26 years) was delivered where negotiated"}
+{"ref": "R-CAD-011-F05", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "iPhi MSA: 15 days of access, no termination for convenience; NPact: deletion after 10 business days, paid export, 3-year term. Templates only"}
+{"ref": "R-CAD-011-F06", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Switching cost appears as client labour and consultants: Part VII-B implementation lines of $115k-$724k a year"}
+{"ref": "R-CAD-011-F06", "outline_id": "DAF-07.04.02.02", "relation": "supports", "note": "Implementation-consultant payments of $115k-$724k a year at four foundations; one paid Ren $417,742"}
+{"ref": "R-CAD-011-F08", "outline_id": "DAF-03.07.03.03", "relation": "qualifies", "note": "Many migrations are vendor-forced (FIMS sale to NPact 2022, Host*Net move 2023, vendor shut-off), a reason notices rarely state"}
+{"ref": "R-CAD-011-F09", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Barriers ranked by evidence: freeze, credential re-enrolment, exit-data rights, history truncation, client capacity and consultant spend"}
+{"ref": "R-CAD-011-F09", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Evidence-ranked switching barriers are operational and contractual; payment re-validation rests on one case"}
+{"ref": "R-CAD-011-F11", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Programmes on a vendor-affiliated charity can move only fund-by-fund as discretionary grants approved by that charity"}
+{"ref": "R-CAD-011-F11", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Data ownership decides what migration means: self-administered sponsors can export, white-label programmes cannot move as a book"}
+{"ref": "R-CAD-011-F12", "outline_id": "DAF-11.05.01.01", "relation": "supports", "note": "No vendor publishes history-depth commitments, reconciliation proofs, freeze targets or credential carry-over outcomes"}
+{"ref": "R-CAD-012-F01", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "ACATS: validate in 1 business day, complete in 3; UK CASS: 7 working days, 99.7% of 1,190,676 switches on time in 2024"}
+{"ref": "R-CAD-012-F01", "outline_id": "DAF-10.04.03.01", "relation": "qualifies", "note": "Comparator regimes that made switching routine each had a standard, a guarantee and a clock"}
+{"ref": "R-CAD-012-F02", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "No rule obliges a DAF vendor or sponsor to export on any clock; no utility or standard format"}
+{"ref": "R-CAD-012-F02", "outline_id": "DAF-06.03.02.01", "relation": "supports", "note": "Sponsor-to-sponsor transfers are discretionary grants; Fidelity Charitable states donors have 'no legally enforceable right'"}
+{"ref": "R-CAD-012-F02", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Absence of obligation, utility and format is governance, not data difficulty"}
+{"ref": "R-CAD-012-F03", "outline_id": "DAF-06.03.03.02", "relation": "supports", "note": "TSB (GBP 48.65m penalties, 225,492 complaints) and Revlon failures were governance and testing failures, not data-copy failures"}
+{"ref": "R-CAD-012-F04", "outline_id": "DAF-06.03.03.02", "relation": "supports", "note": "Schwab converted about $1.9T and over 17m accounts with attrition below estimates: scale alone does not make migration risky"}
+{"ref": "R-CAD-012-F06", "outline_id": "DAF-03.07.04.02", "relation": "qualifies", "note": "No public source gives a cost per migrated account transferable to DAF sponsors; any dollar figure is an assumption"}
+{"ref": "R-CAD-012-F07", "outline_id": "DAF-06.03.03.01", "relation": "context", "note": "Regulatory analogues: ERISA blackout notice for freezes over 3 business days; ONC EHI self-service export in published format"}
+{"ref": "R-CAD-012-F08", "outline_id": "DAF-03.07.03.02", "relation": "qualifies", "note": "AEF's move to Ren is the one national-sponsor platform change found: 'almost no' rather than 'none'"}
+{"ref": "R-CAD-012-F08", "outline_id": "DAF-04.08.01.02", "relation": "supports", "note": "AEF: 33 months imported, two years shown in portal, older records on staff request"}
+{"ref": "R-CAD-012-F09", "outline_id": "DAF-06.03.03.02", "relation": "supports", "note": "Root causes of failed migrations: governance, schedule pressure and weak testing; 'poor architecture' evidence is mostly vendor claims"}
+{"ref": "R-CAD-012-F10", "outline_id": "DAF-10.04.03.01", "relation": "qualifies", "note": "A guarantee can cover only steps the receiving platform controls; the earlier 'Switching Guarantee' framing was withdrawn"}
+{"ref": "R-CAD-013-F02", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "For mid-size sponsors the constraint on time-to-live is governance and contracts (board, ODFI, rail partner, auditor), not software setup"}
+{"ref": "R-CAD-015-F01", "outline_id": "DAF-04.08.01.02", "relation": "supports", "note": "independent fact: Foundant documentation migrates balances as of a date without transaction history; imported history is flagged non-posting"}
+{"ref": "R-CAD-015-F02", "outline_id": "DAF-04.08.01.01", "relation": "context", "note": "independent fact: AEF published that role names differ from Ren's and warned of a two-week delay window for recurring grants"}
+{"ref": "R-CAD-016-F01", "outline_id": "DAF-06.03.01.02", "relation": "supports", "note": "independent fact: public export documentation exists per source at Foundant; no sponsor-side Ren export documentation is public"}
+{"ref": "R-CAD-017-F01", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "independent fact: AU-C 510 bars relying only on predecessor working papers for opening balances, so a platform change adds audit work"}
+{"ref": "R-CAD-017-F02", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "A new servicer has no SOC 1 Type II covering its first sponsor's first audited period; auditor likely does more substantive testing"}
+{"ref": "R-CAD-017-F02", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Assurance history is a fixed entry obligation that cannot be accelerated"}
+{"ref": "R-CAD-019-F01", "outline_id": "DAF-06.02.01.01", "relation": "supports", "note": "independent fact: Schwab states files and APIs exist behind agreements; Fidelity and Pershing feed specifications are not publicly documented"}
+{"ref": "R-CAD-019-F02", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "independent fact: FDX offered no certification programme; ACH file certification is ODFI-specific"}
+{"ref": "R-CAD-019-F03", "outline_id": "DAF-11.04.01.01", "relation": "supports", "note": "Venture platform components are requirements-only or pilots; stack under a non-commercial licence (internal inspection)"}
+{"ref": "R-CAD-020-F01", "outline_id": "DAF-04.01.01.01", "relation": "context", "note": "Account-opening time by sponsors' own claims: Fidelity about 5 minutes, DAFgiving360 as little as 15; no measured abandonment data"}
+{"ref": "R-CAD-021-F01", "outline_id": "DAF-07.04.01.01", "relation": "qualifies", "note": "Observed staffed band is 13-19 bps (MS GIFT 18.5 bps, about $737 per account), below the outline's 15-40 bps range"}
+{"ref": "R-CAD-021-F01", "outline_id": "DAF-07.04.02.01", "relation": "supports", "note": "Software for self-staffed sponsors at 3-9 bps, about $34-326 per account (NCF 4.67 bps, $81 per account)"}
+{"ref": "R-CAD-021-F01", "outline_id": "DAF-07.04.01.02", "relation": "context", "note": "Per-account figures are derived from top-contractor lines, which show payments, not contracted scope"}
+{"ref": "R-CAD-021-F02", "outline_id": "DAF-03.06.03.01", "relation": "supports", "note": "RCF pays Ren 98% of fundholder administrative-fee revenue ($19.2M in 2024); related-party, not arm's length"}
+{"ref": "R-CAD-021-F02", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "A replacement servicer competes with the sponsor's retained margin, not donor list fees"}
+{"ref": "R-CAD-021-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Registry run cost: $75k (rev 1) became $316k (range $107k-673k); later re-based to $90-170k marginal"}
+{"ref": "R-CAD-021-F04", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Modelled e-payment saving to servicer fell to about zero once partner coverage was corrected to 8%"}
+{"ref": "R-CAD-021-F04", "outline_id": "DAF-07.05.03.02", "relation": "context", "note": "Modelled rail savings accrue to the sponsor, not the servicer"}
+{"ref": "R-CAD-021-F05", "outline_id": "DAF-11.04.01.02", "relation": "supports", "note": "20 bps is a price increase against the 18.5 bps incumbent comparator; first sponsor nets about $63k against $3.04M fixed cost"}
+{"ref": "R-CAD-021-F06", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "Modelled: books with average balances under about $20k cannot be served at 10-30 bps; a 1k-account sponsor needs about $220k minimum fee"}
+{"ref": "R-CAD-021-F06", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Small and low-balance programmes are unserviceable on asset-based fees in the model"}
+{"ref": "R-CAD-021-F07", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Buyer's own switching cost modelled at $170k (1k accounts) to $846k (1M); one observed incumbent tail payment of $417,742"}
+{"ref": "R-CAD-021-F09", "outline_id": "DAF-05.06.01.02", "relation": "context", "note": "Rail unit costs: ACH $0.26-0.50, cheque issuance $2.01-4.00 (AFP 2022, B2B payers), stamp $0.82"}
+{"ref": "R-CAD-021-F10", "outline_id": "DAF-07.05.01.01", "relation": "context", "note": "Grants per account per year: 5.6 (MS GIFT), 7.0 (median of ten sponsors), 12.3 (Fidelity); NPT FY2025 7.76"}
+{"ref": "R-CAD-021-F12", "outline_id": "DAF-04.08.02.01", "relation": "context", "note": "Package withdrew its own termination-fee recommendation as reproducing the exit barrier it criticises"}
+{"ref": "R-CAD-023-F01", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Three AI refutation reviewers: 56 challenges, 23 upheld, 27 partly; 39 of 40 spot-checked facts reproduced (sample only)"}
+{"ref": "R-CAD-023-F02", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Unrefuted hypothesis: no public evidence of a sponsor choosing or leaving a vendor over charity network or onboarding"}
+{"ref": "R-CAD-023-F02", "outline_id": "DAF-10.04.02.02", "relation": "context", "note": "No win/loss evidence either way"}
+{"ref": "R-CAD-023-F03", "outline_id": "DAF-07.04.01.03", "relation": "supports", "note": "MS GIFT FY2024 Form 990: $14,930,249 to RenPSG on 21,800 DAFs and $9.11B of assets"}
+{"ref": "R-CAD-023-F03", "outline_id": "DAF-07.02.02.02", "relation": "contradicts", "note": "At MS GIFT the administrator payment ($14.93M) exceeds the adviser payment to Morgan Stanley ($4.24M)"}
+{"ref": "R-CAD-023-F03", "outline_id": "DAF-09.02.01.02", "relation": "supports", "note": "Morgan Stanley received $4,237,948 as investment adviser to its GIFT programme"}
+{"ref": "R-CAD-023-F04", "outline_id": "DAF-03.07.03.02", "relation": "supports", "note": "1 of 26 national, faith or affinity sponsors left iPhi in 2023-26; none went to a new entrant"}
+{"ref": "R-CAD-023-F05", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "NPact: direct login only, paid export, deletion after 10 business days; Foundant returns data 'as stored'"}
+{"ref": "R-CAD-023-F05", "outline_id": "DAF-08.04.02.01", "relation": "qualifies", "note": "In both vendor templates data ownership rests with the customer; what is missing is a practical export right"}
+{"ref": "R-CAD-023-F06", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Review raised registry cost, cut e-payment savings to about zero, and showed bundled onboarding never pays back for a first sponsor at 15 bps"}
+{"ref": "R-CAD-023-F07", "outline_id": "DAF-11.04.01.02", "relation": "supports", "note": "20 bps is parity or above staffed outsourcing (18.5 bps MS GIFT; 13-14 bps Stifel) and 2-6 times software lines"}
+{"ref": "R-CAD-023-F07", "outline_id": "DAF-07.04.01.01", "relation": "qualifies", "note": "Stifel programme observed at 13-14 bps, below a 15 bps floor"}
+{"ref": "R-CAD-023-F08", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "BMF identity counts de-duplicated (5,060 rows); revoked-but-listed figures reconciled; vendor counts reclassed as claims; 88-day lag an artefact"}
+{"ref": "R-CAD-023-F09", "outline_id": "DAF-10.04.03.01", "relation": "qualifies", "note": "A bank-style switching guarantee does not transfer: donor-level transfers are discretionary grants with no enforceable right"}
+{"ref": "R-CAD-023-F10", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Proposed charity-network differentiators were parity: Chariot, Ren and CAF America already reuse verification"}
+{"ref": "R-CAD-023-F11", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "First sponsor's auditor has no overlapping SOC 1 Type II from a new servicer; more substantive testing, unquantified"}
+{"ref": "R-CAD-024-F03", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Barriers remaining after technical parity: distribution, sponsor-of-record structure, incumbent relationships, accumulated payee enrolments"}
+{"ref": "R-CAD-025-F01", "outline_id": "DAF-03.07.04.01", "relation": "qualifies", "note": "No win/loss evidence for national, faith or adviser-distributed sponsors; the binding barrier cannot be identified"}
+{"ref": "R-CAD-025-F01", "outline_id": "DAF-10.04.02.02", "relation": "supports", "note": "Package cannot say whether distribution, price, technology or migration cost binds"}
+{"ref": "R-CAD-025-F02", "outline_id": "DAF-05.04.01.03", "relation": "context", "note": "Chariot claimed accounts, Ren verified payees and current PayPal counts are not public"}
+{"ref": "R-CAD-025-F03", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Renewal-failure, false-positive, diversion, uncashed-cheque, enrolment-conversion and migration-exception rates are all unmeasured"}
+{"ref": "R-CAD-025-F03", "outline_id": "DAF-04.05.03.03", "relation": "qualifies", "note": "No DAF-specific uncashed-cheque rate is available in this package"}
+{"ref": "R-CAD-026", "outline_id": "DAF-AP.02.01.01", "relation": "context", "note": "Source register for the charity-network package, including sources unread or read through mirrors"}
+{"ref": "R-CDP-001-F07", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "This package's licensing route: about $6.5M P50 to a self-sustaining niche, 37% chance of no payback in ten years"}
+{"ref": "R-CDP-002-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Seven contradictions between packages listed: registry cost, minimum capital, break-even lower bound ($1.0-1.5B vs $1.9-2.3B)"}
+{"ref": "R-CDP-002-F01", "outline_id": "DAF-11.03.01.02", "relation": "supports", "note": "Earlier packages disagree on capital and entry form; conflicts listed, not all resolved"}
+{"ref": "R-CDP-002-F04", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Four research agents, one F# model, ten adversarial reviewers: all one model family, no interviews"}
+{"ref": "R-CDP-003-F01", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "Status and screening layer buildable from free data; full determination (governmental units, supporting-organisation control, expenditure responsibility) is not"}
+{"ref": "R-CDP-003-F02", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "Three structural holes: churches and subordinates (0 of 237,380 in Pub 78), state registration, identity binding without EIN"}
+{"ref": "R-CDP-003-F02", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "About 40 states plus DC require registration with no national dataset; multistate Single Portal paused"}
+{"ref": "R-CDP-003-F03", "outline_id": "DAF-05.05.03.01", "relation": "context", "note": "trade.gov Consolidated Screening List merges 11 US lists (26,339 rows, daily); OFAC-only screening omits free lists"}
+{"ref": "R-CDP-003-F04", "outline_id": "DAF-AP.02.01.01", "relation": "context", "note": "IRS publishes current snapshots only; 990 bulk page had a roughly month-long outage in November 2025 (secondary)"}
+{"ref": "R-CDP-003-F05", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "For religious and subordinate bodies only proprietary lists exist; Catholic group letter says IRS does not verify inclusion"}
+{"ref": "R-CDP-003-F06", "outline_id": "DAF-08.03.02.02", "relation": "context", "note": "Georgia reportedly fined an unregistered DAF $100,000 (secondary source, unverified)"}
+{"ref": "R-CDP-003-F07", "outline_id": "DAF-05.02.01.02", "relation": "context", "note": "Federal Audit Clearinghouse joins EIN to UEI with going-concern and material-weakness flags"}
+{"ref": "R-CDP-003-F08", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Standalone charity intelligence unlikely to be a business: Candid Charity Check from $2,750 a year, Pactman free tier"}
+{"ref": "R-CDP-004-F01", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "Federal sources are US government works free to redistribute and automate; state registries carry state-specific terms"}
+{"ref": "R-CDP-004-F02", "outline_id": "DAF-05.02.02.01", "relation": "qualifies", "note": "Aggregators cannot be embedded without licence: ProPublica CC BY-NC-ND, OpenSanctions CC BY-NC, GivingTuesday share-alike"}
+{"ref": "R-CDP-004-F04", "outline_id": "DAF-05.02.02.02", "relation": "context", "note": "Free data suffices for the status layer only; curated content is licence-restricted optional enrichment"}
+{"ref": "R-CDP-005-F01", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "No IRS rule requires 180-day re-review; reliance under Rev. Proc. 2018-32 turns on status at each grant (research reading)"}
+{"ref": "R-CDP-005-F01", "outline_id": "DAF-10.08.01.01", "relation": "context", "note": "180-day cycle is a sponsor or platform policy; removing it saves a self-imposed cost"}
+{"ref": "R-CDP-005-F04", "outline_id": "DAF-06.06.03.01", "relation": "context", "note": "Design rule: AI output is advisory and cannot drive an eligibility outcome"}
+{"ref": "R-CDP-005-F05", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Sanctions match results should stay sponsor-scoped; sharing derived flags creates defamation and privacy exposure"}
+{"ref": "R-CDP-006-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "$316k registry estimate reconstructs from ten components; 39% is one unsupported FTE ($122k)"}
+{"ref": "R-CDP-006-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Workload-sized registry cost: about $90k (5k charities) to $160-170k (20k); use the range, not $75k or $316k"}
+{"ref": "R-CDP-006-F03", "outline_id": "DAF-04.04.04.02", "relation": "supports", "note": "Modelled shared-evidence cost falls to $18-42k per sponsor at ten sponsors; depends on untested overlap exponent"}
+{"ref": "R-CDP-006-F04", "outline_id": "DAF-07.05.03.01", "relation": "qualifies", "note": "Automated evidence collection cuts hours about 30% but raises total cost at this volume"}
+{"ref": "R-CDP-006-F05", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Modelled: full 180-day re-review costs about three times change-driven monitoring at 20k charities ($483k vs $162k)"}
+{"ref": "R-CDP-006-F05", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Cost case for change-driven verification, model output only"}
+{"ref": "R-CDP-006-F06", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Registry costs cents to a few dollars per grant; not a meaningful barrier"}
+{"ref": "R-CDP-006-F06", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Eligibility data is a commodity at realistic scale"}
+{"ref": "R-CDP-007-F01", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "Displacement confined to integration-driven re-platforming and vendor-forced windows; observed winner is Foundant"}
+{"ref": "R-CDP-007-F02", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "At national and adviser-distributed sponsors no observed switch was driven by a technical weakness"}
+{"ref": "R-CDP-007-F03", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Six reasons institutions stay: revenue alignment, legal structure, buyer-borne cost, risk asymmetry, contract mechanics, incumbent investment"}
+{"ref": "R-CDP-007-F03", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Legal structure: assets sit in a vendor-affiliated charity and leave only grant by grant"}
+{"ref": "R-CDP-007-F04", "outline_id": "DAF-04.08.02.02", "relation": "supports", "note": "Truncated history is a default, not a limit: GWCF 7 years, Arizona 26 when contracted"}
+{"ref": "R-CDP-007-F04", "outline_id": "DAF-10.08.01.01", "relation": "context", "note": "Migration freezes, re-registration and default history truncation are practice, not necessity"}
+{"ref": "R-CDP-007-F05", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "NPact template: 3-year term, 90-day notice, paid export; Foundant template allows 30-day termination for convenience"}
+{"ref": "R-CDP-007-F06", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Foundant reports 700+ CommunitySuite foundations (vendor claim)"}
+{"ref": "R-CDP-007-F08", "outline_id": "DAF-06.04.01.01", "relation": "supports", "note": "Ren stated SOC Type II in 2025 and Type 1 in 2026; discrepancy unexplained, scope unknown"}
+{"ref": "R-CDP-007-F08", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Ren SOC discrepancy downgraded from weakness to unknown"}
+{"ref": "R-CDP-007-F09", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "An entrant lacks SOC 2 Type 2 history"}
+{"ref": "R-CDP-008-F01", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "6 of 57 iPhi sponsors left in 2023-26: 5 of 28 community foundations"}
+{"ref": "R-CDP-008-F01", "outline_id": "DAF-03.07.03.02", "relation": "supports", "note": "1 of 26 national or faith sponsors left iPhi (to Give Interactive)"}
+{"ref": "R-CDP-008-F02", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "About 20 community-foundation re-platforming events found; Foundant the most common destination"}
+{"ref": "R-CDP-008-F03", "outline_id": "DAF-03.08.01.01", "relation": "supports", "note": "SEI kept its Ren-run fund and added TIFIN; Commonwealth stayed on Ren through the LPL conversion"}
+{"ref": "R-CDP-008-F04", "outline_id": "DAF-03.07.03.03", "relation": "supports", "note": "24 of 44 switch records state no reason; three cite integration; price, exit terms and history loss never cited"}
+{"ref": "R-CDP-008-F05", "outline_id": "DAF-03.07.04.03", "relation": "supports", "note": "Those with documented pain (donors, charities, operations) do not control the purchase; controllers are paid by the incumbent arrangement"}
+{"ref": "R-CDP-008-F05", "outline_id": "DAF-09.06.01.01", "relation": "supports", "note": "Purchase sits with sponsor executive and board or the wealth firm"}
+{"ref": "R-CDP-008-F06", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Hypothesis from AI persona reasoning, not interviews: staff proficiency, audit uplift, board cycles, vendor-viability doubt"}
+{"ref": "R-CDP-008-F07", "outline_id": "DAF-06.03.03.02", "relation": "supports", "note": "Core banking uses exit pricing as lock-in (Jack Henry $33.9M deconversion revenue FY2025); no DAF evidence symmetric terms win deals"}
+{"ref": "R-CDP-008-F08", "outline_id": "DAF-06.01.01.01", "relation": "supports", "note": "Vanguard Charitable runs on Salesforce plus Give Interactive; capitalised sponsors build or buy"}
+{"ref": "R-CDP-008-F08", "outline_id": "DAF-08.05.02.01", "relation": "supports", "note": "Signatry owns Give Interactive"}
+{"ref": "R-CDP-009-F01", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "Routine switching also needs receiving-side reusable adapters for named source systems; cleansing and policy stay customer-specific"}
+{"ref": "R-CDP-009-F05", "outline_id": "DAF-06.03.01.02", "relation": "supports", "note": "Self-service reports rarely carry transaction IDs or reversal chains; full history needs a contracted export. No real export examined"}
+{"ref": "R-CDP-009-F06", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "No evidence a migration assessment wins customers; free migration is table stakes in nonprofit CRM"}
+{"ref": "R-CDP-009-F08", "outline_id": "DAF-06.03.03.02", "relation": "qualifies", "note": "Data cleansing, policy decisions and history gaps remain unavoidable: migration can be predictable but not free"}
+{"ref": "R-CDP-010-F01", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Modelled human time 183 minutes per account-year conventional against 53 AI-native (rev 1 said 26)"}
+{"ref": "R-CDP-010-F01", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Minutes are assumptions; no time study"}
+{"ref": "R-CDP-010-F02", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "Modelled: grant approval (24%) and charity vetting (22%) are 46% of conventional event cost; top five events 73%"}
+{"ref": "R-CDP-010-F03", "outline_id": "DAF-07.05.03.02", "relation": "supports", "note": "Residual cost after redesign is judgement in grant approval plus rail and securities-transfer cost"}
+{"ref": "R-CDP-010-F04", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Failure costs are assumptions: ineligible payment about $1,423, successful fraud about $23,700, clean check $0.76"}
+{"ref": "R-CDP-010-F05", "outline_id": "DAF-07.05.03.02", "relation": "context", "note": "Expected failure cost is about 19% of AI-native event cost against 9% conventionally: prevention matters more as routine work falls"}
+{"ref": "R-CDP-010-F06", "outline_id": "DAF-07.05.03.02", "relation": "supports", "note": "External costs unaffected by automation: identity check $3, securities transfer about $10, appraisal $350, rails $14.92 per account"}
+{"ref": "R-CDP-010-F07", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Hypothesised input-design effects: structured intents -60% attribution touches, change-driven vetting -50%; needs partner cooperation"}
+{"ref": "R-CDP-010-F08", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Model separates touch frequency from minutes per touch; AI factor 0.85 from field evidence; labour rates divided by 0.75 utilisation"}
+{"ref": "R-CDP-011-F01", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Variable cost per account-year: $397 conventional, $217 workflow, $158 exception-driven, $147 AI-native; fixed cost $1.18M to $2.50M"}
+{"ref": "R-CDP-011-F02", "outline_id": "DAF-07.05.02.02", "relation": "supports", "note": "Break-even at 20 bps about $1.92B (P50 $2.48B, P90 $4.25B) AI-native; $3.86B conventional; $250k average balance assumed"}
+{"ref": "R-CDP-011-F02", "outline_id": "DAF-11.04.02.01", "relation": "qualifies", "note": "This model gives $1.92B operating, not $1.85bn; check which model governs"}
+{"ref": "R-CDP-011-F03", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "Gap to an automated incumbent is $11-71 per account-year; exception-driven without AI breaks even lower ($1.84B)"}
+{"ref": "R-CDP-011-F04", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Of about $194 saving per account-year: workflow $124, exception design $39, prevention $20, AI $11 (about 6%)"}
+{"ref": "R-CDP-011-F04", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "About 94% of modelled saving is deterministic workflow, exception design and prevention; touch rates are targets"}
+{"ref": "R-CDP-011-F05", "outline_id": "DAF-07.05.02.02", "relation": "qualifies", "note": "Below 15 bps conventional modes never or barely break even; at 10 bps AI-native needs $6.6B"}
+{"ref": "R-CDP-011-F06", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "At a $100k average balance AI-native needs $5.1B at 20 bps; industry mean balance about $141k"}
+{"ref": "R-CDP-011-F07", "outline_id": "DAF-06.05.02.01", "relation": "supports", "note": "Field evidence: about 14% faster in customer support, about 3% of hours in administrative data; model uses 0.85"}
+{"ref": "R-CDP-011-F07", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "AI oversight costs $0.1-0.2M a year; AI pays for itself only above about 26k accounts"}
+{"ref": "R-CDP-011-F08", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Technology-only licensing is least assumption-sensitive (about 36k accounts at $81) but total system cost is higher ($197 vs $167)"}
+{"ref": "R-CDP-011-F09", "outline_id": "DAF-06.06.03.01", "relation": "supports", "note": "Sponsor-reserved decisions, named compliance owner, multi-person release and independent reconciliation unchanged in every mode"}
+{"ref": "R-CDP-011-F09", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Human accountability roles are indivisible in all modelled modes"}
+{"ref": "R-CDP-012-F01", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Four lines of evidence: revenue entangled with distributors, providers added not replaced, channels tied up, switchers choose broader suites"}
+{"ref": "R-CDP-012-F01", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Distribution, not technology, is the primary barrier (hypothesis, medium confidence)"}
+{"ref": "R-CDP-012-F02", "outline_id": "DAF-09.02.01.01", "relation": "supports", "note": "TIFIN pays advisers 0-100 bps; Commonwealth up-to-5-bps figure is a search snippet only"}
+{"ref": "R-CDP-012-F02", "outline_id": "DAF-03.08.01.02", "relation": "supports", "note": "Morgan Stanley earned $4.24M as adviser to GIFT; RCF passes about 98% of administration fees to Ren"}
+{"ref": "R-CDP-012-F03", "outline_id": "DAF-03.08.01.01", "relation": "context", "note": "Channels tied to providers 2025-26: TIFIN-SEI, TIAA-Charityvest/Foundation Source, Altruist-Endaoment, Orion and Envestnet-GiftingNetwork"}
+{"ref": "R-CDP-012-F03", "outline_id": "DAF-12.01.02.01", "relation": "supports", "note": "Adviser channels were being tied to specific providers in 2025-26"}
+{"ref": "R-CDP-012-F04", "outline_id": "DAF-11.02.02.01", "relation": "qualifies", "note": "Small DAF technology firms in bank and credit-union channels were acquired (Amicus, Pinkaloo), not licensed"}
+{"ref": "R-CDP-012-F05", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Foundant serves 361 of 803 mapped community foundations with DAFs; mapping partly inferred from DNS"}
+{"ref": "R-CDP-012-F06", "outline_id": "DAF-09.06.02.02", "relation": "context", "note": "No member-facing credit-union DAF found; no demonstrated member demand (absence of evidence)"}
+{"ref": "R-CDP-012-F07", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Estimated sales cycles 9-24 months; banks demand SOC 2 Type 2 history an entrant lacks for 12-24 months"}
+{"ref": "R-CDP-012-F07", "outline_id": "DAF-06.01.03.01", "relation": "context", "note": "No segment has a published customer-acquisition cost"}
+{"ref": "R-CDP-013-F01", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "164 sponsors hold $100M or more (38 national, 102 community, 24 religious): more than 'a few dozen' on an asset test"}
+{"ref": "R-CDP-013-F01", "outline_id": "DAF-02.03.02.02", "relation": "context", "note": "Segment counts FY2024: 82 national, 804 community foundations ($63.8bn), 184 religious ($18.8bn)"}
+{"ref": "R-CDP-013-F02", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "All observed motion is switching to existing vendors with integrated products, not unmet demand"}
+{"ref": "R-CDP-013-F03", "outline_id": "DAF-09.02.02.01", "relation": "context", "note": "Six branded adviser DAF options launched 2024-26; custodian DAFs are free to the adviser"}
+{"ref": "R-CDP-013-F04", "outline_id": "DAF-03.07.01.01", "relation": "context", "note": "About 35 sponsors a year enter the data, about 6.5 newly formed, mostly under $1M"}
+{"ref": "R-CDP-013-F05", "outline_id": "DAF-07.01.02.01", "relation": "supports", "note": "A Regions-branded RCF programme costs donors about 1.10% all-in at $1M"}
+{"ref": "R-CDP-013-F06", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Any first customer exceeds 25% of an entrant's revenue for years"}
+{"ref": "R-CDP-014-F01", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "None of fourteen candidate assets is a network effect: customer data cannot be pooled, public data is open to all"}
+{"ref": "R-CDP-014-F02", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Historical IRS archive is public: NCCS monthly BMF from June 2023, harmonised vintages to 1989"}
+{"ref": "R-CDP-014-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Reverses revision 1's claim that the temporal archive is unbuyable"}
+{"ref": "R-CDP-014-F03", "outline_id": "DAF-11.02.01.01", "relation": "context", "note": "Learning and scale economies are modest, replicable in 6-24 months and led by incumbents"}
+{"ref": "R-CDP-014-F04", "outline_id": "DAF-11.02.01.01", "relation": "qualifies", "note": "Verified charity destinations are an incumbent advantage replicable only over 24-60 months: rails are not wholly a commodity"}
+{"ref": "R-CDP-014-F05", "outline_id": "DAF-10.04.03.01", "relation": "context", "note": "Published migration and exit commitments are clauses an incumbent can match in 0-3 months"}
+{"ref": "R-CDP-014-F06", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Shared registries propagate a wrong fact to every sponsor, concentrate fraud payoff and enter audit scope"}
+{"ref": "R-CDP-014-F07", "outline_id": "DAF-11.01.02.02", "relation": "supports", "note": "Only an adopted standard would create a network effect; incumbents have no reason to adopt one"}
+{"ref": "R-CDP-014-F07", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Canonical migration package and open eligibility-evidence schema named as the only network-effect candidates"}
+{"ref": "R-CDP-014-F07", "outline_id": "DAF-10.04.03.01", "relation": "supports", "note": "No regulator, industry body or sponsor coalition is driving a standard"}
+{"ref": "R-CDP-015-F01", "outline_id": "DAF-02.01.01.02", "relation": "supports", "note": "Must stay with sponsor: legal control, grant approval, eligibility determination, taxable-expenditure policy, statements; counsel to confirm"}
+{"ref": "R-CDP-015-F01", "outline_id": "DAF-06.06.03.01", "relation": "supports", "note": "Evidence gathering, monitoring and rule execution can be delegated; reserved decisions cannot"}
+{"ref": "R-CDP-015-F02", "outline_id": "DAF-05.07.03.01", "relation": "supports", "note": "Software creating ACH or positive-pay files is almost certainly a Nacha third-party sender or service provider (pending counsel)"}
+{"ref": "R-CDP-015-F02", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Licensing software does not avoid Nacha audit and fraud-monitoring duties or a likely SOC 1 Type II expectation"}
+{"ref": "R-CDP-015-F03", "outline_id": "DAF-08.02.02.02", "relation": "context", "note": "Payment-facilitating vendor has direct OFAC obligations; record retention now 10 years (31 CFR 501.601)"}
+{"ref": "R-CDP-015-F04", "outline_id": "DAF-08.01.02.02", "relation": "supports", "note": "Proposed regulations (88 FR 77922) would treat some personal investment advisers as donor-advisors"}
+{"ref": "R-CDP-015-F05", "outline_id": "DAF-08.03.02.02", "relation": "context", "note": "Hypothesis: a compensated administrator holding money may be a commercial fundraiser under state definitions"}
+{"ref": "R-CDP-015-F06", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Full-service administration is the most capital-intensive entry unit ($4.5M founder-led to about $10.3M at market pay)"}
+{"ref": "R-CDP-016-F01", "outline_id": "DAF-07.05.02.02", "relation": "supports", "note": "Break-even by fee: never at 5 bps; $6.6B at 10; $3.0B at 15; $1.92B at 20; $1.42B at 25; $1.13B at 30"}
+{"ref": "R-CDP-016-F02", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "20 bps break-even rose from $1.46B (rev 1) to $1.92B operating, $2.33B loaded, $2.48B P50; $1.0-1.5B lower bounds superseded"}
+{"ref": "R-CDP-016-F02", "outline_id": "DAF-11.04.02.01", "relation": "qualifies", "note": "Governing figures in this package are $1.92B / $2.33B / $2.48B, not $1.85bn"}
+{"ref": "R-CDP-016-F03", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "No non-custodial service becomes self-funding within ten years in more than 9% of draws"}
+{"ref": "R-CDP-016-F04", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Channel-partner licensing needs about $5.7M base with 37% no payback: far above 'low hundreds of thousands'"}
+{"ref": "R-CDP-016-F05", "outline_id": "DAF-11.04.02.02", "relation": "context", "note": "Cheapest route reaches about $2.6M annual revenue at month 60; likely exit is acquisition by an incumbent"}
+{"ref": "R-CDP-016-F06", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "Bps-priced administration fails near the industry mean balance of about $141k and at fees of 10 bps or less"}
+{"ref": "R-CDP-017-F03", "outline_id": "DAF-11.04.02.02", "relation": "context", "note": "Recommended route: license as a DAF module inside a partner's offering, with kill rules at months 6 and 24"}
+{"ref": "R-CDP-018-F02", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "Proposal to instrument every operational event so modelled rates are replaced by measured ones"}
+{"ref": "R-CDP-019-F02", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Post-merge correction: a cited decision record was superseded and a kill criterion has no gating successor"}
+{"ref": "R-CDP-020-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Event-level costing: frequency x touch probability x minutes x rate plus failure lifecycle, separating design from AI effects"}
+{"ref": "R-CDP-021-F01", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Ten AI perspective reviewers raised 110 challenges; 23 changed the model, 70 changed text; same model family"}
+{"ref": "R-CDP-021-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Break-even $1.46B to $1.92B; human minutes 26 to 53; AI share 10% to 6%"}
+{"ref": "R-CDP-021-F02", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "Exception-driven administration without AI breaks even slightly below AI-native at entry scale"}
+{"ref": "R-CDP-021-F03", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Errors corrected: AI factor applied backwards, lab 0.6 replaced by 0.85, prevention double-counted, capital ignored churn"}
+{"ref": "R-CDP-021-F03", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Record of model corrections after adversarial review"}
+{"ref": "R-CDP-021-F04", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Reversed: archive is parity; 180-day cycle is policy; free data covers status only; licensor regulatory exposure moderate; Ren CF losses normal churn"}
+{"ref": "R-CDP-021-F05", "outline_id": "DAF-11.04.03.02", "relation": "supports", "note": "Surviving conclusions passed same-family review only: weak confirmation"}
+{"ref": "R-CDP-021-F06", "outline_id": "DAF-07.05.03.03", "relation": "qualifies", "note": "AI-native case was compared against a manual strawman; incumbents' true operating mode is unknown"}
+{"ref": "R-CDP-021-F06", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Reviewer finding: comparison baseline was a manual strawman"}
+{"ref": "R-CDP-022-F01", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Measured exception rates and handling minutes do not exist"}
+{"ref": "R-CDP-022-F01", "outline_id": "DAF-06.01.03.01", "relation": "supports", "note": "No published customer-acquisition cost or sales cycle in any segment; list prices only"}
+{"ref": "R-CDP-022-F02", "outline_id": "DAF-10.05.03.01", "relation": "supports", "note": "Auditor acceptance of change-driven re-vetting is untested"}
+{"ref": "R-CDP-022-F02", "outline_id": "DAF-10.04.02.02", "relation": "supports", "note": "Satisfied stayers were not sampled; no real incumbent export obtained"}
+{"ref": "R-CDP-022-F03", "outline_id": "DAF-03.05.02.03", "relation": "context", "note": "Ren's scale, partner counts and SOC scope unverified; UBS programme's sponsor unreconciled"}
+{"ref": "R-CDP-022-F03", "outline_id": "DAF-AP.01.01.01", "relation": "qualifies", "note": "Several sources read only through secondary copies (ProPublica licence, Alkami 10-K, OpenSanctions price)"}
+{"ref": "R-CDP-022-F04", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Model limits: simple common-quantile correlation, fixed costs assumed, acquisition rates without market evidence"}
+{"ref": "R-CDP-022-F04", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "The same model family produced, reviewed and integrated the research"}
+{"ref": "R-CDP-023-F01", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "Nine validation tests specified ($150-480k), led by win/loss interviews; none had been run"}
+{"ref": "R-CDP-023-F02", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "Stated invalidation conditions include distribution-only switching and buyers refusing more than about $60 per account"}
+{"ref": "R-CDP-025-F01", "outline_id": "DAF-10.08.02.01", "relation": "supports", "note": "Inherent costs: sponsor-reserved decisions, OFAC, 4966/4967 controls, acknowledgments, reconciliation, audit, Nacha monitoring, approval judgement, rails"}
+{"ref": "R-CDP-025-F01", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Package's list of irreducible obligations"}
+{"ref": "R-CDP-025-F02", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Artefacts of convention: periodic re-vetting, staffing-ratio stewardship, charity portals, free-text attribution, paper, re-keying, freezes, lost history"}
+{"ref": "R-CDP-025-F04", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Neutralisable: status data, vetting cost, onboarding risk; not distribution economics, vendor-viability objections or repetition"}
+{"ref": "R-CDP-025-F06", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "No defensible advantage for the entrant and nothing durably better than the largest administrator on present evidence"}
+{"ref": "R-CDP-025-F06", "outline_id": "DAF-11.04.02.01", "relation": "supports", "note": "Conclusion that AI should not be treated as the economic engine"}
+{"ref": "R-CDP-025-F07", "outline_id": "DAF-11.02.01.01", "relation": "context", "note": "Greatest stated threats: distribution and buyer risk aversion, then incumbents copying a migration-and-transparency wedge"}
+{"ref": "R-CDP-026", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Owner approval record; owner kept a 180-day ceiling although the research recommended dropping the cycle"}
+{"ref": "R-CDP-029-F01", "outline_id": "DAF-05.05.03.01", "relation": "context", "note": "OFSI Consolidated List closed 2026-01-28; FCDO UK Sanctions List is sole UK source; legacy Group ID keys miss new designations"}
+{"ref": "R-CDP-029-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Earlier advice to add the OFSI list is obsolete"}
+{"ref": "R-CDP-029-F03", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "USCCB group-ruling letter (2025-09-30): IRS does not verify subordinate inclusion; verification via a commercial directory"}
+{"ref": "R-CDP-029-F04", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "About 40 states plus DC require registration; Single Portal paused"}
+{"ref": "R-CDP-029-F05", "outline_id": "DAF-AP.02.01.01", "relation": "context", "note": "Aspen Institute letter (Nov 2025) reports a roughly one-month outage of the IRS 990 downloads page"}
+{"ref": "R-CDP-029-F06", "outline_id": "DAF-05.02.04.02", "relation": "supports", "note": "State corporate registries and USAspending carry no EIN; Wikidata has 17,428 EIN items, 369 with EIN and LEI"}
+{"ref": "R-CDP-029-F07", "outline_id": "DAF-05.02.02.01", "relation": "qualifies", "note": "ProPublica CC BY-NC-ND, GivingTuesday ODbL, OpenSanctions paid for any for-profit use"}
+{"ref": "R-CDP-030-F01", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "Ren's own materials claim over $175B and 'roughly half', or over $200B and over 60%"}
+{"ref": "R-CDP-030-F01", "outline_id": "DAF-03.05.02.01", "relation": "context", "note": "Source of the 60%-or-more claim side; Great Hill growth investment 2025-10-28 with Bain remaining"}
+{"ref": "R-CDP-030-F02", "outline_id": "DAF-03.06.01.02", "relation": "context", "note": "Foundation Source reported as GTCR-backed from secondary listings; acquired Vennfi, Giving Place, Pacific Foundation Services; claims $55B administered"}
+{"ref": "R-CDP-030-F03", "outline_id": "DAF-03.08.01.01", "relation": "supports", "note": "SEI kept its RCF/Ren fund while launching a TIFIN-powered fund (Oct 2026) and investing in TIFIN: dual-sourcing"}
+{"ref": "R-CDP-030-F04", "outline_id": "DAF-04.08.01.01", "relation": "supports", "note": "Freezes: Central New York CF about 3.5 weeks, Vermont CF about 9 weeks, GWCF about 5.5, AEF 3.5; credentials reset every time"}
+{"ref": "R-CDP-030-F05", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "iPhi 15 days of access; NPact deletion after 10 business days, paid export, 3-year term; Foundant CSV 'as stored'. Templates"}
+{"ref": "R-CDP-030-F06", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "About 30 platform-level switches 2015-2026, almost all community foundations and faith or single-issue sponsors"}
+{"ref": "R-CDP-030-F06", "outline_id": "DAF-03.07.03.03", "relation": "supports", "note": "Stated reasons were integration, vendor deadlines and generic technology; price, exit terms and charity networks never cited"}
+{"ref": "R-CDP-030-F07", "outline_id": "DAF-03.07.04.01", "relation": "supports", "note": "Distributor programmes cannot be migrated: assets belong to the vendor-affiliated charity and move only by approved grants"}
+{"ref": "R-CDP-030-F07", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Sponsor-of-record control is the structural switching barrier for white-label programmes"}
+{"ref": "R-CDP-030-F08", "outline_id": "DAF-07.01.02.01", "relation": "context", "note": "RCF-sponsored UBS programme: 0.60% on first $500k, then 0.30%, 0.20%, 0.15%; $200 minimum"}
+{"ref": "R-CDP-030-F09", "outline_id": "DAF-07.04.02.01", "relation": "context", "note": "Niche prices: Givinga from $12,500 a year plus per-employee fees; Daffy for Work $3 per employee-month; Endaoment in Altruist from 50 bps"}
+{"ref": "R-CDP-030-F10", "outline_id": "DAF-06.05.01.01", "relation": "context", "note": "Chariot launched nonprofit gift processing with LLM auto-coding on 2026-01-28 (recipient side, not DAF money movement)"}
+{"ref": "R-CDP-031-F01", "outline_id": "DAF-06.03.03.02", "relation": "context", "note": "Jack Henry deconversion revenue $33.9M FY2025 against $16.6M FY2024"}
+{"ref": "R-CDP-031-F02", "outline_id": "DAF-06.03.03.01", "relation": "context", "note": "2023 interagency guidance: bank vendor contracts should allow transition 'without prohibitive expense' and timely data return"}
+{"ref": "R-CDP-031-F02", "outline_id": "DAF-06.04.02.02", "relation": "context", "note": "The 2023 final interagency third-party guidance already addresses exit and data return"}
+{"ref": "R-CDP-031-F03", "outline_id": "DAF-06.03.03.02", "relation": "context", "note": "Credit unions litigating core-vendor exit fees: Polam FCU v. Fiserv survived dismissal June 2026"}
+{"ref": "R-CDP-031-F04", "outline_id": "DAF-06.03.03.02", "relation": "context", "note": "Schwab-TD Ameritrade: 7,000 RIA firms, 3.6M accounts, $1.3T by negative consent; RIA attrition 4-5%"}
+{"ref": "R-CDP-031-F05", "outline_id": "DAF-06.03.03.01", "relation": "supports", "note": "Stripe commits to import within 10 business days of valid data and publishes what does not move; delay is the incumbent's export"}
+{"ref": "R-CDP-031-F07", "outline_id": "DAF-06.05.03.02", "relation": "context", "note": "Schema matching: LLM validator misclassified up to 38%; constraint gate raised F1 from 0.08 to 0.66"}
+{"ref": "R-CDP-031-F08", "outline_id": "DAF-11.03.02.01", "relation": "context", "note": "No vendor publishes conversion lift from migration assessments or free migrations"}
+{"ref": "R-CDP-032-F01", "outline_id": "DAF-02.03.02.02", "relation": "supports", "note": "Sponsors by type FY2024: 804 community, 82 national ($232.0bn), 184 religious, 128 university or hospital, 294 single-issue, 22 processors ($2.0bn)"}
+{"ref": "R-CDP-032-F02", "outline_id": "DAF-03.07.01.01", "relation": "context", "note": "138 sponsors entered the panel FY2021-24; only 26 newly ruled (about 6.5 a year)"}
+{"ref": "R-CDP-032-F03", "outline_id": "DAF-09.06.02.02", "relation": "context", "note": "Institution counts: 4,204 FDIC banks (1,006 with fiduciary assets), 4,214 credit unions, 16,544 SEC advisers; not DAF demand"}
+{"ref": "R-CDP-032-F04", "outline_id": "DAF-09.06.02.02", "relation": "context", "note": "Credit-union DAFs are institutional funds at league foundations (one: $10k minimum, 0.75%, $25 per grant)"}
+{"ref": "R-CDP-032-F05", "outline_id": "DAF-11.02.02.01", "relation": "context", "note": "Amicus (bank and credit-union white label) was acquired by TIFIN and repositioned to advisers"}
+{"ref": "R-CDP-032-F06", "outline_id": "DAF-03.03.01.02", "relation": "supports", "note": "DAFgiving360 integrated with Schwab Advisor Center (about 4,000 advisers; $100k minimum for adviser-managed accounts)"}
+{"ref": "R-CDP-032-F06", "outline_id": "DAF-03.08.01.01", "relation": "context", "note": "Adviser-channel offers 2025-26 across Altruist, BridgeFT, Orion, Envestnet; no Addepar integration found"}
+{"ref": "R-CDP-032-F08", "outline_id": "DAF-06.01.03.01", "relation": "supports", "note": "No published customer-acquisition cost for DAF administration or philanthropy technology sold to financial institutions"}
+{"ref": "R-CDP-032-F09", "outline_id": "DAF-09.06.02.02", "relation": "supports", "note": "Positive evidence of unmet demand found in no segment; only motion is re-platforming"}
+{"ref": "R-CDP-033-F01", "outline_id": "DAF-AP.07.02.01", "relation": "supports", "note": "Base output: 183 / 100 / 62 / 53 human minutes per account-year across four modes; inputs are assumptions"}
+{"ref": "R-CDP-033-F02", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "At $100k average balance conventional never breaks even at 5-30 bps; AI-native needs $5.11B at 20 bps"}
+{"ref": "R-CDP-033-F03", "outline_id": "DAF-10.07.03.01", "relation": "context", "note": "Modelled per-account licensing: break-even about 36,000 accounts at $81, 15,000 at $150"}
+{"ref": "R-CDP-033-F04", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "AI assistance factor moves break-even only $1.81-1.99B; fixed cost moves it $1.57-2.81B"}
+{"ref": "R-CDP-033-F05", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Only channel-partner licensing pays back in base case (month 111); 37% no payback in ten years"}
+{"ref": "R-CDP-035", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Model README for the competitive-displacement F# economics model"}
+{"ref": "R-CDP-036", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Byte-identical copy of data/model-outputs/results.md; cite the original"}
+{"ref": "R-CDP-037", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Research ledger for the competitive-displacement package"}

@@ -1,0 +1,706 @@
+[
+ {
+  "id": "EXH-001",
+  "outline_ids": [
+   "DAF-02.03.01"
+  ],
+  "title": "The nine roles and who fills them",
+  "purpose": "Show roles separately from organisations",
+  "required_data": "Role classification; examples per role",
+  "sources": [],
+  "method": "Editorial synthesis of the role framework with named examples from filings",
+  "format": "matrix diagram",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Design from the role framework document; verify each example"
+ },
+ {
+  "id": "EXH-002",
+  "outline_ids": [
+   "DAF-02.04.01",
+   "DAF-02.04.02"
+  ],
+  "title": "How a dollar moves, and where it circulates",
+  "purpose": "Show the basic path and the inter-sponsor loop",
+  "required_data": "Netted and gross flows FY2024",
+  "sources": [
+   "data/mission-2026-11-14/dafrc-market-totals-netted.csv",
+   "data/mission-2026-11-14/daf-to-daf-flows-top50.csv"
+  ],
+  "method": "Sankey of contributions, inter-sponsor transfers and net grants",
+  "format": "sankey diagram",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Confirm FY2024 netting range"
+ },
+ {
+  "id": "EXH-003",
+  "outline_ids": [
+   "DAF-02.05.02"
+  ],
+  "title": "Accounts: three counts of the same market",
+  "purpose": "Show the effect of micro-account processors",
+  "required_data": "Account counts by sponsor with processor flags",
+  "sources": [
+   "data/mission-2026-11-14/daf-reclassification-screen.csv",
+   "data/mission-2026-11-14/pass-through-sponsors-2026.csv"
+  ],
+  "method": "Waterfall from published to corrected to ex-processor counts",
+  "format": "waterfall chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-004",
+  "outline_ids": [
+   "DAF-02.05.04"
+  ],
+  "title": "Three payout rates",
+  "purpose": "Show aggregate, netted and median payout side by side",
+  "required_data": "Payout by definition FY2021-24",
+  "sources": [
+   "data/mission-2026-11-14/net-payout-summary.csv",
+   "data/mission-2026-11-14/net-payout-by-sponsor.csv"
+  ],
+  "method": "Grouped bars by year with definitions in the caption",
+  "format": "bar chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-005",
+  "outline_ids": [
+   "DAF-03.01.01",
+   "DAF-02.05.03"
+  ],
+  "title": "Market totals, published against corrected and netted",
+  "purpose": "Give the governing series",
+  "required_data": "Assets, contributions, grants FY2021-24",
+  "sources": [
+   "data/mission-2026-11-14/dafrc-market-totals-netted.csv"
+  ],
+  "method": "Table with published, corrected and netted columns",
+  "format": "table",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-006",
+  "outline_ids": [
+   "DAF-03.02.01",
+   "DAF-03.02.02"
+  ],
+  "title": "League table and concentration",
+  "purpose": "Show sponsor ranking and CR/HHI trend",
+  "required_data": "Sponsor Schedule D values FY2021-25",
+  "sources": [
+   "data/mission-2026-11-14/daf-sponsor-league-table-fy2021-2025.csv",
+   "data/mission-2026-11-14/daf-concentration-fy2021-2025.csv"
+  ],
+  "method": "Ranked table plus concentration lines for assets and grants",
+  "format": "table and line chart",
+  "readiness": "ready",
+  "additional_work": "Flag the anomalous filed FY2023 value"
+ },
+ {
+  "id": "EXH-007",
+  "outline_ids": [
+   "DAF-03.01.02"
+  ],
+  "title": "FY2025 filings: filed and pending",
+  "purpose": "Show partial FY2025 coverage honestly",
+  "required_data": "FY2025 values and filing status",
+  "sources": [
+   "data/mission-2026-11-14/daf-sponsor-league-table-fy2025-refresh.csv"
+  ],
+  "method": "Table with status column",
+  "format": "table",
+  "readiness": "needs-research",
+  "additional_work": "Refresh when remaining returns are indexed"
+ },
+ {
+  "id": "EXH-008",
+  "outline_ids": [
+   "DAF-03.04.01",
+   "DAF-03.04.02"
+  ],
+  "title": "The long tail against the top fifty",
+  "purpose": "Contrast scale, payout and fees",
+  "required_data": "Tail sponsor panel FY2021-24",
+  "sources": [
+   "data/mission-2026-11-14/daf-long-tail-sponsors-fy2021-2024.csv"
+  ],
+  "method": "Two-column comparison table and size histogram",
+  "format": "table and histogram",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-009",
+  "outline_ids": [
+   "DAF-03.05.02"
+  ],
+  "title": "Largest administrator: claimed against evidenced share",
+  "purpose": "Show the evidence tiers beneath a vendor claim",
+  "required_data": "Relationship edges by evidence tier; Schedule D assets",
+  "sources": [
+   "data/mission-2026-11-14/relationship-graph-edges-consolidated-2026-11-19.csv",
+   "data/mission-2026-11-14/form990-top-contractors.csv"
+  ],
+  "method": "Waterfall by evidence tier against the claimed share",
+  "format": "waterfall chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Retitle 'Largest administrator: claim and evidence tiers'. One denominator (FY2024 corrected assets). Four separate bars: vendor's claim; named in latest returns (9.6%); documented link (about 19.4%); hosting-only, one sponsor (12.8%). No bar labelled 'evidenced' or 'confirmed' that sums tiers. Legal review and right of reply before use."
+ },
+ {
+  "id": "EXH-010",
+  "outline_ids": [
+   "DAF-03.05.01",
+   "DAF-03.05.03"
+  ],
+  "title": "Community-foundation portals and ledgers",
+  "purpose": "Show vendor share by count and the unknown ledger",
+  "required_data": "Vendor map by EIN; ledger families",
+  "sources": [
+   "data/mission-2026-11-14/cf-vendor-map-by-ein-v2.csv",
+   "data/mission-2026-11-14/cf-ledger-families-2026.csv"
+  ],
+  "method": "Stacked bars: portal vendor by count and assets; ledger known/unknown",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-011",
+  "outline_ids": [
+   "DAF-03.07.03"
+  ],
+  "title": "Platform switches 2015-2026",
+  "purpose": "Show direction and frequency of switching",
+  "required_data": "Switch events with dates, segments, stated reasons",
+  "sources": [
+   "research/competitive-displacement/data/evidence/trackC-switches.csv",
+   "data/mission-2026-11-14/ren-iphi-tenant-census.csv"
+  ],
+  "method": "Timeline by segment with destination",
+  "format": "timeline",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Three separate columns: change of administrator, change of ledger or system of record, change of donor portal. Show counts, not percentages. Include the national sponsor that changed platform in 2024 and 2026."
+ },
+ {
+  "id": "EXH-012",
+  "outline_ids": [
+   "DAF-03.07.02"
+  ],
+  "title": "Sponsor exits and their recorded reasons",
+  "purpose": "Show exit rate under three definitions",
+  "required_data": "Exit records and reasons",
+  "sources": [
+   "data/mission-2026-11-14/tier-b-daf-exit-reasons.csv",
+   "data/mission-2026-11-14/cf-exits-schedule-n-2021-2026.csv"
+  ],
+  "method": "Table of three rates with definitions",
+  "format": "table",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-013",
+  "outline_ids": [
+   "DAF-03.08.02"
+  ],
+  "title": "Announced against delivered",
+  "purpose": "Show delivery of announced capabilities",
+  "required_data": "Tracked announcements and status",
+  "sources": [
+   "data/mission-2026-11-14/announced-vs-delivered-refresh-2026-11-19.csv"
+  ],
+  "method": "Stacked bar by status",
+  "format": "bar chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-014",
+  "outline_ids": [
+   "DAF-04.04.03"
+  ],
+  "title": "Review-need screen by category",
+  "purpose": "Show what makes up the non-routine share, by lines, dollars and grants",
+  "required_data": "Refined proxy by category",
+  "sources": [
+   "data/mission-2026-11-14/exception-proxy-refined-2026-11-19.csv",
+   "data/mission-2026-11-14/exception-share-per-grant-2026-11-19.csv"
+  ],
+  "method": "Grouped bars; caption states it is a screen of recipients, not observed review",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-015",
+  "outline_ids": [
+   "DAF-04.05.01",
+   "DAF-04.05.03"
+  ],
+  "title": "Grant payment rules by sponsor",
+  "purpose": "Compare rails, void rules and escheat statements",
+  "required_data": "Sponsor payment policies; uncashed-cheque rules",
+  "sources": [
+   "data/mission-2026-11-14/sponsor-grant-payment-policies.csv",
+   "data/mission-2026-11-14/uncashed-grant-rules-2026.csv"
+  ],
+  "method": "Comparison matrix",
+  "format": "matrix",
+  "readiness": "ready-with-caveats",
+  "additional_work": "For any sponsor whose current policies were not read, enter 'not determinable (2026 policies unread)' and the date of the last document read; do not carry forward a rule from a 2024 document as current (GAP-017). Legal review and right of reply before use."
+ },
+ {
+  "id": "EXH-016",
+  "outline_ids": [
+   "DAF-04.08.01",
+   "DAF-04.08.02"
+  ],
+  "title": "Cutovers: freeze, history and exit terms",
+  "purpose": "Show what migrations did to operations",
+  "required_data": "Observed migrations",
+  "sources": [
+   "research/competitive-advantage/charity-network-and-onboarding/data/onboarding-observations.csv"
+  ],
+  "method": "Case table",
+  "format": "table",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-017",
+  "outline_ids": [
+   "DAF-05.01.01"
+  ],
+  "title": "Where net grants go by sector",
+  "purpose": "Show sector mix and its change",
+  "required_data": "Sector mix FY2021-24",
+  "sources": [],
+  "method": "Stacked bars by year from the sector-mix analysis tables",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Extract the table from the sector-mix research note into a dataset"
+ },
+ {
+  "id": "EXH-018",
+  "outline_ids": [
+   "DAF-05.01.03"
+  ],
+  "title": "DAF share of recipient revenue",
+  "purpose": "Show dependence by recipient size",
+  "required_data": "Matched recipient sample",
+  "sources": [
+   "data/mission-2026-11-14/nonprofit-daf-revenue-benchmarks-2021-2026.csv"
+  ],
+  "method": "Bars by size band with interval",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Use the governing 8.81%/13.58% basis"
+ },
+ {
+  "id": "EXH-019",
+  "outline_ids": [
+   "DAF-05.02.01",
+   "DAF-05.02.02"
+  ],
+  "title": "Charity data sources and what each lacks",
+  "purpose": "Show that directories share one public base",
+  "required_data": "IRS file counts; vendor claims",
+  "sources": [
+   "research/competitive-displacement/data/registers/charity-data-sources.csv",
+   "research/competitive-advantage/charity-network-and-onboarding/data/ren-network-metrics.csv"
+  ],
+  "method": "Venn-style table of files and gaps",
+  "format": "table",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-020",
+  "outline_ids": [
+   "DAF-05.02.04"
+  ],
+  "title": "Identity defects on grant records",
+  "purpose": "Quantify blank, unknown and non-current identifiers",
+  "required_data": "Resolution funnel",
+  "sources": [],
+  "method": "Funnel from the compliance-screen analysis tables",
+  "format": "funnel chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Extract the funnel table into a dataset"
+ },
+ {
+  "id": "EXH-021",
+  "outline_ids": [
+   "DAF-05.03.01",
+   "DAF-05.03.02"
+  ],
+  "title": "What reaches the charity, by rail",
+  "purpose": "Show donor identity and anonymity handling",
+  "required_data": "Anonymity and data flow by rail",
+  "sources": [
+   "data/mission-2026-11-14/anonymity-data-flow-2026.csv"
+  ],
+  "method": "Matrix by rail",
+  "format": "matrix",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-022",
+  "outline_ids": [
+   "DAF-05.03.03"
+  ],
+  "title": "DAF options on charities' donate pages",
+  "purpose": "Show how rarely checkout options and EINs appear",
+  "required_data": "Donate-page scan",
+  "sources": [
+   "data/mission-2026-11-14/nonprofit-donate-page-daf-scan-2026.csv"
+  ],
+  "method": "Bars on the governing 182-page base",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Re-base sector tables to 182 pages"
+ },
+ {
+  "id": "EXH-023",
+  "outline_ids": [
+   "DAF-05.04.01",
+   "DAF-02.06.02"
+  ],
+  "title": "Cost to a charity of $1,000 received, by rail",
+  "purpose": "Compare cheque, ACH, checkout and card",
+  "required_data": "Fee schedules by rail and platform",
+  "sources": [
+   "data/mission-2026-11-14/nonprofit-receipt-cost-by-rail.csv",
+   "data/mission-2026-11-14/dafpay-stacking-fees-2026.csv"
+  ],
+  "method": "Bars per rail with donor-covers-fee variants",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-024",
+  "outline_ids": [
+   "DAF-05.04.03"
+  ],
+  "title": "Processor against sponsor disbursement rules",
+  "purpose": "Show that delays are written policy",
+  "required_data": "Processor and sponsor rules",
+  "sources": [
+   "data/mission-2026-11-14/processor-disbursement-rules-2026-11-19.csv"
+  ],
+  "method": "Comparison matrix",
+  "format": "matrix",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-025",
+  "outline_ids": [
+   "DAF-05.04.02",
+   "DAF-06.02.02"
+  ],
+  "title": "Sponsor terms on credentials, automation and export",
+  "purpose": "Show restrictions and loss allocation",
+  "required_data": "Clause census",
+  "sources": [
+   "data/mission-2026-11-14/sponsor-terms-clauses-2026.csv",
+   "data/mission-2026-11-14/sponsor-terms-census-top20-2026.csv"
+  ],
+  "method": "Matrix of sponsors by clause",
+  "format": "matrix",
+  "readiness": "needs-research",
+  "additional_work": "Remove or clear clauses read from restricted hosts (GAP-005)"
+ },
+ {
+  "id": "EXH-026",
+  "outline_ids": [
+   "DAF-06.03.02",
+   "DAF-06.03.01"
+  ],
+  "title": "Portability terms",
+  "purpose": "Show absence of transfer and export rights",
+  "required_data": "Transfer and export terms",
+  "sources": [
+   "data/mission-2026-11-14/sponsor-transfer-portability-terms-v2.csv"
+  ],
+  "method": "Matrix",
+  "format": "matrix",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-027",
+  "outline_ids": [
+   "DAF-06.05.01",
+   "DAF-06.07.02"
+  ],
+  "title": "AI products that touch DAFs",
+  "purpose": "Show what is deployed and at what control level",
+  "required_data": "Product census",
+  "sources": [
+   "data/mission-2026-11-14/agentic-control-gap-matrix.csv"
+  ],
+  "method": "Table; ratings labelled as an internal benchmark",
+  "format": "table",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-028",
+  "outline_ids": [
+   "DAF-06.05.02"
+  ],
+  "title": "Field evidence on AI time savings and realised automation savings",
+  "purpose": "Calibrate expectations",
+  "required_data": "Field studies; audited outcomes",
+  "sources": [
+   "data/mission-2026-11-14/ai-calibration-evidence-2026-11-19.csv"
+  ],
+  "method": "Dot plot of reported savings",
+  "format": "dot plot",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-029",
+  "outline_ids": [
+   "DAF-06.07.01",
+   "DAF-06.02.03"
+  ],
+  "title": "Routes by which software can act on a DAF",
+  "purpose": "Show sanctioned and unsanctioned access",
+  "required_data": "Delegated-access routes; wrappers",
+  "sources": [
+   "data/mission-2026-11-14/delegated-access-routes-2026.csv",
+   "data/mission-2026-11-14/daf-agent-wrappers-2026.csv"
+  ],
+  "method": "Matrix by sponsor and route",
+  "format": "matrix",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-030",
+  "outline_ids": [
+   "DAF-07.01.01"
+  ],
+  "title": "Administrative fees by balance and segment",
+  "purpose": "Compare community foundations and nationals",
+  "required_data": "Fee schedules",
+  "sources": [],
+  "method": "Lines by balance from the fee-comparison analysis",
+  "format": "line chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Extract the fee-schedule panel into a dataset"
+ },
+ {
+  "id": "EXH-031",
+  "outline_ids": [
+   "DAF-07.01.02"
+  ],
+  "title": "The all-in cost stack",
+  "purpose": "Add in-fund and adviser fees to the administrative fee",
+  "required_data": "All-in cost by sponsor",
+  "sources": [
+   "data/mission-2026-11-14/all-in-cost-comparison-2026.csv",
+   "data/mission-2026-11-14/infund-expense-nationals-2026.csv",
+   "data/mission-2026-11-14/adviser-fee-evidence-2026.csv"
+  ],
+  "method": "Stacked bars at $250,000",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-032",
+  "outline_ids": [
+   "DAF-07.03.01",
+   "DAF-06.01.02"
+  ],
+  "title": "Cost and technology spend by sponsor size",
+  "purpose": "Show cost structure by size band",
+  "required_data": "Sponsor cost structure",
+  "sources": [
+   "data/mission-2026-11-14/sponsor-cost-structure.csv",
+   "data/mission-2026-11-14/sponsor-salary-per-employee.csv"
+  ],
+  "method": "Bars by DAF-asset band",
+  "format": "bar chart",
+  "readiness": "ready-with-caveats",
+  "additional_work": "State that outside services include audit and legal"
+ },
+ {
+  "id": "EXH-033",
+  "outline_ids": [
+   "DAF-07.04.01",
+   "DAF-07.04.02"
+  ],
+  "title": "Observed prices for administration and software",
+  "purpose": "Give the price ladder in basis points and dollars per account",
+  "required_data": "Price observations",
+  "sources": [
+   "data/commercial-opportunity/servicing-economics/price-observations.csv"
+  ],
+  "method": "Dot plot by provider and type",
+  "format": "dot plot",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-034",
+  "outline_ids": [
+   "DAF-07.05.01"
+  ],
+  "title": "Accounts against assets by average balance",
+  "purpose": "Show the unit mismatch",
+  "required_data": "Sponsor economics by balance band",
+  "sources": [
+   "data/commercial-opportunity/servicing-economics/sponsor-economics.csv"
+  ],
+  "method": "Paired bars: share of accounts and of assets by band",
+  "format": "bar chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-035",
+  "outline_ids": [
+   "DAF-07.05.02",
+   "DAF-11.04.02"
+  ],
+  "title": "Modelled break-even by price (labelled model)",
+  "purpose": "Illustrate scale economics",
+  "required_data": "Model output grid",
+  "sources": [
+   "research/competitive-displacement/data/model-outputs/break-even-grid.csv",
+   "R-CAC-100-F02",
+   "R-ZBE-001-F03",
+   "R-COM-019-F01",
+   "R-CDP-016-F02"
+  ],
+  "method": "Heat map with the label 'modelled; no input measured'",
+  "format": "heat map",
+  "readiness": "needs-research",
+  "additional_work": "Rebuild as a range across the named models (rebuilt zero-based $0.33bn; zero-based operational $1.85bn to $2.85bn; capital-minimisation $1.44bn to $2.65bn; displacement $1.92bn) with a second panel for $100,000 mean balances ($1.6bn to $9.8bn). Label every bar 'model output'; show price, mean balance and sponsor count as inputs. Do not regenerate from one model as 'governing' (CON-027, GAP-020)."
+ },
+ {
+  "id": "EXH-036",
+  "outline_ids": [
+   "DAF-08.02.01",
+   "DAF-08.02.02"
+  ],
+  "title": "Enforcement intensity",
+  "purpose": "Show examination coverage and excise tax by year",
+  "required_data": "IRS data book; SOI; OFAC actions",
+  "sources": [
+   "data/mission-2026-11-14/m-detection-ofac-2026-11-19.csv"
+  ],
+  "method": "Small multiples by year",
+  "format": "line chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-037",
+  "outline_ids": [
+   "DAF-08.03.01",
+   "DAF-08.03.02",
+   "DAF-AP.06.01"
+  ],
+  "title": "State instruments affecting DAFs",
+  "purpose": "Show absence of mandates and the platform statutes",
+  "required_data": "50-state check",
+  "sources": [
+   "data/mission-2026-11-14/state-daf-law-50-state-check-2026-11-19.csv"
+  ],
+  "method": "Map and table",
+  "format": "map",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-038",
+  "outline_ids": [
+   "DAF-09.02.01",
+   "DAF-04.03.02"
+  ],
+  "title": "Adviser-managed share of the largest sponsor's investments",
+  "purpose": "Show the trend",
+  "required_data": "Adviser-managed assets 2022-25",
+  "sources": [
+   "data/mission-2026-11-14/adviser-managed-daf-assets-2026-11-19.csv"
+  ],
+  "method": "Line chart",
+  "format": "line chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-039",
+  "outline_ids": [
+   "DAF-10.08.01",
+   "DAF-10.08.02"
+  ],
+  "title": "Convention or necessity",
+  "purpose": "Register practices against their legal basis",
+  "required_data": "Law-versus-convention findings",
+  "sources": [],
+  "method": "Table: practice, basis found, who could change it",
+  "format": "table",
+  "readiness": "ready-with-caveats",
+  "additional_work": "Replace the two-way title with 'Structural constraint, habit or mixed'. Add columns 'who says so' (statute text, research desk reading, commissioning-party package) and 'reviewed by counsel: no' on every row. Remove the 180-day re-verification row. Carry each classification's confidence (GAP-016)."
+ },
+ {
+  "id": "EXH-040",
+  "outline_ids": [
+   "DAF-10.09.01"
+  ],
+  "title": "Control points ranked",
+  "purpose": "Summarise the diagnosis",
+  "required_data": "Six diagnoses",
+  "sources": [],
+  "method": "Leverage-by-tractability grid",
+  "format": "quadrant chart",
+  "readiness": "needs-research",
+  "additional_work": "Replace the quadrant chart with a table: candidate control point, owner, reversible or not, who must act with it, benefit to the commissioning party (yes/no), evidence state. Four diagnoses only. No unscored axes and no ranking numbers."
+ },
+ {
+  "id": "EXH-041",
+  "outline_ids": [
+   "DAF-01.01.02",
+   "DAF-AP.03.01"
+  ],
+  "title": "How each kind of claim is evidenced",
+  "purpose": "Show the evidence base honestly",
+  "required_data": "Finding register by claim class and quality",
+  "sources": [],
+  "method": "Stacked bars from report/evidence/finding-register.csv",
+  "format": "bar chart",
+  "readiness": "ready",
+  "additional_work": ""
+ },
+ {
+  "id": "EXH-042",
+  "outline_ids": [
+   "DAF-03.06.01",
+   "DAF-08.05.02"
+  ],
+  "title": "Who owns the platforms",
+  "purpose": "Show ownership and control links",
+  "required_data": "Ownership records; lender filings",
+  "sources": [
+   "data/mission-2026-11-14/bdc-loans-daf-ecosystem.csv",
+   "data/mission-2026-11-14/acquired-codebase-status-2026.csv"
+  ],
+  "method": "Network diagram of ownership and control",
+  "format": "network diagram",
+  "readiness": "ready-with-caveats",
+  "additional_work": ""
+ }
+]

@@ -1,0 +1,36 @@
+name: Report architecture F# validation
+
+on:
+  pull_request:
+    paths:
+      - "report/**"
+      - ".github/workflows/report-architecture.yml"
+  push:
+    branches: [main]
+    paths:
+      - "report/**"
+  workflow_dispatch:
+
+concurrency:
+  group: report-architecture-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Tests, regeneration check and outline/traceability validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Install .NET SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - name: Unit tests (warnings as errors)
+        run: dotnet run --project report/validation/ReportArchitecture/tests/ReportArchitecture.Tests -c Release
+      - name: Generated files are current; outline, evidence and links validate
+        run: dotnet run --project report/validation/ReportArchitecture/src/ReportArchitecture -c Release -- check .

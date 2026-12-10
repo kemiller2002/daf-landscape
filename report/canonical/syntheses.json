@@ -1,0 +1,254 @@
+[
+ {
+  "id": "SYN-001",
+  "statement": "Headline size, payout and account statistics all overstate activity in the same direction, because inter-sponsor transfers and near-empty accounts are counted as activity.",
+  "disciplines": [
+   "market measurement",
+   "accounting",
+   "incentives"
+  ],
+  "constituents": [
+   "R-MIS-202-F01",
+   "R-MIS-227-F01",
+   "R-MIS-209-F03",
+   "R-MIS-206-F02",
+   "R-MIS-115-F03"
+  ],
+  "reasoning": "Netting removes several billion dollars from grants and contributions; three processors hold most accounts and almost no assets; un-netted figures inflate DAFs' share of giving. Each defect alone is a caveat; together they bias every per-account and payout comparison the same way.",
+  "limitations": "Netting ranges are wide and attachment-only filers hide part of the flow.",
+  "competing": "The conventions may persist by inertia rather than interest; some transfers reflect genuine donor movement between sponsors rather than circulation.",
+  "outline_ids": [
+   "DAF-10.02",
+   "DAF-02.05",
+   "DAF-03.01.01"
+  ]
+ },
+ {
+  "id": "SYN-002",
+  "statement": "Donor-identity defaults vary by sponsor and are undocumented for nearly half of top-20 assets; no common remittance standard exists; some charities pay a checkout intermediary partly for attribution.",
+  "disciplines": [
+   "payments",
+   "data standards",
+   "nonprofit operations"
+  ],
+  "constituents": [
+   "R-MIS-101-F01",
+   "R-MIS-117-F02",
+   "R-MIS-116-F03",
+   "R-MIS-208-F05",
+   "R-MIS-224-F06",
+   "R-MIS-278-F07",
+   "R-MIS-278-F08",
+   "R-MIS-150-F03"
+  ],
+  "reasoning": "Asset-weighted defaults (33.2% full contact, 17.2% withholding, 44.6% undocumented) and the largest sponsor's grant split (80% with name and address) show variation, not general withholding; the absence of a standard is an absence finding; the intermediary's fee is observed and its purpose inferred.",
+  "limitations": "Recipient-side evidence is vendor-sourced (GAP-014). The statement no longer claims a 'binding constraint' or ranks data above payment causes. R-MIS-121-F04 removed: it concerns revocation, not identity.",
+  "competing": "Payment-method cost may matter more to recipients than identity; donor preference for privacy may explain withholding.",
+  "outline_ids": [
+   "DAF-10.03",
+   "DAF-05.03",
+   "DAF-05.04.01"
+  ]
+ },
+ {
+  "id": "SYN-003",
+  "statement": "Administration is priced mainly on assets. That its cost follows accounts and grants is a premise of models built for the commissioning party and is unmeasured; it is a hypothesis, and it does not establish that small programmes go unserved.",
+  "disciplines": [
+   "pricing",
+   "cost accounting",
+   "market structure"
+  ],
+  "constituents": [
+   "R-COM-047-F01",
+   "R-COM-048-F02",
+   "R-COM-051-F03",
+   "R-CDP-011-F06",
+   "R-COM-053-F01",
+   "R-CAC-006-F06",
+   "R-MIS-156-F05"
+  ],
+  "reasoning": "Price basis is observed on fee schedules and four contracts. Cost behaviour comes only from models with assumed minutes. Small programmes are common and vendors serve hundreds of small sponsors, which counts against 'unserved'.",
+  "limitations": "All cost constituents are commissioning-party model documents (GAP-002, GAP-003). R-MIS-112-F10 removed: it does not bear on price or cost basis.",
+  "competing": "Cost may scale with assets through investment and custody work; asset pricing may be what donors and advisers accept.",
+  "outline_ids": [
+   "DAF-10.07",
+   "DAF-07.05.01",
+   "DAF-02.06.01"
+  ]
+ },
+ {
+  "id": "SYN-004",
+  "statement": "Several branded programmes share one vendor's technology at some layer, and returns do not show it; whether they share operations is not established, so concentration at vendor level cannot be computed. Affiliate-borne cost is treated in SYN-010.",
+  "disciplines": [
+   "market structure",
+   "disclosure",
+   "operational risk"
+  ],
+  "constituents": [
+   "R-MIS-230-F03",
+   "R-MIS-238-F05",
+   "R-MIS-156-F03",
+   "R-MIS-229-F05",
+   "R-MIS-245-F04"
+  ],
+  "reasoning": "Contractor lines name the vendor for 9.6% of assets; documented links reach about 19%; a further 13% rests on hosting evidence at one sponsor that says its platform is its own. Absence from a return is uninformative for licences.",
+  "limitations": "The largest link has no second source (GAP-003). R-ROOT-064-F01 removed because it is a counter-example (a disclosed relationship); R-MIS-125-F01 and R-MIS-126-F04 moved to SYN-010. Named-party statement: legal review and right of reply required before publication.",
+  "competing": "The inferred relationships may be hosting only, with operations separate.",
+  "outline_ids": [
+   "DAF-10.06",
+   "DAF-03.02.03",
+   "DAF-08.07.02"
+  ]
+ },
+ {
+  "id": "SYN-005",
+  "statement": "Hypothesis: sponsors' review effort may be set more by audit expectation and manager liability than by enforced risk. Enforcement coverage is low and status change is rare, but what sponsors do is unmeasured, and the loss cases found are payee-detail fraud at non-DAF organisations.",
+  "disciplines": [
+   "regulation",
+   "operations",
+   "fraud"
+  ],
+  "constituents": [
+   "R-MIS-136-F01",
+   "R-MIS-136-F06",
+   "R-CAD-007-F01",
+   "R-CAD-010-F01",
+   "R-MIS-233-F05",
+   "R-CAC-033-F03",
+   "R-CAD-010-F07"
+  ],
+  "reasoning": "The enforcement and status-change facts are observed; the effort side is not. The periodic-review baseline in the models is the commissioning party's design rule and its own review says sponsors do not perform it.",
+  "limitations": "Does not meet the observed-outcome test (GAP-002, GAP-027). R-CDP-005-F01 and R-ZBE-033 removed as evidence of practice. Low enforcement may reflect effective review.",
+  "competing": "Review effort may be proportionate and unseen; low loss may be the result of review.",
+  "outline_ids": [
+   "DAF-10.05",
+   "DAF-04.04.02",
+   "DAF-08.07.03"
+  ]
+ },
+ {
+  "id": "SYN-006",
+  "statement": "The research's reading is that incumbents are protected more by distribution, contract and assurance than by data or technology. Platform changes do occur, and no win or loss data or interview tests the reading.",
+  "disciplines": [
+   "competition",
+   "contract",
+   "technology"
+  ],
+  "constituents": [
+   "R-CAD-003-F02",
+   "R-CAD-023-F02",
+   "R-CDP-008-F02",
+   "R-CAD-012-F02",
+   "R-CDP-014-F01",
+   "R-COM-012-F03",
+   "R-CAD-011-F03"
+  ],
+  "reasoning": "Charity directories rest on free public files; payment rails are shared; yet almost no national programme has switched administrator, exit terms are narrow, cutovers freeze operations, and fee-sharing ties distribution to the incumbent.",
+  "limitations": "Constituents are all from commissioning-party packages (GAP-001, GAP-015); counter-examples of platform change exist (R-ROOT-062-F06, R-FIS-003-F06).",
+  "competing": "Low movement may reflect satisfaction.",
+  "outline_ids": [
+   "DAF-10.04",
+   "DAF-03.07.04",
+   "DAF-11.02.01"
+  ]
+ },
+ {
+  "id": "SYN-007",
+  "statement": "In the models built for the commissioning party, the share of the saving attributed to AI depends on the order of attribution: about 6% when workflow redesign is counted first and about half when AI is counted first. No saving has been measured.",
+  "disciplines": [
+   "AI",
+   "operations",
+   "economics"
+  ],
+  "constituents": [
+   "R-CDP-011-F04",
+   "R-MIS-133-F04",
+   "R-MIS-148-F01",
+   "R-AIN-094-F03",
+   "R-COM-050-F01",
+   "R-MIS-133-F06"
+  ],
+  "reasoning": "Two model documents attribute the same modelled reduction differently; the programme's own reviews found the simulations restate their parameters.",
+  "limitations": "Model outputs only; no product was tested (GAP-002 and the gap on untested product). R-AIN-060 removed: a document-level reference to an experiment that adjudicated no alert.",
+  "competing": "A measured deployment could show a larger or smaller AI contribution.",
+  "outline_ids": [
+   "DAF-06.06",
+   "DAF-06.05.03",
+   "DAF-07.05.03"
+  ]
+ },
+ {
+  "id": "SYN-008",
+  "statement": "Some third-party software acts on DAF accounts using the donor's own credentials, a route that the sponsor terms read either forbid or do not address; on those terms the donor bears the loss from an error. How widespread this is was not measured.",
+  "disciplines": [
+   "contract law",
+   "security",
+   "payments"
+  ],
+  "constituents": [
+   "R-MIS-207-F05",
+   "R-MIS-205-F01",
+   "R-MIS-235-F02",
+   "R-MIS-231-F06",
+   "R-MIS-229-F09",
+   "R-MIS-183-F01"
+  ],
+  "reasoning": "No top-twenty sponsor lets a donor appoint software; the checkout rail runs on donor credentials; wrappers hold unscoped keys; terms place loss on the donor; no assurance report covers the controls.",
+  "limitations": "Terms read for about half the top twenty sponsors (GAP-017); 'forbid' is the research's reading of published terms, not counsel's (GAP-016). Absence of a published policy is not absence of a control. Named-party statement: legal review and right of reply required before publication.",
+  "competing": "Sponsors may tolerate or informally sanction such access.",
+  "outline_ids": [
+   "DAF-06.07.03",
+   "DAF-05.04.02",
+   "DAF-06.02.03"
+  ]
+ },
+ {
+  "id": "SYN-009",
+  "statement": "The friction charities attribute to DAFs arises mainly in the processor and checkout layer, whose rules and fees differ from those of DAF sponsors.",
+  "disciplines": [
+   "payments",
+   "market measurement",
+   "nonprofit operations"
+  ],
+  "constituents": [
+   "R-MIS-145-F01",
+   "R-MIS-151-F02",
+   "R-MIS-147-F05",
+   "R-MIS-228-F01",
+   "R-MIS-198-F05"
+  ],
+  "reasoning": "Processors batch, threshold, redirect and charge; sponsors pay per grant without fees; most 'accounts' and most recent complaints sit at processors.",
+  "limitations": "Complaint data are sparse and cannot be normalised.",
+  "competing": "Sponsor cheque payment and withheld donor data also cause friction that complaint venues may not capture.",
+  "outline_ids": [
+   "DAF-05.04.03",
+   "DAF-04.07.01",
+   "DAF-09.05.02"
+  ]
+ },
+ {
+  "id": "SYN-010",
+  "statement": "Public filings understate the cost and overstate the independence of the largest sponsors, which biases comparisons with community foundations.",
+  "disciplines": [
+   "accounting",
+   "governance",
+   "economics"
+  ],
+  "constituents": [
+   "R-MIS-125-F01",
+   "R-MIS-125-F02",
+   "R-MIS-126-F01",
+   "R-MIS-197-F02",
+   "R-COM-047-F06",
+   "R-MIS-098-F01"
+  ],
+  "reasoning": "Affiliated sponsors report no employees or paid officers; in-fund and wrap fees sit outside expense statements; realised administrator yield differs from schedules; community foundations book full staff cost.",
+  "limitations": "Parent-borne cost is inferred from fee lines.",
+  "competing": "Scale economies at nationals are real and explain part of the gap.",
+  "outline_ids": [
+   "DAF-07.02.01",
+   "DAF-07.03.01",
+   "DAF-08.05.01"
+  ]
+ }
+]

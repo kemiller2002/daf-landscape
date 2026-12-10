@@ -1,0 +1,984 @@
+[
+ {
+  "id": "CON-001",
+  "topic": "FY2024 payout rate",
+  "sides": [
+   "25.9% aggregate on gross grants",
+   "22.8% net of inter-sponsor transfers",
+   "12.7% median sponsor; about 9% median account over three years"
+  ],
+  "refs": [
+   "R-MIS-214-F01",
+   "R-MIS-214-F02",
+   "R-MIS-202-F01",
+   "R-MIS-096-F01",
+   "R-MIS-227-F01"
+  ],
+  "status": "resolved",
+  "governing": "All are correct on their own definitions; the report states the definition with every figure and treats the netted rate as the market figure.",
+  "outline_ids": [
+   "DAF-02.05.04"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-002",
+  "topic": "Number of DAF accounts",
+  "sides": [
+   "3.59m published",
+   "3.31m corrected",
+   "2.59m after one processor's reclassification; under 1m excluding micro-account processors"
+  ],
+  "refs": [
+   "R-MIS-206-F02",
+   "R-MIS-203-F02",
+   "R-MIS-209-F03",
+   "R-MIS-224-F01"
+  ],
+  "status": "resolved",
+  "governing": "No single count governs; the report shows the waterfall and uses ex-processor counts for per-account measures.",
+  "outline_ids": [
+   "DAF-02.05.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-003",
+  "topic": "Largest administrator's share of DAF assets",
+  "sides": [
+   "Vendor's own claim of more than half of DAF assets",
+   "Named as a top-five contractor in latest returns by sponsors holding 9.6% of FY2024 assets",
+   "Any documented technology or administration link: about 19.4%",
+   "Hosting evidence only, one sponsor that says the platform is its own: a further 12.8%"
+  ],
+  "refs": [
+   "R-MIS-238-F01",
+   "R-MIS-238-F02",
+   "R-MIS-156-F03",
+   "R-CDP-030-F01",
+   "R-MIS-234-F08",
+   "R-MIS-245-F04"
+  ],
+  "status": "disclosed",
+  "governing": "No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: legal review and right of reply required before publication.",
+  "outline_ids": [
+   "DAF-03.05.02",
+   "DAF-10.06"
+  ],
+  "gap_ids": [
+   "GAP-003"
+  ]
+ },
+ {
+  "id": "CON-004",
+  "topic": "Sponsor exit rate",
+  "sides": [
+   "1.20% a year (mortality analysis)",
+   "about 0.9% after re-testing",
+   "0.44% on documented exits only"
+  ],
+  "refs": [
+   "R-MIS-196-F07",
+   "R-MIS-199-F03",
+   "R-MIS-196-F06"
+  ],
+  "status": "disclosed",
+  "governing": "About 0.9% is used as central with the documented-only floor; twenty sponsors remain undetermined.",
+  "outline_ids": [
+   "DAF-03.07.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-005",
+  "topic": "Fidelity Charitable grant to Johns Hopkins, FY2024",
+  "sides": [
+   "$273.1m in one analysis table",
+   "$95.5m according to a later validation wave"
+  ],
+  "refs": [
+   "R-MIS-227",
+   "R-MIS-237"
+  ],
+  "status": "open",
+  "governing": "Unresolved; the filed XML must be re-read before the figure is used.",
+  "outline_ids": [
+   "DAF-02.04.02"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-006",
+  "topic": "Sponsor of record of the UBS programme",
+  "sides": [
+   "National Philanthropic Trust",
+   "Renaissance Charitable Foundation"
+  ],
+  "refs": [
+   "R-CDP-002"
+  ],
+  "status": "open",
+  "governing": "Unresolved in the research.",
+  "outline_ids": [
+   "DAF-03.03.02"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-007",
+  "topic": "NPT foreign grants",
+  "sides": [
+   "0.31% of grants in the programme report",
+   "2.6% of lines and 7.5% of dollars on the whole-entity return"
+  ],
+  "refs": [
+   "R-MIS-134-F08"
+  ],
+  "status": "open",
+  "governing": "Bases differ (programme against whole entity); not reconciled.",
+  "outline_ids": [
+   "DAF-05.05.01"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-008",
+  "topic": "Vanguard Charitable FY2024 grant count",
+  "sides": [
+   "221,825",
+   "224,532 as a two-year mean"
+  ],
+  "refs": [
+   "R-MIS-144",
+   "R-MIS-134"
+  ],
+  "status": "open",
+  "governing": "Not reconciled; the single-year published count is preferred pending a re-read.",
+  "outline_ids": [
+   "DAF-04.05.01"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-009",
+  "topic": "Is electronic-only grant payment in force at the largest sponsor?",
+  "sides": [
+   "Secondary sources give a July 2026 date and an extension",
+   "The sponsor's pages say EFT is not currently required"
+  ],
+  "refs": [
+   "R-MIS-222-F01",
+   "R-MIS-222-F02",
+   "R-MIS-231-F01"
+  ],
+  "status": "resolved",
+  "governing": "First-party pages govern: not in force at the research date.",
+  "outline_ids": [
+   "DAF-04.05.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-010",
+  "topic": "An administrator's assurance report type",
+  "sides": [
+   "Type 1",
+   "Type 2",
+   "Type 1 again; statements at a client are the administrator's boilerplate"
+  ],
+  "refs": [
+   "R-MIS-183-F03",
+   "R-MIS-157",
+   "R-ROOT-073-F02"
+  ],
+  "status": "disclosed",
+  "governing": "Treated as unknown; no scoped report is published.",
+  "outline_ids": [
+   "DAF-06.04.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-011",
+  "topic": "Foundant client count",
+  "sides": [
+   "Vendor statement of 700+",
+   "About 360 evidenced sponsor clients"
+  ],
+  "refs": [
+   "R-MIS-218-F02",
+   "R-MIS-157-F02",
+   "R-MIS-189-F02"
+  ],
+  "status": "disclosed",
+  "governing": "The evidenced count governs; the vendor figure is reported as a claim, possibly on a wider product base.",
+  "outline_ids": [
+   "DAF-03.05.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-012",
+  "topic": "DAF share at recipients: vendor study against filings",
+  "sides": [
+   "Vendor-partnered study: 12.6%",
+   "Size-matched filings: 8.0% to 12.9% depending on band; 8.81% of total and 13.58% of private contributions overall"
+  ],
+  "refs": [
+   "R-MIS-315-F01",
+   "R-MIS-115-F01"
+  ],
+  "status": "disclosed",
+  "governing": "The filings-based figures govern; the vendor figure is reported as an industry claim with its sensitivity to band choice.",
+  "outline_ids": [
+   "DAF-05.01.03"
+  ],
+  "gap_ids": [
+   "GAP-014"
+  ]
+ },
+ {
+  "id": "CON-013",
+  "topic": "Cost of DAF administration at tail community foundations",
+  "sides": [
+   "About 205 basis points of total assets at the median tail foundation (whole-entity cost)",
+   "203 to 323 basis points of DAF assets depending on the allocation rule; 258 basis points and $4,500 per account on the fund-count rule",
+   "About $3,200 per account when frame-scaled"
+  ],
+  "refs": [
+   "R-MIS-070-F01",
+   "R-MIS-068-F03",
+   "R-MIS-318-F02",
+   "R-MIS-318-F03"
+  ],
+  "status": "disclosed",
+  "governing": "No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes the 203 to 323 basis-point range with the allocation rule named, and does not quote a point estimate.",
+  "outline_ids": [
+   "DAF-03.04.02",
+   "DAF-09.03.01",
+   "DAF-07.03.02"
+  ],
+  "gap_ids": [
+   "GAP-019"
+  ]
+ },
+ {
+  "id": "CON-014",
+  "topic": "Break-even assets for a staffed servicer at 20 basis points",
+  "sides": [
+   "$0.46bn to $0.73bn in superseded memos",
+   "$1.1bn to $1.5bn in the first study",
+   "$1.44bn to $2.65bn in later studies; about $1.85bn in the governing zero-based model"
+  ],
+  "refs": [
+   "R-COM-046-F01",
+   "R-COM-023-F01",
+   "R-CDP-021-F02",
+   "R-ZBE-024",
+   "R-ZBE-036",
+   "R-CAC-100-F02",
+   "R-ZBE-001-F03"
+  ],
+  "status": "open",
+  "governing": "No model governs across packages. Report the range across named models (see CON-027): $0.33bn in the rebuilt zero-based model, $1.4bn to $1.9bn lean and $2.5bn to $2.9bn full scope at $250,000 balances, $1.6bn to $9.8bn at $100,000.",
+  "outline_ids": [
+   "DAF-07.05.02",
+   "DAF-11.04.02"
+  ],
+  "gap_ids": [
+   "GAP-020"
+  ]
+ },
+ {
+  "id": "CON-015",
+  "topic": "Advisory or administration as the way in",
+  "sides": [
+   "The 2026-11-20 package recommends independent advisory and rejects an operating role",
+   "The 2026-11-25 studies model a staffed servicer and recommend administration first"
+  ],
+  "refs": [
+   "R-COM-036-F02",
+   "R-COM-045-F03",
+   "R-COM-053-F03"
+  ],
+  "status": "disclosed",
+  "governing": "Not reconciled by the research; the report presents both as models without a recommendation, since neither has buyer evidence.",
+  "outline_ids": [
+   "DAF-11.03.01"
+  ],
+  "gap_ids": [
+   "GAP-015"
+  ]
+ },
+ {
+  "id": "CON-016",
+  "topic": "Does AI-native operation give a cost advantage?",
+  "sides": [
+   "An executive summary claims two to three times cheaper than conventional",
+   "The same package's comparison finds no order-of-magnitude advantage over a well-run incumbent"
+  ],
+  "refs": [
+   "R-ZBE-001-F05",
+   "R-ZBE-021-F03",
+   "R-AIN-094-F03"
+  ],
+  "status": "resolved",
+  "governing": "The comparison report governs; the summary line rests on a stale comparator.",
+  "outline_ids": [
+   "DAF-07.05.03",
+   "DAF-11.04.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-017",
+  "topic": "Share of grants needing non-routine review",
+  "sides": [
+   "2.5% to 3% in the earlier industry report",
+   "7.76% of lines and 11.61% of dollars on the refined proxy; 28% to 31% broad per grant"
+  ],
+  "refs": [
+   "R-MIS-153-F01",
+   "R-MIS-153-F05",
+   "R-MIS-324-F05",
+   "R-CAC-044-F02",
+   "R-MIS-140-F05",
+   "R-CAC-005-F01"
+  ],
+  "status": "disclosed",
+  "governing": "The refined proxy governs as a screen; the earlier figure is about 3.6% like-for-like; none is an observed rate.",
+  "outline_ids": [
+   "DAF-04.04.03"
+  ],
+  "gap_ids": [
+   "GAP-002"
+  ]
+ },
+ {
+  "id": "CON-018",
+  "topic": "Inter-sponsor transfers by community foundations",
+  "sides": [
+   "California Attorney General: 18% of grants",
+   "Filings: 5.1% excluding one foundation; 13.7% for nationals"
+  ],
+  "refs": [
+   "R-MIS-096-F05",
+   "R-MIS-123-F01"
+  ],
+  "status": "disclosed",
+  "governing": "Different populations and years; both are reported with their bases.",
+  "outline_ids": [
+   "DAF-02.04.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-019",
+  "topic": "Public support for a payout rule",
+  "sides": [
+   "About 70% support in advocate-run polls",
+   "The one probability survey indicates a preference for perpetuity"
+  ],
+  "refs": [
+   "R-MIS-120-F01"
+  ],
+  "status": "disclosed",
+  "governing": "Reported as conflicting, with the sponsor of each poll named.",
+  "outline_ids": [
+   "DAF-08.06.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-020",
+  "topic": "Do DAF grants over-index to political causes?",
+  "sides": [
+   "Academic work reports over-indexing",
+   "0.13% of dollars go to recipients disclosing campaign activity"
+  ],
+  "refs": [
+   "R-MIS-096-F11",
+   "R-MIS-122-F05"
+  ],
+  "status": "disclosed",
+  "governing": "Measures differ; both are reported.",
+  "outline_ids": [
+   "DAF-05.01.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-021",
+  "topic": "Checkout vendor's handling of donor credentials",
+  "sides": [
+   "Policy says credentials are not stored",
+   "The same policy describes segmented storage of all credentials"
+  ],
+  "refs": [
+   "R-MIS-222-F05"
+  ],
+  "status": "disclosed",
+  "governing": "Reported as an inconsistency in the vendor's own document.",
+  "outline_ids": [
+   "DAF-05.04.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-022",
+  "topic": "Is the 180-day re-verification cycle an industry practice?",
+  "sides": [
+   "Commissioning-party cost models treat full re-review every 180 days as the conventional baseline (R-CDP-006-F05, R-COM-050-F04)",
+   "The commissioning party's own adversarial review says typical sponsors do not perform it (R-CAC-033-F03), and its architecture note calls the cycle a sponsor or platform policy choice (R-CDP-005-F01)"
+  ],
+  "refs": [
+   "R-CDP-005-F01",
+   "R-CDP-006-F05",
+   "R-CDP-026",
+   "R-COM-050-F04",
+   "R-CAC-033-F03"
+  ],
+  "status": "resolved",
+  "governing": "Both sides are commissioning-party material. R-CAC-033-F03 governs: the practice is not observed. No rule requires periodic re-review; how sponsors re-check is unmeasured (GAP-002).",
+  "outline_ids": [
+   "DAF-10.05.01.01",
+   "DAF-10.08.01",
+   "DAF-04.04.02.01"
+  ],
+  "gap_ids": [
+   "GAP-002",
+   "GAP-027"
+  ]
+ },
+ {
+  "id": "CON-023",
+  "topic": "Charityvest payments to a vendor",
+  "sides": [
+   "Several documents say no payment to a vendor is verified",
+   "Its return shows a $653,137 platform fee and an officer paid by a foundation-services firm"
+  ],
+  "refs": [
+   "R-ROOT-074-F01",
+   "R-MIS-247-F05"
+  ],
+  "status": "open",
+  "governing": "Not resolved: the return does not name the payee; it shows a shared officer and a management arrangement. State only what the return shows. Named-party statement: legal review and right of reply required before publication.",
+  "outline_ids": [
+   "DAF-03.07.01"
+  ],
+  "gap_ids": [
+   "GAP-003"
+  ]
+ },
+ {
+  "id": "CON-024",
+  "topic": "Count of community foundations",
+  "sides": [
+   "About 800",
+   "900+",
+   "3,830"
+  ],
+  "refs": [
+   "R-CAC-023-F02",
+   "R-MIS-218-F02"
+  ],
+  "status": "open",
+  "governing": "Different frames; the report must fix one frame and state it.",
+  "outline_ids": [
+   "DAF-03.03.03"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-025",
+  "topic": "FY2024 contributions",
+  "sides": [
+   "DAFRC $90.57bn",
+   "Urban Institute $89.6bn"
+  ],
+  "refs": [
+   "R-ROOT-030-F01"
+  ],
+  "status": "disclosed",
+  "governing": "DAFRC revised totals are used, with the alternative noted.",
+  "outline_ids": [
+   "DAF-02.02.02",
+   "DAF-03.01.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-026",
+  "topic": "Gross FY2024 DAF grants",
+  "sides": [
+   "$64.60bn as published by the DAF Research Collaborative",
+   "$66.44bn after the research replaced imputed values with filed values",
+   "$58.41bn after netting $8.03bn of sponsor-to-sponsor transfers from the corrected figure"
+  ],
+  "refs": [
+   "R-ROOT-030-F01",
+   "R-MIS-132-F01",
+   "R-MIS-090-F01",
+   "R-MIS-030-F03",
+   "R-MIS-115-F03"
+  ],
+  "status": "disclosed",
+  "governing": "Each figure is on a different basis and all three are reported with the basis named: published $64.60bn, corrected gross $66.44bn, netted $58.41bn. Some research documents subtract the netting amount from the published figure or call $64.60bn 'raw'; the report does not mix the bases.",
+  "outline_ids": [
+   "DAF-02.05.03",
+   "DAF-03.01.01"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-027",
+  "topic": "Break-even assets for full-service administration: two rebuilt cost models",
+  "sides": [
+   "$0.33bn to $0.67bn at 10 to 30 basis points with as few as two to five customers (constraint-led commercial model)",
+   "$1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)"
+  ],
+  "refs": [
+   "R-CAC-100-F02",
+   "R-ZBE-001-F03",
+   "R-COM-012-F04",
+   "R-COM-019-F01"
+  ],
+  "status": "open",
+  "governing": "Unreconciled. Until a line-by-line reconciliation exists, every break-even statement gives the range and names the models.",
+  "outline_ids": [
+   "DAF-07.05.02.02",
+   "DAF-11.04.02.01",
+   "DAF-AP.07.02.01"
+  ],
+  "gap_ids": [
+   "GAP-020"
+  ]
+ },
+ {
+  "id": "CON-028",
+  "topic": "Community-foundation IT spend in the smallest band",
+  "sides": [
+   "Median $81 for foundations under $10m of DAF assets (n=796)",
+   "Median $17,000 for the same band on positive-value returns only"
+  ],
+  "refs": [
+   "R-COM-037-F02",
+   "R-MIS-243-F04"
+  ],
+  "status": "resolved",
+  "governing": "The difference is the treatment of zero and blank lines: the first median includes returns reporting no IT line, the second only positive values. Upper bands agree closely ($455,000 against $468,000 at $250m to $1bn; $1.28m in both above $1bn). The report states which convention is used. Both medians are cited in the corpus; give the sample and year with whichever is used.",
+  "outline_ids": [
+   "DAF-07.03.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-029",
+  "topic": "Share of assets held by the three in-house national sponsors",
+  "sides": [
+   "45.5% of all DAF assets (three-firm concentration ratio)",
+   "43.1% of active DAF assets"
+  ],
+  "refs": [
+   "R-COM-034-F01",
+   "R-COM-048-F01"
+  ],
+  "status": "resolved",
+  "governing": "Different denominators (all reported assets against the research's 'active' asset base). The report uses 45.5% for concentration and names the base wherever 43.1% appears.",
+  "outline_ids": [
+   "DAF-03.01.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-030",
+  "topic": "Two unrelated payments of $4.43m in 2024",
+  "sides": [
+   "US Charitable Gift Trust paid Renaissance Administration $4.43m",
+   "Dechomai Foundation paid Charitable Solutions LLC $4.43m"
+  ],
+  "refs": [
+   "R-MIS-132-F10",
+   "R-MIS-212-F02",
+   "R-MIS-042-F09"
+  ],
+  "status": "open",
+  "governing": "Two different relationships carry the same rounded amount in the same year. This may be coincidence or a transcription error in one document; both filings must be re-read before either figure is published.",
+  "outline_ids": [
+   "DAF-03.06",
+   "DAF-05.04"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-031",
+  "topic": "Cost per grant",
+  "sides": [
+   "About $17 to $574 at six sponsors, from operating cost over self-reported grant counts (R-MIS-243-F03)",
+   "$61 to $2,487 in a commissioning-party model document (R-AIN-097-F02)"
+  ],
+  "refs": [
+   "R-MIS-243-F03",
+   "R-AIN-097-F02"
+  ],
+  "status": "disclosed",
+  "governing": "Neither is a process cost. Use the filing-derived range with its basis stated; cite the model range only as a model output.",
+  "outline_ids": [
+   "DAF-07.03.01.04"
+  ],
+  "gap_ids": [
+   "GAP-002"
+  ]
+ },
+ {
+  "id": "CON-032",
+  "topic": "Number of intake workflows catalogued",
+  "sides": [
+   "38 (R-FIS-001-F01)",
+   "37 (R-FIS-004-F01)"
+  ],
+  "refs": [
+   "R-FIS-001-F01",
+   "R-FIS-004-F01"
+  ],
+  "status": "open",
+  "governing": "Not resolved from the source; write 'about 37' or recount the catalogue before citing.",
+  "outline_ids": [
+   "DAF-04.02.01"
+  ],
+  "gap_ids": [
+   "GAP-008"
+  ]
+ },
+ {
+  "id": "CON-033",
+  "topic": "Whether a data provider's terms bar use of its data in AI systems",
+  "sides": [
+   "Outright bar (R-AIN-037-F04)",
+   "Use permitted with qualified consent (R-MIS-055-F03, R-MIS-330-F04)"
+  ],
+  "refs": [
+   "R-AIN-037-F04",
+   "R-MIS-055-F03",
+   "R-MIS-330-F04"
+  ],
+  "status": "resolved",
+  "governing": "The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: legal review and right of reply required before publication.",
+  "outline_ids": [
+   "DAF-05.05.01"
+  ],
+  "gap_ids": [
+   "GAP-016"
+  ]
+ },
+ {
+  "id": "CON-034",
+  "topic": "Whether anti-money-laundering programme rules apply to a standalone sponsor",
+  "sides": [
+   "Not applicable, stated outright (R-AIN-043-F04)",
+   "Not established; depends on structure and affiliates (R-MIS-005-F04, R-AIN-006-F02, R-AIN-011-F02)"
+  ],
+  "refs": [
+   "R-AIN-043-F04",
+   "R-MIS-005-F04",
+   "R-AIN-006-F02",
+   "R-AIN-011-F02"
+  ],
+  "status": "disclosed",
+  "governing": "The cautious reading governs: applicability is not established and needs counsel.",
+  "outline_ids": [
+   "DAF-AP.06.02.02",
+   "DAF-04.04.02.03",
+   "DAF-08.03.04.01"
+  ],
+  "gap_ids": [
+   "GAP-016"
+  ]
+ },
+ {
+  "id": "CON-035",
+  "topic": "Number of sponsor tax pages audited",
+  "sides": [
+   "42 (R-MIS-043-F04)",
+   "58 (R-MIS-314-F04)"
+  ],
+  "refs": [
+   "R-MIS-043-F04",
+   "R-MIS-314-F04"
+  ],
+  "status": "disclosed",
+  "governing": "State the base with each figure; the two reads are different samples.",
+  "outline_ids": [
+   "DAF-09.01.03"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-036",
+  "topic": "Account growth rate and the account basis it belongs to",
+  "sides": [
+   "9.7% a year, which belongs to the narrow ongoing-advisory basis of 787,978 accounts",
+   "20.6% on corrected totals (about 3.31m accounts)",
+   "32.1% on the 2,589,633-account basis; one synthesis document attaches 9.7% to the wrong basis"
+  ],
+  "refs": [
+   "R-MIS-209-F03",
+   "R-MIS-245-F01"
+  ],
+  "status": "resolved",
+  "governing": "The source table governs (queue-batch36-metrics-rails.md:29): 9.7% with 0.79m accounts, 20.6% with 3.31m, 32.1% with 2.59m. Never pair a rate with another basis.",
+  "outline_ids": [
+   "DAF-02.05.03",
+   "DAF-10.02.01.01",
+   "DAF-AP.03.02.01"
+  ],
+  "gap_ids": [
+   "GAP-009"
+  ]
+ },
+ {
+  "id": "CON-037",
+  "topic": "Mean account balance",
+  "sides": [
+   "$97,680 on corrected totals",
+   "$124,808 on the 2.59m-account basis",
+   "$410,174 on the narrow ongoing-advisory basis",
+   "about $141,000 'industry average' in one model document; $250,000 assumed in the break-even models"
+  ],
+  "refs": [
+   "R-MIS-209-F03",
+   "R-ZBE-001-F03",
+   "R-CDP-011-F06"
+  ],
+  "status": "disclosed",
+  "governing": "No single mean governs; every use states its account basis. The models' $250,000 is an assumption about a target customer, not an industry mean.",
+  "outline_ids": [
+   "DAF-02.05.03",
+   "DAF-07.05.02",
+   "DAF-11.04.02.01"
+  ],
+  "gap_ids": [
+   "GAP-020"
+  ]
+ },
+ {
+  "id": "CON-038",
+  "topic": "Scale elasticity of sponsor operating cost and community-foundation IT-spend medians",
+  "sides": [
+   "Two published elasticity values and two IT-spend medians in different documents (R-MIS-243-F06, R-MIS-324-F06; R-COM-037-F02, R-MIS-243-F04)"
+  ],
+  "refs": [
+   "R-MIS-243-F06",
+   "R-MIS-324-F06",
+   "R-COM-037-F02",
+   "R-MIS-243-F04"
+  ],
+  "status": "disclosed",
+  "governing": "The later re-computation (R-MIS-324-F06) governs for elasticity; give both with sample and specification. See CON-028 for IT spend.",
+  "outline_ids": [
+   "DAF-07.03.01"
+  ],
+  "gap_ids": [
+   "GAP-019"
+  ]
+ },
+ {
+  "id": "CON-039",
+  "topic": "AI's share of the modelled saving",
+  "sides": [
+   "About 6% of the saving comes from AI on residual exceptions (R-CDP-011-F04)",
+   "About half of the reduction in minutes is attributed to AI when AI is applied before redesign (R-COM-050-F01)"
+  ],
+  "refs": [
+   "R-CDP-011-F04",
+   "R-COM-050-F01"
+  ],
+  "status": "disclosed",
+  "governing": "The share depends on the order in which changes are attributed; neither is measured. State both with the order used.",
+  "outline_ids": [
+   "DAF-06.06.01",
+   "DAF-AP.07.02"
+  ],
+  "gap_ids": [
+   "GAP-002"
+  ]
+ },
+ {
+  "id": "CON-040",
+  "topic": "Modelled conventional handling minutes per account-year",
+  "sides": [
+   "About 183 (R-CAC-011-F01, R-CDP-033-F01)",
+   "About 260, range 109 to 692 (R-COM-050-F01)",
+   "50.7 before redesign in a third document (R-COM-007-F01)"
+  ],
+  "refs": [
+   "R-CAC-011-F01",
+   "R-CDP-033-F01",
+   "R-COM-050-F01",
+   "R-COM-007-F01"
+  ],
+  "status": "open",
+  "governing": "None; all are assumptions with different scope.",
+  "outline_ids": [
+   "DAF-AP.07.02",
+   "DAF-07.03.03.01"
+  ],
+  "gap_ids": [
+   "GAP-002",
+   "GAP-020"
+  ]
+ },
+ {
+  "id": "CON-041",
+  "topic": "Number of plausible platform buyers",
+  "sides": [
+   "17, 10 or 6 after exclusions at three account thresholds (R-CAC-018-F03, R-CAC-073-F01)",
+   "19 by arithmetic, 10 fully loaded, 5 at a capped price (R-COM-048-F06)"
+  ],
+  "refs": [
+   "R-CAC-018-F01",
+   "R-CAC-018-F03",
+   "R-CAC-073-F01",
+   "R-COM-048-F06"
+  ],
+  "status": "disclosed",
+  "governing": "Different screens for the commissioning party's revenue requirement; give the range and the test.",
+  "outline_ids": [
+   "DAF-11.02.01.02"
+  ],
+  "gap_ids": [
+   "GAP-015"
+  ]
+ },
+ {
+  "id": "CON-042",
+  "topic": "Number of sponsors holding $100m or more",
+  "sides": [
+   "164 (R-CDP-013-F01)",
+   "156 in another package"
+  ],
+  "refs": [
+   "R-CDP-013-F01"
+  ],
+  "status": "disclosed",
+  "governing": "Panel and year differ; write 'about 160' with the range.",
+  "outline_ids": [
+   "DAF-11.02.01.02"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-043",
+  "topic": "Coverage of community-foundation fee schedules",
+  "sides": [
+   "34 schedules, 43.0% of top-100 community-foundation DAF assets (R-MIS-098-F01)",
+   "37 schedules, 46% (strategic-synthesis.md:90 and audience-analysis.md)"
+  ],
+  "refs": [
+   "R-MIS-098-F01"
+  ],
+  "status": "resolved",
+  "governing": "The direction document governs: 34 schedules, 43.0%.",
+  "outline_ids": [
+   "DAF-07.01.01",
+   "DAF-12.02.01"
+  ],
+  "gap_ids": [
+   "GAP-009"
+  ]
+ },
+ {
+  "id": "CON-044",
+  "topic": "Price band for staffed administration",
+  "sides": [
+   "15 to 40 basis points of average assets on four comparable contracts (R-COM-047-F01)",
+   "13 to 19 basis points in another package"
+  ],
+  "refs": [
+   "R-COM-047-F01"
+  ],
+  "status": "resolved",
+  "governing": "15 to 40 governs for full scope; 13 is a partial-scope line.",
+  "outline_ids": [
+   "DAF-07.04.01.01"
+  ],
+  "gap_ids": [
+   "GAP-003"
+  ]
+ },
+ {
+  "id": "CON-045",
+  "topic": "Manager tax under section 4967",
+  "sides": [
+   "10% stated without the cap (R-MIS-003-F05)",
+   "10% capped at $10,000 per distribution (R-MIS-291-F08)"
+  ],
+  "refs": [
+   "R-MIS-003-F05",
+   "R-MIS-291-F08"
+  ],
+  "status": "resolved",
+  "governing": "The capped statement governs; confirm against the statute text when writing.",
+  "outline_ids": [
+   "DAF-08.01.01.01",
+   "DAF-AP.06.01.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-046",
+  "topic": "Share of grants needing non-routine review: second rate in use",
+  "sides": [
+   "7.41% of lines, refined to 7.76% (R-MIS-153-F01, R-MIS-140-F05)",
+   "11.2% exception rate in a commissioning-party replay of 151,567 rows at 20 sponsors (R-CAC-005-F01)"
+  ],
+  "refs": [
+   "R-MIS-153-F01",
+   "R-MIS-140-F05",
+   "R-CAC-005-F01"
+  ],
+  "status": "disclosed",
+  "governing": "The filing screen on the larger base governs (7.4% to 7.8% of lines, 11.0% to 11.6% of dollars); both are screens of recipient type, not measured exceptions. See CON-017.",
+  "outline_ids": [
+   "DAF-04.04.03",
+   "DAF-12.02.02"
+  ],
+  "gap_ids": [
+   "GAP-002"
+  ]
+ },
+ {
+  "id": "CON-047",
+  "topic": "Status of one state's AI statute",
+  "sides": [
+   "Statute takes effect 2027-01-01 and probably does not reach grants to organisations",
+   "Statute status recorded as unverified"
+  ],
+  "refs": [
+   "R-AIN-043-F06",
+   "R-MIS-005-F03"
+  ],
+  "status": "open",
+  "governing": "Neither governs until the statute text is read; the report states the disagreement.",
+  "outline_ids": [
+   "DAF-06.04.02"
+  ],
+  "gap_ids": [
+   "GAP-016"
+  ]
+ }
+]

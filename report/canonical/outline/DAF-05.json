@@ -1,0 +1,1959 @@
+[
+ {
+  "id": "DAF-05",
+  "title": "The grant side: charity information, payment and the recipient",
+  "purpose": "Examine the system from the recipient's end, where the research finds its most distinctive evidence.",
+  "questions": [
+   "Which kinds of charity receive DAF money?",
+   "Can eligibility be established from public data alone?",
+   "Does the charity learn who recommended the grant?",
+   "How does the DAF checkout rail work and what does it cost the charity?",
+   "How much goes abroad and under what legal method?",
+   "What does it cost a nonprofit to process a DAF grant?",
+   "How is grant money actually stolen?"
+  ],
+  "arguments": [
+   "Who receives DAF grants",
+   "Charity information",
+   "What the recipient sees",
+   "Intermediary rails and what they cost",
+   "International, fiscally sponsored and unlisted recipients",
+   "Recipient-side operations and cost",
+   "Fraud and loss on the grant side"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).",
+  "depends_on": [],
+  "words": 11960,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01",
+  "title": "Who receives DAF grants",
+  "purpose": "Describe recipients by sector, geography, size and dependence.",
+  "questions": [
+   "Which kinds of charity receive DAF money?",
+   "Where do grants go?",
+   "How important are DAF grants to the charities that receive them?"
+  ],
+  "arguments": [
+   "Sector and concentration",
+   "Geography",
+   "How much recipients depend on DAFs"
+  ],
+  "contradictory": "A sponsor's published sector share differs from netted filings; academic claims of political over-indexing use different measures.; Superseded figures (9.2% and 13.7%) persist in older text; sponsor-side and recipient-side average gift sizes differ.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-02.04"
+  ],
+  "words": 1750,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.01",
+  "title": "Sector and concentration",
+  "purpose": "Report the sector mix and recipient concentration on netted figures.",
+  "questions": [
+   "Which kinds of charity receive DAF money?"
+  ],
+  "arguments": [
+   "Education leads; sector-share trends differ by sponsor panel and period and are stated with both",
+   "Recipient concentration is falling",
+   "Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000",
+   "Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants"
+  ],
+  "contradictory": "A sponsor's published sector share differs from netted filings; academic claims of political over-indexing use different measures.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.01.01",
+  "title": "Education leads; sector-share trends differ by sponsor panel and period and are stated with both",
+  "purpose": "Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Education leads; sector-share trends differ by sponsor panel and period and are stated with both"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.01.02",
+  "title": "Recipient concentration is falling",
+  "purpose": "Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipient concentration is falling"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.01.03",
+  "title": "Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000",
+  "purpose": "Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.01.04",
+  "title": "Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants",
+  "purpose": "Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.02",
+  "title": "Geography",
+  "purpose": "Report where grants go by state and abroad.",
+  "questions": [
+   "Where do grants go?"
+  ],
+  "arguments": [
+   "Five states receive half of dollars",
+   "Community foundations keep most dollars in-state on both median and pooled measures"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.02.01",
+  "title": "Five states receive half of dollars",
+  "purpose": "Establish, qualify or reject this fact within 'Geography', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Five states receive half of dollars"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.02.02",
+  "title": "Community foundations keep most dollars in-state on both median and pooled measures",
+  "purpose": "Cross-reference: in-state shares are given once, on both bases, in DAF-03.03.03.01; one sentence and a pointer here.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community foundations keep most dollars in-state on both median and pooled measures"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-03.03.03.01"
+  ],
+  "words": 100,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.03",
+  "title": "How much recipients depend on DAFs",
+  "purpose": "Report DAF share of recipient revenue.",
+  "questions": [
+   "How important are DAF grants to the charities that receive them?"
+  ],
+  "arguments": [
+   "In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower",
+   "Higher recipient-side figures come from a payments vendor's study"
+  ],
+  "contradictory": "Superseded figures (9.2% and 13.7%) persist in older text; sponsor-side and recipient-side average gift sizes differ.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.03.01",
+  "title": "In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower",
+  "purpose": "Establish, qualify or reject this estimate within 'How much recipients depend on DAFs', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In the matched recipient sample DAF grants are about 9% of total contributions and 14% of private contributions on the governing coverage-scaled estimate; directly measured shares are lower"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.01.03.02",
+  "title": "Higher recipient-side figures come from a payments vendor's study",
+  "purpose": "Establish, qualify or reject this industry-claim within 'How much recipients depend on DAFs', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Higher recipient-side figures come from a payments vendor's study"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02",
+  "title": "Charity information",
+  "purpose": "Assess the data on which eligibility decisions rest.",
+  "questions": [
+   "Can eligibility be established from public data alone?",
+   "Is a large charity database a competitive asset?",
+   "How often does a charity's eligibility actually change?",
+   "How good is the identity data on grant records?"
+  ],
+  "arguments": [
+   "Public eligibility data and its gaps",
+   "A directory is not an advantage",
+   "How often status changes",
+   "Identity defects in recipient data"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party. Many of those rows are computations on public IRS files made in commissioning-party packages.",
+  "depends_on": [
+   "DAF-04.04"
+  ],
+  "words": 2600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.01",
+  "title": "Public eligibility data and its gaps",
+  "purpose": "Describe the IRS files and what each does not contain.",
+  "questions": [
+   "Can eligibility be established from public data alone?"
+  ],
+  "arguments": [
+   "No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list",
+   "Status facts are public; control, equivalency and state registration are not",
+   "Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.01.01",
+  "title": "No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list",
+  "purpose": "Establish, qualify or reject this fact within 'Public eligibility data and its gaps', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.01.02",
+  "title": "Status facts are public; control, equivalency and state registration are not",
+  "purpose": "Establish, qualify or reject this fact within 'Public eligibility data and its gaps', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Status facts are public; control, equivalency and state registration are not"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.01.03",
+  "title": "Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not",
+  "purpose": "Establish, qualify or reject this fact within 'Public eligibility data and its gaps', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.02",
+  "title": "A directory is not an advantage",
+  "purpose": "Show that every US charity directory rests on the same free files.",
+  "questions": [
+   "Is a large charity database a competitive asset?"
+  ],
+  "arguments": [
+   "Incumbent directories sit inside the same public universe of about two million records",
+   "No candidate data asset creates a network effect; only an adopted standard would",
+   "About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations",
+   "No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.02.01",
+  "title": "Incumbent directories sit inside the same public universe of about two million records",
+  "purpose": "Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Incumbent directories sit inside the same public universe of about two million records"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.02.02",
+  "title": "No candidate data asset creates a network effect; only an adopted standard would",
+  "purpose": "Establish, qualify or reject this inference within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No candidate data asset creates a network effect; only an adopted standard would"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.02.03",
+  "title": "About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations",
+  "purpose": "Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Ratings-coverage evidence includes scripted requests to a site whose terms bar extraction (GAP-005).",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.02.04",
+  "title": "No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits",
+  "purpose": "Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.03",
+  "title": "How often status changes",
+  "purpose": "Report the rate of eligibility-relevant change.",
+  "questions": [
+   "How often does a charity's eligibility actually change?"
+  ],
+  "arguments": [
+   "In the one month compared (June to July 2026), 405 of 236,750 changed records, 0.024% of all 501(c)(3) records, changed an eligibility-relevant field, about 90 of them adversely; one month is not a seasonal profile, and about 70% of revocations post in an August batch",
+   "Grants to already-revoked recipients are a negligible share of dollars",
+   "Revocation batches arrive in spikes"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.03.01",
+  "title": "In the one month compared (June to July 2026), 405 of 236,750 changed records, 0.024% of all 501(c)(3) records, changed an eligibility-relevant field, about 90 of them adversely; one month is not a seasonal profile, and about 70% of revocations post in an August batch",
+  "purpose": "Establish, qualify or reject this fact within 'How often status changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In the one month compared (June to July 2026), 405 of 236,750 changed records, 0.024% of all 501(c)(3) records, changed an eligibility-relevant field, about 90 of them adversely; one month is not a seasonal profile, and about 70% of revocations post in an August batch"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Single month; not to be annualised. Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.03.02",
+  "title": "Grants to already-revoked recipients are a negligible share of dollars",
+  "purpose": "Establish, qualify or reject this fact within 'How often status changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Grants to already-revoked recipients are a negligible share of dollars"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.03.03",
+  "title": "Revocation batches arrive in spikes",
+  "purpose": "Establish, qualify or reject this fact within 'How often status changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Revocation batches arrive in spikes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.04",
+  "title": "Identity defects in recipient data",
+  "purpose": "Report unexplained, blank and non-current identifiers.",
+  "questions": [
+   "How good is the identity data on grant records?"
+  ],
+  "arguments": [
+   "Billions of dollars sit on lines with identifiers found in no IRS master file or left blank",
+   "About a quarter of recipient names are hard to resolve deterministically",
+   "One in three 'recently ruled' grantees is not a new organisation"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.04.01",
+  "title": "Billions of dollars sit on lines with identifiers found in no IRS master file or left blank",
+  "purpose": "Establish, qualify or reject this fact within 'Identity defects in recipient data', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Billions of dollars sit on lines with identifiers found in no IRS master file or left blank"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.04.02",
+  "title": "About a quarter of recipient names are hard to resolve deterministically",
+  "purpose": "Establish, qualify or reject this fact within 'Identity defects in recipient data', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: About a quarter of recipient names are hard to resolve deterministically"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.02.04.03",
+  "title": "One in three 'recently ruled' grantees is not a new organisation",
+  "purpose": "Establish, qualify or reject this fact within 'Identity defects in recipient data', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One in three 'recently ruled' grantees is not a new organisation"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03",
+  "title": "What the recipient sees",
+  "purpose": "Describe the information that reaches the charity with the money.",
+  "questions": [
+   "Does the charity learn who recommended the grant?",
+   "Is a donor's anonymity preserved end to end?",
+   "Can a charity request or receive a DAF grant in a standard way?"
+  ],
+  "arguments": [
+   "Donor identity and acknowledgment",
+   "Anonymity across rails",
+   "The missing grant-request standard"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Nonprofit-side survey evidence is not from a neutral probability sample.",
+  "depends_on": [
+   "DAF-05.01"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.01",
+  "title": "Donor identity and acknowledgment",
+  "purpose": "Report what sponsors send by default.",
+  "questions": [
+   "Does the charity learn who recommended the grant?"
+  ],
+  "arguments": [
+   "By assets, the documented default at the top 20 sponsors is full donor contact for 33.2%, name or fund name only for 17.2% and a required choice for 5.0%; for 44.6% no default could be documented, in part because terms were not read",
+   "Vendor-run surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF; the vendors concerned sell donor-identification products",
+   "Fund-name-only remittance is a sponsor default, not a legal requirement",
+   "Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Nonprofit-side survey evidence is not from a neutral probability sample.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.01.01",
+  "title": "By assets, the documented default at the top 20 sponsors is full donor contact for 33.2%, name or fund name only for 17.2% and a required choice for 5.0%; for 44.6% no default could be documented, in part because terms were not read",
+  "purpose": "Establish, qualify or reject this fact within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: By assets, the documented default at the top 20 sponsors is full donor contact for 33.2%, name or fund name only for 17.2% and a required choice for 5.0%; for 44.6% no default could be documented, in part because terms were not read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "An asset-weighted share of sponsors' documented defaults, not a share of grants: the largest sponsor reports 80% of its grants carrying donor name and address, 15% name only and 5% anonymous. The result hinges on one sponsor holding 16.3%. An earlier coding splits the undocumented group into 'no default stated or donor must choose' and 'not read by the research'; print the split. No sponsor defaults to anonymous. Figures were re-checked within the research programme by agents of the same model family; that is not independent verification (GAP-004).",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.01.02",
+  "title": "Vendor-run surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF; the vendors concerned sell donor-identification products",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Vendor-run surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF; the vendors concerned sell donor-identification products"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Charity-side evidence is vendor-sourced (GAP-014); complaint counts are venue-driven, not prevalence.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.01.03",
+  "title": "Fund-name-only remittance is a sponsor default, not a legal requirement",
+  "purpose": "Establish, qualify or reject this observation within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Fund-name-only remittance is a sponsor default, not a legal requirement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). The governing research classes this practice as mixed, leaning habit, on a structural origin (weak recipient leverage), not as habit alone.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.01.04",
+  "title": "Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered",
+  "purpose": "Establish, qualify or reject this fact within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.02",
+  "title": "Anonymity across rails",
+  "purpose": "Show how anonymity is handled on each rail.",
+  "questions": [
+   "Is a donor's anonymity preserved end to end?"
+  ],
+  "arguments": [
+   "Anonymity does not carry end to end on the checkout rail"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.02.01",
+  "title": "Anonymity does not carry end to end on the checkout rail",
+  "purpose": "Establish, qualify or reject this fact within 'Anonymity across rails', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Anonymity does not carry end to end on the checkout rail"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.03",
+  "title": "The missing grant-request standard",
+  "purpose": "Report the absence of an open multi-sponsor standard.",
+  "questions": [
+   "Can a charity request or receive a DAF grant in a standard way?"
+  ],
+  "arguments": [
+   "No open multi-sponsor grant-request standard was found; the two public DAF grant interfaces use incompatible conventions for the same fields",
+   "Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.03.01",
+  "title": "No open multi-sponsor grant-request standard was found; the two public DAF grant interfaces use incompatible conventions for the same fields",
+  "purpose": "Establish, qualify or reject this fact within 'The missing grant-request standard', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No open multi-sponsor grant-request standard was found; the two public DAF grant interfaces use incompatible conventions for the same fields"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim.",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.03.03.02",
+  "title": "Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN",
+  "purpose": "Establish, qualify or reject this fact within 'The missing grant-request standard', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Checkout options appear on a minority of the donate pages of the most DAF-funded charities, and many pages omit the EIN"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04",
+  "title": "Intermediary rails and what they cost",
+  "purpose": "Examine the checkout and processor layer between sponsor and charity.",
+  "questions": [
+   "How does the DAF checkout rail work and what does it cost the charity?",
+   "Who bears the loss if credential-based access goes wrong?",
+   "Why do grants via workplace processors arrive late or reduced?"
+  ],
+  "arguments": [
+   "The checkout rail",
+   "Terms, warranties and who bears loss",
+   "Workplace processors"
+  ],
+  "contradictory": "The privacy policy says credentials are not stored and also describes their storage; two shares of fee-free use are reported.",
+  "strength": "medium",
+  "limitations": "Legal conclusions are researcher readings; clauses from one sponsor were read from a host that disallows automated access and need owner clearance.",
+  "depends_on": [
+   "DAF-05.03",
+   "DAF-04.05"
+  ],
+  "words": 2250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.01",
+  "title": "The checkout rail",
+  "purpose": "Describe how the dominant checkout product works and what it costs.",
+  "questions": [
+   "How does the DAF checkout rail work and what does it cost the charity?"
+  ],
+  "arguments": [
+   "The rail operates on donor credentials rather than sponsor APIs",
+   "At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled",
+   "The vendor's fee-free usage share and electronic share are self-reported"
+  ],
+  "contradictory": "The privacy policy says credentials are not stored and also describes their storage; two shares of fee-free use are reported.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.01.01",
+  "title": "The rail operates on donor credentials rather than sponsor APIs",
+  "purpose": "Establish, qualify or reject this fact within 'The checkout rail', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The rail operates on donor credentials rather than sponsor APIs"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.01.02",
+  "title": "At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled",
+  "purpose": "Establish, qualify or reject this estimate within 'The checkout rail', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: At list prices the rail costs a charity about the same as card when the donor does not cover fees, and more once staff time is modelled"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.01.03",
+  "title": "The vendor's fee-free usage share and electronic share are self-reported",
+  "purpose": "Establish, qualify or reject this industry-claim within 'The checkout rail', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The vendor's fee-free usage share and electronic share are self-reported"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.02",
+  "title": "Terms, warranties and who bears loss",
+  "purpose": "Compare the rail's donor warranty with sponsors' terms.",
+  "questions": [
+   "Who bears the loss if credential-based access goes wrong?"
+  ],
+  "arguments": [
+   "Several top sponsors' terms bar credential sharing or automated access",
+   "Loss falls on the donor everywhere checked, and the intermediary's liability is capped",
+   "Two sponsors' agreements bar giving credentials to third-party grant services, while the checkout vendor's default flow passes donor credentials under a donor warranty of authority; whether credentials are still passed, a manual flow is used or a private agreement exists cannot be told from public evidence"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Legal conclusions are researcher readings; clauses from one sponsor were read from a host that disallows automated access and need owner clearance. Not to be drafted until GAP-005 is resolved for the sponsor agreement clauses cited here: the material is cleared by the site operator, re-obtained in a way its terms allow, or removed.",
+  "depends_on": [],
+  "words": 650,
+  "readiness": "blocked",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.02.01",
+  "title": "Several top sponsors' terms bar credential sharing or automated access",
+  "purpose": "Cross-reference: the counts of sponsors whose terms bar credential sharing or automated access are given once in DAF-06.02.02.01; one sentence and a pointer here.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several top sponsors' terms bar credential sharing or automated access"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Rests partly on clauses caught by GAP-005. See also DAF-06.02.02.01.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "blocked",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.02.02",
+  "title": "Loss falls on the donor everywhere checked, and the intermediary's liability is capped",
+  "purpose": "Establish, qualify or reject this fact within 'Terms, warranties and who bears loss', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Loss falls on the donor everywhere checked, and the intermediary's liability is capped"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Stated once here; later parts refer to this item.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.02.03",
+  "title": "Two sponsors' agreements bar giving credentials to third-party grant services, while the checkout vendor's default flow passes donor credentials under a donor warranty of authority; whether credentials are still passed, a manual flow is used or a private agreement exists cannot be told from public evidence",
+  "purpose": "Establish, qualify or reject this inference within 'Terms, warranties and who bears loss', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two sponsors' agreements bar giving credentials to third-party grant services, while the checkout vendor's default flow passes donor credentials under a donor warranty of authority; whether credentials are still passed, a manual flow is used or a private agreement exists cannot be told from public evidence"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016). The claim concerns two sponsors, not the channel as a whole; one sponsor's terms are uncleared material under GAP-005. The reading that the warranty cannot hold is the researcher's, untested. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "blocked",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.03",
+  "title": "Workplace processors",
+  "purpose": "Describe processor disbursement rules and fees.",
+  "questions": [
+   "Why do grants via workplace processors arrive late or reduced?"
+  ],
+  "arguments": [
+   "Processor delays follow written policy: thresholds, batching, long void windows and redirection",
+   "Processors charge fees that sponsors do not",
+   "In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.03.01",
+  "title": "Processor delays follow written policy: thresholds, batching, long void windows and redirection",
+  "purpose": "Establish, qualify or reject this fact within 'Workplace processors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Processor delays follow written policy: thresholds, batching, long void windows and redirection"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.03.02",
+  "title": "Processors charge fees that sponsors do not",
+  "purpose": "Establish, qualify or reject this fact within 'Workplace processors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Processors charge fees that sponsors do not"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.04.03.03",
+  "title": "In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors",
+  "purpose": "Establish, qualify or reject this inference within 'Workplace processors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "An inference from venue-driven complaint records and published processor terms; no sponsor timing data exist (GAP-013).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05",
+  "title": "International, fiscally sponsored and unlisted recipients",
+  "purpose": "Describe the grants that cannot be cleared from a list.",
+  "questions": [
+   "How much goes abroad and under what legal method?",
+   "Which legitimate recipients cannot be verified from the main list?",
+   "How much noise does sanctions screening generate?"
+  ],
+  "arguments": [
+   "Grants abroad",
+   "Churches, subordinates and fiscal sponsors",
+   "Sanctions screening"
+  ],
+  "contradictory": "One sponsor's foreign share differs many-fold between its programme report and its return.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-05.02"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.01",
+  "title": "Grants abroad",
+  "purpose": "Report foreign granting and the methods used.",
+  "questions": [
+   "How much goes abroad and under what legal method?"
+  ],
+  "arguments": [
+   "Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced",
+   "Sponsors' reported legal method and their filings do not always agree"
+  ],
+  "contradictory": "One sponsor's foreign share differs many-fold between its programme report and its return.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.01.01",
+  "title": "Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced",
+  "purpose": "Establish, qualify or reject this estimate within 'Grants abroad', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Direct foreign grants are about 2% to 3% of dollars depending on the sponsor panel; about 5% reaches foreign purposes once intermediaries are traced"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.01.02",
+  "title": "Sponsors' reported legal method and their filings do not always agree",
+  "purpose": "Establish, qualify or reject this observation within 'Grants abroad', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors' reported legal method and their filings do not always agree"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.02",
+  "title": "Churches, subordinates and fiscal sponsors",
+  "purpose": "Describe the recipients absent from the main list.",
+  "questions": [
+   "Which legitimate recipients cannot be verified from the main list?"
+  ],
+  "arguments": [
+   "Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead",
+   "Projects are filed under host identifiers"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.02.01",
+  "title": "Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead",
+  "purpose": "Establish, qualify or reject this fact within 'Churches, subordinates and fiscal sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Churches and group-ruling subordinates dominate the 'not listed' count; by dollars, disregarded entities of large philanthropies lead"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.02.02",
+  "title": "Projects are filed under host identifiers",
+  "purpose": "Establish, qualify or reject this fact within 'Churches, subordinates and fiscal sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Projects are filed under host identifiers"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.03",
+  "title": "Sanctions screening",
+  "purpose": "Report what screening produces on recipient names.",
+  "questions": [
+   "How much noise does sanctions screening generate?"
+  ],
+  "arguments": [
+   "Fuzzy screening of 149,950 recipient names against the sanctions list produced 218 to 2,106 alerts depending on the threshold, of which one deterministic rule removes 81% to 84%; no alert was adjudicated and recall on transliterated names is untested",
+   "No public sanctions penalty from 2021 to 2026 names a charity or donor platform; the search covered civil penalties in that window only and is not a base rate",
+   "Screening against one sanctions list omits other free consolidated lists; whether those lists are legally relevant to grants is open",
+   "The harm documented in the literature read is loss of banking access for nonprofits working abroad, in one 2017 bank survey; no evidence either way was found for DAF sponsors"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party. Legal reading: desk research by the commissioning programme, not reviewed by counsel (GAP-016).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.03.01",
+  "title": "Fuzzy screening of 149,950 recipient names against the sanctions list produced 218 to 2,106 alerts depending on the threshold, of which one deterministic rule removes 81% to 84%; no alert was adjudicated and recall on transliterated names is untested",
+  "purpose": "Establish, qualify or reject this fact within 'Sanctions screening', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Fuzzy screening of 149,950 recipient names against the sanctions list produced 218 to 2,106 alerts depending on the threshold, of which one deterministic rule removes 81% to 84%; no alert was adjudicated and recall on transliterated names is untested"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Removing unadjudicated alerts is not evidence that they were false; the population is domestic and IRS-listed.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.03.02",
+  "title": "No public sanctions penalty from 2021 to 2026 names a charity or donor platform; the search covered civil penalties in that window only and is not a base rate",
+  "purpose": "Establish, qualify or reject this fact within 'Sanctions screening', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No public sanctions penalty from 2021 to 2026 names a charity or donor platform; the search covered civil penalties in that window only and is not a base rate"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Sanctions liability is strict and criminal exposure sits outside the civil-penalty record searched (reviewer note, not repository evidence). Stated once here.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.03.03",
+  "title": "Screening against one sanctions list omits other free consolidated lists; whether those lists are legally relevant to grants is open",
+  "purpose": "Establish, qualify or reject this observation within 'Sanctions screening', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Screening against one sanctions list omits other free consolidated lists; whether those lists are legally relevant to grants is open"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.05.03.04",
+  "title": "The harm documented in the literature read is loss of banking access for nonprofits working abroad, in one 2017 bank survey; no evidence either way was found for DAF sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Sanctions screening', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The harm documented in the literature read is loss of banking access for nonprofits working abroad, in one 2017 bank survey; no evidence either way was found for DAF sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06",
+  "title": "Recipient-side operations and cost",
+  "purpose": "Describe what receiving DAF grants costs a charity.",
+  "questions": [
+   "What does it cost a nonprofit to process a DAF grant?",
+   "What terms must a nonprofit accept to be paid electronically?"
+  ],
+  "arguments": [
+   "Reconciliation burden",
+   "Receiving terms"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The cost model is assumption-driven; no time-and-motion data.",
+  "depends_on": [
+   "DAF-05.04"
+  ],
+  "words": 860,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.01",
+  "title": "Reconciliation burden",
+  "purpose": "State what is known and assumed about staff time.",
+  "questions": [
+   "What does it cost a nonprofit to process a DAF grant?"
+  ],
+  "arguments": [
+   "Staff reconciliation time is the main recipient-side cost and is unmeasured",
+   "Cost per $1,000 received differs by rail"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The cost model is assumption-driven; no time-and-motion data.",
+  "depends_on": [],
+  "words": 360,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.01.01",
+  "title": "Staff reconciliation time is the main recipient-side cost and is unmeasured",
+  "purpose": "Establish, qualify or reject this assumption within 'Reconciliation burden', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Staff reconciliation time is the main recipient-side cost and is unmeasured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 180,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.01.02",
+  "title": "Cost per $1,000 received differs by rail",
+  "purpose": "Establish, qualify or reject this estimate within 'Reconciliation burden', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Cost per $1,000 received differs by rail"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 180,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.02",
+  "title": "Receiving terms",
+  "purpose": "Report sponsors' and platforms' published receiving terms.",
+  "questions": [
+   "What terms must a nonprofit accept to be paid electronically?"
+  ],
+  "arguments": [
+   "Enrolment to receive electronic payment is a real constraint on moving off cheques",
+   "Some routes require a portal registration to be paid",
+   "Sponsors and recipients apply inconsistent rules on pledges and donor benefits"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.02.01",
+  "title": "Enrolment to receive electronic payment is a real constraint on moving off cheques",
+  "purpose": "Establish, qualify or reject this observation within 'Receiving terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Enrolment to receive electronic payment is a real constraint on moving off cheques"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.02.02",
+  "title": "Some routes require a portal registration to be paid",
+  "purpose": "Establish, qualify or reject this observation within 'Receiving terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some routes require a portal registration to be paid"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.06.02.03",
+  "title": "Sponsors and recipients apply inconsistent rules on pledges and donor benefits",
+  "purpose": "Establish, qualify or reject this observation within 'Receiving terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors and recipients apply inconsistent rules on pledges and donor benefits"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07",
+  "title": "Fraud and loss on the grant side",
+  "purpose": "Describe documented losses and the controls that address them.",
+  "questions": [
+   "How is grant money actually stolen?",
+   "What happens when an intermediary fails holding nonprofits' money?",
+   "What do the 2026 payment-network rules require?"
+  ],
+  "arguments": [
+   "Payee substitution",
+   "Platform insolvency",
+   "New payment-network obligations"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-04.05"
+  ],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.01",
+  "title": "Payee substitution",
+  "purpose": "Describe the documented loss pattern.",
+  "questions": [
+   "How is grant money actually stolen?"
+  ],
+  "arguments": [
+   "The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor",
+   "Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
+   "Cheque fraud is a large reported category across the banking system",
+   "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.01.01",
+  "title": "The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor",
+  "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The documented diversions found are two press-reported cases and one federal alert from adjacent grantmaking, all by substituted bank details; none was found at a DAF sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "A private foundation ($1m, 2023) and a non-DAF nonprofit ($650,000, 2020); absence in public releases is not absence of incidents.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.01.02",
+  "title": "Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector",
+  "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Seven of 1,512 sponsors' returns disclose a diversion of assets, three of them payment redirection; the return is a weak fraud detector"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.01.03",
+  "title": "Cheque fraud is a large reported category across the banking system",
+  "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Cheque fraud is a large reported category across the banking system"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.01.04",
+  "title": "No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority",
+  "purpose": "Establish, qualify or reject this fact within 'Payee substitution', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No mandatory callback or payee-change control was found in the published documents of the top 20 sponsors or rails; two sponsors publish bank-detail change verification; absence of publication is not absence of control, and no verification method proves both account ownership and authority"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Absence finding: means none was found in the public documents read; state the number of documents read and the read date beside the claim. Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
+  "depends_on": [],
+  "words": 100,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.02",
+  "title": "Platform insolvency",
+  "purpose": "Describe losses from intermediary failure.",
+  "questions": [
+   "What happens when an intermediary fails holding nonprofits' money?"
+  ],
+  "arguments": [
+   "A fundraising platform's bankruptcy, outside the DAF chain, left more than $29m scheduled as owed to about 3,200 nonprofits; the figure is press-reported from the creditor schedule, and no failed DAF administrator was verified",
+   "In adjacent fundraising and grantmaking, the largest recorded loss found came from an operator's insolvency with commingled funds, not from external fraud; neither kind of loss was found at a DAF sponsor"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.02.01",
+  "title": "A fundraising platform's bankruptcy, outside the DAF chain, left more than $29m scheduled as owed to about 3,200 nonprofits; the figure is press-reported from the creditor schedule, and no failed DAF administrator was verified",
+  "purpose": "Establish, qualify or reject this fact within 'Platform insolvency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A fundraising platform's bankruptcy, outside the DAF chain, left more than $29m scheduled as owed to about 3,200 nonprofits; the figure is press-reported from the creditor schedule, and no failed DAF administrator was verified"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Docket mostly inaccessible; no ruling on title to donations. Do not name the principal or describe alleged insider transfers (GAP-006). Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.02.02",
+  "title": "In adjacent fundraising and grantmaking, the largest recorded loss found came from an operator's insolvency with commingled funds, not from external fraud; neither kind of loss was found at a DAF sponsor",
+  "purpose": "Establish, qualify or reject this inference within 'Platform insolvency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In adjacent fundraising and grantmaking, the largest recorded loss found came from an operator's insolvency with commingled funds, not from external fraud; neither kind of loss was found at a DAF sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Three operator cases, not adjudicated; compares adjacent-sector losses, not DAF losses.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.03",
+  "title": "New payment-network obligations",
+  "purpose": "Describe the 2026 rules on fraud monitoring.",
+  "questions": [
+   "What do the 2026 payment-network rules require?"
+  ],
+  "arguments": [
+   "From 2026, originators and their service providers must monitor for fraud under network rules"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-05.07.03.01",
+  "title": "From 2026, originators and their service providers must monitor for fraud under network rules",
+  "purpose": "Establish, qualify or reject this fact within 'New payment-network obligations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: From 2026, originators and their service providers must monitor for fraud under network rules"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "mixed",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

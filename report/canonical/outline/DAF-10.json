@@ -1,0 +1,2116 @@
+[
+ {
+  "id": "DAF-10",
+  "title": "Structural weaknesses: a diagnosis",
+  "purpose": "Diagnose four observed outcomes, each from outcome to origins, propagation and candidate control points, and report two further candidates that fail the observed-outcome test. The format follows the commissioning party's diagnostic framework; the structural, habit or mixed test is the research programme's own addition and is not part of that framework.",
+  "questions": [
+   "How were weaknesses identified and tested?",
+   "In what ways do headline statistics overstate activity?",
+   "What does the recipient fail to learn, and what does it cost?",
+   "How do we know accounts and platforms rarely move?",
+   "Is review effort proportionate to the risks that materialise?",
+   "Which dependencies and costs cannot be seen, and how do we know they exist?",
+   "What follows from pricing on assets while incurring cost on activity?",
+   "Which practices persist without legal necessity?",
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "How the diagnosis is built",
+   "Published totals for grants, accounts and payout exceed their netted or corrected equivalents",
+   "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets",
+   "Sponsors publish no outbound transfer procedure for donor accounts, and platform changes by sponsors, which do occur, froze grant processing in every case found",
+   "Candidate diagnosis that does not meet the observed-outcome test: whether sponsors' review effort is out of proportion to enforced risk",
+   "Vendor, affiliate and in-fund costs are not visible in sponsors' returns",
+   "Candidate diagnosis that does not meet the observed-outcome test: whether administration is priced on assets while its cost follows accounts and grants",
+   "Structural constraint, historical habit or mixed: how the research classifies common practices",
+   "Control points of the four diagnoses compared"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Diagnoses are inferences from public evidence. The framework's own record says its benefit to human analysts is untested. Classifications are the research's desk readings, each with its own confidence; none was tested with a market participant (GAP-001).",
+  "depends_on": [],
+  "words": 10700,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01",
+  "title": "How the diagnosis is built",
+  "purpose": "Explain the method so the reader can audit it.",
+  "questions": [
+   "How were weaknesses identified and tested?",
+   "Why these outcomes and not others?"
+  ],
+  "arguments": [
+   "The diagnostic method",
+   "Selection of outcomes"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "The research ran the framework on seven outcomes and four further items; this part reorganises them. Two outcomes the research diagnosed (cheque payment, and the community-foundation cost gap) are not chapters here and are covered under DAF-10.08. About half the supporting rows are documents of the research programme itself.",
+  "depends_on": [
+   "DAF-02.06"
+  ],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.01.01",
+  "title": "The diagnostic method",
+  "purpose": "Describe the framework, its claim states and why only observed outcomes are diagnosed.",
+  "questions": [
+   "How were weaknesses identified and tested?"
+  ],
+  "arguments": [
+   "A diagnosis is opened only on an outcome observed in filings or published documents; four chapters meet that test and two are reported as candidates that do not; the framework is used as a reporting format, and each diagnosis states its claim state and confidence in its acceptance criteria",
+   "The framework is the commissioning party's own; its labels are internal, not an industry standard; its own record says three preregistered benchmarks found it did not improve a language model's diagnoses and that its value to human analysts is untested"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.01.01",
+  "title": "A diagnosis is opened only on an outcome observed in filings or published documents; four chapters meet that test and two are reported as candidates that do not; the framework is used as a reporting format, and each diagnosis states its claim state and confidence in its acceptance criteria",
+  "purpose": "Establish, qualify or reject this fact within 'The diagnostic method', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A diagnosis is opened only on an outcome observed in filings or published documents; four chapters meet that test and two are reported as candidates that do not; the framework is used as a reporting format, and each diagnosis states its claim state and confidence in its acceptance criteria"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "The test is this report's rule. The research applied earlier versions of the framework and did not record a system context or a sufficiency statement for every outcome; where it did not, the chapter says so.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.01.02",
+  "title": "The framework is the commissioning party's own; its labels are internal, not an industry standard; its own record says three preregistered benchmarks found it did not improve a language model's diagnoses and that its value to human analysts is untested",
+  "purpose": "Establish, qualify or reject this fact within 'The diagnostic method', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The framework is the commissioning party's own; its labels are internal, not an industry standard; its own record says three preregistered benchmarks found it did not improve a language model's diagnoses and that its value to human analysts is untested"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Source for the evidence boundary is the framework repository's own statement of evidence maturity (commit 2ec513e), which is outside the research inventory, so no inventory finding supports that clause. The structural, habit or mixed test is the research programme's addition and is not part of the framework.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02",
+  "title": "Selection of outcomes",
+  "purpose": "Explain which outcomes were chosen and which were rejected.",
+  "questions": [
+   "Why these outcomes and not others?"
+  ],
+  "arguments": [
+   "Four outcomes meet the test of being observed, material and cross-cutting (overstated measures, inconsistent donor information, absent transfer procedures, costs not visible in returns); two candidates (review effort; price against cost) do not",
+   "Candidate weaknesses that rest only on absence of public documentation were not opened as diagnoses; where a share of assets is undocumented the diagnosis reports it as unknown and not as a deficiency",
+   "The research applied the framework to seven outcomes, among them cheque payment, grant approval, donor switching, year-end concentration and the community-foundation cost gap; this part regroups them, and each chapter names the research run it reuses"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02.01",
+  "title": "Four outcomes meet the test of being observed, material and cross-cutting (overstated measures, inconsistent donor information, absent transfer procedures, costs not visible in returns); two candidates (review effort; price against cost) do not",
+  "purpose": "Establish, qualify or reject this recommendation within 'Selection of outcomes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Four outcomes meet the test of being observed, material and cross-cutting (overstated measures, inconsistent donor information, absent transfer procedures, costs not visible in returns); two candidates (review effort; price against cost) do not"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Editorial selection by the report's authors, not a finding. The research itself diagnosed seven outcomes; two of them, cheque payment and the community-foundation cost gap, are treated under DAF-10.08 and not as chapters. Signal: not applicable, this is a selection and not an action; Trade-off: the two demoted candidates lose prominence although their legal and enforcement facts remain in Parts 4 and 8; Posture: guarded; the selection is cheap to reverse and affects only emphasis (low impact, high correctability); Reconsider if: measured sponsor review practice or measured servicing cost is obtained, which would allow either candidate to be re-tested as a diagnosis.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02.02",
+  "title": "Candidate weaknesses that rest only on absence of public documentation were not opened as diagnoses; where a share of assets is undocumented the diagnosis reports it as unknown and not as a deficiency",
+  "purpose": "Establish, qualify or reject this observation within 'Selection of outcomes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate weaknesses that rest only on absence of public documentation were not opened as diagnoses; where a share of assets is undocumented the diagnosis reports it as unknown and not as a deficiency"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Two of the four diagnoses (donor information, transfer procedures) still rest partly on what sponsors do not publish; each says which sponsors' documents were read.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02.03",
+  "title": "The research applied the framework to seven outcomes, among them cheque payment, grant approval, donor switching, year-end concentration and the community-foundation cost gap; this part regroups them, and each chapter names the research run it reuses",
+  "purpose": "Establish, qualify or reject this observation within 'Selection of outcomes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research applied the framework to seven outcomes, among them cheque payment, grant approval, donor switching, year-end concentration and the community-foundation cost gap; this part regroups them, and each chapter names the research run it reuses"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Research-programme documents; the runs used earlier framework versions and several classifications were later corrected by the programme's own re-checks.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02",
+  "title": "Published totals for grants, accounts and payout exceed their netted or corrected equivalents",
+  "purpose": "Diagnose why size, payout and account statistics overstate activity in the same direction.",
+  "questions": [
+   "In what ways do headline statistics overstate activity?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origins and propagation",
+   "Candidate control points and sufficiency"
+  ],
+  "contradictory": "Whether overstatement is incentive-driven or inertial cannot be settled from public evidence.",
+  "strength": "low-medium",
+  "limitations": "The outcome is computed from filings and is the best evidenced of the four. The origin attributed to funding of the dataset rests on one acknowledgement line and is a hypothesis. Netting treats sponsor-to-sponsor Schedule I grants as transfers, which is an inference.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: the published statistics on donor-advised funds: Form 990 Schedule D and Schedule I lines, the annual industry dataset compiled from them, and sponsors' own reports; boundary FY2021 to FY2024",
+   "Claim state: outcome externally evidenced from filings (computed by the research, re-checked within the research programme, not independently replicated); origins suggestive; incentive origin unsupported",
+   "Structural constraint / historical habit / mixed: mixed, leaning structural: the return has no line for sponsor-to-sponsor grants (return design); a compiler or sponsor could publish a netted series without a rule change (habit). Classification confidence medium",
+   "Diagnostic sufficiency: sufficient to recommend that readers use netted figures and that compilers publish a netted series alongside the gross one; insufficient to say why the conventions persist or to attribute them to any party's interest",
+   "Reconsider if: a compiler or a large sponsor publishes a netted series that differs materially from the research's; FY2025 filings change the transfer share; composition of the large transfer lines (GAP-022) shows they are not account moves",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.02.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "In what ways do headline statistics overstate activity?"
+  ],
+  "arguments": [
+   "For FY2024, grants are about $66.4bn gross on the corrected universe and about $58.4bn after removing $7.0bn to $9.4bn of sponsor-to-sponsor transfers; accounts are 3.59m published, 3.31m corrected and 0.79m to 2.59m on ongoing-advisory bases; payout is about 25.9% gross against 22.8% netted"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.01.01",
+  "title": "For FY2024, grants are about $66.4bn gross on the corrected universe and about $58.4bn after removing $7.0bn to $9.4bn of sponsor-to-sponsor transfers; accounts are 3.59m published, 3.31m corrected and 0.79m to 2.59m on ongoing-advisory bases; payout is about 25.9% gross against 22.8% netted",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: For FY2024, grants are about $66.4bn gross on the corrected universe and about $58.4bn after removing $7.0bn to $9.4bn of sponsor-to-sponsor transfers; accounts are 3.59m published, 3.31m corrected and 0.79m to 2.59m on ongoing-advisory bases; payout is about 25.9% gross against 22.8% netted"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Each figure must name its basis and year. The transfer estimate (central $8.0bn, about 11% to 14% of gross) depends on treating Schedule I grants to other sponsors as transfers. Sponsor-published averages already exclude transfer-heavy accounts and sit nearer the net series. Pooled FY2021 to FY2024 payout is 23.9% gross and 19.0% to 21.5% netted, a different basis from the single-year figures.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02",
+  "title": "Origins and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Sponsor-to-sponsor transfers and near-empty accounts are counted because the return has no line that separates them and the industry dataset reproduces the return totals",
+   "Two national sponsors are acknowledged as financial supporters of the industry dataset's 2025 annual report; the share of funding is not published and no effect on its methods is evidenced",
+   "Alternative origin: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose was not researched",
+   "Propagation: the gross figures are carried into per-account averages, payout comparisons, sector shares and estimates of DAFs' share of giving, each of which moves when transfers are removed"
+  ],
+  "contradictory": "Whether overstatement is incentive-driven or inertial cannot be settled from public evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.01",
+  "title": "Sponsor-to-sponsor transfers and near-empty accounts are counted because the return has no line that separates them and the industry dataset reproduces the return totals",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers and near-empty accounts are counted because the return has no line that separates them and the industry dataset reproduces the return totals"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Return-design reading is desk inference from the form; none of 57 returns of the top fifty sponsors lines out transfers.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.02",
+  "title": "Two national sponsors are acknowledged as financial supporters of the industry dataset's 2025 annual report; the share of funding is not published and no effect on its methods is evidenced",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two national sponsors are acknowledged as financial supporters of the industry dataset's 2025 annual report; the share of funding is not published and no effect on its methods is evidenced"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Single acknowledgement line. No inference about motive or influence is supported and none is made; the item is kept only so that the reader knows who funds the compiler. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.03",
+  "title": "Alternative origin: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose was not researched",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative origin: the conventions persist by inertia; one processor's unprompted reclassification shows they can be changed, but when they arose was not researched"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Pre-2021 history was not researched (GAP-010). No finding supports or refutes inertia.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.04",
+  "title": "Propagation: the gross figures are carried into per-account averages, payout comparisons, sector shares and estimates of DAFs' share of giving, each of which moves when transfers are removed",
+  "purpose": "Establish, qualify or reject this observation within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Propagation: the gross figures are carried into per-account averages, payout comparisons, sector shares and estimates of DAFs' share of giving, each of which moves when transfers are removed"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Each downstream effect is computed by the research on its own netting rule; sizes differ by tier and year.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.03",
+  "title": "Candidate control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+   "Diagnostic sufficiency: the evidence is sufficient to advise readers to use netted figures and to ask compilers for a netted series; it is insufficient to explain why gross reporting persists"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.03.01",
+  "title": "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Candidates, not tested. Account-count overstatement would need a separate correction (processor accounts). Owner of the return is the tax authority; no proposal to change it was found in the research read.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.03.02",
+  "title": "Diagnostic sufficiency: the evidence is sufficient to advise readers to use netted figures and to ask compilers for a netted series; it is insufficient to explain why gross reporting persists",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: the evidence is sufficient to advise readers to use netted figures and to ask compilers for a netted series; it is insufficient to explain why gross reporting persists"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Sufficiency statement by the report's authors using the framework's test; the outcome rests on filings, the origins on desk inference.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03",
+  "title": "Donor information reaching recipients varies by sponsor default and is undocumented for 45% of top-20 assets",
+  "purpose": "Diagnose the identity gap on the grant side.",
+  "questions": [
+   "What does the recipient fail to learn, and what does it cost?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origins and propagation",
+   "Candidate control points and sufficiency"
+  ],
+  "contradictory": "By assets, a full-contact default is documented for a third of the top twenty and a withholding default for 17%; by grants at the largest sponsor, 80% carry name and address. The research's own re-check concluded that neither 'most sponsors pass' nor 'most sponsors withhold' holds at the top twenty.",
+  "strength": "low-medium",
+  "limitations": "Charity-side evidence comes mainly from vendors that sell an attribution remedy and from complaint samples (GAP-014). The dataset survey is 128 sponsors, 86% community foundations. No recipient was interviewed (GAP-001). Whether remittances are machine-readable was not measured.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: the grant notification path from sponsor to recipient charity: the sponsor's default disclosure setting, the donor's choice within it, the remittance advice and any intermediary; boundary the FY2024 top twenty sponsors plus one survey",
+   "Claim state: suggestive: asset-weighted defaults documented for 55% of top-20 assets; recipient-side effect evidenced only by vendor material and complaint samples",
+   "Structural constraint / historical habit / mixed: mixed, leaning habit (the research's own classification, confidence medium): no law bars disclosure; each sponsor sets its default; donor privacy is a real constraint where donors choose anonymity",
+   "Diagnostic sufficiency: sufficient to support a guarded recommendation that sponsors document and publish their default and offer disclosure by donor consent; insufficient to state what share of grants reaches charities without donor identity, or to rank this above payment-method cost",
+   "Reconsider if: the 45% of top-20 assets with no documented default is resolved either way; a probability sample of recipients measures how often the donor is unidentified; the research recorded its own reconsideration trigger as partly met",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.03.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "What does the recipient fail to learn, and what does it cost?"
+  ],
+  "arguments": [
+   "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default",
+   "Some charities pay a checkout intermediary a percentage fee on DAF gifts; the research infers that attribution is part of what they buy"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Nonprofit-side evidence is vendor-sourced.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.01.01",
+  "title": "By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: By top-20 assets, full donor contact is the documented default for 33.2%, withholding for 17.2% and no default is documented for 44.6%; the largest sponsor reports 80% of grants carry name and address and 5% are anonymous; in one survey 36% of sponsors send full contact by default"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Three different bases (assets, one sponsor's grants, sponsor count) that must not be merged. The undocumented 44.6% is 20.9% with no stated default and 23.7% not determinable from documents read; withholding could reach 54.4% on one reading. Charity reports of being unable to identify donors come from vendor surveys and complaint samples (GAP-014).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.01.02",
+  "title": "Some charities pay a checkout intermediary a percentage fee on DAF gifts; the research infers that attribution is part of what they buy",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some charities pay a checkout intermediary a percentage fee on DAF gifts; the research infers that attribution is part of what they buy"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Fee levels are observed; the reason for paying is inference and partly the vendor's own account.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02",
+  "title": "Origins and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "The leading origin on the evidence is the absence of a common standard for donor and purpose data in the remittance, which no single sponsor has a financial reason to supply; sponsor defaults and donor choice are the others",
+   "Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested",
+   "Alternative origin: recipients do not pay sponsors or choose them, so no paying party asks for donor data; the research records no sponsor statement of its reasons",
+   "Propagation: where the donor is not identified the recipient cannot thank, receipt-match or solicit again, gifts are booked to the sponsor's name, and some recipients add a paid intermediary to recover attribution"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.01",
+  "title": "The leading origin on the evidence is the absence of a common standard for donor and purpose data in the remittance, which no single sponsor has a financial reason to supply; sponsor defaults and donor choice are the others",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The leading origin on the evidence is the absence of a common standard for donor and purpose data in the remittance, which no single sponsor has a financial reason to supply; sponsor defaults and donor choice are the others"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Origins are not ranked by measurement. Payment-method causes are covered in Part 5.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.02",
+  "title": "Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Where details are withheld by default it is sponsor policy rather than law; whether donors would choose otherwise is untested"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.03",
+  "title": "Alternative origin: recipients do not pay sponsors or choose them, so no paying party asks for donor data; the research records no sponsor statement of its reasons",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative origin: recipients do not pay sponsors or choose them, so no paying party asks for donor data; the research records no sponsor statement of its reasons"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Incentive reading from the research's structural analysis; no evidence of any sponsor's intent, and none is imputed.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.04",
+  "title": "Propagation: where the donor is not identified the recipient cannot thank, receipt-match or solicit again, gifts are booked to the sponsor's name, and some recipients add a paid intermediary to recover attribution",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Propagation: where the donor is not identified the recipient cannot thank, receipt-match or solicit again, gifts are booked to the sponsor's name, and some recipients add a paid intermediary to recover attribution"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Mechanism inferred from complaint samples and vendor material (GAP-014); frequency unmeasured.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.03",
+  "title": "Candidate control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Candidate control points: each sponsor's default-disclosure setting, which that sponsor can change alone, and a common remittance data standard, which needs several sponsors or a rule-maker; no body has adopted the one draft schema",
+   "Diagnostic sufficiency: sufficient for a guarded recommendation to document the default and offer disclosure by donor consent; insufficient to say how many grants arrive without donor identity"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.03.01",
+  "title": "Candidate control points: each sponsor's default-disclosure setting, which that sponsor can change alone, and a common remittance data standard, which needs several sponsors or a rule-maker; no body has adopted the one draft schema",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: each sponsor's default-disclosure setting, which that sponsor can change alone, and a common remittance data standard, which needs several sponsors or a rule-maker; no body has adopted the one draft schema"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Candidates, not tested. The draft schema is the research repository's own and has not been reviewed by any outside party. A common standard is also a change the research says would help an entrant more than an incumbent (see DAF-10.09).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.03.02",
+  "title": "Diagnostic sufficiency: sufficient for a guarded recommendation to document the default and offer disclosure by donor consent; insufficient to say how many grants arrive without donor identity",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: sufficient for a guarded recommendation to document the default and offer disclosure by donor consent; insufficient to say how many grants arrive without donor identity"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Sufficiency statement by the report's authors; the research classed disclosure by consent as a guardrail-posture change and recorded its reconsideration trigger as partly met.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04",
+  "title": "Sponsors publish no outbound transfer procedure for donor accounts, and platform changes by sponsors, which do occur, froze grant processing in every case found",
+  "purpose": "Diagnose the absence of routine portability.",
+  "questions": [
+   "How do we know accounts and platforms rarely move?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origins and propagation",
+   "Candidate control points and sufficiency"
+  ],
+  "contradictory": "Platform changes happen: one independent national sponsor changed platform in 2024 and again in 2026, and one wealth-firm programme moved administrator. 'Do not move' is therefore wrong for platforms; for donor accounts no rate of movement is published in either direction.",
+  "strength": "low-medium",
+  "limitations": "About two thirds of supporting rows for origins come from packages built for the commissioning party, whose proposed product includes a migration service. No win or loss data, no interview (GAP-001) and no measure of what a migration costs a sponsor exist.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: two separate systems: (a) a donor moving an account between sponsors, which is a discretionary grant by the releasing sponsor; (b) a sponsor moving between administrators or platforms under a vendor contract",
+   "Claim state: outcome externally evidenced for the documents read (no outbound procedure at 12 of 12 sponsors in one read and 8 of 8 in another; six of six noticed cutovers froze grants); origins suggestive",
+   "Structural constraint / historical habit / mixed: (a) structural at the legal layer, because the releasing sponsor has exclusive legal control and must approve the grant; mixed operationally; (b) mixed: contract terms and assurance continuity are choices, data conversion is real work. Classification confidence medium",
+   "Diagnostic sufficiency: sufficient to advise a buyer to obtain written exit, export and cutover terms before contracting, and a sponsor to publish its outbound procedure; insufficient to say that accounts or platforms cannot move or that low movement reflects lock-in rather than satisfaction",
+   "Reconsider if: a top-ten sponsor publishes an outbound procedure; a measured switching rate or win/loss data is obtained; a rule-maker sets a transfer standard",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.04.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "How do we know accounts and platforms rarely move?"
+  ],
+  "arguments": [
+   "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.01.01",
+  "title": "None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: None of twelve sponsors read publishes an outbound transfer procedure and none of eight publishes a history-export right; all six platform cutovers with public notices froze grant processing for 4 days to about 9 weeks; platform changes do occur, including one national sponsor twice in three years"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Absence findings bounded by the sponsors read. Cutover sample is cases with public donor notices, not all conversions. 'Almost no switching' is not used: no switching rate is published.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02",
+  "title": "Origins and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "For donor accounts the first origin is legal: the releasing sponsor owns the assets and a move is its discretionary grant; for platform changes the origins the research lists are contract terms, audit continuity and distribution arrangements more than data format",
+   "Alternative origin: low movement reflects satisfaction; no win or loss data distinguishes this from lock-in",
+   "Propagation: a frozen cutover delays grants to charities, truncated history breaks recurring grants and donor records, and adviser onboarding stops during the blackout; none of these costs to the sponsor was measured"
+  ],
+  "contradictory": "Persona-based reasoning about why buyers stay is not evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02.01",
+  "title": "For donor accounts the first origin is legal: the releasing sponsor owns the assets and a move is its discretionary grant; for platform changes the origins the research lists are contract terms, audit continuity and distribution arrangements more than data format",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: For donor accounts the first origin is legal: the releasing sponsor owns the assets and a move is its discretionary grant; for platform changes the origins the research lists are contract terms, audit continuity and distribution arrangements more than data format"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The platform-change origins come largely from commissioning-party packages. The research classes donor switching as structural at the legal layer and mixed operationally.",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02.02",
+  "title": "Alternative origin: low movement reflects satisfaction; no win or loss data distinguishes this from lock-in",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative origin: low movement reflects satisfaction; no win or loss data distinguishes this from lock-in"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02.03",
+  "title": "Propagation: a frozen cutover delays grants to charities, truncated history breaks recurring grants and donor records, and adviser onboarding stops during the blackout; none of these costs to the sponsor was measured",
+  "purpose": "Establish, qualify or reject this observation within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Propagation: a frozen cutover delays grants to charities, truncated history breaks recurring grants and donor records, and adviser onboarding stops during the blackout; none of these costs to the sponsor was measured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Effects are taken from public cutover notices at a handful of sponsors; cost to the sponsor is not measured (new gap on migration cost).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.03",
+  "title": "Candidate control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Candidate control points: a published outbound procedure and history-export commitment, which each sponsor can adopt alone, and exit terms in vendor contracts; a transfer standard cannot bind a releasing sponsor without a rule-maker, and none has taken it up",
+   "Diagnostic sufficiency: sufficient to advise buyers to obtain exit, export and cutover terms in writing and sponsors to publish an outbound procedure; insufficient to claim that low movement is caused by lock-in"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.03.01",
+  "title": "Candidate control points: a published outbound procedure and history-export commitment, which each sponsor can adopt alone, and exit terms in vendor contracts; a transfer standard cannot bind a releasing sponsor without a rule-maker, and none has taken it up",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a published outbound procedure and history-export commitment, which each sponsor can adopt alone, and exit terms in vendor contracts; a transfer standard cannot bind a releasing sponsor without a rule-maker, and none has taken it up"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Candidates, not tested. The research withdrew its analogy to transfer regimes in other industries: those had a rule-maker and a guarantee. A migration standard and service is part of the commissioning party's proposed offer, and the research says an adopted standard helps an entrant more than an incumbent (see DAF-10.09).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.03.02",
+  "title": "Diagnostic sufficiency: sufficient to advise buyers to obtain exit, export and cutover terms in writing and sponsors to publish an outbound procedure; insufficient to claim that low movement is caused by lock-in",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: sufficient to advise buyers to obtain exit, export and cutover terms in writing and sponsors to publish an outbound procedure; insufficient to claim that low movement is caused by lock-in"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Sufficiency statement by the report's authors; no switching rate, win/loss record or interview exists (GAP-001).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05",
+  "title": "Candidate diagnosis that does not meet the observed-outcome test: whether sponsors' review effort is out of proportion to enforced risk",
+  "purpose": "State what is observed (enforcement coverage, rate of status change, loss cases from adjacent sectors), state that what sponsors actually do at approval and between grants is unmeasured, and set out the question as a hypothesis with the observation that would test it.",
+  "questions": [
+   "Is review effort proportionate to the risks that materialise?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "What is observed and what is not",
+   "Possible origins",
+   "What would have to be observed"
+  ],
+  "contradictory": "The research's own adversarial review says universal periodic human re-review is a hypothetical baseline that typical sponsors do not perform. Low enforcement may reflect effective review.",
+  "strength": "low",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 57% for this chapter. No rule requires periodic re-review of a listed public charity; reliance turns on status at the time of the grant; how sponsors re-check is unmeasured (GAP-002). The periodic-review baseline in the supporting models is the commissioning party's own design rule, not an observed practice. Observation needed: review routing, handling time and re-check practice at several sponsors, and an auditor's and counsel's view (GAP-027, GAP-016). Loss cases are from a private foundation and non-DAF organisations.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 800,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: a sponsor's grant approval and recipient-status checking, bounded by the excise taxes on taxable distributions and the sponsor's audit; no sponsor's practice was observed",
+   "Claim state: outcome unsupported (sponsor review effort is unmeasured); enforcement and status-change facts externally evidenced; proposed remedy unsupported",
+   "Structural constraint / historical habit / mixed: per the research, status checking of listed public charities is mixed and purpose or edge-case review is structural; confidence low because the practice being classified was not observed",
+   "Diagnostic sufficiency: insufficient for any action: the outcome is not observed. Sufficient only to frame the measurement needed",
+   "Reconsider if: measured review practice at several sponsors is obtained; final regulations change what counts as a distribution; the tax authority acts against reliance on its published list; an auditor states what it accepts",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.05.01",
+  "title": "What is observed and what is not",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "Is review effort proportionate to the risks that materialise?"
+  ],
+  "arguments": [
+   "What sponsors do at approval and between grants is unmeasured; observed facts are that examinations cover about 0.12% to 0.29% of filers a year and that, in the one month compared, eligibility-relevant status changed for 0.024% of listed charities",
+   "The loss cases found are payee-detail substitution at a private foundation and at non-DAF organisations; no DAF grant diversion was found in the sources read"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "No observed review rate, time or error rate exists.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.01.01",
+  "title": "What sponsors do at approval and between grants is unmeasured; observed facts are that examinations cover about 0.12% to 0.29% of filers a year and that, in the one month compared, eligibility-relevant status changed for 0.024% of listed charities",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: What sponsors do at approval and between grants is unmeasured; observed facts are that examinations cover about 0.12% to 0.29% of filers a year and that, in the one month compared, eligibility-relevant status changed for 0.024% of listed charities"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The enforcement figure is average-filer coverage, not a ceiling for a large sponsor. The status-change figure is a single month. Neither says how much review sponsors do, so no disproportion is shown. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.01.02",
+  "title": "The loss cases found are payee-detail substitution at a private foundation and at non-DAF organisations; no DAF grant diversion was found in the sources read",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The loss cases found are payee-detail substitution at a private foundation and at non-DAF organisations; no DAF grant diversion was found in the sources read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "A handful of press and filing cases from adjacent sectors; absence of DAF cases is bounded by the sources read and losses are rarely published (GAP-013).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02",
+  "title": "Possible origins",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Possible origin: the excise tax on fund managers who knowingly approve a taxable distribution, and auditors' testing of grant controls, give sponsors a reason to document review of every grant; neither effect was measured",
+   "Alternative reading: low enforcement reflects effective review; the counterfactual is unobserved",
+   "Possible origin: proposed regulations pending since 2023 leave the definition of a distribution unsettled, which may discourage sponsors from changing procedures"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.01",
+  "title": "Possible origin: the excise tax on fund managers who knowingly approve a taxable distribution, and auditors' testing of grant controls, give sponsors a reason to document review of every grant; neither effect was measured",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Possible origin: the excise tax on fund managers who knowingly approve a taxable distribution, and auditors' testing of grant controls, give sponsors a reason to document review of every grant; neither effect was measured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Incentive reading from statute and desk analysis; no sponsor, manager or auditor was asked (GAP-001, GAP-027).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.02",
+  "title": "Alternative reading: low enforcement reflects effective review; the counterfactual is unobserved",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative reading: low enforcement reflects effective review; the counterfactual is unobserved"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "The estimated 0.1% to 1% annual chance that an escaped error is detected uses average-filer examination coverage and is not a bound for a large sponsor.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.03",
+  "title": "Possible origin: proposed regulations pending since 2023 leave the definition of a distribution unsettled, which may discourage sponsors from changing procedures",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Possible origin: proposed regulations pending since 2023 leave the definition of a distribution unsettled, which may discourage sponsors from changing procedures"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "The proposed text was read through secondary summaries; no sponsor statement links the pending rules to its procedures.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.03",
+  "title": "What would have to be observed",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Whether an auditor or counsel would accept checking on change of status in place of scheduled re-checks is untested; the supporting analysis concerns the commissioning party's own design",
+   "Diagnostic sufficiency: insufficient for any recommendation; the outcome is not observed, and the observation needed is measured review routing and re-check practice at several sponsors"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.03.01",
+  "title": "Whether an auditor or counsel would accept checking on change of status in place of scheduled re-checks is untested; the supporting analysis concerns the commissioning party's own design",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Whether an auditor or counsel would accept checking on change of status in place of scheduled re-checks is untested; the supporting analysis concerns the commissioning party's own design"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "No auditor or counsel was consulted (GAP-027, GAP-016). Supporting rows are model and role-play documents built for the commissioning party; its ratified product configuration uses change-triggered renewal, so the party benefits if this is accepted.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.03.02",
+  "title": "Diagnostic sufficiency: insufficient for any recommendation; the outcome is not observed, and the observation needed is measured review routing and re-check practice at several sponsors",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: insufficient for any recommendation; the outcome is not observed, and the observation needed is measured review routing and re-check practice at several sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Sufficiency statement by the report's authors.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06",
+  "title": "Vendor, affiliate and in-fund costs are not visible in sponsors' returns",
+  "purpose": "Diagnose why key dependencies and costs are invisible.",
+  "questions": [
+   "Which dependencies and costs cannot be seen, and how do we know they exist?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origins and propagation",
+   "Candidate control points and sufficiency"
+  ],
+  "contradictory": "The largest inferred dependency has no second source.",
+  "strength": "low-medium",
+  "limitations": "Absence from the return is uninformative for software and hosting bought as a licence. One large administrator relationship is disclosed in the sponsor's audit and return, so 'hidden' is not used. The largest inferred relationship rests on hosting evidence and has no second source (GAP-003). Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: what a sponsor's Form 990 and audited statements show about who performs and who pays for administration: Part VII-B contractor lines, Part IX expenses, Schedule R related parties; boundary top fifty sponsors, FY2022 to FY2024",
+   "Claim state: outcome externally evidenced from returns read; size of unseen cost unsupported; origins suggestive",
+   "Structural constraint / historical habit / mixed: mixed: the top-five contractor threshold, the treatment of licences as purchases and the absence of an in-fund fee line are return design (structural for the filer); what a sponsor discloses voluntarily in its annual report is its choice. Classification confidence medium",
+   "Diagnostic sufficiency: sufficient to advise readers not to compare sponsors' cost per account from returns and buyers to ask for the administrator and affiliate arrangements directly; insufficient to size the unseen cost or to state any vendor's share of assets",
+   "Reconsider if: an executed administrator contract or price list is read (GAP-003); a sponsor confirms or denies the largest inferred relationship; the return is changed to require vendor or affiliate disclosure",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.06.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "Which dependencies and costs cannot be seen, and how do we know they exist?"
+  ],
+  "arguments": [
+   "Several large technology or administration relationships, the cost of staff employed by an affiliate, and fees charged inside investment pools do not appear in sponsors' returns; fourteen of the top fifty report no employees; one large administrator relationship is fully disclosed"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.01.01",
+  "title": "Several large technology or administration relationships, the cost of staff employed by an affiliate, and fees charged inside investment pools do not appear in sponsors' returns; fourteen of the top fifty report no employees; one large administrator relationship is fully disclosed",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several large technology or administration relationships, the cost of staff employed by an affiliate, and fees charged inside investment pools do not appear in sponsors' returns; fourteen of the top fifty report no employees; one large administrator relationship is fully disclosed"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "'Administrator' is used only where a document shows administration services; a hosting-only link is called a hosting link. Not appearing in a return is consistent with a licence booked as a purchase and is not evidence of concealment. Named-party statement: legal review and right of reply required before publication.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02",
+  "title": "Origins and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Return design leaves vendor and affiliate disclosure to the filer",
+   "Affiliated structures place cost in the parent",
+   "Alternative reading: the inferred relationships are weaker than hosting evidence suggests; the sponsor concerned says its platform is its own",
+   "Propagation: because affiliate and vendor costs are outside the return, cost per account and staff ratios cannot be compared across sponsors, vendor concentration cannot be computed, and 985 of 1,512 sponsors list no contractor at all"
+  ],
+  "contradictory": "The largest inferred dependency has no second source.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.01",
+  "title": "Return design leaves vendor and affiliate disclosure to the filer",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Return design leaves vendor and affiliate disclosure to the filer"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.02",
+  "title": "Affiliated structures place cost in the parent",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Affiliated structures place cost in the parent"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.03",
+  "title": "Alternative reading: the inferred relationships are weaker than hosting evidence suggests; the sponsor concerned says its platform is its own",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative reading: the inferred relationships are weaker than hosting evidence suggests; the sponsor concerned says its platform is its own"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.04",
+  "title": "Propagation: because affiliate and vendor costs are outside the return, cost per account and staff ratios cannot be compared across sponsors, vendor concentration cannot be computed, and 985 of 1,512 sponsors list no contractor at all",
+  "purpose": "Establish, qualify or reject this observation within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Propagation: because affiliate and vendor costs are outside the return, cost per account and staff ratios cannot be compared across sponsors, vendor concentration cannot be computed, and 985 of 1,512 sponsors list no contractor at all"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Counts are from returns read by the research; the comparison of affiliate-staffed and own-staff sponsors is at equal scale and type.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.03",
+  "title": "Candidate control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Candidate control points: voluntary disclosure by sponsors of their administrator and affiliate arrangements; and the return lines that would carry it (Part VII-B highest-paid contractors over $100,000, Part IX expenses, Schedule R related-party transactions), which only the tax authority can change",
+   "Diagnostic sufficiency: sufficient to warn against comparing sponsors' costs from returns and to advise buyers to ask for arrangements directly; insufficient to size the unseen cost or any vendor's share"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.03.01",
+  "title": "Candidate control points: voluntary disclosure by sponsors of their administrator and affiliate arrangements; and the return lines that would carry it (Part VII-B highest-paid contractors over $100,000, Part IX expenses, Schedule R related-party transactions), which only the tax authority can change",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: voluntary disclosure by sponsors of their administrator and affiliate arrangements; and the return lines that would carry it (Part VII-B highest-paid contractors over $100,000, Part IX expenses, Schedule R related-party transactions), which only the tax authority can change"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Candidates, not tested; no proposal to change these lines was found in the research read.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.03.02",
+  "title": "Diagnostic sufficiency: sufficient to warn against comparing sponsors' costs from returns and to advise buyers to ask for arrangements directly; insufficient to size the unseen cost or any vendor's share",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: sufficient to warn against comparing sponsors' costs from returns and to advise buyers to ask for arrangements directly; insufficient to size the unseen cost or any vendor's share"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Sufficiency statement by the report's authors.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07",
+  "title": "Candidate diagnosis that does not meet the observed-outcome test: whether administration is priced on assets while its cost follows accounts and grants",
+  "purpose": "State the observed half (administration and sponsor fees are quoted mainly on assets), state that the cost half is a premise of models built for the commissioning party, and set out what measurement would test it.",
+  "questions": [
+   "What follows from pricing on assets while incurring cost on activity?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "What is observed and what is modelled",
+   "Possible origins",
+   "What would have to be observed"
+  ],
+  "contradictory": "The same research records that small programmes are common (median tail sponsor runs 24 funds) and that vendors serve several hundred small sponsors, which contradicts 'unserved'; a cross-section shows no sign that asset-linked fees depress payout.",
+  "strength": "low",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 86% for this chapter. Every cost figure assumes handling minutes that no sponsor measured (GAP-002) and a 20 basis-point price that is the commissioning party's assumption. Observation needed: measured cost by account and by grant at several sponsors or administrators, and an executed price list (GAP-003).",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 800,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "System context: the price a sponsor or administrator charges for administration and the cost of supplying it; price side from fee schedules and return lines, cost side from models only",
+   "Claim state: price basis externally evidenced; cost behaviour unsupported (model premise); cross-subsidy and 'unserved' unsupported",
+   "Structural constraint / historical habit / mixed: per the research, asset-fee alignment is mixed: the incentive is documented and its effect is unsupported (confidence medium for existence, low for effect)",
+   "Diagnostic sufficiency: insufficient for any action: the cost half is not observed",
+   "Reconsider if: measured cost per account and per grant is obtained; an administrator publishes a price list; a sponsor priced per account reports its results",
+   "Every control point is written as a candidate with its owner, and where it would benefit the commissioning party that is stated."
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.07.01",
+  "title": "What is observed and what is modelled",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "What follows from pricing on assets while incurring cost on activity?"
+  ],
+  "arguments": [
+   "Observed: administration is quoted mainly in basis points of assets and annual minimums make small balances pay 1% to 2.5%. Modelled only, at an assumed 20 basis points: that cost follows accounts and grants, that sponsors under $50m cannot be served and that high balances subsidise low ones"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Cost-side evidence is modelled.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.01.01",
+  "title": "Observed: administration is quoted mainly in basis points of assets and annual minimums make small balances pay 1% to 2.5%. Modelled only, at an assumed 20 basis points: that cost follows accounts and grants, that sponsors under $50m cannot be served and that high balances subsidise low ones",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Observed: administration is quoted mainly in basis points of assets and annual minimums make small balances pay 1% to 2.5%. Modelled only, at an assumed 20 basis points: that cost follows accounts and grants, that sponsors under $50m cannot be served and that high balances subsidise low ones"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "The modelled statements come from the commissioning party's models and are contradicted in part by the same research: small programmes are common and several vendors serve hundreds of small sponsors. That payout reduces a servicer's revenue is an incentive, not a measured effect; a cross-section shows no sign of it. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02",
+  "title": "Possible origins",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Possible origin: asset-based fees are the norm in the adviser channel through which many accounts arrive; when and why sponsors adopted them was not researched",
+   "Possible origin: parties that set or influence price are themselves paid on assets, so a per-account price would lower their revenue on low-balance books; one modelled example only",
+   "Alternative reading: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.01",
+  "title": "Possible origin: asset-based fees are the norm in the adviser channel through which many accounts arrive; when and why sponsors adopted them was not researched",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Possible origin: asset-based fees are the norm in the adviser channel through which many accounts arrive; when and why sponsors adopted them was not researched"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "One supporting finding; pre-2021 history not researched (GAP-010).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.02",
+  "title": "Possible origin: parties that set or influence price are themselves paid on assets, so a per-account price would lower their revenue on low-balance books; one modelled example only",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Possible origin: parties that set or influence price are themselves paid on assets, so a per-account price would lower their revenue on low-balance books; one modelled example only"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Single commissioning-party model row; an incentive, with no evidence of its effect or of any party's intent.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.03",
+  "title": "Alternative reading: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Alternative reading: asset pricing is what donors accept; no donor evidence tests this, and non-asset pricing is accepted at one growing US sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.03",
+  "title": "What would have to be observed",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Per-account or activity pricing is a candidate only: in the US it is rare at sponsor level and appears in administration as minimums and activity charges; whether it would track cost better is untested because cost is unmeasured",
+   "Diagnostic sufficiency: insufficient for any recommendation; the price basis is observed but cost behaviour is a model premise, and measured cost by account and grant is the observation needed"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.03.01",
+  "title": "Per-account or activity pricing is a candidate only: in the US it is rare at sponsor level and appears in administration as minimums and activity charges; whether it would track cost better is untested because cost is unmeasured",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Per-account or activity pricing is a candidate only: in the US it is rare at sponsor level and appears in administration as minimums and activity charges; whether it would track cost better is untested because cost is unmeasured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "A per-account price is what the commissioning party's models propose; the party benefits if the premise is accepted. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.03.02",
+  "title": "Diagnostic sufficiency: insufficient for any recommendation; the price basis is observed but cost behaviour is a model premise, and measured cost by account and grant is the observation needed",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnostic sufficiency: insufficient for any recommendation; the price basis is observed but cost behaviour is a model premise, and measured cost by account and grant is the observation needed"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Sufficiency statement by the report's authors.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08",
+  "title": "Structural constraint, historical habit or mixed: how the research classifies common practices",
+  "purpose": "Register the practices the research tested against law and found to be habit, and those found to be real constraints.",
+  "questions": [
+   "Which practices persist without legal necessity?",
+   "Which apparent habits are real constraints?"
+  ],
+  "arguments": [
+   "Practices the research classifies as habit or mixed",
+   "Constraints the research classifies as structural"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Desk classification by the research programme, each with its own confidence; 'mixed' is the default and no practitioner or counsel reviewed any of it (GAP-001, GAP-016). About half the supporting rows come from commissioning-party packages. The research rates as unsupported the idea that conventions carry no hidden risk value. The structural or habit test is the programme's own and not part of the diagnostic framework.",
+  "depends_on": [
+   "DAF-04.04",
+   "DAF-08.01",
+   "DAF-10.01"
+  ],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader",
+   "regulatory/risk"
+  ]
+ },
+ {
+  "id": "DAF-10.08.01",
+  "title": "Practices the research classifies as habit or mixed",
+  "purpose": "List practices with no legal basis found.",
+  "questions": [
+   "Which practices persist without legal necessity?"
+  ],
+  "arguments": [
+   "The research classes paper cheques and fund-name-only remittance as mixed, leaning habit; manual review of listed public charities as mixed; year-end timing as structural and its handling as habit; gross reporting as held in place by return design and a coordination gap",
+   "Sponsor portals read give an authorised user the full account with no narrower role; the research reads this as a design choice; whether a software agent can hold advisory privileges is an open legal question",
+   "No rule requires periodic re-review of a listed public charity and reliance turns on the charity's status when the grant is made; how sponsors re-check status between grants is unmeasured",
+   "Bars on using DAF grants to pay pledges are classed as mixed with a regulatory origin: of thirty large university and medical gift offices, two follow the 2017 notice, eight refuse or treat DAF commitments as non-binding and twenty are unclear"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Findings are desk readings of law, not legal advice.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.01",
+  "title": "The research classes paper cheques and fund-name-only remittance as mixed, leaning habit; manual review of listed public charities as mixed; year-end timing as structural and its handling as habit; gross reporting as held in place by return design and a coordination gap",
+  "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research classes paper cheques and fund-name-only remittance as mixed, leaning habit; manual review of listed public charities as mixed; year-end timing as structural and its handling as habit; gross reporting as held in place by return design and a coordination gap"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Classifications are the research's own, medium confidence at best, several corrected in its later re-checks. Cash-only transfers and paid export are observed terms that the research did not classify. Periodic 180-day re-verification is removed: it is the commissioning party's design baseline, not an observed practice. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.02",
+  "title": "Sponsor portals read give an authorised user the full account with no narrower role; the research reads this as a design choice; whether a software agent can hold advisory privileges is an open legal question",
+  "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor portals read give an authorised user the full account with no narrower role; the research reads this as a design choice; whether a software agent can hold advisory privileges is an open legal question"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Bounded by the sponsor terms read (about half the top twenty, GAP-017); the legal question has no counsel opinion (GAP-016).",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.03",
+  "title": "No rule requires periodic re-review of a listed public charity and reliance turns on the charity's status when the grant is made; how sponsors re-check status between grants is unmeasured",
+  "purpose": "Establish, qualify or reject this inference within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No rule requires periodic re-review of a listed public charity and reliance turns on the charity's status when the grant is made; how sponsors re-check status between grants is unmeasured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Desk reading of the reliance rules by the research, not reviewed by counsel (GAP-016). No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.04",
+  "title": "Bars on using DAF grants to pay pledges are classed as mixed with a regulatory origin: of thirty large university and medical gift offices, two follow the 2017 notice, eight refuse or treat DAF commitments as non-binding and twenty are unclear",
+  "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Bars on using DAF grants to pay pledges are classed as mixed with a regulatory origin: of thirty large university and medical gift offices, two follow the 2017 notice, eight refuse or treat DAF commitments as non-binding and twenty are unclear"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Thirty gift offices at large institutions; the notice is interim guidance that may be relied on pending regulations.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02",
+  "title": "Constraints the research classifies as structural",
+  "purpose": "List apparent habits that turn out to be structural.",
+  "questions": [
+   "Which apparent habits are real constraints?"
+  ],
+  "arguments": [
+   "Exclusive legal control and fund-manager liability are statutory; assurance expectations are not statute but bind in practice until an auditor accepts an alternative, which is untested; the research also classes the absence of a payout rule and edge-case grant review as structural",
+   "Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence",
+   "Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02.01",
+  "title": "Exclusive legal control and fund-manager liability are statutory; assurance expectations are not statute but bind in practice until an auditor accepts an alternative, which is untested; the research also classes the absence of a payout rule and edge-case grant review as structural",
+  "purpose": "Establish, qualify or reject this observation within 'Constraints that are real', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Exclusive legal control and fund-manager liability are statutory; assurance expectations are not statute but bind in practice until an auditor accepts an alternative, which is untested; the research also classes the absence of a payout rule and edge-case grant review as structural"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Desk legal reading, much of it from commissioning-party packages, not reviewed by counsel (GAP-016). Auditor acceptance untested (GAP-027).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02.02",
+  "title": "Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence",
+  "purpose": "Establish, qualify or reject this observation within 'Constraints that are real', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Classification confidence is low to medium. The cost comparison is whole-organisation staff cost over DAF assets and is not like-for-like (see DAF-07.03.01.01).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02.03",
+  "title": "Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it",
+  "purpose": "Establish, qualify or reject this inference within 'Constraints that are real', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "The research's own classification (coordination gap with a financial origin in vendor-governed payment routes); an absence finding.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09",
+  "title": "Control points of the four diagnoses compared",
+  "purpose": "Compare the candidate control points of the four diagnoses by who can act and whether the change is reversible, and say where a control point would benefit the commissioning party.",
+  "questions": [
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "Comparison"
+  ],
+  "contradictory": "Reviewers disagree on whether standards are achievable without regulation.",
+  "strength": "low-medium",
+  "limitations": "Heuristic ordering by the report's authors; no cost, benefit or confidence was scored and no control point was tested. Control points of the two candidate diagnoses are excluded.",
+  "depends_on": [
+   "DAF-10.02",
+   "DAF-10.03",
+   "DAF-10.04",
+   "DAF-10.06"
+  ],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.09.01",
+  "title": "Comparison",
+  "purpose": "Rank control points across the six diagnoses.",
+  "questions": [
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "A netted statistical series, a common remittance standard and a transfer standard would each reach many sponsors at once, and each needs a compiler, several sponsors or a rule-maker to act; none has an owner today",
+   "Changes a single sponsor can make alone and reverse are documenting and publishing its donor-disclosure default, publishing an outbound transfer procedure and disclosing its administrator arrangements",
+   "The two standards are also the changes the research says would help an entrant more than an incumbent, and a migration service and a draft grant-record schema belong to the commissioning party's programme; readers should weigh the comparison with that in mind"
+  ],
+  "contradictory": "Reviewers disagree on whether standards are achievable without regulation.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09.01.01",
+  "title": "A netted statistical series, a common remittance standard and a transfer standard would each reach many sponsors at once, and each needs a compiler, several sponsors or a rule-maker to act; none has an owner today",
+  "purpose": "Establish, qualify or reject this inference within 'Ranking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A netted statistical series, a common remittance standard and a transfer standard would each reach many sponsors at once, and each needs a compiler, several sponsors or a rule-maker to act; none has an owner today"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Reach is argued, not measured. The research notes that a standard alone may not suffice (identifiers already exist; adoption is the constraint).",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09.01.02",
+  "title": "Changes a single sponsor can make alone and reverse are documenting and publishing its donor-disclosure default, publishing an outbound transfer procedure and disclosing its administrator arrangements",
+  "purpose": "Establish, qualify or reject this inference within 'Ranking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Changes a single sponsor can make alone and reverse are documenting and publishing its donor-disclosure default, publishing an outbound transfer procedure and disclosing its administrator arrangements"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Tractability is the authors' judgement. Payee-verification controls are not a control point of any of the four diagnoses and are treated in Parts 5 and 11.",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09.01.03",
+  "title": "The two standards are also the changes the research says would help an entrant more than an incumbent, and a migration service and a draft grant-record schema belong to the commissioning party's programme; readers should weigh the comparison with that in mind",
+  "purpose": "Establish, qualify or reject this observation within 'Ranking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The two standards are also the changes the research says would help an entrant more than an incumbent, and a migration service and a draft grant-record schema belong to the commissioning party's programme; readers should weigh the comparison with that in mind"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Disclosure of interest. The draft schema has not been reviewed or adopted by any outside party.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

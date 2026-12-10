@@ -1,0 +1,290 @@
+{"ref": "R-MIS-133-F01", "outline_id": "DAF-06.05.02.03", "relation": "supports", "note": "Only field-derived joint auto-close/miss estimate is one retrospective bank AML study: 0.78 closed, miss at most 0.39-0.77% per closed alert"}
+{"ref": "R-MIS-133-F01", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "E15-derived anchor for auto-close share and in-band error; corrected in wave 37C"}
+{"ref": "R-MIS-133-F02", "outline_id": "DAF-06.05.02.03", "relation": "supports", "note": "No production source measures auto-closed share and in-band error together; other sources give one side only"}
+{"ref": "R-MIS-133-F02", "outline_id": "DAF-06.06.02.02", "relation": "context", "note": "Auto-close rates in the model rest on one-sided or self-reported evidence"}
+{"ref": "R-MIS-133-F03", "outline_id": "DAF-06.06.02.02", "relation": "context", "note": "FinCEN 2026 order: threshold drift left 38-45% SAR yield below the cut-off; $1.2bn penalty; rules-based, not ML"}
+{"ref": "R-MIS-133-F04", "outline_id": "DAF-06.05.02.02", "relation": "supports", "note": "HUD OIG: 7% of estimated hours realised; GSA OIG: 9 of 10 bots off estimate, 74% with no cost avoidance"}
+{"ref": "R-MIS-133-F05", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "Only end-state redesign evidence: cheque to EFT avoids about 94% of payment exceptions (Treasury '16 times' statistic)"}
+{"ref": "R-MIS-133-F05", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Cheque payment as habit: EFT avoids about 94% of cheque exceptions; no evidence on realised redesign labour savings"}
+{"ref": "R-MIS-133-F06", "outline_id": "DAF-06.06.02.01", "relation": "supports", "note": "Assistance is modal winner in no process under any realisation variant; rank-first 0.2% rising to 1.5-4.3%"}
+{"ref": "R-MIS-133-F07", "outline_id": "DAF-06.06.02.01", "relation": "qualifies", "note": "With automation and redesign cut to audited RPA realisation, manual improvement becomes modal in 6 of 15 processes"}
+{"ref": "R-MIS-133-F07", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Manual improvement's 5-25% saving prior is unsourced"}
+{"ref": "R-MIS-133-F08", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "Routing with widened auto-close range is the only AI variant that changes ranking; modal nowhere at m=5"}
+{"ref": "R-MIS-133-F09", "outline_id": "DAF-06.06.01.01", "relation": "supports", "note": "Incremental AI value is $0 median for assistance; $100k-$384k a year for routing at a large national"}
+{"ref": "R-MIS-133-F09", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Vendor break-even p50 is 17 sponsors (assist) to 5 (routing); $16k-$55k at a $1bn community foundation"}
+{"ref": "R-MIS-133-F10", "outline_id": "DAF-AP.07.01.01", "relation": "supports", "note": "Routing note's error ceiling attributed to E15 withdrawn; auto-close range widened to 0.20-0.80"}
+{"ref": "R-MIS-133-F10", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Withdrawn anchor: e up to 0.10 from E15 replaced by 0.4-0.8% per closed alert"}
+{"ref": "R-MIS-134-F01", "outline_id": "DAF-06.06.01.01", "relation": "qualifies", "note": "Routing variant lifts the modelled pool from $445k to $1.06m-$1.36m, above the half-million figure, without changing any winner"}
+{"ref": "R-MIS-134-F01", "outline_id": "DAF-06.06.02.01", "relation": "supports", "note": "Confidence-gated routing changes no modal winner in 15 processes; AI rank-first rises only to 1.2% (3.9% hybrid)"}
+{"ref": "R-MIS-134-F02", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "Routing pool falls to $44k at escaped-error cost 20 and $0 at 50; below assist at 10% auto-close share"}
+{"ref": "R-MIS-134-F02", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Result turns on two unmeasured numbers: escaped-error cost and auto-close share"}
+{"ref": "R-MIS-134-F03", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Routing clears fixed cost at a large national in 64% of draws for non-standard due diligence; at most 3.6% elsewhere"}
+{"ref": "R-MIS-134-F04", "outline_id": "DAF-04.04.03.01", "relation": "method", "note": "Published grant counts for six top-50 sponsors (5.61m grants) used to restate the proxy per grant"}
+{"ref": "R-MIS-134-F05", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Per grant the core proxy is about 7-8.5% at three sponsors; 2.8% if unitemised small recipients are not flagged"}
+{"ref": "R-MIS-134-F06", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Broad proxy per grant is a working range of 17-31%, depending on an unidentified size elasticity"}
+{"ref": "R-MIS-134-F07", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "By count, not-in-Pub-78 (10-25% of grants) and recent rulings (4.6-5.7%) dominate; large-ticket categories shrink"}
+{"ref": "R-MIS-134-F07", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "Not in Pub 78 is 10-25% of grants, the largest category by count"}
+{"ref": "R-MIS-134-F07", "outline_id": "DAF-05.05.01.01", "relation": "qualifies", "note": "Foreign grants are only 0.05-0.9% of grants by count against about 2% of dollars"}
+{"ref": "R-MIS-134-F08", "outline_id": "DAF-05.05.01.01", "relation": "qualifies", "note": "NPT: international grants 0.31% of grant count but 5.9-6.4% of grant dollars (programme report basis)"}
+{"ref": "R-MIS-134-F08", "outline_id": "DAF-05.05.01.02", "relation": "context", "note": "NPT Schedule F recipient counts (413, 488) exceed its published international grant counts (335, 406)"}
+{"ref": "R-MIS-134-F09", "outline_id": "DAF-04.04.03.01", "relation": "method", "note": "Unitemised recipients below the $5,000 threshold: about 126,000 at Fidelity, 20,000-22,000 NPT, 33,000-35,000 Vanguard"}
+{"ref": "R-MIS-135-F01", "outline_id": "DAF-06.05.02.02", "relation": "qualifies", "note": "No 2021+ audit compares realised with planned savings for a non-technology fix; absence partly an access limit"}
+{"ref": "R-MIS-135-F02", "outline_id": "DAF-06.05.02.02", "relation": "context", "note": "NAO: manual casework throughput realised 0.475 then 1.20 of plan; savings 111% of plan; throughput, not labour saved"}
+{"ref": "R-MIS-135-F03", "outline_id": "DAF-06.05.02.02", "relation": "context", "note": "NAO asylum audit: per-caseworker target met but 72% of decisions administrative; workforce output about 0.63 of business case"}
+{"ref": "R-MIS-135-F04", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Evidence brackets but does not narrow the 5-25% manual-improvement prior"}
+{"ref": "R-MIS-135-F05", "outline_id": "DAF-06.06.02.01", "relation": "qualifies", "note": "With manual improvement held to NAO realisation it stays modal in 6 of 15 processes; assistance modal nowhere"}
+{"ref": "R-MIS-135-F06", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "Routing modal in 5 processes at m=1.77, nowhere at m=9.28; only 2 when upper auto-close range is haircut"}
+{"ref": "R-MIS-135-F07", "outline_id": "DAF-06.06.02.02", "relation": "qualifies", "note": "Ranking depends on which realisation class manual improvement belongs to; switch points between 1.0 and 0.33"}
+{"ref": "R-MIS-135-F08", "outline_id": "DAF-06.06.01.01", "relation": "supports", "note": "Value beyond best alternative at a large national: $0 assistance; $80k-$364k routing; $237k-$595k hybrid"}
+{"ref": "R-MIS-136-F01", "outline_id": "DAF-08.02.01.01", "relation": "supports", "note": "IRS examined 666-1,383 returns a year FY2021-25: 0.12-0.29% of e-filed 990/990-EZ"}
+{"ref": "R-MIS-136-F01", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Examination coverage 0.12-0.29% a year evidences minimal enforcement"}
+{"ref": "R-MIS-136-F02", "outline_id": "DAF-08.02.01.02", "relation": "supports", "note": "At most 15 Form 4720 returns a year report section 4966 tax (7, 15, 10, 6); totals $0.1m-$1.15m"}
+{"ref": "R-MIS-136-F02", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Section 4966 tax reported by under 1% of sponsors a year, in small amounts"}
+{"ref": "R-MIS-136-F03", "outline_id": "DAF-08.02.01.03", "relation": "supports", "note": "No count of section 4967 assessments published in any source checked; SOI marks individual-level taxes not available"}
+{"ref": "R-MIS-136-F04", "outline_id": "DAF-08.02.01.01", "relation": "supports", "note": "No TE/GE strategy or FY2027 programme letter targets DAFs; EO exams fell 15%, workforce about 32%"}
+{"ref": "R-MIS-136-F04", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "No enforcement programme targets DAF sponsors and examination capacity is falling"}
+{"ref": "R-MIS-136-F05", "outline_id": "DAF-08.07.03.02", "relation": "supports", "note": "Probability an escaped taxable-distribution error is detected and taxed bounded at about 0.1-1% a year (central 0.19%)"}
+{"ref": "R-MIS-136-F05", "outline_id": "DAF-10.05.02.01", "relation": "qualifies", "note": "Fear of excise tax is weakly supported by data: excise channel adds about 0.02 handling units per error"}
+{"ref": "R-MIS-136-F05", "outline_id": "DAF-10.05.02.02", "relation": "context", "note": "Bound uses average-filer coverage, not a ceiling for a large sponsor; exams are not random"}
+{"ref": "R-MIS-136-F06", "outline_id": "DAF-08.02.02.01", "relation": "supports", "note": "87 OFAC releases 2021-2026 read: none names a charity, foundation, DAF sponsor or donor platform"}
+{"ref": "R-MIS-136-F06", "outline_id": "DAF-05.05.03.02", "relation": "supports", "note": "No OFAC penalty names a charity or donor platform; eight involve payment processors; no violation denominator exists"}
+{"ref": "R-MIS-136-F07", "outline_id": "DAF-08.02.02.02", "relation": "qualifies", "note": "Processor penalties were $4-$2,012 per apparent violation (median $168.50), far below bank missed-SAR medians"}
+{"ref": "R-MIS-136-F08", "outline_id": "DAF-08.02.02.02", "relation": "supports", "note": "American Express 2022: one wrongly closed alert led to 214 violations and a $430,500 penalty; the tail analogue"}
+{"ref": "R-MIS-136-F08", "outline_id": "DAF-06.06.02.02", "relation": "context", "note": "Upper bound per missed alert for an AI that auto-closes a true sanctions match"}
+{"ref": "R-MIS-136-F09", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Escaped-error cost 1.56-1.77 central, about 1.0 of it an unsourced rework assumption; explicitly not pinned down"}
+{"ref": "R-MIS-136-F09", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "Supersession chain for m: 2.42 to 2.20 to 1.56-1.77; sanctions pricing would give about 128"}
+{"ref": "R-MIS-136-F09", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Escaped-error cost m 2.20 superseded by 1.56-1.77 central"}
+{"ref": "R-MIS-137-F01", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "No 2021+ audit compares realised with claimed auto-close share; haircut borrowed from RPA audits by analogy"}
+{"ref": "R-MIS-137-F02", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "Haircutting auto-close above 0.50 cuts routing from 5 modal processes to 2; added value $133k to $84k"}
+{"ref": "R-MIS-137-F03", "outline_id": "DAF-06.06.02.02", "relation": "supports", "note": "Most of routing's advantage rests on the upper half of the auto-close range; cutting the whole range removes it"}
+{"ref": "R-MIS-137-F04", "outline_id": "DAF-06.06.02.01", "relation": "qualifies", "note": "Redesign, not an AI variant, has the highest rank-first probability in every cell (0.37-0.43); assistance modal nowhere"}
+{"ref": "R-MIS-137-F04", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Redesign leads rank-first probability in every cell; conventional automation never above 0.21"}
+{"ref": "R-MIS-137-F04", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "Redesign is the leading modelled intervention across all archetypes"}
+{"ref": "R-MIS-137-F05", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "Copula test: correlating realisation does not revert ranking; contradicts the expectation stated in the calibration note"}
+{"ref": "R-MIS-138-F01", "outline_id": "DAF-08.02.02.02", "relation": "context", "note": "Bank missed-SAR penalties $36k-$471k per SAR (median $175,749) conditional on enforcement; analogue only"}
+{"ref": "R-MIS-138-F01", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "Source of the bank-enforcement anchor for escaped-error cost"}
+{"ref": "R-MIS-138-F02", "outline_id": "DAF-08.01.01.01", "relation": "supports", "note": "Section 4966: sponsor pays 20% of a taxable distribution; section 4967: adviser 125%, manager 10% capped at $10,000"}
+{"ref": "R-MIS-138-F02", "outline_id": "DAF-02.01.01.02", "relation": "supports", "note": "Fund-manager liability is statutory: 10% capped at $10,000; no section 4967 tax falls on the sponsor"}
+{"ref": "R-MIS-138-F03", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "Excise-channel error cost at 10% and 100% detection; superseded once detection bounded near 0.2%"}
+{"ref": "R-MIS-138-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Excise-channel cost of 1.1-97 handling units superseded; channel negligible at measured detection rates"}
+{"ref": "R-MIS-138-F04", "outline_id": "DAF-06.06.02.02", "relation": "context", "note": "At bank-style enforcement a 0.39% miss rate would rule out auto-closing; DAF sponsors face no SAR regime"}
+{"ref": "R-MIS-138-F05", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "No source quantifies clawback frequency or per-error reputational cost"}
+{"ref": "R-MIS-139-F01", "outline_id": "DAF-05.05.02.02", "relation": "qualifies", "note": "Only 346 lines ($41.5m) carry a project-style name; one filer supplies 284; absence elsewhere is uninformative"}
+{"ref": "R-MIS-139-F02", "outline_id": "DAF-05.05.02.02", "relation": "context", "note": "Eleven EINs host three or more named projects; none is a university, hospital or church"}
+{"ref": "R-MIS-139-F03", "outline_id": "DAF-05.05.02.02", "relation": "qualifies", "note": "Six of 11 de facto hosts are not in the directory list; 317 of 337 directory EINs never show project-style lines"}
+{"ref": "R-MIS-139-F04", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "De facto hosts move the core union only to 7.79% / 11.73%; addition best stated as $35.1m-$114.6m"}
+{"ref": "R-MIS-139-F05", "outline_id": "DAF-05.05.02.02", "relation": "method", "note": "Hand check of 30 detections: parse correct in 29; plausible fiscal sponsorship in 21 (Wilson 52-83%)"}
+{"ref": "R-MIS-140-F01", "outline_id": "DAF-05.05.02.02", "relation": "supports", "note": "EIN-keyed host list: fiscal-sponsor grants are 0.44% of lines and 1.94% of dollars ($1.80bn)"}
+{"ref": "R-MIS-140-F01", "outline_id": "DAF-04.04.03.01", "relation": "method", "note": "Fiscal-sponsor component re-based from a 19-name regex (0.12% / 1.31%) to an EIN-keyed list"}
+{"ref": "R-MIS-140-F02", "outline_id": "DAF-05.05.02.02", "relation": "supports", "note": "Fiscal-sponsor grants most common at community foundations (1.19% of lines); 4.7-5.0% of dollars at two"}
+{"ref": "R-MIS-140-F03", "outline_id": "DAF-05.02.04.03", "relation": "supports", "note": "9,799 of 29,082 recent-ruling lines are resets, reinstatements, re-determinations or newly listed churches"}
+{"ref": "R-MIS-140-F03", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "A third of recent-ruling flags are identity or record artefacts rather than new organisations"}
+{"ref": "R-MIS-140-F04", "outline_id": "DAF-05.02.04.03", "relation": "supports", "note": "True new organisations are 3.16% of lines and 4.72% of dollars; one $1.309bn line dominates"}
+{"ref": "R-MIS-140-F05", "outline_id": "DAF-04.04.03.01", "relation": "supports", "note": "Governing refined proxy: core 7.76% of lines / 11.61% of dollars; broad 24.79% / 19.85%; 6.80% / 11.00% on true-new basis"}
+{"ref": "R-MIS-140-F06", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Dated BMF history is free from NCCS (37 months used); as-of-date checks need no proprietary directory"}
+{"ref": "R-MIS-140-F06", "outline_id": "DAF-05.02.01.01", "relation": "context", "note": "IRS serves only the current BMF extract; historical snapshots come from NCCS, with gaps"}
+{"ref": "R-MIS-140-F07", "outline_id": "DAF-05.02.04.03", "relation": "context", "note": "Faith sponsors: recent-ruling share falls from 6.20% to 3.74% once churches and reinstatements are split out"}
+{"ref": "R-MIS-140-F08", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Core share by group: CFs 9.39% / 16.84%, big-4 nationals 7.55% / 10.62%; dollar share fell 13.08% to 10.37% FY2023-24"}
+{"ref": "R-MIS-140-F09", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Like-for-like measure at the four largest nationals is about 4.2% of dollars, against the older 2.5-3%"}
+{"ref": "R-MIS-140-F09", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Older 2.5-3% exception share is about 3.6-4.2% like-for-like"}
+{"ref": "R-MIS-140-F10", "outline_id": "DAF-05.02.04.03", "relation": "method", "note": "E-file first-appearance fallback overstates new organisations by about 20%; agrees on 95.6% of archive-classed lines"}
+{"ref": "R-MIS-141-F01", "outline_id": "DAF-05.05.02.02", "relation": "supports", "note": "Of 2,790 lines to keyed hosts, 122 ($23.5m) carry a project-like name under the host's EIN; 97 are FBO-style"}
+{"ref": "R-MIS-141-F02", "outline_id": "DAF-05.05.02.02", "relation": "qualifies", "note": "Hand check: 63% of own-name lines are sponsored projects; the rest mostly host aliases"}
+{"ref": "R-MIS-141-F02", "outline_id": "DAF-05.02.04.02", "relation": "supports", "note": "Host aliases such as former names defeat name matching: 26 lines ($18.2m) filed under a superseded name"}
+{"ref": "R-MIS-141-F03", "outline_id": "DAF-05.05.02.02", "relation": "method", "note": "FBO-name rule recalls about 56% of identifiable project lines and 67% of dollars; true recall unmeasurable"}
+{"ref": "R-MIS-141-F04", "outline_id": "DAF-05.05.02.02", "relation": "supports", "note": "Naming conventions are filer-specific: two community foundations file 64 of 122 own-name lines"}
+{"ref": "R-MIS-142-F01", "outline_id": "DAF-02.03.02.02", "relation": "context", "note": "A hybrid filer reports 187-269 DAFs and a fiscal-sponsorship programme; segment assignment is a judgement"}
+{"ref": "R-MIS-142-F02", "outline_id": "DAF-04.06.02.02", "relation": "supports", "note": "One filer's FY2024 Schedule D Part I fails its own roll-forward by $111.42m"}
+{"ref": "R-MIS-142-F03", "outline_id": "DAF-05.05.02.02", "relation": "context", "note": "$58.0m of top-50 grants to a hybrid host: 93.5% generic purpose, 6.3% names a project or sponsorship"}
+{"ref": "R-MIS-142-F04", "outline_id": "DAF-05.05.01.01", "relation": "supports", "note": "Top-50 foreign grants $1,060.3m in FY2024, 1.957% of grants; partial FY2025 1.55-1.65%"}
+{"ref": "R-MIS-142-F04", "outline_id": "DAF-02.04.03.02", "relation": "supports", "note": "Direct foreign grants 1.96% of top-50 grants in FY2024 (Part IX line 3, whole-entity)"}
+{"ref": "R-MIS-142-F05", "outline_id": "DAF-05.05.01.02", "relation": "context", "note": "NPT FY2025 foreign grants $310.5m; one $39.1m Europe line is an unproven candidate affiliate transfer"}
+{"ref": "R-MIS-142-F05", "outline_id": "DAF-08.05.01.02", "relation": "qualifies", "note": "Candidate affiliate transfer is not proven; the return names no recipient"}
+{"ref": "R-MIS-142-F06", "outline_id": "DAF-04.06.02.02", "relation": "context", "note": "Same filer: net assets rose $130.8m while filed DAF value rose $28.7m; FY2022 Schedule D Part I blank"}
+{"ref": "R-MIS-142-F07", "outline_id": "DAF-04.04.03.01", "relation": "method", "note": "Hybrid host kept in de facto fiscal-sponsor set; every variant leaves core at 7.78-7.79% / 11.67-11.73%"}
+{"ref": "R-MIS-143-F01", "outline_id": "DAF-04.03.02.01", "relation": "supports", "note": "Fidelity Charitable adviser programme $37.14bn of $79.23bn investments, 46.9% at June 2025; 40.4%, 42.6%, 44.8% earlier"}
+{"ref": "R-MIS-143-F01", "outline_id": "DAF-09.02.01.03", "relation": "supports", "note": "Adviser-managed share at the largest sponsor rose from 40.4% (2022) to 46.9% (2025)"}
+{"ref": "R-MIS-143-F01", "outline_id": "DAF-07.01.02.03", "relation": "context", "note": "Investment management fees are 26.1-26.9 bps of mean adviser-programme assets; reading line 11f as adviser fees is inference"}
+{"ref": "R-MIS-143-F02", "outline_id": "DAF-04.03.02.02", "relation": "supports", "note": "DAFgiving360 adviser share bounded 1.5% to 48.9% (13.0% if all line 11f is adviser fees at the 1% cap)"}
+{"ref": "R-MIS-143-F03", "outline_id": "DAF-04.03.02.02", "relation": "context", "note": "Vanguard Charitable has no adviser-managed assets; NPT's share is not estimable despite $93.8m line 11f"}
+{"ref": "R-MIS-143-F04", "outline_id": "DAF-03.08.01.02", "relation": "supports", "note": "Part VII-B: Fidelity Charitable paid UBS $11.76m and Wells Fargo Advisors $3.41m (FY2025); DAFgiving360 paid Graystone $1.67m-$2.92m"}
+{"ref": "R-MIS-143-F04", "outline_id": "DAF-09.02.01.02", "relation": "supports", "note": "Direct sponsor payments to wealth firms of $1.7m-$11.8m a year; top-five contractors only"}
+{"ref": "R-MIS-143-F05", "outline_id": "DAF-05.05.01.01", "relation": "context", "note": "NPT FY2023-24 foreign grants $742.8m: Europe 44.3%; 16 lines of $10m+ carry 36.5%"}
+{"ref": "R-MIS-143-F06", "outline_id": "DAF-05.05.01.02", "relation": "supports", "note": "At most $134.9m (18.2%) of NPT foreign grants went through its London entity; all lines filed as equivalency"}
+{"ref": "R-MIS-143-F06", "outline_id": "DAF-08.05.01.02", "relation": "supports", "note": "Schedule R reports $0 grants to related organisations despite flows through a related UK structure"}
+{"ref": "R-MIS-144-F01", "outline_id": "DAF-03.08.03.01", "relation": "method", "note": "Grant-count denominators published by 12 of the 15 largest sponsors (Fidelity 2,664,446; DAFgiving360 1.1m+)"}
+{"ref": "R-MIS-144-F01", "outline_id": "DAF-AP.05.01.01", "relation": "supports", "note": "Published FY2024 grant counts for 12 sponsors; none for three"}
+{"ref": "R-MIS-144-F02", "outline_id": "DAF-03.08.03.01", "relation": "qualifies", "note": "No processor states a grant count; only lower bounds from lines or recipients"}
+{"ref": "R-MIS-144-F03", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Fidelity 0.0172 complaints per 10,000 grants a year; pooled 0.0102 with Fidelity supplying 27 of 28 records"}
+{"ref": "R-MIS-144-F04", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Processor vs sponsor ranking: per dollar processor about 13x worse, per account Fidelity worse, per grant unsettled"}
+{"ref": "R-MIS-144-F04", "outline_id": "DAF-05.04.03.03", "relation": "qualifies", "note": "Per-grant processor rate has only an upper bound, so the comparison with sponsors cannot be settled per grant"}
+{"ref": "R-MIS-144-F05", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Vanguard's all-venue rate exceeds Fidelity's but comes entirely from non-review venues: venue selection, not service"}
+{"ref": "R-MIS-144-F06", "outline_id": "DAF-02.01.03.01", "relation": "supports", "note": "Schedule I lines understate stated grant counts by 4 to 33 times (Fidelity 80,308 lines vs 2,664,446 grants)"}
+{"ref": "R-MIS-144-F06", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Proxy is on recipient lines above $5,000, not grants; lines are 3-25% of grant counts"}
+{"ref": "R-MIS-144-F07", "outline_id": "DAF-AP.05.01.01", "relation": "context", "note": "Implied average grant: $4,750 Fidelity, $6,019 DAFgiving360, $42,935 NPT, $105,005 Goldman Sachs fund"}
+{"ref": "R-MIS-145-F01", "outline_id": "DAF-05.04.03.01", "relation": "supports", "note": "Benevity $100 platform-wide threshold and 12-month sweep; For Good $9.51 minimum; no sponsor row records a minimum"}
+{"ref": "R-MIS-145-F01", "outline_id": "DAF-09.05.02.01", "relation": "supports", "note": "Payout thresholds and annual sweeps are written processor policy"}
+{"ref": "R-MIS-145-F02", "outline_id": "DAF-05.04.03.01", "relation": "supports", "note": "Processors pay in monthly batches (15th, 25th, month after receipt, or client-set quarterly)"}
+{"ref": "R-MIS-145-F02", "outline_id": "DAF-09.05.02.01", "relation": "supports", "note": "Monthly or quarterly batching is written policy; sponsors pay per grant"}
+{"ref": "R-MIS-145-F02", "outline_id": "DAF-04.05.02.01", "relation": "qualifies", "note": "Sponsors publish indicative times (3-5 days; 7-10 business days; median 2 days), mostly unmeasured statements not commitments"}
+{"ref": "R-MIS-145-F03", "outline_id": "DAF-05.04.03.01", "relation": "supports", "note": "Undeliverable funds are redirected to a charity chosen by the employer or the processor"}
+{"ref": "R-MIS-145-F03", "outline_id": "DAF-09.05.02.01", "relation": "supports", "note": "Redirection after 180 days or at processor discretion is written policy"}
+{"ref": "R-MIS-145-F03", "outline_id": "DAF-04.05.03.01", "relation": "supports", "note": "Fidelity returns undeliverable funds to the donor's account; one checkout network may regrant to a similar cause"}
+{"ref": "R-MIS-145-F04", "outline_id": "DAF-05.04.03.02", "relation": "supports", "note": "Processor fees 0% to 5%: 2.99% capped at $500 plus manual-cheque fee; 2.97-5%; 1-3% with $10,000 minimum"}
+{"ref": "R-MIS-145-F04", "outline_id": "DAF-02.06.02.01", "relation": "supports", "note": "Sponsor rows record no fee deducted from grants; processors withhold 0-5%"}
+{"ref": "R-MIS-145-F04", "outline_id": "DAF-07.04.03.02", "relation": "supports", "note": "Processor take of up to 3-5% of each donation against no sponsor deduction"}
+{"ref": "R-MIS-145-F05", "outline_id": "DAF-05.04.03.01", "relation": "supports", "note": "Void windows 120-180 days at processors against 90 days at sponsors"}
+{"ref": "R-MIS-145-F05", "outline_id": "DAF-04.05.03.01", "relation": "supports", "note": "90-day void rule at Fidelity, BlueGive and Chariot; 14 days for an unaccepted NPT PayPal grant"}
+{"ref": "R-MIS-145-F06", "outline_id": "DAF-05.04.03.01", "relation": "qualifies", "note": "Of 14 delay complaints, rules fully explain 1 and partly 8; 4 are operational failures; discretion clauses permit, not predict, delay"}
+{"ref": "R-MIS-145-F06", "outline_id": "DAF-04.07.01.02", "relation": "context", "note": "Processor delay complaints: mostly discretion clauses plus some operational failures; one record recoded to structural policy"}
+{"ref": "R-MIS-145-F07", "outline_id": "DAF-05.04.03.01", "relation": "context", "note": "Written rules change without notice: one processor's cheque deadline moved from 90 days to 45 days after month end"}
+{"ref": "R-MIS-146-F01", "outline_id": "DAF-02.05.01.01", "relation": "supports", "note": "44 returns from 35 EINs answer line 6 'No' yet report DAF accounts; 13,374 accounts, $265.2m"}
+{"ref": "R-MIS-146-F02", "outline_id": "DAF-02.05.01.01", "relation": "supports", "note": "IRS SOI extract carries line 6 but no Schedule D field; DAFRC selects on Schedule D Part I"}
+{"ref": "R-MIS-146-F03", "outline_id": "DAF-02.05.01.01", "relation": "qualifies", "note": "Line-6 miss is at most 0.089% of market assets; the tail adds accounts and sponsors, not money"}
+{"ref": "R-MIS-146-F04", "outline_id": "DAF-02.05.01.01", "relation": "supports", "note": "3,837 EINs answer line 6 'Yes' against 2,720 reporting accounts; 3,297 returns say Yes with no DAF accounts"}
+{"ref": "R-MIS-146-F05", "outline_id": "DAF-03.07.02.03", "relation": "context", "note": "Ayco FY2025: $452.6m of DAF grants out, zero DAFs and zero assets at year end; a wind-down"}
+{"ref": "R-MIS-146-F05", "outline_id": "DAF-02.04.02.02", "relation": "context", "note": "A wind-down appears as a single year of large DAF grants out"}
+{"ref": "R-MIS-147-F01", "outline_id": "DAF-AP.03.01.02", "relation": "supports", "note": "17 and 6 unsourced-inference markers; 7 citation replacements and 12 relabels proposed, not applied"}
+{"ref": "R-MIS-147-F02", "outline_id": "DAF-AP.01.01.01", "relation": "qualifies", "note": "Citation audit: 207 of 225 flagged lines rest only on an internal pointer; regex under-flags key sections"}
+{"ref": "R-MIS-147-F03", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "Validation registers through wave 32B: 1,036 rows; 784 confirmed, 195 partial, 32 contradicted, 15 unverifiable"}
+{"ref": "R-MIS-147-F04", "outline_id": "DAF-AP.03.02.01", "relation": "supports", "note": "Stale figures: graph counts, Ren footprint, the 2.5-3% exception share"}
+{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.02.01", "relation": "context", "note": "79.5% of 3.59m FY2024 accounts sit in 22 processors holding 0.9% of assets (restated governing reading)"}
+{"ref": "R-MIS-147-F05", "outline_id": "DAF-02.05.04.01", "relation": "context", "note": "FY2024 payout: 25.9% aggregate, 22.8% net of transfers, 12.7% at the median sponsor (restated)"}
+{"ref": "R-MIS-148-F01", "outline_id": "DAF-06.05.02.01", "relation": "supports", "note": "Field studies: 9-15% per case in customer support; 3-5.4% of work hours; one RCT found 19% slower"}
+{"ref": "R-MIS-148-F02", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "No public source measures QA sampling rate, override rate, or time and error together for grant review"}
+{"ref": "R-MIS-148-F02", "outline_id": "DAF-04.04.03.02", "relation": "supports", "note": "No measured handling time or error rate for grant review exists publicly"}
+{"ref": "R-MIS-148-F03", "outline_id": "DAF-06.06.01.02", "relation": "qualifies", "note": "Uncalibrated model implied 17% labour saving, above every field measurement; calibrated median 7.9%"}
+{"ref": "R-MIS-148-F03", "outline_id": "DAF-AP.07.01.01", "relation": "method", "note": "Calibration to 21 studies: central saving 7.9% (2-17%); mappings are inference"}
+{"ref": "R-MIS-148-F04", "outline_id": "DAF-06.06.01.01", "relation": "supports", "note": "Calibrated gross pool: $445k at a large national (IQR $145k-$1.06m); $69k at a $1bn community foundation"}
+{"ref": "R-MIS-148-F04", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Pool falls to $18k at $250m and $2.4k at $10-100m sponsors"}
+{"ref": "R-MIS-148-F05", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Shared platform break-even reached in 16% of draws; needs 17 large nationals where 5 exist"}
+{"ref": "R-MIS-148-F06", "outline_id": "DAF-06.06.02.01", "relation": "supports", "note": "156 comparisons: redesign and automation win gross, manual improvement or none net; AI rank-first 0.2%"}
+{"ref": "R-MIS-148-F06", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Redesign and conventional automation win on gross value in every scenario comparison"}
+{"ref": "R-MIS-148-F06", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "Robust only to three AI parameters; alternatives' priors were uncalibrated at this stage"}
+{"ref": "R-MIS-148-F07", "outline_id": "DAF-06.06.03.01", "relation": "context", "note": "UK survey of 118 financial firms: 55% of AI use cases involve some automated decisions, 2% fully autonomous"}
+{"ref": "R-MIS-149-F01", "outline_id": "DAF-06.05.01.03", "relation": "supports", "note": "13 readable entities of 20: none documents AI in approval, eligibility or money movement; 7 blocked"}
+{"ref": "R-MIS-149-F02", "outline_id": "DAF-06.05.01.03", "relation": "context", "note": "One sponsor has a live donor-facing AI search over its own content; no account access or money movement"}
+{"ref": "R-MIS-149-F03", "outline_id": "DAF-06.07.02.01", "relation": "context", "note": "A new wealth-firm fund runs on a platform with an agent product; release does not say the agent is offered"}
+{"ref": "R-MIS-149-F04", "outline_id": "DAF-06.05.01.03", "relation": "context", "note": "AI at wealth-channel parents is adviser-facing and not tied to DAF programmes; sponsor AI policies are prohibitions"}
+{"ref": "R-MIS-149-F05", "outline_id": "DAF-06.05.01.02", "relation": "context", "note": "Two chain vendors use AI wording with no DAF product described; vendor self-description only"}
+{"ref": "R-MIS-149-F06", "outline_id": "DAF-06.05.01.03", "relation": "supports", "note": "Full-text scans of three sponsor sites (265, 34 and 319 pages) find no statement of AI use"}
+{"ref": "R-MIS-150", "outline_id": "DAF-10.01.01.02", "relation": "context", "note": "Applies the owner's own frameworks; claim-state labels are internal and validation is same-process"}
+{"ref": "R-MIS-150-F01", "outline_id": "DAF-10.08.02.02", "relation": "supports", "note": "CF fee gap classified mixed, leaning structural on cost level; habit on fee opacity"}
+{"ref": "R-MIS-150-F02", "outline_id": "DAF-05.03.01.01", "relation": "qualifies", "note": "Full-contact default documented for 33.2% of top-20 assets, withholding 17.2%, undocumented 44.6%: assets, not a count of sponsors"}
+{"ref": "R-MIS-150-F02", "outline_id": "DAF-10.03.02.02", "relation": "supports", "note": "Withholding classified as mostly a default choice, not a legal requirement"}
+{"ref": "R-MIS-150-F02", "outline_id": "DAF-05.03.01.03", "relation": "supports", "note": "Survey (n=128, 86% community foundations): most do not pass full donor contact data by default"}
+{"ref": "R-MIS-150-F03", "outline_id": "DAF-05.03.03.01", "relation": "supports", "note": "No open multi-sponsor grant-request standard exists (absence finding)"}
+{"ref": "R-MIS-150-F03", "outline_id": "DAF-10.03.02.01", "relation": "supports", "note": "Classified as a coordination gap no single sponsor has a financial reason to close"}
+{"ref": "R-MIS-150-F04", "outline_id": "DAF-04.03.01.02", "relation": "supports", "note": "Fidelity Charitable pools trail composites over five years by 0.58-0.76 pp, about the first-tier fee; above composites over 1 and 3 years"}
+{"ref": "R-MIS-151-F01", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Only 3 of the 15 largest sponsors have any review-venue complaint surface"}
+{"ref": "R-MIS-151-F02", "outline_id": "DAF-04.07.01.02", "relation": "supports", "note": "42 of 46 new complaint records concern five donation processors; 27 come from nonprofits"}
+{"ref": "R-MIS-151-F02", "outline_id": "DAF-05.04.03.03", "relation": "supports", "note": "New complaint records are overwhelmingly about processors, mostly from nonprofits; convenience sample"}
+{"ref": "R-MIS-151-F03", "outline_id": "DAF-03.08.03.01", "relation": "supports", "note": "Fidelity 1.32 per 10,000 accounts vs processor 0.78; per $1bn of grants 2.13 vs 28.7: ranking flips"}
+{"ref": "R-MIS-151-F04", "outline_id": "DAF-04.07.01.02", "relation": "supports", "note": "Of 169 records dated 2021+, grant delay (33) leads, ahead of UX/app (25) and discretion (20)"}
+{"ref": "R-MIS-151-F05", "outline_id": "DAF-04.07.01.02", "relation": "context", "note": "A standards body's own count for one processor: 2 complaints in 36 months, both about cheque disbursement"}
+{"ref": "R-MIS-152-F01", "outline_id": "DAF-09.02.02.02", "relation": "supports", "note": "No filing or page read names sponsor, administrator, vendor, fee or assets for the firm's private DAF"}
+{"ref": "R-MIS-152-F02", "outline_id": "DAF-09.02.02.01", "relation": "supports", "note": "Standard wealth-firm gift fund is administered by RCF on a Ren portal; $10,000 minimum; no published fee schedule"}
+{"ref": "R-MIS-152-F02", "outline_id": "DAF-04.01.02.01", "relation": "supports", "note": "White-label example: wealth-firm fund run by a sponsor of record and its administrator"}
+{"ref": "R-MIS-152-F03", "outline_id": "DAF-09.02.02.01", "relation": "supports", "note": "One wealth firm runs two DAFs on two stacks: an RCF programme on Ren and a GiveClear fund on TIFIN Give"}
+{"ref": "R-MIS-152-F03", "outline_id": "DAF-03.03.02.01", "relation": "supports", "note": "Independent sponsors of record sit behind both of one firm's branded programmes"}
+{"ref": "R-MIS-152-F04", "outline_id": "DAF-09.02.02.01", "relation": "supports", "note": "Bank channel: one bank is sole trustee and administrator of its own fund; two others name no sponsor"}
+{"ref": "R-MIS-152-F05", "outline_id": "DAF-03.08.01.02", "relation": "supports", "note": "Fidelity Charitable paid Wells Fargo Advisors $3.41m (FY2025); a bank was a paid payee of a pass-through charity"}
+{"ref": "R-MIS-152-F06", "outline_id": "DAF-03.06.03.01", "relation": "supports", "note": "RCF pays its administrator 98% of fundholder administrative-fee revenue: $19.23m in 2024, $15.54m in 2023"}
+{"ref": "R-MIS-152-F06", "outline_id": "DAF-03.03.02.01", "relation": "supports", "note": "RCF's audit says it offers a private-labelled DAF programme to financial firms and nonprofits"}
+{"ref": "R-MIS-152-F07", "outline_id": "DAF-09.02.02.02", "relation": "supports", "note": "Private DAF announced 2025-09-16 with customised pricing; no sponsor named; no DAF line in 10-Ks FY2021-25"}
+{"ref": "R-MIS-152-F08", "outline_id": "DAF-06.01.02.01", "relation": "supports", "note": "A $215m sponsor paid its platform vendor $185,921 in 2024"}
+{"ref": "R-MIS-152-F08", "outline_id": "DAF-11.02.02.01", "relation": "supports", "note": "New wealth-firm fund uses an existing small sponsor (228 DAFs, $215.3m) rather than forming its own"}
+{"ref": "R-MIS-152-F09", "outline_id": "DAF-03.07.01.02", "relation": "supports", "note": "Fintech sponsor says a foundation-services firm supplies software and administration for a fee, with no claim on assets"}
+{"ref": "R-MIS-152-F09", "outline_id": "DAF-04.01.02.01", "relation": "context", "note": "Published fee schedule does not apply to custom programmes, whose fees are unpublished"}
+{"ref": "R-MIS-152-F10", "outline_id": "DAF-04.03.01.01", "relation": "context", "note": "Banks and wealth firms appear as paid investment managers in community-foundation returns ($0.19m-$0.97m)"}
+{"ref": "R-MIS-152-F11", "outline_id": "DAF-04.01.02.01", "relation": "context", "note": "Bank white-label portal bundled with custody and recordkeeping, aimed at sponsors over $1m of DAF assets; 2021 release"}
+{"ref": "R-MIS-153-F01", "outline_id": "DAF-04.04.03.01", "relation": "method", "note": "Governing base: 608,610 lines, $92.72bn; original core 7.41% / 10.96% later refined to 7.76% / 11.61%"}
+{"ref": "R-MIS-153-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Original 608,612 lines / $92.94bn / 7.4% / 11.2% replaced; refined figure governs"}
+{"ref": "R-MIS-153-F02", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "19.3% of lines go to recipients absent from Pub 78, mostly small church and subordinate lines"}
+{"ref": "R-MIS-153-F02", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "Largest non-routine category by count is list absence, not ineligibility; many cleared by standing rules"}
+{"ref": "R-MIS-153-F02", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "A fifth of recipient lines are not on the main IRS list"}
+{"ref": "R-MIS-153-F03", "outline_id": "DAF-05.05.01.01", "relation": "supports", "note": "Foreign recipients 0.63% of lines and 2.07% of dollars"}
+{"ref": "R-MIS-153-F03", "outline_id": "DAF-04.04.03.01", "relation": "context", "note": "Large-ticket categories are several times larger by dollars than by count (fiscal sponsors 10.7x before refinement)"}
+{"ref": "R-MIS-153-F04", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Community-foundation dollar excess (16.2%) comes from a few large lines; median CF resembles nationals"}
+{"ref": "R-MIS-153-F05", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Like-for-like non-standard share at four largest nationals about 3.6% of dollars; full core there 7.3% / 10.0%"}
+{"ref": "R-MIS-153-F05", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Older 2.5-3% exception share restated as about 3.6% like-for-like"}
+{"ref": "R-MIS-153-F06", "outline_id": "DAF-04.04.03.02", "relation": "supports", "note": "No sponsor publishes routing, exception counts or review time; the proxy bounds need, not review"}
+{"ref": "R-MIS-153-F06", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "No published handling time for grant review at any sponsor"}
+{"ref": "R-MIS-153-F07", "outline_id": "DAF-02.01.03.01", "relation": "supports", "note": "Schedule I counts recipients above $5,000, not grants: 152,859 lines over two years vs 2,664,446 grants in one"}
+{"ref": "R-MIS-153-F07", "outline_id": "DAF-04.04.03.02", "relation": "context", "note": "Screen is on itemised recipient lines, a small fraction of grants"}
+{"ref": "R-MIS-154-F01", "outline_id": "DAF-07.01.01.01", "relation": "supports", "note": "n=37: CF medians 100 / 100 / 67.2 bps at $100k / $1m / $10m; 1.7x / 2.2x / 3.6-4.7x nationals"}
+{"ref": "R-MIS-154-F01", "outline_id": "DAF-07.01.01.02", "relation": "supports", "note": "Medians unchanged after three refreshed schedules"}
+{"ref": "R-MIS-154-F02", "outline_id": "DAF-07.01.01.02", "relation": "qualifies", "note": "Medians unchanged but individual schedules move: one cut 1.1% to 0.95% and raised its minimum; two post pre-2021 documents"}
+{"ref": "R-MIS-154-F03", "outline_id": "DAF-03.08.02.01", "relation": "supports", "note": "57 announcements: 25 delivered, 14 partial, 16 no public evidence, 2 contradicted"}
+{"ref": "R-MIS-154-F04", "outline_id": "DAF-05.04.01.03", "relation": "supports", "note": "Vendor case study: 82% of grant volume electronic, $34.1m across 5,175 grants; self-reported, unaudited"}
+{"ref": "R-MIS-154-F05", "outline_id": "DAF-06.05.01.02", "relation": "supports", "note": "AI announcements mostly undelivered or unevidenced; one agent absent from 29 help articles; one product in beta"}
+{"ref": "R-MIS-154-F05", "outline_id": "DAF-03.08.02.01", "relation": "context", "note": "AI-related announcements are a large part of the unevidenced group"}
+{"ref": "R-MIS-154-F06", "outline_id": "DAF-11.02.02.01", "relation": "supports", "note": "New offers live via an established sponsor or platform: 50 bps with $0 minimum; 30 bps on a white-label platform"}
+{"ref": "R-MIS-154-F06", "outline_id": "DAF-03.07.03.02", "relation": "context", "note": "Announced national recordkeeping move shows no go-live yet"}
+{"ref": "R-MIS-154-F07", "outline_id": "DAF-07.01.01.01", "relation": "supports", "note": "Current CF schedules: 1% first tier with $600-$750 minimums; 59 bps at $10m at one foundation"}
+{"ref": "R-MIS-154-F08", "outline_id": "DAF-AP.05.01.01", "relation": "qualifies", "note": "One national's fee rows rest on a 2008 circular; another's on a 2012 survey figure; neither refreshable"}
+{"ref": "R-MIS-154-F08", "outline_id": "DAF-AP.04.01.01", "relation": "context", "note": "Refresh blocked because the host disallows automated access"}
+{"ref": "R-MIS-154-F09", "outline_id": "DAF-AP.03.01.02", "relation": "supports", "note": "Proposed corrections (delivery table 17/11/9; 37 CFs, 46%) stated as not applied"}
+{"ref": "R-MIS-155-F01", "outline_id": "DAF-03.01.02.01", "relation": "supports", "note": "FY2025 filed DAF assets: $85.48bn, $55.90bn, $47.35bn, $27.01bn at the four largest; uncorrected"}
+{"ref": "R-MIS-155-F02", "outline_id": "DAF-03.01.02.01", "relation": "supports", "note": "974 of 1,512 sponsors parsed (68.0% of FY2024 assets); 26 of the top 50 not yet indexed"}
+{"ref": "R-MIS-155-F03", "outline_id": "DAF-02.04.02.01", "relation": "qualifies", "note": "FY2025 covered-filer transfers $3.05-3.80bn (6.4-8.0% of covered grants): lower bound on partial coverage, not comparable with earlier years"}
+{"ref": "R-MIS-155-F03", "outline_id": "DAF-02.04.02.02", "relation": "supports", "note": "One filed line of $976.6m carries $967.1m between two sponsors, against $121-129m a year before"}
+{"ref": "R-MIS-155-F04", "outline_id": "DAF-03.07.03.02", "relation": "supports", "note": "No attrition from the largest administrator in FY2025 filings: all 8 prior payers with a parsed return name it again"}
+{"ref": "R-MIS-155-F04", "outline_id": "DAF-03.06.03.02", "relation": "supports", "note": "Observable payments: 10 sponsors $3.35m so far; two largest payers ($19.23m, $14.93m in FY2024) not yet filed"}
+{"ref": "R-MIS-155-F05", "outline_id": "DAF-07.04.02.02", "relation": "supports", "note": "A community foundation paid a platform vendor $416,932 in CY2025"}
+{"ref": "R-MIS-155-F05", "outline_id": "DAF-06.01.02.01", "relation": "supports", "note": "First filed payer of one platform vendor: $416,932 for technology and software consultation"}
+{"ref": "R-MIS-155-F06", "outline_id": "DAF-03.01.02.01", "relation": "context", "note": "One digital sponsor's self-reported $2bn cannot be checked: no FY2025 return indexed"}
+{"ref": "R-MIS-156-F01", "outline_id": "DAF-AP.02.01.01", "relation": "supports", "note": "Consolidated graph: 1,051 edges, 893 nodes; 958 confirmed, 47 inferred; 771 nodes lack a node record"}
+{"ref": "R-MIS-156-F02", "outline_id": "DAF-10.06.02.03", "relation": "qualifies", "note": "Red team of 109 weaker edges: 41 confirmed, 16 weakened, 52 unverified, 0 contradicted"}
+{"ref": "R-MIS-156-F02", "outline_id": "DAF-AP.03.01.01", "relation": "method", "note": "One independent public check per weaker edge; unreadable pages count as unverified"}
+{"ref": "R-MIS-156-F03", "outline_id": "DAF-03.05.02.01", "relation": "supports", "note": "Confirmed Ren-linked sponsors hold 32.2% of FY2024 DAF assets ($105.62bn, 54 sponsors), a floor; 35.0% with historical links"}
+{"ref": "R-MIS-156-F03", "outline_id": "DAF-03.05.02.02", "relation": "supports", "note": "NPT alone is $42.12bn, 39.9% of the tier, on hosting evidence only"}
+{"ref": "R-MIS-156-F03", "outline_id": "DAF-03.02.03.01", "relation": "supports", "note": "One administrator's linked sponsors hold about a third of assets, above any single sponsor's share"}
+{"ref": "R-MIS-156-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Report's 28% ($91.6bn) superseded by 32.2%"}
+{"ref": "R-MIS-156-F04", "outline_id": "DAF-03.02.02.02", "relation": "supports", "note": "DAFRC FY2024: CR3 45.5%, CR4 52.2%, CR5 55.8%, HHI 830; uncorrected basis"}
+{"ref": "R-MIS-156-F04", "outline_id": "DAF-03.02.01.02", "relation": "supports", "note": "Three largest sponsors hold 45.5% of FY2024 assets"}
+{"ref": "R-MIS-156-F05", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Foundant 359 sponsor clients ($19.91bn); Ren 54 ($105.62bn); Akoya 49; NPact 21; evidence counts, not shares"}
+{"ref": "R-MIS-156-F06", "outline_id": "DAF-08.07.02.01", "relation": "supports", "note": "Distinct counterparties exposed per vendor: 348, 98, 21, 16, 14 on confirmed edges"}
+{"ref": "R-MIS-156-F07", "outline_id": "DAF-AP.03.02.01", "relation": "supports", "note": "Corrections: one portal product reassigned to its 2022 acquirer; a bank fund stopped operating 2024-12-24"}
+{"ref": "R-MIS-156-F07", "outline_id": "DAF-03.07.03.02", "relation": "qualifies", "note": "One platform is not yet live for three announced tenants"}
+{"ref": "R-MIS-157-F01", "outline_id": "DAF-AP.03.01.01", "relation": "method", "note": "Second-source pass on 15 headline claims: 4 corroborated, 4 partly, 6 still single-source, 0 contradicted"}
+{"ref": "R-MIS-157-F02", "outline_id": "DAF-03.05.02.02", "relation": "supports", "note": "No independent document names the administrator as NPT's platform vendor; hosting evidence only"}
+{"ref": "R-MIS-157-F02", "outline_id": "DAF-10.06.02.03", "relation": "supports", "note": "The largest inferred relationship (12.8% of assets) has no second source"}
+{"ref": "R-MIS-157-F03", "outline_id": "DAF-06.01.03.01", "relation": "supports", "note": "No executed platform or administration agreement found in SEC exhibits; full-text search not run"}
+{"ref": "R-MIS-157-F03", "outline_id": "DAF-08.04.02.01", "relation": "qualifies", "note": "Contract-closure claims rest on public templates and donor terms, not executed agreements"}
+{"ref": "R-MIS-157-F04", "outline_id": "DAF-07.01.01.01", "relation": "supports", "note": "National schedule: 0.60% on first $500,000 stepping to 0.10% above $15m, applied as a quarterly rebate"}
+{"ref": "R-MIS-157-F05", "outline_id": "DAF-08.06.03.02", "relation": "supports", "note": "Sixteen attorneys general wrote to three national sponsors in May 2026 over restricted grants to one recipient"}
+{"ref": "R-MIS-157-F06", "outline_id": "DAF-06.07.02.02", "relation": "supports", "note": "One sponsor's agent interface documents a money-moving tool with no documented limit, cap or confirmation step"}
+{"ref": "R-MIS-157-F06", "outline_id": "DAF-06.02.03.01", "relation": "supports", "note": "Published tool 'moves real money' without documented amount limit or confirmation"}
+{"ref": "R-MIS-157-F07", "outline_id": "DAF-09.02.02.02", "relation": "supports", "note": "Firm's flyer says a third-party administrator runs the DAF, including grantee verification, without naming it"}
+{"ref": "R-MIS-157-F08", "outline_id": "DAF-02.04.02.01", "relation": "supports", "note": "About $7.5bn of transfers in 2024 corroborated in order of magnitude by Schedule I netting ($8.03bn central)"}
+{"ref": "R-MIS-157-F09", "outline_id": "DAF-03.07.03.02", "relation": "qualifies", "note": "Announced national platform change rests on the vendor's release; sponsor's FY2026 audit does not mention it"}
+{"ref": "R-MIS-157-F09", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "Vendor claim about a national client unconfirmed in the client's audited statements"}
+{"ref": "R-MIS-157-F10", "outline_id": "DAF-03.05.02.03", "relation": "supports", "note": "A '$40bn+' claim rests largely on one client ($27.01bn of $32.59bn known); one lapsed client in 5,074 contractor lines"}
+{"ref": "R-MIS-157-F11", "outline_id": "DAF-03.03.02.01", "relation": "supports", "note": "RCF's sponsorship of a branded fund confirmed by programme circular and a state registry record"}
+{"ref": "R-MIS-157-F11", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Relationship upgraded from inferred to confirmed"}
+{"ref": "R-MIS-157-F12", "outline_id": "DAF-06.04.01.01", "relation": "supports", "note": "Vendor SOC 2 stated as Type 1 (2023), Type 2 (2025), Type 1 (2026); no report or trust page public"}
+{"ref": "R-MIS-157-F13", "outline_id": "DAF-03.05.02.02", "relation": "supports", "note": "NPT's FY2025 return does not list the administrator among its top five contractors (fifth paid $220,927)"}
+{"ref": "R-MIS-157-F13", "outline_id": "DAF-02.03.03.01", "relation": "supports", "note": "A presumed major vendor is absent from the return and from the sponsor's terms and product pages"}
+{"ref": "R-MIS-157-F14", "outline_id": "DAF-AP.03.01.02", "relation": "supports", "note": "15 find/replace corrections listed; application to governing files not stated"}
+{"ref": "R-MIS-158-F01", "outline_id": "DAF-03.07.01.01", "relation": "supports", "note": "18 entrants 2021-26: 10 active, 1 acquired, 1 pivoted, 6 unknown, no documented shutdown; 60-100% survival with additions"}
+{"ref": "R-MIS-158-F02", "outline_id": "DAF-03.07.01.01", "relation": "qualifies", "note": "No observed shutdown still allows an annual hazard up to 3.7%, or 7.4% if every unknown closed"}
+{"ref": "R-MIS-158-F03", "outline_id": "DAF-03.07.02.01", "relation": "contradicts", "note": "Uses a DAFRC panel exit rate of 1.2% a year, not under 1%"}
+{"ref": "R-MIS-158-F03", "outline_id": "DAF-03.07.01.01", "relation": "qualifies", "note": "Zero exits among 10 filing-frame entrants is uninformative: 76% chance of none at the panel rate"}
+{"ref": "R-MIS-158-F04", "outline_id": "DAF-03.07.01.01", "relation": "context", "note": "Acquisition is 1 of 18; the weak point is quiet fade and channel pivots, not insolvency"}
+{"ref": "R-MIS-159-F01", "outline_id": "DAF-08.03.01.01", "relation": "supports", "note": "No payout, account-level reporting or donor-intent mandate found in 50 of 51 jurisdictions; one unchecked; strong screen, not proof"}
+{"ref": "R-MIS-159-F02", "outline_id": "DAF-08.03.01.01", "relation": "supports", "note": "New Jersey hospital-conversion rule lets a court reallocate undisbursed assets held in a DAF: the narrow exception"}
+{"ref": "R-MIS-159-F03", "outline_id": "DAF-08.03.01.01", "relation": "supports", "note": "37 state instruments with DAF wording: 16 tax, 11 regulatory exclusions, none a mandate; 3 unread"}
+{"ref": "R-MIS-159-F03", "outline_id": "DAF-AP.06.01.01", "relation": "supports", "note": "Classification of 37 in-window state instruments by type"}
+{"ref": "R-MIS-159-F04", "outline_id": "DAF-AP.06.01.01", "relation": "supports", "note": "State tax-credit programmes treat DAF gifts inconsistently: two exclude, two include, two silent"}
+{"ref": "R-MIS-159-F05", "outline_id": "DAF-AP.06.01.01", "relation": "context", "note": "Proposed state wealth-tax bills count gifts to DAFs in the taxable base"}
+{"ref": "R-MIS-160-F01", "outline_id": "DAF-03.07.01.01", "relation": "method", "note": "E-file frame: 179 of 36,115 new 501(c)(3) filers report DAF accounts; 98 in-window holders outside the DAFRC panel"}
+{"ref": "R-MIS-160-F02", "outline_id": "DAF-02.05.01.02", "relation": "qualifies", "note": "Panel misses only 7 genuine new sponsors, all small; most non-panel holders are Schedule D filing errors"}
+{"ref": "R-MIS-160-F02", "outline_id": "DAF-04.06.02.02", "relation": "supports", "note": "Small charities fill Schedule D Part I by mistake: 18 of 28 with 50+ accounts report $0; some enter dollars as counts"}
+{"ref": "R-MIS-160-F03", "outline_id": "DAF-03.07.01.01", "relation": "qualifies", "note": "Largest new sponsor outside the panel ($107.0m, 42 accounts) is excluded from the entrant cohort by an inconsistently applied rule"}
+{"ref": "R-MIS-160-F03", "outline_id": "DAF-11.02.02.01", "relation": "supports", "note": "A $107m new sponsor is run by a wealth manager: entry through an existing client channel"}
+{"ref": "R-MIS-160-F04", "outline_id": "DAF-09.03.02.01", "relation": "supports", "note": "24 community foundations filed exit returns 2021-26 (6, 2, 4, 6, 6, 0); median $248k assets; 9 transferred to another foundation"}
+{"ref": "R-MIS-160-F04", "outline_id": "DAF-03.07.02.01", "relation": "context", "note": "Most exiting community foundations (19 of 24) are outside the DAFRC panel, so panel exit rates miss them"}
+{"ref": "R-MIS-160-F05", "outline_id": "DAF-03.07.02.03", "relation": "supports", "note": "DAF money moves on exit without being labelled: $5.66m of DAF value inside a $10.07m 'cash' transfer"}
+{"ref": "R-MIS-160-F05", "outline_id": "DAF-09.03.02.01", "relation": "context", "note": "Schedule N does not label DAF balances"}
+{"ref": "R-MIS-160-F06", "outline_id": "DAF-02.05.01.01", "relation": "supports", "note": "14 of 179 new DAF holders (7.8%) never answered line 6 'Yes'"}

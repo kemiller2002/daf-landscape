@@ -1,0 +1,350 @@
+{"ref": "R-CAC-001-F04", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Revision-3 headline figures ($1.64M to first invoice, month-80 payback, 3,169-account break-even) are superseded on cost inputs by the zero-based package"}
+{"ref": "R-CAC-002-F01", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Owner approved twelve Phase II decisions as direction only; no expenditure authorised and no validation test V-1..V-9 has run"}
+{"ref": "R-CAC-002-F01", "outline_id": "DAF-11.04.01.01", "relation": "context", "note": "No evidence gate has been passed; every strategic choice rests on untested premises"}
+{"ref": "R-CAC-002-F02", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Owner decisions on property ownership and kill-rule clock; governance record only"}
+{"ref": "R-CAC-003-F01", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Phase II $6.5M P50 capital was mostly fixed burn over 51 months, not build; removing build cuts deficit only 28%"}
+{"ref": "R-CAC-003-F02", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Published S3 figures ($0.25M/$1.0M/$3.5M) superseded by revision 3 ($384k/$1.83M/$6.63M), itself superseded by zero-based costs"}
+{"ref": "R-CAC-003-F03", "outline_id": "DAF-07.05.02.01", "relation": "context", "note": "Earlier indicative fixed run for a lean licensor $165k/$465k/$1.07M (security, compliance, infrastructure, insurance); insurance has no quote; later rebuilt zero-based"}
+{"ref": "R-CAC-003-F04", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Accepting the Nacha third-party service provider role makes an annual rules audit and fraud monitoring a base fixed obligation; modelled $30k-130k a year"}
+{"ref": "R-CAC-003-F05", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Segregation of duties cannot be evidenced by a single operator; contracted approvers are needed year-round"}
+{"ref": "R-CAC-003-F06", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Time to revenue depends on 9-24 month sales and partner cycles, not build; readiness bought before a named partner is inventory"}
+{"ref": "R-CAC-003-F07", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Fully loaded cost with founder time at market and a capital charge is about 1.5-2.2x cash"}
+{"ref": "R-CAC-003-F08", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Revision-3 lean base breaks even near 23.1k licensed accounts at $56.70 net; earlier 13k-36k figures superseded, zero-based differs again"}
+{"ref": "R-CAC-004-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Reconstructs Phase II $5.66M route capital line by line: build $1.6M plus $110k burn over 51 months less contribution"}
+{"ref": "R-CAC-004-F02", "outline_id": "DAF-AP.07.02.01", "relation": "qualifies", "note": "Phase II gate budgets have no line-item derivation and stated ranges do not match component sums"}
+{"ref": "R-CAC-004-F03", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Three double counts found in the Phase II capital route, up to about $1.0M of overlap"}
+{"ref": "R-CAC-004-F04", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Underived $5M build parameter superseded by a $1.1-2.4M economic valuation that is not cash"}
+{"ref": "R-CAC-004-F05", "outline_id": "DAF-07.05.02.01", "relation": "qualifies", "note": "Sponsor-scale legal, audit and insurance inputs were loaded onto the vendor floor, overstating a licensor's cost by $0.2-0.4M a year"}
+{"ref": "R-CAC-005-F01", "outline_id": "DAF-04.04.04.01", "relation": "supports", "note": "independent fact: Schedule I replay of 151,567 rows over 20 sponsors shows 64.4% same-sponsor recipient reuse; recipients above $5k only"}
+{"ref": "R-CAC-005-F02", "outline_id": "DAF-07.04.02.01", "relation": "supports", "note": "independent fact: Form 990 bands give $32-129 per DAF-year for one software platform; charity verification data lists from $2,750"}
+{"ref": "R-CAC-005-F02", "outline_id": "DAF-07.04.01.01", "relation": "supports", "note": "independent fact: Form 990 bands give $413-745 per account for one staffed administrator"}
+{"ref": "R-CAC-005-F03", "outline_id": "DAF-11.03.02.01", "relation": "context", "note": "Demand-deciding tests (win/loss interviews, partner conversations) cost about $0-24k but need approved outreach; none run"}
+{"ref": "R-CAC-005-F04", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Export rehearsal cannot be validated on synthetic data; needs a cooperating sponsor and real incumbent export"}
+{"ref": "R-CAC-005-F05", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "Willingness to pay for charity-evidence API is untested and expected to fail against a $2,750 public comparator"}
+{"ref": "R-CAC-006-F01", "outline_id": "DAF-02.01.01.01", "relation": "supports", "note": "Section 4966(d)(1): sponsor must be a 170(c) organisation, not governmental unit or private foundation; financial firms cannot sponsor"}
+{"ref": "R-CAC-006-F01", "outline_id": "DAF-09.02.02.01", "relation": "supports", "note": "Banks, RIAs, broker-dealers and fintechs need an affiliated public charity or a partner sponsor; named examples of both routes"}
+{"ref": "R-CAC-006-F02", "outline_id": "DAF-09.06.02.01", "relation": "context", "note": "Community foundations are not greenfield: 95% with $50M+ assets are in the sponsor panel; 98% at $100M+ show a DAF signal"}
+{"ref": "R-CAC-006-F03", "outline_id": "DAF-09.06.02.01", "relation": "supports", "note": "99 of 3,056 education/health public charities with $100M+ assets show a DAF signal (3%); hospitals 11 of 1,459"}
+{"ref": "R-CAC-006-F03", "outline_id": "DAF-09.06.02.02", "relation": "qualifies", "note": "No signal is not no offering: hosted programmes leave no trace in the institution's filings"}
+{"ref": "R-CAC-006-F04", "outline_id": "DAF-09.06.02.02", "relation": "supports", "note": "Inferred barriers are perceived demand, a free alternative and regulatory responsibility, not technology; no institution interviewed"}
+{"ref": "R-CAC-006-F04", "outline_id": "DAF-11.02.01.01", "relation": "qualifies", "note": "For institutions the barriers are demand and regulatory responsibility, which the outline's barrier list omits"}
+{"ref": "R-CAC-006-F05", "outline_id": "DAF-04.01.02.01", "relation": "supports", "note": "Modelled programme break-even: 6-19 accounts hosted on an existing sponsor against 52-164 for a newly formed sponsor at $133k balance"}
+{"ref": "R-CAC-006-F05", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Programme-owner break-even sizes by structure; inputs are assumptions and exclude first-year institutional costs"}
+{"ref": "R-CAC-006-F06", "outline_id": "DAF-03.04.01.01", "relation": "context", "note": "Median tail sponsor runs 24 DAFs; a newly formed sponsor is uneconomic below roughly $7-20M of DAF assets"}
+{"ref": "R-CAC-006-F07", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Small programmes worth $2-25k licence revenue never repay $60-250k acquisition cost; about 6.5 new sponsors formed a year"}
+{"ref": "R-CAC-006-F08", "outline_id": "DAF-09.06.02.02", "relation": "supports", "note": "University/hospital DAF segment assets grew 11% over FY2021-24 against 38% for the market; share fell from 1.38% to 1.11%"}
+{"ref": "R-CAC-006-F09", "outline_id": "DAF-09.02.02.01", "relation": "context", "note": "Universe that cannot sponsor: 4,204 FDIC institutions, 4,214 credit unions, 16,544 SEC-registered advisers"}
+{"ref": "R-CAC-006-F10", "outline_id": "DAF-03.07.02.03", "relation": "qualifies", "note": "A host sponsor voted to end its DAF programme in December 2024; fate of hosted institutional programmes unverified"}
+{"ref": "R-CAC-006-F11", "outline_id": "DAF-08.01.02.01", "relation": "supports", "note": "Section 4966 regulations (88 FR 77922) remain proposed with adviser and fund-definition points open"}
+{"ref": "R-CAC-006-F11", "outline_id": "DAF-08.01.03.01", "relation": "supports", "note": "2026 law excludes DAF gifts from non-itemiser deduction and adds 0.5% AGI floor; read from secondary sources here"}
+{"ref": "R-CAC-006-F11", "outline_id": "DAF-06.04.02.02", "relation": "qualifies", "note": "Gives proposal date as 2026-09-15 (91 FR 58536); another finding in batch gives 2026-09-11"}
+{"ref": "R-CAC-006-F12", "outline_id": "DAF-08.03.02.02", "relation": "supports", "note": "Contribution-linked revenue shares may trigger state fundraiser or co-venturer registration; unanalysed"}
+{"ref": "R-CAC-007-F01", "outline_id": "DAF-04.01.02.01", "relation": "supports", "note": "Turnkey private-label programmes marketed at 8-16 week launch and a $12.5k base fee; vendor claims"}
+{"ref": "R-CAC-007-F02", "outline_id": "DAF-11.02.02.01", "relation": "qualifies", "note": "Narrow DAF-technology entrants were absorbed by platform owners rather than growing into platforms (three cases)"}
+{"ref": "R-CAC-007-F02", "outline_id": "DAF-12.01.02.02", "relation": "context", "note": "Acquisition of small vendors by platform owners is the observed pattern"}
+{"ref": "R-CAC-007-F03", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "A narrow product leads to platform adoption only if it sits on the system-of-record path and shares the budget owner"}
+{"ref": "R-CAC-007-F04", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Financial-institution routes take 12-36 months and need SOC 2 Type 2 history and a partner sponsor; not observed"}
+{"ref": "R-CAC-007-F08", "outline_id": "DAF-03.04.02.01", "relation": "supports", "note": "Tail fee pool cited at about $49-74M a year"}
+{"ref": "R-CAC-007-F08", "outline_id": "DAF-02.05.01.02", "relation": "supports", "note": "228 tail sponsors carry imputed values and 59 have blank Schedule D Part I"}
+{"ref": "R-CAC-008-F01", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "None of 22 candidate architectural advantages is structural; all copyable by a funded incumbent in 6-30 months (same-family assessment)"}
+{"ref": "R-CAC-008-F01", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Product capability is not a barrier or advantage: 8 of 22 candidates are ordinary capabilities"}
+{"ref": "R-CAC-008-F02", "outline_id": "DAF-03.05.02.03", "relation": "context", "note": "Largest administrator's public claims: automated vetting, over half of grants instantly approved, 140,000+ charities paid; unverified"}
+{"ref": "R-CAC-008-F02", "outline_id": "DAF-06.04.01.01", "relation": "supports", "note": "Largest administrator states SOC 2 Type 1 (2023 and 2026), not Type 2; no scope published"}
+{"ref": "R-CAC-008-F03", "outline_id": "DAF-06.04.01.01", "relation": "qualifies", "note": "One community-foundation vendor states a SOC 2 Type II covering five criteria with named auditor; report itself not public"}
+{"ref": "R-CAC-008-F03", "outline_id": "DAF-03.05.01.02", "relation": "supports", "note": "Vendor claims 700+ community foundations"}
+{"ref": "R-CAC-008-F04", "outline_id": "DAF-06.02.01.01", "relation": "qualifies", "note": "Two newer vendors publish versioned APIs and MCP servers; none found for the largest sponsor (unknown, not absent)"}
+{"ref": "R-CAC-008-F05", "outline_id": "DAF-10.01.02.02", "relation": "supports", "note": "Absence of public documentation of replayable decisions or migration metrics is not evidence incumbents lack them"}
+{"ref": "R-CAC-008-F06", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "Modelled gap to a well-automated incumbent is $11-71 per account-year, unmeasured"}
+{"ref": "R-CAC-008-F06", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "Deterministic controls are the largest modelled saving (about $124 of $194 per account-year), already claimed by an incumbent"}
+{"ref": "R-CAC-008-F07", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Entrant lacks SOC history, references and viability record that incumbents hold"}
+{"ref": "R-CAC-008-F08", "outline_id": "DAF-03.07.03.03", "relation": "qualifies", "note": "Integration is the only switch reason stated more than once in the public record (n=3)"}
+{"ref": "R-CAC-008-F09", "outline_id": "DAF-11.04.01.01", "relation": "supports", "note": "The venture's platform is a requirements baseline plus tooling; one execution slice implemented"}
+{"ref": "R-CAC-009-F02", "outline_id": "DAF-03.05.01.01", "relation": "context", "note": "One vendor combines private-foundation, DAF and planned-giving administration, reached partly by three acquisitions in 2024-25"}
+{"ref": "R-CAC-009-F03", "outline_id": "DAF-03.03.05.01", "relation": "context", "note": "One workplace platform processed $3.74B in 2025; fiscal sponsorship has at least 696 known sponsors"}
+{"ref": "R-CAC-009-F04", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Shared infrastructure spreads engineering cost across adjacent products but not product-specific compliance cost"}
+{"ref": "R-CAC-010-F03", "outline_id": "DAF-11.04.01.01", "relation": "context", "note": "Every DAF-specific component is still research or requirements and cannot be sold under current licence terms"}
+{"ref": "R-CAC-011-F01", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Of ~183 modelled minutes per account-year: 82 automated, 37 eliminated, 9 AI-accelerated; residual 46, of which 28 mandatory"}
+{"ref": "R-CAC-011-F01", "outline_id": "DAF-06.05.03.02", "relation": "supports", "note": "AI accounts for about $14 of labour saved per account-year against $121 automation and $55 elimination"}
+{"ref": "R-CAC-011-F02", "outline_id": "DAF-06.06.03.01", "relation": "context", "note": "Grant approval keeps about 25 mandatory minutes per account-year for sponsor reserved authority and 4967 review"}
+{"ref": "R-CAC-011-F03", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "183-minute baseline is a hypothetical labour-intensive administrator; gap to a well-automated incumbent only $11-71 per account-year"}
+{"ref": "R-CAC-011-F03", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Review correction: headline saving was measured against a hypothetical baseline"}
+{"ref": "R-CAC-011-F04", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "Collecting determination letters is redundant for listed public charities under Rev. Proc. 2018-32; not for subordinates or unlisted bodies"}
+{"ref": "R-CAC-011-F04", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Determination-letter collection for listed charities is a convention not in the outline's list"}
+{"ref": "R-CAC-011-F05", "outline_id": "DAF-04.04.02.01", "relation": "context", "note": "Full 180-day human re-review is sponsor or platform policy, not an IRS rule; counsel confirmation required"}
+{"ref": "R-CAC-011-F05", "outline_id": "DAF-04.04.02.02", "relation": "qualifies", "note": "Source treats dual payment release and sanctions-match disposition as mandatory, not merely auditor expectation"}
+{"ref": "R-CAC-011-F05", "outline_id": "DAF-10.08.02.01", "relation": "supports", "note": "Sponsor approval authority, acknowledgment content and sanctions disposition listed as binding"}
+{"ref": "R-CAC-011-F06", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "No statute requires donor certification for supporting-organisation grants; determination is sponsor duty"}
+{"ref": "R-CAC-011-F07", "outline_id": "DAF-04.04.04.01", "relation": "qualifies", "note": "72.3% of rows reuse a charity across 20 sponsors (64.4% same sponsor); basis is 20 sponsors and grants above $5k, not top 50"}
+{"ref": "R-CAC-011-F07", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "About 11% of Schedule I rows go to recipients public lists do not cover, against the outline's 8% proxy; different panel"}
+{"ref": "R-CAC-011-F07", "outline_id": "DAF-05.05.02.01", "relation": "supports", "note": "Uncovered rows are churches, government units and subordinates"}
+{"ref": "R-CAC-011-F08", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "405 of 236,750 monthly record changes are eligibility-relevant; naive re-vet-on-change creates about 585x more work"}
+{"ref": "R-CAC-011-F08", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "237,380 c3 group subordinates are absent from Pub 78; about 31,600 EINs revoked but listed"}
+{"ref": "R-CAC-011-F09", "outline_id": "DAF-04.02.01.01", "relation": "supports", "note": "Main intake exception is pooled-receipt attribution with fund key in free text; several sponsors require a notification form"}
+{"ref": "R-CAC-011-F10", "outline_id": "DAF-07.05.03.02", "relation": "qualifies", "note": "Technology-only licensing moves about 53 residual minutes to the sponsor; system cost $197 versus $167: a transfer, not a saving"}
+{"ref": "R-CAC-011-F11", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Sponsor conversion labour runs to hundreds or 1,000+ hours, against a modelled $11-71 per account-year gain; unmeasured"}
+{"ref": "R-CAC-011-F12", "outline_id": "DAF-07.05.03.01", "relation": "qualifies", "note": "Adjacent financial industries keep 5-15% exceptions after decades of automation; no exception tail measured for DAFs"}
+{"ref": "R-CAC-011-F12", "outline_id": "DAF-04.06.03.02", "relation": "context", "note": "Audit preparation (about 7,200 minutes per sponsor-year) held unchanged pending auditor walkthrough"}
+{"ref": "R-CAC-012-F01", "outline_id": "DAF-05.02.01.01", "relation": "context", "note": "Federal sources are full snapshots that overwrite history and must be diffed; only 990 e-file is incremental"}
+{"ref": "R-CAC-012-F02", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "No national state-registry dataset; one state is per-organisation lookup and another requires a records request"}
+{"ref": "R-CAC-012-F03", "outline_id": "DAF-05.02.03.03", "relation": "supports", "note": "Revocations post a median 89 days after effective date (n=369,247); about 70% arrive in an August batch"}
+{"ref": "R-CAC-012-F03", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Detection latency is IRS posting lag, so a 180-day review adds detection only for non-monitorable evidence"}
+{"ref": "R-CAC-012-F04", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "405 of 236,750 changed c3 records (0.17%) touched an eligibility field, about 90 adversely; one monthly cycle"}
+{"ref": "R-CAC-012-F04", "outline_id": "DAF-05.02.03.02", "relation": "context", "note": "Revocations run about 1.7 per 1,000 Schedule I rows a year (about 0.3% of grantees)"}
+{"ref": "R-CAC-012-F05", "outline_id": "DAF-08.01.01.02", "relation": "supports", "note": "Rev. Proc. 2026-8 effective 2026-01-20 supersedes Rev. Proc. 80-27; transition ends 22 January 2027"}
+{"ref": "R-CAC-012-F05", "outline_id": "DAF-05.05.02.01", "relation": "context", "note": "A wave of group-exit changes is predicted around January 2027; size unestimated"}
+{"ref": "R-CAC-012-F06", "outline_id": "DAF-05.02.02.02", "relation": "qualifies", "note": "Licensed and share-alike charity data cannot go into a shared layer; only IRS, OFAC and CSL data are public domain"}
+{"ref": "R-CAC-012-F07", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Modelled re-vetting for 20,000 charities: about $767k human 180-day review against about $124k hybrid; conditional on auditor acceptance"}
+{"ref": "R-CAC-012-F07", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Scale of cost attached to periodic full review in the model; other package gives about $210k for ten sponsors"}
+{"ref": "R-CAC-012-F08", "outline_id": "DAF-04.04.04.02", "relation": "context", "note": "Public-data maintenance is about 96% of registry cost; an added sponsor costs $3-24k a year depending on untested overlap"}
+{"ref": "R-CAC-012-F09", "outline_id": "DAF-10.05.03.01", "relation": "context", "note": "Zero-acceptance sample of 149 per stratum detects 2%+ systematic error; auditor acceptance untested"}
+{"ref": "R-CAC-012-F10", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Charity verification sells from $2,750 on free IRS/OFAC data; three platforms built their own"}
+{"ref": "R-CAC-012-F10", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Charity intelligence is not an independent commercial asset; willingness to pay untested"}
+{"ref": "R-CAC-012-F11", "outline_id": "DAF-05.02.03.01", "relation": "supports", "note": "Measured material change about 0.3% a year against an assumed 4%; first-time verification 3.1-4.0% of recipients a year"}
+{"ref": "R-CAC-012-F11", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Phase II 4% human-exception change rate contradicted by measurement"}
+{"ref": "R-CAC-013-F01", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Software channel take rates: about 3% billing-only, 15-20% referral, 20-40% resale; not DAF-specific"}
+{"ref": "R-CAC-013-F03", "outline_id": "DAF-11.03.01.01", "relation": "qualifies", "note": "Partner-first distribution converts upfront acquisition cost into deferred margin rather than lowering it; all inputs assumed"}
+{"ref": "R-CAC-013-F04", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Channel partner gives access but inherits the entrant's assurance and viability gaps in its own risk review"}
+{"ref": "R-CAC-014-F01", "outline_id": "DAF-04.01.01.01", "relation": "supports", "note": "Two largest sponsors removed contribution minimums in 2020; one cut its fee from 1.00% to 0.60% (date unconfirmed)"}
+{"ref": "R-CAC-014-F01", "outline_id": "DAF-06.01.03.01", "relation": "supports", "note": "No public precedent for technology-licence price cuts because pricing is opaque"}
+{"ref": "R-CAC-014-F02", "outline_id": "DAF-12.01.02.02", "relation": "supports", "note": "Eleven acquisitions 2019-2025 and two private-equity investments in the largest administrator"}
+{"ref": "R-CAC-014-F02", "outline_id": "DAF-11.02.02.01", "relation": "qualifies", "note": "Consolidation by acquisition is the dominant precedent in DAF and philanthropy software"}
+{"ref": "R-CAC-014-F03", "outline_id": "DAF-02.03.01.02", "relation": "supports", "note": "White-label and bundling precedents across wealth platforms and one private-label sponsor"}
+{"ref": "R-CAC-014-F03", "outline_id": "DAF-03.06.03.01", "relation": "supports", "note": "Related sponsor passes about 98% of administration fees to its administrator"}
+{"ref": "R-CAC-014-F04", "outline_id": "DAF-04.08.02.01", "relation": "supports", "note": "One vendor's public terms: 3-year term, 90-day notice, paid export"}
+{"ref": "R-CAC-014-F04", "outline_id": "DAF-04.08.01.01", "relation": "context", "note": "One national programme moved fully onto its administrator's platform in about nine months"}
+{"ref": "R-CAC-014-F04", "outline_id": "DAF-03.07.03.01", "relation": "supports", "note": "One vendor absorbed many conversions from a retiring community-foundation system"}
+{"ref": "R-CAC-014-F05", "outline_id": "DAF-07.05.03.03", "relation": "supports", "note": "Modelled advantage is 2.2-14.2% of a 20 bps fee on a $250k account, smaller than one historical sponsor fee move"}
+{"ref": "R-CAC-014-F06", "outline_id": "DAF-07.05.02.02", "relation": "context", "note": "Phase II model: break-even $1.92B at 20 bps, $2.98B at 15, $6.58B at 10; cost base later rebuilt zero-based"}
+{"ref": "R-CAC-014-F07", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Phase II licensing base gives break-even 20,272 accounts at $120 net and 36,049 at $81; cost base superseded"}
+{"ref": "R-CAC-014-F08", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Cost advantages do not survive price responses; nothing survives acquisition of the channel partner"}
+{"ref": "R-CAC-014-F09", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Rational incumbent concedes price at the contested renewal, bundles and buys the channel or entrant; inference"}
+{"ref": "R-CAC-015-F06", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Modelled narrow-wedge sequences (charity intelligence, migration, compliance evidence first) all end in deficit; superseded cost base"}
+{"ref": "R-CAC-016-F03", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Registry model overlaps Phase II event and fixed costs; lean budget carried no registry at all"}
+{"ref": "R-CAC-016-F05", "outline_id": "DAF-06.06.03.01", "relation": "context", "note": "Periodic deep review treated as a sponsor control never shared across sponsors; vendor-performed human review is loss-making"}
+{"ref": "R-CAC-016-F05", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Revision 3 makes allocation of the deep review decisive"}
+{"ref": "R-CAC-017-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Revision 3: $1.64-1.83M base cash to first invoice from a complete platform; zero-based gives about $170k plus $202k a year"}
+{"ref": "R-CAC-017-F06", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "A programme viable for its owner at 10-84 accounts yields a licence fee far too small to carry a licensor"}
+{"ref": "R-CAC-018-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "33 sponsors report 2,646+ accounts and 25 reach 5,291; of 33: 19 national, 5 processors, 4 religious, 3 single-issue, 2 community foundations"}
+{"ref": "R-CAC-018-F01", "outline_id": "DAF-11.02.01.02", "relation": "supports", "note": "Only 33 sponsors exceed 2,646 accounts; no university or hospital sponsor qualifies"}
+{"ref": "R-CAC-018-F02", "outline_id": "DAF-09.06.02.02", "relation": "supports", "note": "134 university and hospital sponsors hold 2,882 DAF accounts in total; another finding gives 165-174 and about 4,000"}
+{"ref": "R-CAC-018-F03", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "After excluding processors and presumed own-platform sponsors, plausible buyers are 17 (2,646+) or 10 (5,291+)"}
+{"ref": "R-CAC-018-F03", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Large sponsors mean displacement; greenfield programmes are too small to carry a vendor"}
+{"ref": "R-CAC-018-F05", "outline_id": "DAF-11.03.02.01", "relation": "supports", "note": "Every buyer, partner and price input is assumption or inference; no validation test has run"}
+{"ref": "R-CAC-018-F05", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Self-assessment: effort ran ahead of evidence in ten-year sequence economics"}
+{"ref": "R-CAC-018-F06", "outline_id": "DAF-11.04.03.01", "relation": "context", "note": "Kill rule, not economics, decides the model outcome: 75% to 99% of draws pause depending on revision"}
+{"ref": "R-CAC-018-F07", "outline_id": "DAF-AP.02.02.01", "relation": "qualifies", "note": "IRS and sanctions releases overwrite history; replay analyses cannot be reproduced unless releases are archived"}
+{"ref": "R-CAC-019-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Phase II route capital corrected on its own arithmetic: $5.66M to $4.47M"}
+{"ref": "R-CAC-019-F04", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Model conventions: channel share deducted before revenue; transferred work is never a saving"}
+{"ref": "R-CAC-020-F03", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "System cost per account ranges $72-190 on assumed exception rates and $84-162 on labour rate; no time study"}
+{"ref": "R-CAC-020-F05", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "Conclusions would change with automated renewal permitted, measured go-live timing or a second revenue-bearing product"}
+{"ref": "R-CAC-021-F01", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "150 challenges over two rounds: 93 accepted, 39 partly, 17 deferred, 1 rejected; same-family reviewers"}
+{"ref": "R-CAC-021-F01", "outline_id": "DAF-11.04.03.02", "relation": "supports", "note": "Review record for the venture package: role-played perspectives from one model family"}
+{"ref": "R-CAC-021-F02", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Review reversed the headline: month-62 payback became no payback in 120 months; round 2 found cost over-corrected"}
+{"ref": "R-CAC-021-F02", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Pre-review payback (month 62, $1.24M peak) superseded"}
+{"ref": "R-CAC-021-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Sixteen factual and legal corrections, including the eligibility-API product, 4966(d)(4) and omitted 170(f)(18) wording"}
+{"ref": "R-CAC-021-F04", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Control operations of $150-350k a year added because one operator cannot evidence two-approver controls; range assumed"}
+{"ref": "R-CAC-021-F05", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "First conversions from an incumbent re-priced to $75-325k each with 6-12 month go-live lag; assumption"}
+{"ref": "R-CAC-021-F06", "outline_id": "DAF-05.07.03.01", "relation": "qualifies", "note": "The 31 December audit deadline rests on secondary sources; the network's page confirms only that the audit is annual"}
+{"ref": "R-CAC-021-F06", "outline_id": "DAF-AP.03.01.01", "relation": "qualifies", "note": "Items still unverified after review: audit deadline, one acquisition price, hosted-programme status"}
+{"ref": "R-CAC-022-F01", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Venture thesis as stated: niche founder-led licensor through one channel partner, no moat claimed; premises untested"}
+{"ref": "R-CAC-022-F03", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "Hypothesis: inability to obtain incumbent exports would block a new platform for sponsors with existing books"}
+{"ref": "R-CAC-023-F01", "outline_id": "DAF-06.01.03.01", "relation": "supports", "note": "Licence prices, renewal discounts, channel revenue shares and exclusivity terms are not publicly established"}
+{"ref": "R-CAC-023-F01", "outline_id": "DAF-06.04.01.01", "relation": "supports", "note": "SOC report scope of no incumbent is public"}
+{"ref": "R-CAC-023-F01", "outline_id": "DAF-06.02.01.01", "relation": "supports", "note": "No API documentation found for the largest administrator or largest sponsor"}
+{"ref": "R-CAC-023-F02", "outline_id": "DAF-02.03.02.02", "relation": "supports", "note": "Community-foundation count unreconciled: 'more than 900', 3,830 by NTEE code, 804 reporting DAFs"}
+{"ref": "R-CAC-023-F03", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "No DAF time study exists for exception rates or handling minutes per operational event"}
+{"ref": "R-CAC-023-F03", "outline_id": "DAF-04.02.01.02", "relation": "supports", "note": "Whether sponsors already require contribution notification forms is unmeasured"}
+{"ref": "R-CAC-023-F03", "outline_id": "DAF-09.06.02.02", "relation": "supports", "note": "Rate of new university/hospital programme launches 2021-26 is unknown"}
+{"ref": "R-CAC-023-F04", "outline_id": "DAF-07.01.01.01", "relation": "qualifies", "note": "Dates of the largest sponsor's 1.00% to 0.60% cut and another sponsor's 45% reduction are unverified"}
+{"ref": "R-CAC-023-F05", "outline_id": "DAF-AP.08.02.01", "relation": "context", "note": "Gap register: 71 gaps, 13 priority A closable for $0-5k"}
+{"ref": "R-CAC-024-F01", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Four things can be learned for $0-10k before committing $1.33-1.38M"}
+{"ref": "R-CAC-024-F03", "outline_id": "DAF-11.04.04.01", "relation": "supports", "note": "Run cost, charities per account, go-live and SOC timing are measurable only in a live pilot"}
+{"ref": "R-CAC-025-F01", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Payment-sender obligations bring a recurring rules audit and fraud monitoring from the first processed instruction"}
+{"ref": "R-CAC-026-F01", "outline_id": "DAF-11.04.02.03", "relation": "context", "note": "Revision-3 payback exists only for partner-book licensing with sponsor-performed review or automated renewal; superseded cost base"}
+{"ref": "R-CAC-027-F01", "outline_id": "DAF-AP.07.02.01", "relation": "supports", "note": "After ratification on 2026-11-27 change-driven renewal governs and the zero-based ledger supersedes this package's cost inputs"}
+{"ref": "R-CAC-027-F01", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Tables labelled 'M1 governing' are historical after ratification"}
+{"ref": "R-CAC-027-F02", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Viability without outside capital neither shown nor ruled out; turns on review allocation, partner book and net price"}
+{"ref": "R-CAC-027-F05", "outline_id": "DAF-06.06.03.01", "relation": "supports", "note": "Non-eliminable items: reserved authority, 4967 review, sanctions disposition, first-time verification of unlisted recipients, named eligibility owner"}
+{"ref": "R-CAC-027-F05", "outline_id": "DAF-07.05.03.02", "relation": "supports", "note": "Fixed floor that automation does not remove: rules audit, SOC control operations, insurance, counsel, audit preparation"}
+{"ref": "R-CAC-029-F01", "outline_id": "DAF-09.06.02.01", "relation": "supports", "note": "Source table: DAF signal at 159 of 7,233 ($10M+), 121 of 4,187 ($50M+), 99 of 3,056 ($100M+), 48 of 675 ($1bn+)"}
+{"ref": "R-CAC-029-F02", "outline_id": "DAF-02.03.02.02", "relation": "supports", "note": "NTEE T31 yields 3,830 public charities, far above other community-foundation counts; codes are noisy"}
+{"ref": "R-CAC-030-F01", "outline_id": "DAF-AP.01.01.01", "relation": "qualifies", "note": "Fee-cut and vendor-capability evidence in this package was read from search-index summaries, not fetched pages"}
+{"ref": "R-CAC-030-F01", "outline_id": "DAF-06.02.01.01", "relation": "supports", "note": "No public API or SOC documentation found for the largest administrator; recorded as gap, not absence"}
+{"ref": "R-CAC-031-F01", "outline_id": "DAF-06.04.02.02", "relation": "supports", "note": "Four agencies proposed replacement third-party risk guidance, 91 FR 58536, dated 2026-09-11, comments due 2026-11-16"}
+{"ref": "R-CAC-031-F02", "outline_id": "DAF-11.02.01.01", "relation": "supports", "note": "Regulated buyers commonly reject SOC 2 Type 1; Type 2 needs a 3-12 month window; vendor-blog source"}
+{"ref": "R-CAC-031-F03", "outline_id": "DAF-04.06.03.02", "relation": "supports", "note": "Hypothesis: a sponsor's auditor will ask for SOC 1 Type 2 on a ledger of record or do its own procedures"}
+{"ref": "R-CAC-031-F03", "outline_id": "DAF-11.05.01.01", "relation": "context", "note": "Procurement preconditions: licence chain, escrow, second maintainer, financial condition, tested exit plan; role-play"}
+{"ref": "R-CAC-032-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "25 sponsors have 5,300+ accounts and none is a community foundation"}
+{"ref": "R-CAC-032-F02", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Switching cost is mostly internal: staff time, parallel run, auditor re-familiarisation, paid export, termination exposure; unmeasured"}
+{"ref": "R-CAC-032-F02", "outline_id": "DAF-10.04.02.01", "relation": "qualifies", "note": "Sponsor-side labour is a switching cost the outline's contract/audit/distribution list omits"}
+{"ref": "R-CAC-032-F03", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "With 20-25 sponsors at 3-10k accounts on staggered 3-5 year contracts, only a handful are contestable each year; hypothesis"}
+{"ref": "R-CAC-032-F03", "outline_id": "DAF-10.04.02.01", "relation": "supports", "note": "Fixed renewal dates and notice windows turn a rival quote into a renewal concession; rests on one vendor's terms"}
+{"ref": "R-CAC-033-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation has 47 DAF accounts; median sponsor of any type 30.5"}
+{"ref": "R-CAC-033-F01", "outline_id": "DAF-06.06.03.02", "relation": "supports", "note": "Full modelled saving is about $7k a year for the median community foundation, $0.5-3.3k against an automated incumbent"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-10.05.01.01", "relation": "supports", "note": "Universal 180-day human review is a hypothetical baseline typical sponsors do not perform; actual practice unmeasured"}
+{"ref": "R-CAC-033-F03", "outline_id": "DAF-04.04.02.01", "relation": "supports", "note": "What sponsors actually do (release-time checks plus incumbent vetting) has not been measured"}
+{"ref": "R-CAC-034-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "Panel of 1,480 sponsors with account counts: 25 at 5,300+ (15 national, 5 processors, 3 religious, 2 other)"}
+{"ref": "R-CAC-034-F01", "outline_id": "DAF-03.03.03.02", "relation": "supports", "note": "Median community foundation 47 accounts; only 2 community foundations in the 2,650-10,600 band"}
+{"ref": "R-CAC-034-F02", "outline_id": "DAF-03.06.01", "relation": "supports", "note": "Largest administrator took growth investments in July 2023 and October 2025; one acquisition price confirmed in a 10-K"}
+{"ref": "R-CAC-034-F02", "outline_id": "DAF-AP.05.02.01", "relation": "supports", "note": "Ownership events for vendor profile; one price ($157M) appears in secondary sources only"}
+{"ref": "R-CAC-034-F03", "outline_id": "DAF-12.01.02.02", "relation": "context", "note": "Incumbents respond to entrants by acquisition (four cases); motives inferred"}
+{"ref": "R-CAC-035-F01", "outline_id": "DAF-09.06.02.02", "relation": "qualifies", "note": "Existing education/health sponsors average about 24 accounts; counts of institutions without a DAF measure organisations, not demand"}
+{"ref": "R-CAC-035-F02", "outline_id": "DAF-09.06.02.02", "relation": "context", "note": "Institution's own-programme cost omits legal documents, audit scope, custody, CRM integration and approval time; unmeasured"}
+{"ref": "R-CAC-035-F03", "outline_id": "DAF-08.01.02.02", "relation": "supports", "note": "An institution running its own programme takes 4966/4967 responsibility while regulations remain proposed; donor-benefit questions acute"}
+{"ref": "R-CAC-036-F02", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Automation is credited with removing minutes while no exception tail is measured; only measured input is the Schedule I replay"}
+{"ref": "R-CAC-036-F03", "outline_id": "DAF-07.05.03.02", "relation": "supports", "note": "Residual work is mandatory judgment plus counsel, insurance and audit lines that rise with wages while software prices compress; hypothesis"}
+{"ref": "R-CAC-037-F01", "outline_id": "DAF-11.04.01.01", "relation": "supports", "note": "Plan assumes one person performs sales, implementation, support, eligibility and control ownership for up to 18 sponsors"}
+{"ref": "R-CAC-038-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Favoured sequence flips from passing to paused when a whole customer, not a quarter, must be live"}
+{"ref": "R-CAC-038-F02", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "A paused vendor with a signed sponsor still owes transition assistance, data return and insurance run-off"}
+{"ref": "R-CAC-039-F02", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "Small-programme entry shows no payback in any sequence; sequences that pay back require displacing large sponsors"}
+{"ref": "R-CAC-040-F01", "outline_id": "DAF-07.04.02.01", "relation": "qualifies", "note": "$81 per account is a single inferred price point; ceiling about $144M a year if all 1.78M accounts were licensed"}
+{"ref": "R-CAC-040-F02", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "Panel of 1,514 sponsors: 25 at 5,300+ accounts, 35 at about 2,000+, of which 2 community foundations"}
+{"ref": "R-CAC-040-F03", "outline_id": "DAF-12.01.02.02", "relation": "context", "note": "Expected exit for entrants is acquisition by one of four platform owners"}
+{"ref": "R-CAC-041-F01", "outline_id": "DAF-11.03.01.01", "relation": "context", "note": "Hypothesis: an embedding suite vendor would demand exclusivity, escrow, step-in rights and pay a minority royalty; no partner contacted"}
+{"ref": "R-CAC-041-F02", "outline_id": "DAF-11.04.04.01", "relation": "context", "note": "A partner's alternatives are to build, acquire a small firm or white-label an established administrator"}
+{"ref": "R-CAC-042-F01", "outline_id": "DAF-05.07.03.01", "relation": "supports", "note": "Service providers must complete an annual rules audit (Article One, 1.2.2); risk-based fraud monitoring phase took effect 19 June 2026"}
+{"ref": "R-CAC-042-F02", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "Section 4966(d)(4) only defines a disqualified supporting organisation; donor certification is practice from notices and proposed rules"}
+{"ref": "R-CAC-042-F02", "outline_id": "DAF-AP.06.02.01", "relation": "supports", "note": "Donor certification classified as convention; duty of determination stays with sponsor"}
+{"ref": "R-CAC-042-F03", "outline_id": "DAF-04.02.03.01", "relation": "supports", "note": "Acknowledgment must meet 170(f)(18) and 170(f)(8); a court denied deduction where the wording was omitted (secondary citation)"}
+{"ref": "R-CAC-042-F03", "outline_id": "DAF-10.08.02.01", "relation": "supports", "note": "Exclusive-legal-control acknowledgment is binding with strict compliance"}
+{"ref": "R-CAC-042-F04", "outline_id": "DAF-08.03.02.02", "relation": "supports", "note": "Compensated marketing or contribution-linked shares can create state fundraiser registration duties; untested"}
+{"ref": "R-CAC-042-F05", "outline_id": "DAF-04.04.02.03", "relation": "supports", "note": "No rule imposes bank-style customer identification on a charitable sponsor; drivers are sanctions liability, policy and the bank's own KYC"}
+{"ref": "R-CAC-042-F05", "outline_id": "DAF-AP.06.02.01", "relation": "supports", "note": "Identity proofing classified as policy rather than rule"}
+{"ref": "R-CAC-042-F05", "outline_id": "DAF-08.03.03.01", "relation": "context", "note": "Cost models omit escheat of uncashed grant cheques, record retention and breach notification"}
+{"ref": "R-CAC-043-F01", "outline_id": "DAF-07.05.01.01", "relation": "qualifies", "note": "Reconciliation and close effort scale with external counterparty feeds and rails rather than accounts; role-play, unmeasured"}
+{"ref": "R-CAC-043-F03", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Segregation-of-duties testing needs at least two other qualified people year-round, priced at $150-350k; later judged partly double-counted"}
+{"ref": "R-CAC-044-F01", "outline_id": "DAF-08.01.01.02", "relation": "supports", "note": "Rev. Proc. 2026-8: one letter per central organisation, tighter supervision rules; transition for existing letters ends 22 January 2027"}
+{"ref": "R-CAC-044-F01", "outline_id": "DAF-05.05.02.01", "relation": "context", "note": "Subordinate removals and new individual applications expected in 2027; inference"}
+{"ref": "R-CAC-044-F02", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Schedule I omits grants under $5,000 and lags 1-2 years; measured exception rates are a lower bound for DAF flows"}
+{"ref": "R-CAC-044-F02", "outline_id": "DAF-04.04.04.01", "relation": "qualifies", "note": "Cross-sponsor reuse measured on Schedule I is an upper bound; direction of bias argued, not measured"}
+{"ref": "R-CAC-044-F02", "outline_id": "DAF-04.04.03.02", "relation": "supports", "note": "Proxy measures recipients on large-grant filings, not observed review"}
+{"ref": "R-CAC-044-F03", "outline_id": "DAF-05.02.02.01", "relation": "context", "note": "Correction: one data vendor's eligibility API is a mobile-payment enablement product; its verification product is the DAF-relevant one"}
+{"ref": "R-CAC-044-F03", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Product comparison corrected in review"}
+{"ref": "R-CAC-044-F04", "outline_id": "DAF-04.04.03.03", "relation": "supports", "note": "Identity resolution is a daily intake cost: one EIN many units, many EINs one body, trade names differ from legal names"}
+{"ref": "R-CAC-044-F04", "outline_id": "DAF-05.02.04.02", "relation": "supports", "note": "About 9,200 EINs genuinely ambiguous and 31,600 revoked but still listed; counts from requirements, not re-derived"}
+{"ref": "R-CAC-044-F05", "outline_id": "DAF-05.02.01.01", "relation": "supports", "note": "No IRS listing for churches and no reliance for group subordinates under Rev. Proc. 2018-32 section 6.03"}
+{"ref": "R-CAC-044-F05", "outline_id": "DAF-04.04.04.02", "relation": "qualifies", "note": "Human determinations for about 11% of rows are per sponsor and cannot be shared as decisions"}
+{"ref": "R-CAC-044-F06", "outline_id": "DAF-05.02.01.02", "relation": "supports", "note": "State registry standing is commonly asked for by policy but cannot be monitored in bulk; 'most often' unquantified"}
+{"ref": "R-CAC-045-F01", "outline_id": "DAF-04.08.01.01", "relation": "context", "note": "Conversions need 2-3 mock runs and a parallel month-end; November-January and audit fieldwork are avoided; unmeasured"}
+{"ref": "R-CAC-045-F02", "outline_id": "DAF-03.07.04.02", "relation": "supports", "note": "Sponsor staff commonly spend hundreds to over a thousand hours on a conversion; unmeasured, no firm consulted"}
+{"ref": "R-CAC-045-F03", "outline_id": "DAF-03.07.04.02", "relation": "context", "note": "First conversion from an incumbent is hand-mapped; reusable packages need several prior conversions"}
+{"ref": "R-CAC-046-F01", "outline_id": "DAF-07.04.02.01", "relation": "qualifies", "note": "The $81 per-account software price evidence excludes vetting services; sponsor practice asserted, not sourced"}
+{"ref": "R-CAC-046-F02", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Twice-yearly human review costs about $70 per account against $56.70 net price, so allocation is decisive in revision 3"}
+{"ref": "R-CAC-046-F03", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "Five of ten non-national sponsors above 5,291 accounts are donation processors; about two plausible buyers above 10,963"}
+{"ref": "R-CAC-046-F04", "outline_id": "DAF-02.03.02.02", "relation": "supports", "note": "National sponsors should be classified by platform (own, third-party, unknown), not category; no sponsor-by-platform dataset exists"}
+{"ref": "R-CAC-046-F04", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "'Captive' status of national sponsors is presumed; several outsource administration"}
+{"ref": "R-CAC-046-F05", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Round-2 correction: payback month 83-85 on about $2.6M peak; pauses under kill rule by 1-4 months"}
+{"ref": "R-CAC-047-F01", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Revision-3 results across seven configurations; payback only for partner-book licensing"}
+{"ref": "R-CAC-048-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Vendor-performed review gives $33.0M peak and no payback; sponsor-performed gives $2.43M and month 76"}
+{"ref": "R-CAC-051-F01", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "As-published capital table ($252k/$998k/$3.51M) omitted registry run and funded obligations; superseded"}
+{"ref": "R-CAC-054-F01", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Governing revision-3 case after ratification: $371k/$1.64M/$5.57M; later replaced on cost inputs"}
+{"ref": "R-CAC-055-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Single-sponsor licensing shows no payback in 120 months in revision 3; zero-based finds break-even at one anchor customer"}
+{"ref": "R-CAC-058-F01", "outline_id": "DAF-07.05.03.01", "relation": "context", "note": "Redesigned $118 per account: $67 staffed residual, $30 automation upkeep, $15 partners, $3 AI, $3 self-service"}
+{"ref": "R-CAC-059-F01", "outline_id": "DAF-07.05.03.01", "relation": "method", "note": "Generated table behind the minutes decomposition; range $31-303 across scenarios"}
+{"ref": "R-CAC-060-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Two vetting-saving claims summed naively overstate by 63% ($1.16M against $710k)"}
+{"ref": "R-CAC-061-F01", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Waterfall: elimination $54, automation $90 less $30 platform cost, AI $11 per account-year"}
+{"ref": "R-CAC-064-F01", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Revision-3 break-even 3,079-5,202 accounts single sponsor by review allocation; superseded on cost inputs"}
+{"ref": "R-CAC-067-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Pilot-test outcome flips on a one-month change in assumed go-live lag"}
+{"ref": "R-CAC-068-F01", "outline_id": "DAF-11.03.01.01", "relation": "supports", "note": "At assumed $40-120 per account and 25% partner share, only a 5,000+ account sponsor yields $150k a year"}
+{"ref": "R-CAC-071-F01", "outline_id": "DAF-11.03.01.01", "relation": "method", "note": "Generated grid of programme break-even accounts by structure, balance and fee"}
+{"ref": "R-CAC-073-F01", "outline_id": "DAF-03.04.01.02", "relation": "supports", "note": "Sponsors with 2,646 / 5,291 / 10,582+ accounts: 33 / 25 / 15"}
+{"ref": "R-CAC-073-F01", "outline_id": "DAF-11.02.01.02", "relation": "qualifies", "note": "Excluding processors and presumed own-platform sponsors leaves 17 / 10 / 6; third-party platform evidence only 13 / 7 / 5"}
+{"ref": "R-CAC-075-F01", "outline_id": "DAF-04.04.04.02", "relation": "context", "note": "Marginal registry cost of an added sponsor $6-8k (5,000 charities) to $21-32k (20,000); overlap measured on Schedule I only"}
+{"ref": "R-CAC-076-F01", "outline_id": "DAF-11.01.01.01", "relation": "method", "note": "Registry cost by mode: $776k periodic human review against $99-118k monitoring modes; engineering $51k in every mode"}
+{"ref": "R-CAC-077-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Revision-3 walk-away price $27.86 per account on lean base; zero-based minimum credible price is $40-55"}
+{"ref": "R-CAC-084-F01", "outline_id": "DAF-11.04.03.01", "relation": "context", "note": "Under the kill rule no revision-3 sequence beats doing nothing; pre-ratification basis"}
+{"ref": "R-CAC-087-F01", "outline_id": "DAF-11.02.01.02", "relation": "method", "note": "Generated size table: all/plausible buyers at six account thresholds from 250 to 10,582"}
+{"ref": "R-CAC-088-F01", "outline_id": "DAF-07.05.03.01", "relation": "qualifies", "note": "System cost most sensitive to exception rates and grant activity ($72-190); AI processing cost moves it $4"}
+{"ref": "R-CAC-090-F01", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Charities in use per account (unmeasured) is the largest driver of licensing economics in revision 3"}
+{"ref": "R-CAC-092-F01", "outline_id": "DAF-AP.03.01.01", "relation": "supports", "note": "All Phase III work done in one day by parallel AI agents; 8 of 34 audited round-1 dispositions needed correction"}
+{"ref": "R-CAC-092-F01", "outline_id": "DAF-AP.08.02.01", "relation": "supports", "note": "Research ledger for the package"}
+{"ref": "R-CAC-092-F01", "outline_id": "DAF-11.04.03.02", "relation": "supports", "note": "Same-model-family review; conclusion reversed between revisions"}
+{"ref": "R-CAC-093-F01", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Idle platform costs about $7k cash a year plus 1,180 unpaid founder hours; about $152k if paid"}
+{"ref": "R-CAC-093-F02", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "First licensed customer about $200k a year (median $275k) plus about $170k one-off before first invoice"}
+{"ref": "R-CAC-093-F02", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "First-customer cost is driven by assurance and insurance (about $55k) and a second engineer required by two-person controls"}
+{"ref": "R-CAC-093-F03", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Each additional licensing customer about $37k a year ($30-40 per account); $90-120k under full service"}
+{"ref": "R-CAC-093-F03", "outline_id": "DAF-07.05.03.02", "relation": "context", "note": "Under licensing the sponsor itself bears about $90k a year of reserved decisions, rail fees and own audit"}
+{"ref": "R-CAC-093-F04", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Minimum credible price $40-55 per account, reached only at 10-25 customers"}
+{"ref": "R-CAC-093-F04", "outline_id": "DAF-07.04.02.01", "relation": "qualifies", "note": "Modelled floor is $45-60k a year per average customer, below a six-figure floor; $81 comparator is one inferred point"}
+{"ref": "R-CAC-093-F05", "outline_id": "DAF-07.05.02.02", "relation": "contradicts", "note": "This zero-based model: third-party full service costs 7-9 bps; break-even about $0.67B at 10 bps, $162M single customer at 20 bps"}
+{"ref": "R-CAC-093-F05", "outline_id": "DAF-11.04.02.01", "relation": "contradicts", "note": "Zero-based figures here are $0.33-0.67B, not $1.85bn at 20 bps; different model, unpaid founder"}
+{"ref": "R-CAC-093-F05", "outline_id": "DAF-07.04.01.01", "relation": "context", "note": "Modelled cost of 7-9 bps sits well below observed 15-40 bps prices; exception rates unmeasured"}
+{"ref": "R-CAC-093-F06", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Outcome depends on first-customer size: 300-account foundation loses $166k a year; 6,000-account anchor is cash-positive"}
+{"ref": "R-CAC-093-F07", "outline_id": "DAF-11.04.01.01", "relation": "supports", "note": "Build estimated at 7,560 founder hours, over six years at 1,200 hours a year; time is the binding constraint"}
+{"ref": "R-CAC-093-F08", "outline_id": "DAF-AP.07.02.01", "relation": "supports", "note": "Zero-based versus Phase II: administration fixed $0.94M vs $2.5M+, licensing $0.39M vs $1.8M, variable $64 vs $147"}
+{"ref": "R-CAC-093-F08", "outline_id": "DAF-AP.03.02.01", "relation": "context", "note": "Phase II fixed-cost and acquisition figures replaced; registry cost and pilot budget confirmed"}
+{"ref": "R-CAC-094-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Zero-based rule: a cost is admitted only when an obligation, workload or capacity limit triggers it"}
+{"ref": "R-CAC-094-F02", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Four obligation tiers: mandatory, typical institutional terms, bank-grade terms, discretionary; authors' reading, not surveyed contracts"}
+{"ref": "R-CAC-094-F03", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Founder labour valued at $123 an hour and reported separately from cash"}
+{"ref": "R-CAC-095-F01", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Infrastructure prices at about $5k a year idle and under $60k at 118,000 accounts: $0.3-0.6 per account"}
+{"ref": "R-CAC-095-F02", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "At one customer: mandatory obligations about $162k, typical contract terms +$40k, bank-grade terms +$123k"}
+{"ref": "R-CAC-095-F03", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Public price ranges: SOC 2 Type II $7-40k, SOC 1 Type II $20-50k, pen test $6-30k, insurance lines $2-10k"}
+{"ref": "R-CAC-095-F04", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "AI inference priced at $0.006 per transaction: a negligible cost line"}
+{"ref": "R-CAC-095-F05", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Licensed charity data and commercial sanctions screening omitted in favour of free federal sources; buyer acceptance untested"}
+{"ref": "R-CAC-095-F05", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Minimum configuration relies on free IRS and OFAC sources"}
+{"ref": "R-CAC-096-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "51 expense rows: 8 unavoidable, 23 conditional, 11 volume-triggered, 5 shared, 4 discretionary"}
+{"ref": "R-CAC-096-F01", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Most assurance and insurance cost triggers at the first customer; SOC 1 at the second or third"}
+{"ref": "R-CAC-097-F01", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Change-driven monitoring removes most periodic re-vetting: 405 relevant of 236,750 monthly changes"}
+{"ref": "R-CAC-097-F02", "outline_id": "DAF-11.01.01.01", "relation": "supports", "note": "Ten sponsors: about 610 hours a year change-driven against about 2,400 hours ($210k) for manual 180-day reviews"}
+{"ref": "R-CAC-097-F02", "outline_id": "DAF-10.05.01.01", "relation": "context", "note": "Cost of periodic manual review at ten sponsors under a 10-minute assumption"}
+{"ref": "R-CAC-097-F03", "outline_id": "DAF-04.04.03.01", "relation": "qualifies", "note": "Model assumes 5-18% of grants need exception preparation; the rate is unmeasured"}
+{"ref": "R-CAC-097-F03", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Largest serviced workload rests on an unmeasured exception rate"}
+{"ref": "R-CAC-097-F04", "outline_id": "DAF-06.06.03.01", "relation": "supports", "note": "Eight decision classes stay with the sponsor in every model, including exceptions, release, reconciliation sign-off, true-match blocking"}
+{"ref": "R-CAC-097-F04", "outline_id": "DAF-10.08.02.01", "relation": "supports", "note": "Sponsor-retained decisions under exclusive legal control; legal reading, not advice"}
+{"ref": "R-CAC-097-F05", "outline_id": "DAF-04.04.02.02", "relation": "supports", "note": "Individual approval of policy-conforming grants is unnecessary once a board adopts a deterministic policy; adds about 1,400 hours"}
+{"ref": "R-CAC-097-F05", "outline_id": "DAF-10.08.01.01", "relation": "supports", "note": "Per-grant approval of conforming grants is habit"}
+{"ref": "R-CAC-097-F06", "outline_id": "DAF-04.02.01.01", "relation": "supports", "note": "Unidentified pooled receipts assumed at 2-10% of contributions, 20 minutes each; preventable by notification-first intake"}
+{"ref": "R-CAC-097-F06", "outline_id": "DAF-04.02.01.02", "relation": "supports", "note": "Unidentified-receipt rate is an assumption; nothing published"}
+{"ref": "R-CAC-098-F01", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "At 100 customers: 16 employees under licensing against 67 under full service, 38 of them operations analysts"}
+{"ref": "R-CAC-098-F02", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "Full-service operations headcount grows about 0.4 FTE per average customer, driven by exception preparation"}
+{"ref": "R-CAC-098-F03", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Two-person controls require a second qualified engineer from the first customer"}
+{"ref": "R-CAC-098-F04", "outline_id": "DAF-07.03.02.02", "relation": "supports", "note": "Loaded annual costs from BLS May 2025 medians x 1.445: operations analyst $121k, platform engineer $197k"}
+{"ref": "R-CAC-098-F05", "outline_id": "DAF-07.05.02.01", "relation": "qualifies", "note": "No workload or rule justifies salaried executive, CFO or security-officer roles before about 50 customers; buyer expectations untested"}
+{"ref": "R-CAC-099-F01", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Vendor cash by customer count: licensing $202k, $568k, $1.10M, $3.75M at 1, 10, 25, 100; full service $325k to $9.97M"}
+{"ref": "R-CAC-099-F02", "outline_id": "DAF-07.05.01.01", "relation": "supports", "note": "Licensing cost follows customer count ($562-576k at ten); full-service cost spans 4x with exception intensity and size"}
+{"ref": "R-CAC-099-F02", "outline_id": "DAF-07.05.01.03", "relation": "supports", "note": "Asset-based fees are fragile while exception rates are unmeasured"}
+{"ref": "R-CAC-099-F03", "outline_id": "DAF-07.05.03.02", "relation": "qualifies", "note": "Sponsor-borne cost outside vendor price at ten customers: $911k licensing, $480k limited operations, $390k full service"}
+{"ref": "R-CAC-099-F04", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Zero-based: under change-driven renewal, who performs deep review is worth a few thousand dollars; revision 3 called it decisive"}
+{"ref": "R-CAC-099-F05", "outline_id": "DAF-07.03.03.01", "relation": "context", "note": "Largest sponsor averages 12.3 grants per account (2025); observed range 5.6-18.5; community-foundation figures not public"}
+{"ref": "R-CAC-100-F01", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Average licensing cost per customer falls from $202k at one to $57k ($48 per account) at ten and $38k at 100"}
+{"ref": "R-CAC-100-F01", "outline_id": "DAF-07.05.02.02", "relation": "context", "note": "Full-service cash cost falls from 54 bps at one customer to 7.0 bps at ten and 5.6 bps at 100"}
+{"ref": "R-CAC-100-F02", "outline_id": "DAF-07.05.02.02", "relation": "contradicts", "note": "Break-even: never at 5 bps; $0.67B at 10 bps; $0.33B at 15-30 bps; far below $1.5-2.5bn"}
+{"ref": "R-CAC-100-F02", "outline_id": "DAF-11.04.02.01", "relation": "contradicts", "note": "This zero-based model does not give $1.85bn at 20 bps"}
+{"ref": "R-CAC-100-F02", "outline_id": "DAF-10.07.01.01", "relation": "context", "note": "Full service to small foundations never breaks even, even at 20 bps"}
+{"ref": "R-CAC-100-F03", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Zero-based licensing breaks even at 7 mixed customers or 1 anchor; 211 if all mid-size foundations"}
+{"ref": "R-CAC-100-F03", "outline_id": "DAF-11.02.01.02", "relation": "supports", "note": "Economics hinge on an anchor-size customer"}
+{"ref": "R-CAC-100-F04", "outline_id": "DAF-05.02.02.02", "relation": "supports", "note": "Shared charity-intelligence subscription at $6k needs about 30 subscribers and depends on unresolved source rights"}
+{"ref": "R-CAC-100-F05", "outline_id": "DAF-11.04.02.02", "relation": "context", "note": "Go-live outlay before first invoice about $170k licensing, $269k full service; collection lags assumed"}
+{"ref": "R-CAC-101-F01", "outline_id": "DAF-AP.07.02.01", "relation": "supports", "note": "Phase II fixed costs had no line derived from an obligation: organisation sized before any customer"}
+{"ref": "R-CAC-101-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Self-review: earlier estimates were inferences on assumptions"}
+{"ref": "R-CAC-101-F02", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Variable cost rebuilt at $64 ($15-326) against $147; adverse corner twice the prior"}
+{"ref": "R-CAC-101-F03", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Acquisition cost rebuilt at $37k ($14-97k) against an untested $125k; win rate assumed"}
+{"ref": "R-CAC-101-F04", "outline_id": "DAF-AP.07.02.01", "relation": "context", "note": "Two priors survive: registry $89k and pilot budget $0.89M; an earlier $133k comparison was wrong"}
+{"ref": "R-CAC-102-F01", "outline_id": "DAF-11.04.01.01", "relation": "context", "note": "Estimated build effort by component totals about 7,000 base founder hours; unmeasured"}
+{"ref": "R-CAC-102-F02", "outline_id": "DAF-11.04.02.02", "relation": "context", "note": "Independent assurance before launch about $108k ($47-230k); contracted build would be about $0.9M"}
+{"ref": "R-CAC-103-F01", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "First-customer cost swings by about $70-84k on maintenance hours, founder availability and contract rate"}
+{"ref": "R-CAC-103-F02", "outline_id": "DAF-11.04.02.02", "relation": "supports", "note": "Deepest cumulative deficit $0.20M anchor-first, $0.76M mixed, $2.35M all small"}
+{"ref": "R-CAC-103-F03", "outline_id": "DAF-07.05.02.01", "relation": "context", "note": "Bank-grade contracts may demand a 24x7 bench of three non-founder staff at +$80-160k a year"}
+{"ref": "R-CAC-103-F04", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "With all inputs adverse no route self-sustains within 15 years"}
+{"ref": "R-CAC-104-F01", "outline_id": "DAF-11.04.03.01", "relation": "supports", "note": "Review moved first-customer cash from $306k to $202k and capital from $118k to $0.76M: understated about six-fold"}
+{"ref": "R-CAC-104-F02", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Platform maintenance hours unresolved: reconciled at 500/900/1,800 a year without measurement"}
+{"ref": "R-CAC-104-F03", "outline_id": "DAF-07.05.02.01", "relation": "context", "note": "SOC 2 Type I plus bridge letter rejected as insufficient for institutional buyers; asserted, not surveyed"}
+{"ref": "R-CAC-105-F01", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Nothing in the model is measured in production; grant exceptions assumed 5-18%, donor contacts 0.2-1.5 per account"}
+{"ref": "R-CAC-105-F01", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Largest-effect gaps are uncalibrated maintenance hours and exception touch rates"}
+{"ref": "R-CAC-105-F02", "outline_id": "DAF-07.03.03.01", "relation": "supports", "note": "Community-foundation grant and contribution rates are not public; synthetic replay routed 10.9% to a person"}
+{"ref": "R-CAC-105-F03", "outline_id": "DAF-AP.06.02.01", "relation": "qualifies", "note": "Open: whether screening against lists beyond OFAC is legally required; redistribution rights for shared charity data"}
+{"ref": "R-CAC-105-F03", "outline_id": "DAF-05.07.03.01", "relation": "qualifies", "note": "Whether a platform is a third-party sender or service provider under network rules is unresolved"}
+{"ref": "R-CAC-107-F01", "outline_id": "DAF-AP.07.02.01", "relation": "qualifies", "note": "Corpus models disagree on core parameters: grants per account 7.1-10; assets per account $60k-250k"}
+{"ref": "R-CAC-107-F01", "outline_id": "DAF-11.04.02.03", "relation": "supports", "note": "Parameter conflicts across the corpus's own models"}
+{"ref": "R-CAC-107-F02", "outline_id": "DAF-07.05.03.01", "relation": "supports", "note": "Inventory of 143 activities: 57 deterministic, 63 mixed, 19 human, 4 AI-assisted; modelled hours"}
+{"ref": "R-CAC-107-F03", "outline_id": "DAF-06.06.01.02", "relation": "supports", "note": "Touch rates carried across models are synthetic: vetting 2.34%, approval 9%, payment 6%, reconciliation 2%"}
+{"ref": "R-CAC-107-F04", "outline_id": "DAF-05.02.02.01", "relation": "supports", "note": "Free public charity sources total about 1 GB a month; licensed alternatives $2,750-9,900"}
+{"ref": "R-CAC-107-F05", "outline_id": "DAF-AP.06.01.01", "relation": "supports", "note": "OFAC-related transaction records must be kept 10 years (31 CFR 501.601)"}
+{"ref": "R-CAC-107-F06", "outline_id": "DAF-04.04.02.02", "relation": "qualifies", "note": "Three-person payment release until a deterministic gate is accepted, then two: one platform's design requirement, not industry practice"}
+{"ref": "R-CAC-107-F06", "outline_id": "DAF-07.05.02.01", "relation": "supports", "note": "Controls needing distinct people: two non-author approvers, two-person break-glass, two-deep on-call"}
+{"ref": "R-CAC-108-F01", "outline_id": "DAF-AP.07.02.01", "relation": "method", "note": "Activity register: exception dossier preparation 2,099 hours and sponsor decisions 1,400 hours at ten sponsors; rates assumed"}
+{"ref": "R-CAC-108-F02", "outline_id": "DAF-11.01.01.01", "relation": "context", "note": "Change-driven re-vetting and renewal need about 59 hours a year at ten sponsors"}
+{"ref": "R-CAC-109-F01", "outline_id": "DAF-07.05.02.01", "relation": "method", "note": "Priced bill of materials: database cluster $660-3,300 a year; scale-up $0.15-0.60 per account above 5,000"}
+{"ref": "R-CAC-110-F01", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "With founder paid at market: $152k idle, $349k at one customer, $715k at ten"}
+{"ref": "R-CAC-110-F02", "outline_id": "DAF-11.04.02.02", "relation": "context", "note": "Bank-grade terms raise one-customer cost from $202k to $325k"}
+{"ref": "R-CAC-110-F03", "outline_id": "DAF-11.04.02.02", "relation": "qualifies", "note": "Monte Carlo first-customer cash P10/P50/P90 $181k/$274k/$418k; base case sits near P10"}

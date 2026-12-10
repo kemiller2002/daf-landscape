@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "DAF-11",
+  "title": "Opportunities and market entry",
+  "purpose": "Translate the diagnosis into options for participants, and present the commissioning party's commercial analysis as one labelled case.",
+  "questions": [
+   "What can a sponsor change on its own authority?",
+   "What stops a new provider?",
+   "What are the ways in, and what does each require?",
+   "What was modelled, and what exists?",
+   "What should a sponsor ask a vendor or administrator?"
+  ],
+  "arguments": [
+   "Options for existing participants",
+   "Barriers to entry and displacement",
+   "Entry models compared",
+   "Labelled case study: the commissioning party's venture analysis",
+   "What a buyer should ask"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Options are inferences from the diagnoses and from analyses built for the commissioning party; none was tested with a sponsor, vendor, recipient or regulator (GAP-001). The party's own strategy overlaps several options, which is stated where it applies.",
+  "depends_on": [],
+  "words": 6800,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01",
+  "title": "Options for existing participants",
+  "purpose": "Set out what sponsors, vendors, recipients and regulators could do, independent of any entrant.",
+  "questions": [
+   "What can a sponsor change on its own authority?",
+   "What requires coordination?",
+   "What can a nonprofit do now?",
+   "What would improve the public record?"
+  ],
+  "arguments": [
+   "Sponsors and community foundations",
+   "Vendors and standards bodies",
+   "Recipients",
+   "Regulators and data compilers"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 52% for this chapter. Each option carries its signal, trade-off, posture and reconsideration criterion; where the research gives none the entry says 'not evidenced'. No option was costed or piloted.",
+  "depends_on": [
+   "DAF-10.09"
+  ],
+  "words": 2000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each option states mechanism, signal, trade-off and decision posture under the Clarity framework"
+  ],
+  "reviews": [
+   "Clarity reviewer",
+   "prospective institutional customer",
+   "DAF industry expert"
+  ]
+ },
+ {
+  "id": "DAF-11.01.01",
+  "title": "Sponsors and community foundations",
+  "purpose": "Set out options for sponsors with decision posture.",
+  "questions": [
+   "What can a sponsor change on its own authority?"
+  ],
+  "arguments": [
+   "A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted",
+   "The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment",
+   "For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like",
+   "Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.01.01",
+  "title": "A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted",
+  "purpose": "Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Signal: for callback, any request to change payee bank details; for disclosure, a recipient asking who gave (frequency not evidenced); for status checking, not evidenced because current practice is unmeasured; Trade-off: callback adds a step and no verification method proves both ownership and authority; disclosure by default conflicts with donors who want privacy; two-person review and slower payment may incidentally catch fraud, so removing them has an unmeasured risk; cost not evidenced; Posture: callback and consent-based disclosure: guarded pilot (moderate impact, reversible); status checking on change: do not adopt without counsel and auditor agreement (high impact if wrong, since the excise tax falls on the sponsor and its managers); Reconsider if: final regulations change what a distribution is; the tax authority acts against reliance on its list; an auditor states what it accepts; measured review data shows what sponsors do now. The desk legal reading is not counsel's opinion (GAP-016, GAP-027). No comparison is made against a periodic 180-day baseline, which is the commissioning party's design rule and not an observed practice. No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.01.02",
+  "title": "The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment",
+  "purpose": "Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Signal: not evidenced for any option; the research names none beyond the diagnoses; Trade-off: experiments cost staff time and may confuse recipients; a system-of-record change froze grant processing in every noticed case; costs not evidenced; Posture: as stated per option; assigned by the research from impact and correctability, with low to medium confidence; Reconsider if: a pilot result is published; a sponsor reports a failed or reversed change. Postures are the research programme's desk assignments, not tested.",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.01.03",
+  "title": "For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like",
+  "purpose": "Establish, qualify or reject this inference within 'Sponsors and community foundations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Signal: not evidenced; Trade-off: loss of local control and a migration freeze, cost not evidenced; Posture: experimental for a shared back office, strategic for a system-of-record change; Reconsider if: a DAF-allocated cost comparison is produced.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.01.04",
+  "title": "Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind",
+  "purpose": "Establish, qualify or reject this observation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Disclosure of interest from the party's own decision record.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.02",
+  "title": "Vendors and standards bodies",
+  "purpose": "Set out options that need collective action.",
+  "questions": [
+   "What requires coordination?"
+  ],
+  "arguments": [
+   "A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor",
+   "Only an adopted standard would create a network effect",
+   "The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.02.01",
+  "title": "A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor",
+  "purpose": "Establish, qualify or reject this recommendation within 'Vendors and standards bodies', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A common standard for remittance data and grant requests, and a published transfer procedure, are the options that need several parties to act; the only draft schema is the research repository's own and a transfer protocol cannot bind a releasing sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Signal: not evidenced; no body has asked for a standard; Trade-off: a standard costs each adopter integration work for a benefit that accrues mainly to recipients and entrants; cost not evidenced; a standard alone may not suffice because identifiers already exist and adoption is the constraint; Posture: experimental for publishing a draft and piloting between two willing sponsors (low impact, reversible); no posture is supported for a mandated standard; Reconsider if: a sponsor, vendor or standards body adopts or rejects the draft; a regulator proposes a format. No outside party has reviewed the draft schema. The commissioning party would benefit from adoption (see next item).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.02.02",
+  "title": "Only an adopted standard would create a network effect",
+  "purpose": "Establish, qualify or reject this inference within 'Vendors and standards bodies', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Only an adopted standard would create a network effect"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Cross-reference: the finding is stated in full once, at DAF-05.02.02.02; this item states only what this chapter adds and repeats no figure on a different basis.",
+  "depends_on": [
+   "DAF-05.02.02.02"
+  ],
+  "words": 60,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.02.03",
+  "title": "The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant",
+  "purpose": "Establish, qualify or reject this observation within 'Vendors and standards bodies', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research says an adopted standard would help an entrant more than an incumbent and that incumbents have no reason to adopt one; the commissioning party is a prospective entrant"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Disclosure of interest; the statement is the research's own hypothesis for the party's commercial plan.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.03",
+  "title": "Recipients",
+  "purpose": "Set out options for nonprofits.",
+  "questions": [
+   "What can a nonprofit do now?"
+  ],
+  "arguments": [
+   "Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.03.01",
+  "title": "Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured",
+  "purpose": "Establish, qualify or reject this recommendation within 'Recipients', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipients can publish their EIN on the donation page, which most large DAF recipients sampled do not, and enrol for electronic payment with each sponsor that offers it; how much misrouting this would remove is not measured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Signal: a DAF grant arriving by cheque, late or unattributed (frequency not evidenced); Trade-off: enrolment must be repeated per sponsor and exposes bank details to another party; staff time not evidenced; Posture: proceed (low impact, fully reversible); Reconsider if: a shared enrolment route appears; sponsors stop asking for an EIN. 'Most common routing defects' is not used: defect frequency was not measured (GAP-013).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.04",
+  "title": "Regulators and data compilers",
+  "purpose": "Set out options on disclosure and statistics.",
+  "questions": [
+   "What would improve the public record?"
+  ],
+  "arguments": [
+   "A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.01.04.01",
+  "title": "A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies",
+  "purpose": "Establish, qualify or reject this recommendation within 'Regulators and data compilers', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A dataset compiler could publish a netted series beside the gross one; the tax authority could require a transfer line, vendor and affiliate disclosure and machine-readable grant schedules; each would narrow a measurement gap this report identifies"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Signal: the gap between gross and netted FY2024 grants, about $7bn to $9bn; Trade-off: added filing burden for sponsors and rework for the compiler; cost not evidenced; no proposal to change the return was found; Posture: netted series: proceed alongside the gross series (reversible); return changes: a matter for the regulator, no posture supported; Reconsider if: a compiler publishes a netted series; the return is revised. Regulators and compilers were not consulted (GAP-001).",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02",
+  "title": "Barriers to entry and displacement",
+  "purpose": "Assess what stands in the way of a new provider.",
+  "questions": [
+   "What stops a new provider?",
+   "How have recent entrants entered?"
+  ],
+  "arguments": [
+   "Barriers observed",
+   "What has worked for entrants"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 61% for this chapter. Buyer counts are screens of public data built for the commissioning party's revenue requirement; no buyer was interviewed (GAP-001, GAP-015).",
+  "depends_on": [
+   "DAF-03.07",
+   "DAF-07.05"
+  ],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.01",
+  "title": "Barriers observed",
+  "purpose": "Summarise barriers evidenced in Parts 3, 6 and 7.",
+  "questions": [
+   "What stops a new provider?"
+  ],
+  "arguments": [
+   "Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate",
+   "33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.01.01",
+  "title": "Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate",
+  "purpose": "Establish, qualify or reject this inference within 'Barriers observed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.01.02",
+  "title": "33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel",
+  "purpose": "Establish, qualify or reject this fact within 'Barriers observed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Screen built for the commissioning party; 'plausible buyer' is the analyst's classification and the status of national sponsors as not in the market is presumed. Counts differ between packages (registered as a contradiction). No demand evidence (GAP-015).",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.02",
+  "title": "What has worked for entrants",
+  "purpose": "Report how recent entrants found a footing.",
+  "questions": [
+   "How have recent entrants entered?"
+  ],
+  "arguments": [
+   "Recent entrants relied on an established sponsor of record or services firm, or on a niche channel",
+   "Challengers may relocate cost rather than remove it"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.02.01",
+  "title": "Recent entrants relied on an established sponsor of record or services firm, or on a niche channel",
+  "purpose": "Establish, qualify or reject this observation within 'What has worked for entrants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recent entrants relied on an established sponsor of record or services firm, or on a niche channel"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.02.02.02",
+  "title": "Challengers may relocate cost rather than remove it",
+  "purpose": "Establish, qualify or reject this hypothesis within 'What has worked for entrants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Challengers may relocate cost rather than remove it"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Hypothesis from commissioning-party analysis; no entrant's cost data was read.",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03",
+  "title": "Entry models compared",
+  "purpose": "Compare advisory, software, administration and sponsor models on evidence.",
+  "questions": [
+   "What are the ways in, and what does each require?",
+   "Is there evidence anyone would buy?"
+  ],
+  "arguments": [
+   "Four models",
+   "Demand evidence"
+  ],
+  "contradictory": "The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other.",
+  "strength": "low",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 91% for this chapter. No buyer interview, tender or quoted price supports any model (GAP-015); the packages disagree on the preferred model.",
+  "depends_on": [
+   "DAF-11.02"
+  ],
+  "words": 1100,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.01",
+  "title": "Four models",
+  "purpose": "Describe each model's requirements and evidence.",
+  "questions": [
+   "What are the ways in, and what does each require?"
+  ],
+  "arguments": [
+   "Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution",
+   "The research's own packages reach conflicting recommendations between advisory and administration",
+   "An assessor paid by the vendors it rates would have an independence conflict"
+  ],
+  "contradictory": "The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.01.01",
+  "title": "Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution",
+  "purpose": "Establish, qualify or reject this inference within 'Four models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.01.02",
+  "title": "The research's own packages reach conflicting recommendations between advisory and administration",
+  "purpose": "Establish, qualify or reject this observation within 'Four models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research's own packages reach conflicting recommendations between advisory and administration"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.01.03",
+  "title": "An assessor paid by the vendors it rates would have an independence conflict",
+  "purpose": "Establish, qualify or reject this inference within 'Four models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: An assessor paid by the vendors it rates would have an independence conflict"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Hypothetical: no such assessor exists in the research read.",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.02",
+  "title": "Demand evidence",
+  "purpose": "State what is known about willingness to pay.",
+  "questions": [
+   "Is there evidence anyone would buy?"
+  ],
+  "arguments": [
+   "No buyer interview, tender or quoted price supporting any entry model was found in the research read",
+   "Ability to pay was at first read as willingness; the research corrected this"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.02.01",
+  "title": "No buyer interview, tender or quoted price supporting any entry model was found in the research read",
+  "purpose": "Establish, qualify or reject this fact within 'Demand evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No buyer interview, tender or quoted price supporting any entry model was found in the research read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.03.02.02",
+  "title": "Ability to pay was at first read as willingness; the research corrected this",
+  "purpose": "Establish, qualify or reject this observation within 'Demand evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Ability to pay was at first read as willingness; the research corrected this"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04",
+  "title": "Labelled case study: the commissioning party's venture analysis",
+  "purpose": "Present the Echelon/Unbound commercial analysis as a worked example of entry economics, clearly separated from industry findings.",
+  "questions": [
+   "What was modelled, and what exists?",
+   "What did the venture models find?",
+   "How robust are the venture's claims?",
+   "What does the case teach a reader with no interest in this venture?"
+  ],
+  "arguments": [
+   "The venture as analysed",
+   "What the models concluded",
+   "What the self-review found",
+   "What the case does and does not show"
+  ],
+  "contradictory": "The models disagree on break-even by a factor of five or more at the same price ($0.33bn against $1.4bn to $2.9bn at $250,000 balances) and are not reconciled; the packages also disagree on whether advisory or administration is the way in.",
+  "strength": "low",
+  "limitations": "Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. The share is 91% for this chapter, which is a labelled case study of the commissioning party's own analysis. Nothing here is an industry finding; no product was built or tested and every operating input is an assumption (GAP-002 and the gap on untested product).",
+  "depends_on": [
+   "DAF-07.05",
+   "DAF-11.03"
+  ],
+  "words": 2100,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "Product specifications, agent designs, governance records and prospect lists are excluded; named individuals in prospect notes must not appear.",
+  "acceptance": [
+   "Every page of the chapter carries the commercial-analysis label",
+   "No figure from this chapter is cited elsewhere as an industry fact"
+  ],
+  "reviews": [
+   "skeptical external reader",
+   "financial/economic analyst",
+   "research editor"
+  ]
+ },
+ {
+  "id": "DAF-11.04.01",
+  "title": "The venture as analysed",
+  "purpose": "Describe the hypothetical firm, its assumptions and its state of development.",
+  "questions": [
+   "What was modelled, and what exists?"
+  ],
+  "arguments": [
+   "The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents",
+   "The 20 basis-point price is an owner assumption above some observed comparators"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.01.01",
+  "title": "The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents",
+  "purpose": "Establish, qualify or reject this fact within 'The venture as analysed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.01.02",
+  "title": "The 20 basis-point price is an owner assumption above some observed comparators",
+  "purpose": "Establish, qualify or reject this assumption within 'The venture as analysed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The 20 basis-point price is an owner assumption above some observed comparators"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.02",
+  "title": "What the models concluded",
+  "purpose": "Report model results and their reversals.",
+  "questions": [
+   "What did the venture models find?"
+  ],
+  "arguments": [
+   "Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled",
+   "Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital",
+   "The cost models in the corpus disagree on core parameters and are not reconciled line by line"
+  ],
+  "contradictory": "Break-even estimates moved from $0.46bn to $2.65bn across revisions.",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.02.01",
+  "title": "Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled",
+  "purpose": "Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.02.02",
+  "title": "Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital",
+  "purpose": "Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.02.03",
+  "title": "The cost models in the corpus disagree on core parameters and are not reconciled line by line",
+  "purpose": "Establish, qualify or reject this observation within 'What the models concluded', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The cost models in the corpus disagree on core parameters and are not reconciled line by line"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "See DAF-AP.07.02 for the parameters that differ (GAP-020).",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.03",
+  "title": "What the self-review found",
+  "purpose": "Report the adversarial reviews' verdicts.",
+  "questions": [
+   "How robust are the venture's claims?"
+  ],
+  "arguments": [
+   "Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported",
+   "The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.03.01",
+  "title": "Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported",
+  "purpose": "Establish, qualify or reject this fact within 'What the self-review found', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.03.02",
+  "title": "The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review",
+  "purpose": "Establish, qualify or reject this fact within 'What the self-review found', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.04",
+  "title": "What the case does and does not show",
+  "purpose": "Draw the lessons that generalise.",
+  "questions": [
+   "What does the case teach a reader with no interest in this venture?"
+  ],
+  "arguments": [
+   "In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.04.04.01",
+  "title": "In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve",
+  "purpose": "Establish, qualify or reject this inference within 'Lessons for any entrant', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "An observation about the models' sensitivities, not advice; no input was measured.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.05",
+  "title": "What a buyer should ask",
+  "purpose": "Give a sponsor choosing a platform or administrator, and a financial institution choosing whether to build, white-label or refer, the questions the evidence supports, each tied to an observed fact.",
+  "questions": [
+   "What should a sponsor ask a vendor or administrator?"
+  ],
+  "arguments": [
+   "Questions for any provider"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Questions are derived from published terms, notices and assurance statements, not from buyer interviews (GAP-001); no vendor was tested. One source row is a role-played procurement executive and is used as context only.",
+  "depends_on": [
+   "DAF-06.04",
+   "DAF-04.08",
+   "DAF-06.03"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "prospective institutional customer"
+  ]
+ },
+ {
+  "id": "DAF-11.05.01",
+  "title": "Questions for any provider",
+  "purpose": "List the questions the evidence shows are rarely answered publicly.",
+  "questions": [
+   "What should a sponsor ask a vendor or administrator?"
+  ],
+  "arguments": [
+   "Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates",
+   "Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period",
+   "Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history",
+   "A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.05.01.01",
+  "title": "Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates",
+  "purpose": "Establish, qualify or reject this recommendation within 'Questions for any provider', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Signal: a contract renewal notice date, a planned platform change or a new programme (timing not evidenced); Trade-off: diligence takes staff time and a provider may decline to answer; cost not evidenced; Posture: proceed (low impact, reversible); treat refusal to answer as information; Reconsider if: vendors begin to publish scoped reports or exit terms, which would make the questions routine. None of thirteen vendors read publishes a scoped report; no vendor was tested and no buyer interviewed.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.05.01.02",
+  "title": "Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period",
+  "purpose": "Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Assurance: ask which report covers the ledger of record and for what period; a security report is not a substitute for a financial-reporting controls report where fund accounting is material, and none of thirteen vendors read publishes scope or period"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Thirteen vendors' public statements; reports themselves were not read.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.05.01.03",
+  "title": "Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history",
+  "purpose": "Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Cutovers with public donor notices only; no vendor publishes history depth or reconciliation proof.",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-11.05.01.04",
+  "title": "A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read",
+  "purpose": "Establish, qualify or reject this observation within 'Questions for any provider', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Absence finding bounded by the terms read (GAP-017).",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]
