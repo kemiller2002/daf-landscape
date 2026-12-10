@@ -654,7 +654,7 @@
   "method": "Table: practice, basis found, who could change it",
   "format": "table",
   "readiness": "ready-with-caveats",
-  "additional_work": "Replace the two-way title with 'Structural constraint, habit or mixed'. Add columns 'who says so' (statute text, research desk reading, commissioning-party package) and 'reviewed by counsel: no' on every row. Remove the 180-day re-verification row. Carry each classification's confidence (GAP-016)."
+  "additional_work": "Replace the two-way title with 'Structural constraint, habit or mixed'. Add columns 'who says so' (statute text, research desk reading, commissioning-party package) and 'reviewed by a lawyer: no' on every row. Remove the 180-day re-verification row. Carry each classification's confidence (GAP-016)."
  },
  {
   "id": "EXH-040",

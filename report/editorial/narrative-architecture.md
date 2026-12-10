@@ -46,4 +46,4 @@ Plain, specific and unhurried. The reader is a professional who does not need th
 - It does not give a market-share figure for any vendor without its evidence tier.
 - It does not present modelled costs as industry costs.
 - It does not recommend a product, a vendor or the commissioning party's venture.
-- It does not offer legal advice; legal readings are identified as desk research pending counsel's review.
+- It does not offer legal advice; legal readings are identified as the research's own desk readings of the cited statute, regulation or guidance. They have not been reviewed by a lawyer and are not a substitute for professional legal advice.

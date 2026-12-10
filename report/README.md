@@ -39,7 +39,7 @@ Current figures are always in the generated [coverage report](validation/coverag
 1. **No one outside the research programme has checked it.** The research, its validation, the outline and its reviews were all produced by AI agents of one model family. The reviews found real errors and they were corrected, but that is not independent verification (GAP-004).
 2. **The research was commissioned by a party exploring a DAF venture.** Research produced for that venture supplies about four-fifths of the supporting evidence in Part 11, half in Part 7 and a third in Parts 6 and 10. Those chapters say so, and figures from venture models are worded as model output. Chapter DAF-11.04 is a labelled case study; nothing outside it depends on it.
 3. **There are no interviews and no measured operating data.** How sponsors work day to day is inferred from published documents and filings (GAP-001, GAP-002). No product was tested (GAP-030).
-4. **Legal statements are desk readings.** No lawyer has reviewed them, and no named organisation has been given a right of reply (GAP-016, GAP-031).
+4. **Legal statements are desk readings.** No lawyer has reviewed them and, by owner decision, none is required to before publication; they are not a substitute for legal advice. No named organisation has been given a right of reply, and none is contacted without owner authorisation (GAP-016, GAP-031).
 5. **A public edition is conditional.** Access clearance and personal-data redaction are unresolved (GAP-005, GAP-006). The nine conditions are in [publication readiness](planning/publication-readiness.md).
 
 ## How the files fit together

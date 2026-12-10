@@ -66,7 +66,7 @@ The independent review round changed the built outline in five ways. The finding
 - **Venture-model provenance lines.** Chapters in which research built for the commissioning party supplies more than about half the supporting rows say so in their limitations, and figures from that research are worded as model output.
 - **144 "fact" arguments reclassified.** Arguments classed as fact without an established-fact finding behind them were reclassed as observation, inference or estimate under the rules in the [editorial standards](editorial-standards.md).
 - **Part 1 and DAF-12.02 made dependent summaries.** They restate items in the body, list them as dependencies and add no finding of their own.
-- **Named-party statements flagged.** Items that make a specific statement about a named organisation carry a line requiring legal review by counsel and right of reply before publication.
+- **Named-party statements flagged.** Items that make a specific statement about a named organisation carry a line pointing to their entry in the publication risk register, which records a per-claim disposition. (Round 1 required review by counsel; the owner decided on 2026-12-10 that external counsel review is not required for publication.)
 
 ## Identifier scheme
 
