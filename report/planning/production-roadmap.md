@@ -2,22 +2,29 @@
 
 How the report gets from this architecture to a reviewed draft. Chapter-level instructions are in the [chapter production queue](chapter-production-queue.md); dependencies and the wave order are in [chapter dependencies](../outline/chapter-dependencies.md).
 
-## Stage 0: decisions and preparation (before any drafting)
+## Stage 0: decisions and preparation
 
-| Task | Owner | Closes |
+Status at 2026-12-10, after the second round of work.
+
+| Task | Status | Where |
 |---|---|---|
-| Decide each open compliance item; record outcomes. An owner decision does not clear a third party's access rules; clearance follows condition 1 in [publication readiness](publication-readiness.md) | Repository owner | GAP-005 (in part) |
-| Redaction pass over datasets attached to exhibits | Editor with owner sign-off | GAP-006 |
-| Re-read filed sources for each open contradiction | Research agent | GAP-008 |
-| Reconcile the two tail-cost estimates and the two venture cost models, or fix which is cited | Research agent | GAP-019, GAP-020 |
-| Extract the tables that exhibits need but that have no dataset | Research agent | Exhibit register "additional work" |
-| Add a "governing finding" field to each argument and cap the evidence rows a writer must read; change the strength tally to count distinct analyses and exclude restatements and internal-process documents | Tool maintainer | Review findings ED-08, ED-14 |
-| Rebuild the break-even exhibit from the three named models, or withdraw it | Research agent | EXH-035, CON-014, CON-027 |
-| Fix the vocabulary sheet and segment definitions from chapter DAF-02.01 and DAF-02.03 and circulate to all writers | Lead editor | Consistency |
+| Owner decisions on publication assurance | Decided 2026-12-10: external counsel review not required; independent human review desirable, subject to owner confirmation; no contact with any organisation without explicit authorisation | [Assurance decision](assurance-decision.md), [publication readiness](publication-readiness.md) |
+| Per-claim publication risk register | Done: one entry per claim at risk, with a disposition | [Publication risk register](publication-risk-register.md) |
+| Re-read filed sources for each open contradiction | Done: thirteen re-read; two remain disclosed as unresolvable from documents (the break-even models) | [Contradictory evidence](../evidence/contradictory-evidence.md) |
+| Reconcile the cost models; rebuild the break-even exhibit | Done as far as documents allow: every model reproduces from its own code, the difference is traced to assumed staffing cost and is not removed | [Cost-model reconciliation](cost-model-reconciliation.md), EXH-035 |
+| Re-compute material financial calculations | Done within the research programme (not independent verification) | [Calculation reproduction](../evidence/calculation-reproduction.md) |
+| Governing finding per argument; strength tally that excludes restatements and internal-process documents | Done; declared strengths above the ceiling were lowered, none raised | [Governing findings](../evidence/governing-findings.csv), [evidence strength](../evidence/evidence-strength.csv) |
+| Chapter relocations with stable identifiers | Done: five chapters printed in a different part, identifiers unchanged | `canonical/placements.json`, [master outline](../outline/master-outline.md) |
+| Personal-data removal from published surfaces and the evidence export (GAP-006) | Not done; required before a public edition | Publication readiness, requirement A4 |
+| Host register and substitution or exclusion of flagged findings (GAP-005) | Not done; required for affected claims | Publication readiness, requirement A6 |
+| Extract the tables that exhibits need but that have no dataset | Not done except EXH-035 | Exhibit register "additional work" |
+| Vocabulary sheet and frozen figure sheet from Part 2 | Follows review of the Part 2 draft | `draft/part-02/` |
 
 Stage 0 does not block drafting of chapters whose evidence is unaffected; the production queue marks which chapters wait.
 
 ## Stage 1: foundation (Part 2)
+
+A first draft of chapters 2.1 to 2.5 is in `draft/part-02/`, with every claim tagged to its argument and findings and checked by the validator ([draft validation report](../validation/draft-validation-report.md)). It is a draft: not yet reviewed against the seven review perspectives and not frozen. Chapter DAF-02.06 is printed in Part 7 and is drafted with that part.
 
 Part 2 is written first and frozen, because every other part uses its definitions and governing figures. One writer; reviewed by the research editor, the financial analyst and the skeptical reader. Output: the frozen figure sheet (accounts, assets, grants, payout, each with basis) that later writers quote.
 

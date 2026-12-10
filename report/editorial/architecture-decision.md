@@ -70,4 +70,4 @@ The independent review round changed the built outline in five ways. The finding
 
 ## Identifier scheme
 
-`DAF-PP[.CC[.SS[.AA]]]`: part, chapter, section, analytical argument. Appendices use `DAF-AP`. Identifiers are stable: a removed item's identifier is retired, not reused. The canonical outline is `report/canonical/outline/*.json`; the Markdown and JSON outlines are generated from it.
+`DAF-PP[.CC[.SS[.AA]]]`: part, chapter, section, analytical argument. An identifier records where an item was first filed, not where it is printed: five chapters are printed in a different part from the one their identifier names (DAF-02.06 in Part 7; DAF-10.08 in Part 8; DAF-06.06, DAF-07.05 and DAF-11.04 in the appendices, each leaving a short pointer). The moves are recorded in `report/canonical/placements.json` with the review findings that asked for them; the generated outline shows reading order. Appendices use `DAF-AP`. Identifiers are stable: a removed item's identifier is retired, not reused. The canonical outline is `report/canonical/outline/*.json`; the Markdown and JSON outlines are generated from it.

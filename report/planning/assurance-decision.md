@@ -41,7 +41,7 @@ A sentence, figure, exhibit or evidence-export row in the public edition is fals
 ### 3. Manifestations (observed in the repository's own record)
 
 - Nine review perspectives produced 146 findings, reconciled in `report/reviews/review-reconciliation.md`. Among them: adverse, inferential or wrong statements about named organisations, with ten items reworded to the filed record (SK-07); collection from hosts whose robots rules or terms disallowed it (RG-03, SK-10); names of private individuals in datasets and notes (RG-04); legal readings stated without a review condition (RG-13).
-- Forty-seven curated contradictions, twelve still open.
+- Forty-seven curated contradictions at the end of the first round, twelve then open (all since re-read at source; see the contradictory-evidence register).
 - Break-even models built for the commissioning party that disagree by a factor of five or more (GAP-020); simulations that restate their own parameters (GAP-030).
 - Confidence raised in the summary part above the parts it summarises (clarity review).
 - Research produced for the commissioning party supplies about four-fifths of the supporting rows in Part 11, half in Part 7 and a third in Parts 6 and 10.
