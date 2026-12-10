@@ -1335,9 +1335,9 @@
 
 - The vendor market splits between full administration for national programmes and portal or ledger software for community foundations
 - Foundant leads community foundations by client count
-- Some community foundations run general-purpose platforms as their system of record
+- Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021
 
-**Evidence strength:** medium-high (7 high, 15 medium-high, 23 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 900 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (7 high, 16 medium-high, 26 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 900 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1448,15 +1448,33 @@
 
 <a id="DAF-03.05.01.03"></a>
 
-#### DAF-03.05.01.03 — Some community foundations run general-purpose platforms as their system of record
+#### DAF-03.05.01.03 — Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Administrators and platforms: who they are', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Some community foundations run general-purpose platforms as their system of record
+- What evidence supports, qualifies or contradicts the claim: Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (1 medium-high, 3 medium, 1 low).
+
+**Supporting research:**
+
+- R-MIS-225 [queue-ledger-segment-npact-owner.md](../../../research/mission-2026-11-14/queue-ledger-segment-npact-owner.md): [§ 0. Headline answers, L28–30](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L28-L30) (R-MIS-225-F01, supports, medium); [§ 2.1 Ledger families by DAF assets (FY2024), L53–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L53-L75) (R-MIS-225-F02, qualifies, low); [§ 2.4 Exits to the Salesforce-centred route since 2021, L120–134](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L120-L134) (R-MIS-225-F03, supports, medium); [§ 2.2 Sponsor-level evidence (high or medium), L97–99](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledger-segment-npact-owner.md#L97-L99) (R-MIS-225-F04, qualifies, medium-high)
+- R-MIS-226 [queue-ledgers-behind-portals.md](../../../research/mission-2026-11-14/queue-ledgers-behind-portals.md): [§ 2. Ledger by portal-layer CF (P-CFV-01), L98–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ledgers-behind-portals.md#L98-L100) (R-MIS-226-F05, supports, medium)
+
+**Original external evidence:**
+
+- data/mission-2026-11-14/cf-ledger-families-2026.csv; vendor case studies; 990 VII-B
+- Closed job postings seen only as search captures
+- Foundation Partners, Sage Intacct/Clark Nuber and Armanino case studies; 990 contractor lines
+- fdnpartners.com/foundations logo image; 990 and vendor map
+- Document's ledger table
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-225-F02 (qualifies): A further $15.6bn sits in a low-confidence NetSuite + Salesforce bucket (SVCF $9.58bn, NCF $5.46bn, Pittsburgh $0.53bn); if confirmed, Salesforce-plus-ERP ledgers would exceed $19bn and rank second only to Foundant by assets.
+- R-MIS-225-F04 (qualifies): A Salesforce services relationship says nothing about the general ledger: Foundation Partners' Salesforce clients include Cleveland (Stellar/Ren ledger) and Columbus and Greater Cincinnati (Foundant).
 
 <a id="DAF-03.05.02"></a>
 
@@ -1856,9 +1874,9 @@
 
 - One platform is almost wholly owned by a competing sponsor and loss-making
 - Another vendor's owner cannot be confirmed from public documents
-- Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor
+- Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
 
-**Evidence strength:** medium-high (7 high, 16 medium-high, 4 medium, 1 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (7 high, 21 medium-high, 5 medium, 1 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1963,15 +1981,30 @@
 
 <a id="DAF-03.06.01.03"></a>
 
-#### DAF-03.06.01.03 — Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor
+#### DAF-03.06.01.03 — Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor
+- What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (5 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-166 [private-equity-daf-ecosystem-map.md](../../../research/mission-2026-11-14/private-equity-daf-ecosystem-map.md): [§ 1. Summary, L15–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L15-L21) (R-MIS-166-F01, supports, medium-high); [§ 4. Investor-level view and portfolio adjacency, L170–186](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/private-equity-daf-ecosystem-map.md#L170-L186) (R-MIS-166-F02, supports, medium)
+- R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 4.3 Ownership changes and what followed, L343–358](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L343-L358) (R-MIS-088-F03, context, medium-high)
+- R-MIS-131 [firms-interested-in-daf-organizations.md](../../../research/mission-2026-11-14/firms-interested-in-daf-organizations.md): [§ 4.1 Already in the space (revealed), L100–121](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/firms-interested-in-daf-organizations.md#L100-L121) (R-MIS-131-F02, supports, medium-high)
+- R-ROOT-042 [expanded-daf-ecosystem-2026-11-11.md](../../../research/expanded-daf-ecosystem-2026-11-11.md): [§ 2. Foundation Source is the most important addition, L24–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-daf-ecosystem-2026-11-11.md#L24-L31) (R-ROOT-042-F02, supports, medium-high)
+- R-ROOT-062 [ren-contract-durability-concentration-2026-11-11.md](../../../research/ren-contract-durability-concentration-2026-11-11.md): [§ 4. Ownership and financing chronology, L79–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-contract-durability-concentration-2026-11-11.md#L79-L87) (R-ROOT-062-F03, supports, medium-high)
+
+**Original external evidence:**
+
+- Bain, GTCR, Great Hill, Foundation Source press releases; wave-4 and wave-7 validation
+- Investor portfolio view CSV; company partner pages
+- Foundation Source, Charityvest, TIFIN and TIAA announcements [U04-U10,U31,U32,U47]
+- investor announcements [N05-N09]
 
 <a id="DAF-03.06.02"></a>
 
@@ -1987,9 +2020,9 @@
 
 - One vendor's loan was amended to payment-in-kind interest and later refinanced
 - The main alternatives to the largest administrator each carry a continuity risk of their own
-- Other vendors' visible debt is at or near par, and several have no visible debt
+- Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt
 
-**Evidence strength:** medium (17 high, 4 medium-high, 3 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (21 high, 6 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2087,15 +2120,38 @@
 
 <a id="DAF-03.06.02.03"></a>
 
-#### DAF-03.06.02.03 — Other vendors' visible debt is at or near par, and several have no visible debt
+#### DAF-03.06.02.03 — Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Debt and financial stress', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Other vendors' visible debt is at or near par, and several have no visible debt
+- What evidence supports, qualifies or contradicts the claim: Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-232 [queue-pe-lenders-labour-rates.md](../../../research/mission-2026-11-14/queue-pe-lenders-labour-rates.md): [§ P-PE-02: lenders, L16–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L16-L27) (R-MIS-232-F01, supports, high); [§ P-PE-02: lenders, L44–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L44-L54) (R-MIS-232-F03, supports, high); [§ P-PE-02: lenders, L55–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L55-L58) (R-MIS-232-F04, qualifies, high); [§ P-PE-02: lenders, L59–64](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-pe-lenders-labour-rates.md#L59-L64) (R-MIS-232-F05, qualifies, medium)
+- R-MIS-212 [queue-batch37-vendor-economics-owners.md](../../../research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md): [§ 3. P-BUY-05: Foundation Source exit timing, L94–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md#L94-L109) (R-MIS-212-F04, supports, high); [§ 6.2 Others, L210–215](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-vendor-economics-owners.md#L210-L215) (R-MIS-212-F08, qualifies, medium-high)
+- R-MIS-216 [queue-bdc-coverage-migrations-goodstack.md](../../../research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md): [§ 1. Key findings, L35–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bdc-coverage-migrations-goodstack.md#L35-L38) (R-MIS-216-F02, qualifies, medium-high)
+
+**Original external evidence:**
+
+- Audax Private Credit Fund Form 10-Q 2026-09-30
+- EDGAR full-text search of NPORT-P 2021-01-01 to 2026-11-15
+- EDGAR full-text search, BDC CIKs
+- Audax Private Credit Fund 10-Q Q3-2026 and Q2-2025
+- Blue Owl, Stone Point, OHA, Golub and Monroe filings 2023-2026
+- FS KKR 10-Q filed 2026-11-05
+- EDGAR full-text search, BDC filers only
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-212-F08 (qualifies): No N-PORT holding names Ren, Foundation Source, Benevity, Foundant, Bloomerang, Chariot, Fundraise Up, Givinga, Daffy or other DAF vendors searched; Ren's and Benevity's acquisition debt, if any, is held off-EDGAR.
+- R-MIS-216-F02 (qualifies): No BDC lender is found for Benevity, Ren, Foundant or Fundraise Up in EDGAR full-text search of 10-K/10-Q since 2021; Bloomerang has 7 Golub/Monroe funds, Foundation Source has Audax Private Credit Fund, Orion has 17 lenders.
+- R-MIS-232-F04 (qualifies): Momentive (formerly Community Brands) shows the only current below-97 credit mark outside Bonterra: FS KKR marks its largest 2031 tranches at 96.1% at 2026-09-30.
+- R-MIS-232-F05 (qualifies): No BDC filing from 2021 to November 2026 shows a loan to Ren, Benevity, Foundant, Fundraise Up, OneCause, Neon One, Virtuous or Submittable; they either carry no institutional term debt, borrow elsewhere, or appear under an unsearched legal name.
 
 <a id="DAF-03.06.03"></a>
 
@@ -2256,7 +2312,7 @@
 - One fintech entrant pays a platform fee to an established foundation-services firm whose officer leads it
 - Much apparent sponsor entry is a data-coverage effect
 
-**Evidence strength:** medium (11 high, 9 medium-high, 12 medium, 7 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (11 high, 11 medium-high, 12 medium, 7 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2377,7 +2433,16 @@
 
 - What evidence supports, qualifies or contradicts the claim: Much apparent sponsor entry is a data-coverage effect
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high).
+
+**Supporting research:**
+
+- R-MIS-244 [sponsor-mortality-analysis.md](../../../research/mission-2026-11-14/sponsor-mortality-analysis.md): [§ 1. Bottom line, L12–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L12-L21) (R-MIS-244-F01, context, medium-high); [§ 3. Entries, L82–98](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L82-L98) (R-MIS-244-F07, supports, medium-high)
+
+**Original external evidence:**
+
+- DAFRC panel verified against IRS BMF, revocations, e-file index and Form 990 XML
+- DAFRC panel first appearances matched to IRS BMF ruling dates
 
 <a id="DAF-03.07.02"></a>
 
@@ -2723,9 +2788,9 @@
 - Distribution and fee-sharing arrangements, not technology, are the binding barrier
 - Migration cost and audit continuity bind self-administered sponsors
 - Those who feel operating pain often do not control the purchase
-- Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition
+- On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
 
-**Evidence strength:** low-medium (2 high, 4 medium-high, 16 medium, 4 low-medium, 4 low). **Publication readiness:** needs-research. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (2 high, 5 medium-high, 17 medium, 5 low-medium, 5 low). **Publication readiness:** needs-research. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** The two explanations cannot be separated without win/loss data.
 
@@ -2841,15 +2906,33 @@
 
 <a id="DAF-03.07.04.04"></a>
 
-#### DAF-03.07.04.04 — Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition
+#### DAF-03.07.04.04 — On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
 
-**Editorial purpose:** Establish, qualify or reject this observation within 'Why displacement is rare', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this hypothesis within 'Why displacement is rare', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition
+- What evidence supports, qualifies or contradicts the claim: On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants
 
-**Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** hypothesis. **Evidence strength:** low-medium (1 medium-high, 1 medium, 1 low-medium, 1 low).
+
+**Supporting research:**
+
+- R-CAC-014 [13-incumbent-response-model.md](../../../research/competitive-advantage-creation/13-incumbent-response-model.md): [§ 1. Response catalogue with public precedent, L15–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L15) (R-CAC-014-F01, qualifies, medium); [§ 4. Is Unbound viable when incumbents respond rationally?, L96–102](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/13-incumbent-response-model.md#L96-L102) (R-CAC-014-F09, qualifies, low-medium)
+- R-CAC-032 [REV1-customer-unwilling-to-switch.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md): [§ 4. Contract windows decide timing, and they are not in the …, L23–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md#L23) (R-CAC-032-F03, qualifies, low)
+- R-MIS-130 [failed-daf-startups-deep-research.md](../../../research/mission-2026-11-14/failed-daf-startups-deep-research.md): [§ P2. Acquisition by an incumbent or consolidator is the moda…, L354–366](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/failed-daf-startups-deep-research.md#L354-L366) (R-MIS-130-F02, supports, medium-high)
+
+**Original external evidence:**
+
+- Sponsor announcements (P3-CLM-EK001)
+- Precedent catalogue plus Phase II ER-7 model
+- Reviewer reasoning from report 13
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-014-F01 (qualifies): Public precedent for price responses in DAFs is donor-facing only: Fidelity Charitable removed its $5,000 minimum (2020-09-30) and cut its fee from 1.00% to 0.60% (date unconfirmed); Schwab Charitable removed contribution minimums (2020-11-10) and its $100 mi…
+- R-CAC-014-F09 (qualifies): A rational incumbent does not start a book-wide price war against a sub-scale entrant; it concedes price at the contested renewal, extends contracts, bundles, matches promises and, on traction, buys the channel or the entrant; under that response a new licens…
+- R-CAC-032-F03 (qualifies): With roughly 20-25 sponsors at 3-10k-account scale on staggered 3-5 year contracts with fixed renewal dates and notice windows, only a handful are contestable in any year; an entrant's quote is most likely to be converted into a renewal concession from the in…
 
 <a id="DAF-03.08"></a>
 

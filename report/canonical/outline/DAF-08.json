@@ -911,7 +911,7 @@
   "arguments": [
    "Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export",
    "Loss from unauthorised access is placed on the donor",
-   "Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period",
+   "Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead",
    "Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response"
   ],
   "contradictory": "",
@@ -971,10 +971,10 @@
  },
  {
   "id": "DAF-08.04.02.03",
-  "title": "Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period",
+  "title": "Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead",
   "purpose": "Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period"
+   "What evidence supports, qualifies or contradicts the claim: Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1138,7 +1138,7 @@
   "arguments": [
    "A sponsor owns a platform that serves competing sponsors",
    "Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships",
-   "A charity prepaying for vendor-owned technology raises a private-benefit question"
+   "A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1197,10 +1197,10 @@
  },
  {
   "id": "DAF-08.05.02.03",
-  "title": "A charity prepaying for vendor-owned technology raises a private-benefit question",
-  "purpose": "Establish, qualify or reject this observation within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
+  "title": "A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found",
+  "purpose": "Establish, qualify or reject this inference within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: A charity prepaying for vendor-owned technology raises a private-benefit question"
+   "What evidence supports, qualifies or contradicts the claim: A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1210,7 +1210,7 @@
   "words": 150,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

@@ -437,7 +437,7 @@
   "arguments": [
    "In-fund and wrap fees sit outside the sponsor's expense statement",
    "One large sponsor's pools trail benchmarks by about the embedded fee",
-   "Only a minority of the top twenty sponsors publish pool returns against benchmarks"
+   "Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -496,10 +496,10 @@
  },
  {
   "id": "DAF-04.03.01.03",
-  "title": "Only a minority of the top twenty sponsors publish pool returns against benchmarks",
+  "title": "Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor",
   "purpose": "Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Only a minority of the top twenty sponsors publish pool returns against benchmarks"
+   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor"
   ],
   "arguments": [],
   "contradictory": "",
@@ -690,7 +690,7 @@
   "arguments": [
    "Approval combines eligibility checks, policy checks and release controls, described in a staged workflow",
    "Approval cadence is published by few sponsors and stated inconsistently by one",
-   "Unpaid grants fall into distinct classes with different causes"
+   "Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -749,10 +749,10 @@
  },
  {
   "id": "DAF-04.04.01.03",
-  "title": "Unpaid grants fall into distinct classes with different causes",
-  "purpose": "Establish, qualify or reject this observation within 'The approval workflow', citing the mapped findings and stating its limits.",
+  "title": "Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts",
+  "purpose": "Establish, qualify or reject this inference within 'The approval workflow', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Unpaid grants fall into distinct classes with different causes"
+   "What evidence supports, qualifies or contradicts the claim: Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts"
   ],
   "arguments": [],
   "contradictory": "",
@@ -762,7 +762,7 @@
   "words": 250,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "inference",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

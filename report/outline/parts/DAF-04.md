@@ -561,9 +561,9 @@
 
 - In-fund and wrap fees sit outside the sponsor's expense statement
 - One large sponsor's pools trail benchmarks by about the embedded fee
-- Only a minority of the top twenty sponsors publish pool returns against benchmarks
+- Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor
 
-**Evidence strength:** medium (10 high, 10 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (10 high, 11 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -649,15 +649,23 @@
 
 <a id="DAF-04.03.01.03"></a>
 
-#### DAF-04.03.01.03 — Only a minority of the top twenty sponsors publish pool returns against benchmarks
+#### DAF-04.03.01.03 — Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Only a minority of the top twenty sponsors publish pool returns against benchmarks
+- What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors publish pool returns against benchmarks, a verified floor
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 medium-high).
+
+**Supporting research:**
+
+- R-MIS-110 [direction-investment-menus-performance.md](../../../research/mission-2026-11-14/direction-investment-menus-performance.md): [§ Validation corrections (wave 27, 2026-11-15) — governing, L198–200](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-investment-menus-performance.md#L198-L200) (R-MIS-110-F01, supports, medium-high)
+
+**Original external evidence:**
+
+- Sponsor performance PDFs and pages; search captures for blocked hosts
 
 <a id="DAF-04.03.02"></a>
 
@@ -675,7 +683,7 @@
 - At another large sponsor the share is known only within a wide bound
 - Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock
 
-**Evidence strength:** medium-high (6 high, 8 medium-high, 9 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (6 high, 8 medium-high, 11 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -782,7 +790,17 @@
 
 - What evidence supports, qualifies or contradicts the claim: Adviser-managed accounts add manual proof-of-funding handoffs and a separate liquidity clock
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (2 medium).
+
+**Supporting research:**
+
+- R-ROOT-010 [batch-2a-charity-vetting-grant-approval-2026-11-12.md](../../../research/batch-2a-charity-vetting-grant-approval-2026-11-12.md): [§ Publicly documented sponsor processes, L15–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-2a-charity-vetting-grant-approval-2026-11-12.md#L15) (R-ROOT-010-F04, supports, medium)
+- R-ROOT-011 [batch-2b-ren-tifin-chariot-charity-vetting-infrastructure-2026-11-12.md](../../../research/batch-2b-ren-tifin-chariot-charity-vetting-infrastructure-2026-11-12.md): [§ Ren: source-grounded control and handoff map, L17–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-2b-ren-tifin-chariot-charity-vetting-infrastructure-2026-11-12.md#L17-L18) (R-ROOT-011-F02, supports, medium)
+
+**Original external evidence:**
+
+- AEF grant recommendation process page
+- reninc.com LPL-RCF and Ameriprise-RCF pages
 
 <a id="DAF-04.03.03"></a>
 
@@ -868,9 +886,9 @@
 
 - Approval combines eligibility checks, policy checks and release controls, described in a staged workflow
 - Approval cadence is published by few sponsors and stated inconsistently by one
-- Unpaid grants fall into distinct classes with different causes
+- Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts
 
-**Evidence strength:** medium (7 medium-high, 10 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (8 medium-high, 11 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -947,15 +965,24 @@
 
 <a id="DAF-04.04.01.03"></a>
 
-#### DAF-04.04.01.03 — Unpaid grants fall into distinct classes with different causes
+#### DAF-04.04.01.03 — Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts
 
-**Editorial purpose:** Establish, qualify or reject this observation within 'The approval workflow', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this inference within 'The approval workflow', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Unpaid grants fall into distinct classes with different causes
+- What evidence supports, qualifies or contradicts the claim: Unpaid grants can be sorted into distinct classes with different causes; the classes are an analytical scheme without counts
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** inference. **Evidence strength:** medium (1 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-095 [daf-user-complaints-deep-research.md](../../../research/mission-2026-11-14/daf-user-complaints-deep-research.md): [§ 4.1 By category (complaint + mixed, n = 165), L114–135](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L114-L135) (R-MIS-095-F02, context, medium-high)
+- R-ROOT-025 [daf-discretionary-grant-review-policy-explainability-audit-2026-11-12.md](../../../research/daf-discretionary-grant-review-policy-explainability-audit-2026-11-12.md): [§ Critical distinction: legal eligibility vs sponsor discreti…, L26–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-discretionary-grant-review-policy-explainability-audit-2026-11-12.md#L26-L31) (R-ROOT-025-F02, supports, medium)
+
+**Original external evidence:**
+
+- Researcher taxonomy from sponsor policies
 
 <a id="DAF-04.04.02"></a>
 
@@ -1461,7 +1488,7 @@
 - Community foundations holding a large block of DAF assets document cheque payment
 - A small number of providers supply electronic grant payment to sponsors
 
-**Evidence strength:** medium-high (13 high, 21 medium-high, 30 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (13 high, 23 medium-high, 35 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1639,7 +1666,22 @@
 
 - What evidence supports, qualifies or contradicts the claim: Community foundations holding a large block of DAF assets document cheque payment
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (3 medium).
+
+**Supporting research:**
+
+- R-MIS-221 [queue-donor-export-cf-payments-donorsphere.md](../../../research/mission-2026-11-14/queue-donor-export-cf-payments-donorsphere.md): [§ 3. P-CFR-01: grant-payment rails at the 15 foundations with…, L90–118](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-donor-export-cf-payments-donorsphere.md#L90-L118) (R-MIS-221-F04, supports, medium); [§ 3. P-CFR-01: grant-payment rails at the 15 foundations with…, L110–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-donor-export-cf-payments-donorsphere.md#L110-L125) (R-MIS-221-F05, supports, medium)
+- R-MIS-219 [queue-community-foundation-rails-portals.md](../../../research/mission-2026-11-14/queue-community-foundation-rails-portals.md): [§ 2. P-BNK-04: grant-payment rails, top 30, L48–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-community-foundation-rails-portals.md#L48-L97) (R-MIS-219-F01, qualifies, medium)
+
+**Original external evidence:**
+
+- CF nonprofit FAQs and ACH pages read 2026-11-14 (community-foundation-rails-portals-2026.csv)
+- CF DAF agreements, FAQs, forms and postings (community-foundation-rails-portals-2026-v2.csv)
+- Census arithmetic on DAFRC FY2024 assets
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-219-F01 (qualifies): Among the 30 largest community foundations by FY2024 DAF assets, 10 document their own ACH/electronic grant payment with no provider named, 2 use a named third-party rail (Chariot at Saint Paul & Minnesota Foundation; Bill.com at CF Greater Atlanta), 2 docume…
 
 <a id="DAF-04.05.01.05"></a>
 
@@ -1651,7 +1693,20 @@
 
 - What evidence supports, qualifies or contradicts the claim: A small number of providers supply electronic grant payment to sponsors
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (2 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-CAD-004 [03-competitor-capability-matrix.md](../../../research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md): [§ Summary, L10–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/03-competitor-capability-matrix.md#L10) (R-CAD-004-F02, supports, medium-high)
+- R-MIS-023 [b4013-02-b4222-02-remittance-and-portal-features.md](../../../research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md): [§ 3. Results (A): remittance by sponsor, L111–126](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-02-b4222-02-remittance-and-portal-features.md#L111-L126) (R-MIS-023-F07, supports, medium-high)
+- R-MIS-088 [competitive-history-timelines.md](../../../research/mission-2026-11-14/competitive-history-timelines.md): [§ 1. Summary, L20–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/competitive-history-timelines.md#L20-L29) (R-MIS-088-F02, supports, medium)
+- R-MIS-184 [queue-bank-programs-and-eft-providers.md](../../../research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md): [§ 7. P-STF-05: third-party EFT providers in 2026, L216–263](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-bank-programs-and-eft-providers.md#L216-L263) (R-MIS-184-F06, supports, medium)
+
+**Original external evidence:**
+
+- vendor docs CMP-004, -005, -007, -011
+- Sponsor nonprofit pages and guides; Ren help centre; PayPal 2023 newsroom note, read 2026-11-19
+- Sponsor policy pages; Chariot sources list (vendor); data/mission-2026-11-14/sponsor-eft-providers-2026.csv
 
 <a id="DAF-04.05.02"></a>
 
@@ -1913,7 +1968,7 @@
 - Seasonality is evidenced by a voluntary-sample dataset and sponsor reports; evidence on operational peak load is dated press coverage
 - In the research's model, deferring December execution is the largest cost lever and needs no AI
 
-**Evidence strength:** low-medium (1 medium-high, 5 medium, 3 low-medium, 2 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** low-medium (1 medium-high, 5 medium, 3 low-medium, 4 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1998,7 +2053,16 @@
 
 - What evidence supports, qualifies or contradicts the claim: In the research's model, deferring December execution is the largest cost lever and needs no AI
 
-**Claim class:** estimate. **Evidence strength:** low-medium (no finding-level rows).
+**Claim class:** estimate. **Evidence strength:** low-medium (2 low).
+
+**Supporting research:**
+
+- R-AIN-095 [experiments.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md): [§ E6: Specialist pooling and surge smoothing (W2/W4; INN-28, …, L150–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L150-L151) (R-AIN-095-F07, supports, low)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Specialist capacity (E6), L66–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L66-L70) (R-AIN-097-F07, supports, low)
+
+**Original external evidence:**
+
+- E6 results
 
 <a id="DAF-04.06"></a>
 
@@ -2389,7 +2453,7 @@
 - Grant delay is the leading complaint category and most recent records concern processors
 - Most complaint records concern fixable service matters, but the most serious are structural
 
-**Evidence strength:** medium (4 high, 2 medium-high, 15 medium, 6 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (4 high, 4 medium-high, 17 medium, 6 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2497,7 +2561,15 @@
 
 - What evidence supports, qualifies or contradicts the claim: Most complaint records concern fixable service matters, but the most serious are structural
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-095 [daf-user-complaints-deep-research.md](../../../research/mission-2026-11-14/daf-user-complaints-deep-research.md): [§ 3. Venue access log and record counts, L94–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L94-L109) (R-MIS-095-F01, method, medium-high); [§ 4.1 By category (complaint + mixed, n = 165), L114–135](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L114-L135) (R-MIS-095-F02, qualifies, medium-high); [§ 6. Structural vs fixable, L286–302](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L286-L302) (R-MIS-095-F03, supports, medium); [§ 5.6 Sponsor failure and fraud, L242–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L242-L249) (R-MIS-095-F11, context, medium)
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-095-F02 (qualifies): Category ranking is an artefact of venue: with App Store reviews the top categories are app defects (30) and login (24); excluding them, grant delay (20), nonprofit receipt/attribution (17) and grant rejection/discretion (17) lead and app defects fall to the …
 
 <a id="DAF-04.07.02"></a>
 

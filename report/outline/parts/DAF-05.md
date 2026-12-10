@@ -69,9 +69,9 @@
 - Education leads; sector-share trends differ by sponsor panel and period and are stated with both
 - Recipient concentration is falling
 - Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000
-- Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available
+- Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants
 
-**Evidence strength:** medium-high (27 high, 27 medium-high, 7 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (29 high, 30 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -224,15 +224,31 @@
 
 <a id="DAF-05.01.01.04"></a>
 
-#### DAF-05.01.01.04 — Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available
+#### DAF-05.01.01.04 — Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants
 
-**Editorial purpose:** Establish, qualify or reject this observation within 'Sector and concentration', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available
+- What evidence supports, qualifies or contradicts the claim: Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (2 high, 3 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-122 [direction-recipient-lobbying.md](../../../research/mission-2026-11-14/direction-recipient-lobbying.md): [§ 2.2 Share of covered dollars to recipients reporting lobbyi…, L101–120](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-recipient-lobbying.md#L101-L120) (R-MIS-122-F01, contradicts, high); [§ 2.3 Lobbying intensity [C], L122–142](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-recipient-lobbying.md#L122-L142) (R-MIS-122-F02, supports, high); [§ 2.4 Political campaign activity [C], L144–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-recipient-lobbying.md#L144-L151) (R-MIS-122-F05, supports, medium-high)
+- R-MIS-271 [validation-wave30-report.md](../../../research/mission-2026-11-14/validation-wave30-report.md): [§ Headline, L50–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave30-report.md#L50-L51) (R-MIS-271-F07, qualifies, medium-high); [§ Headline, L52–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave30-report.md#L52-L53) (R-MIS-271-F08, context, medium-high)
+- R-MIS-096 [direction-academic-literature.md](../../../research/mission-2026-11-14/direction-academic-literature.md): [§ 3. Empirical economics and finance, L83–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-academic-literature.md#L83-L85) (R-MIS-096-F11, qualifies, medium)
+
+**Original external evidence:**
+
+- doi:10.1515/npf-2024-0028 (Crossref abstract)
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-096-F11 (qualifies): Flannery & Mittendorf (2025, Nonprofit Policy Forum) find DAF sponsors grant to politically engaged charities at about 1.7 times the rate of other giving sources and to anti-government/hate groups at about 3.5 times, supplying more than a quarter of those gro…
+- R-MIS-122-F01 (contradicts): 42.2% of covered DAF grant dollars go to recipients that report any lobbying on Schedule C, but only 20.0% of covered recipients do: lobbying is a feature of large recipients such as research universities, academic medical centres and large environmental grou…
+- R-MIS-271-F07 (qualifies): Of $77.34bn net top-50 DAF grants, 71.15% go to recipients with a parseable 501(c)(3) return; 42.16% of covered dollars (bounds 30.0-58.8% of all dollars) go to recipients that report any lobbying, but only 20.0% of recipients by count.
 
 <a id="DAF-05.01.02"></a>
 
@@ -493,9 +509,9 @@
 
 - No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list
 - Status facts are public; control, equivalency and state registration are not
-- Dated history of the IRS status files is publicly available
+- Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not
 
-**Evidence strength:** high (15 high, 15 medium-high, 5 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** high (16 high, 16 medium-high, 5 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -588,15 +604,29 @@
 
 <a id="DAF-05.02.01.03"></a>
 
-#### DAF-05.02.01.03 — Dated history of the IRS status files is publicly available
+#### DAF-05.02.01.03 — Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Public eligibility data and its gaps', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Dated history of the IRS status files is publicly available
+- What evidence supports, qualifies or contradicts the claim: Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (1 high, 1 medium-high).
+
+**Supporting research:**
+
+- R-CDP-014 [13-compounding-competitive-advantages.md](../../../research/competitive-displacement/13-compounding-competitive-advantages.md): [§ Answer, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/13-compounding-competitive-advantages.md#L9) (R-CDP-014-F02, qualifies, medium-high)
+- R-MIS-140 [g0503-0501-exception-proxy-refinements.md](../../../research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md): [§ 1.2 (B) Time-correct recent ruling (P-G05-01), L68–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0503-0501-exception-proxy-refinements.md#L68-L75) (R-MIS-140-F06, supports, high)
+
+**Original external evidence:**
+
+- NCCS (CHL-001, CHL-046)
+- NCCS S3 mirror HTTP checks 2026-11-19
+
+**Contradictory and qualifying evidence:** 
+
+- R-CDP-014-F02 (qualifies): A historical archive of IRS exempt-organisation data is not scarce: the Urban Institute NCCS publishes raw monthly BMF releases from June 2023 and harmonised vintages back to 1989; only Pub 78 snapshots and hash-level provenance are scarce.
 
 <a id="DAF-05.02.02"></a>
 
@@ -612,10 +642,10 @@
 
 - Incumbent directories sit inside the same public universe of about two million records
 - No candidate data asset creates a network effect; only an adopted standard would
-- Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units
-- Commercial charity-data licences mostly bar AI or automated-decision use
+- About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations
+- No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits
 
-**Evidence strength:** medium-high (14 high, 24 medium-high, 28 medium, 6 low-medium). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (18 high, 31 medium-high, 32 medium, 7 low-medium). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -737,27 +767,73 @@
 
 <a id="DAF-05.02.02.03"></a>
 
-#### DAF-05.02.02.03 — Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units
+#### DAF-05.02.02.03 — About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units
+- What evidence supports, qualifies or contradicts the claim: About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (5 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-037 [b40n1202-b43n26-recipient-basis-and-rating-eligibility.md](../../../research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md): [§ 0. Answer in brief, L39–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md#L39) (R-MIS-037-F04, qualifies, medium-high); [§ 0. Answer in brief, L40–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md#L40-L49) (R-MIS-037-F05, supports, medium-high); [§ 0. Answer in brief, L50–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n1202-b43n26-recipient-basis-and-rating-eligibility.md#L50-L55) (R-MIS-037-F06, supports, medium-high)
+- R-MIS-316 [validation-wave47b-report.md](../../../research/mission-2026-11-14/validation-wave47b-report.md): [§ F1. The numbers reproduce exactly (V47B-01 to -05, -18, -19), L53–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave47b-report.md#L53-L54) (R-MIS-316-F02, supports, medium-high); [§ F7. "The gap is organisational age" is two-thirds right (V4…, L109–114](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave47b-report.md#L109-L114) (R-MIS-316-F04, supports, medium)
+- R-AIN-061 [landscape-and-evidence.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md): [§ 5. Documented harms and failure evidence, L176–180](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L176-L180) (R-AIN-061-F08, supports, medium)
+- R-MIS-036 [b40n1202-b43n26-04-cn-eligibility-by-year.md](../../../research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md): [§ 0. Answer in brief, L14–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n1202-b43n26-04-cn-eligibility-by-year.md#L14-L21) (R-MIS-036-F01, qualifies, medium-high)
+
+**Original external evidence:**
+
+- repository LS-008
+- TEOS index processing dates; CN 2026 rules; Schedule I FY2023-24
+- Schedule I joined to TEOS index and BMF as of Nov 2026
+- Same
+- Rerun
+- Per-unit dump by BMF ruling year; Pub. L. 116-25 s.3101
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-036-F01 (qualifies): Tested against filings processed by the end of each sponsor's fiscal year, 72.66% of top-50 FY2023-24 DAF-weighted Schedule I dollars ($53.82bn of $74.07bn) went to recipients that were Charity Navigator rating-eligible when granted, 4.19 points below the cur…
+- R-MIS-037-F04 (qualifies): 76.9% of top-50 FY2023-24 DAF-weighted grant dollars ($56.93bn of $74.07bn) go to recipients that pass every Charity Navigator rule filings can test, but those are only 51.2% of recipient units (89,124 of 174,220); at grant time the share is 72.66%.
 
 <a id="DAF-05.02.02.04"></a>
 
-#### DAF-05.02.02.04 — Commercial charity-data licences mostly bar AI or automated-decision use
+#### DAF-05.02.02.04 — No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Commercial charity-data licences mostly bar AI or automated-decision use
+- What evidence supports, qualifies or contradicts the claim: No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits
 
-**Claim class:** fact. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium-high (4 high, 2 medium-high, 2 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-055 [b43n26-03-charity-data-terms-ai.md](../../../research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md): [§ 0. Summary, L22–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L22-L34) (R-MIS-055-F01, qualifies, medium-high); [§ 2.1 Charity Navigator [F], L94–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L94-L108) (R-MIS-055-F02, supports, high); [§ 2.2 Candid, L118–146](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L118-L146) (R-MIS-055-F03, qualifies, medium-high); [§ 4. Implications for AI DAF products that surface charity da…, L233–235](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L233-L235) (R-MIS-055-F04, supports, medium) …+2 more
+- R-AIN-085 [cap-philanthropic-intelligence.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-philanthropic-intelligence.md): [§ Capability: philanthropic intelligence, L18–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-philanthropic-intelligence.md#L18-L29) (R-AIN-085-F01, context, low-medium)
+- R-MIS-326 [validation-wave52a-report.md](../../../research/mission-2026-11-14/validation-wave52a-report.md): [§ Findings, L45–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave52a-report.md#L45-L48) (R-MIS-326-F04, qualifies, high)
+- R-MIS-330 [validation-wave9-report.md](../../../research/mission-2026-11-14/validation-wave9-report.md): [§ V9-06: Candid clause scope, L56–66](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave9-report.md#L56-L66) (R-MIS-330-F04, qualifies, high)
+
+**Original external evidence:**
+
+- b43n26-03; capability scores
+- public API/data terms fetched 2026-11-20; charity-data-terms-ai-matrix-2026-11-20.csv (28 rows)
+- CN API Terms of Use (Oct 2026) s.1, 2, 4, 6, 11; Attribution Guidelines (2026-11-17)
+- Candid developer-portal TOS (2026-09-07) and Dec-2023 licence fetched; 2026 licence via repo record and later re-read
+- clauses quoted in §2
+- 17 U.S.C. 105; IRS BMF page; Rev. Proc. 2011-33 §4(2) (repo record)
+- termination clauses quoted in §2
+- CN API terms; three releases
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-055-F01 (qualifies): Across 24 provider×use cells for six commercial charity-data providers, public terms code as: permitted 1, prohibited 5, requires-licence 6, silent 12 (8 of the silent cells — all Every.org and Pledge — are not determinable because governing terms were blocke…
+- R-MIS-055-F03 (qualifies): Candid's API licence is the only one with AI-specific wording: data mining or extraction 'for use in artificial intelligence (A.I.), large language models, machine learning, or similar applications' requires Candid's express prior written consent; this qualif…
+- R-MIS-326-F04 (qualifies): Charity Navigator's API terms of use (updated October 2026) contain no wording on AI, LLMs, training, scraping or data mining; its four previously flagged AI statements match live pages verbatim.
+- R-MIS-330-F04 (qualifies): Candid API licence (2026-09-14): redistribution is barred 'except as expressly permitted' (Licensee Customers via the Licensee Site are permitted); the AI sentence qualifies a ban on data mining to compile a nonprofit database other than for internal use, to …
 
 <a id="DAF-05.02.03"></a>
 
@@ -1068,9 +1144,9 @@
 - Full donor contact is the documented default at sponsors holding about a third of top-20 assets; withholding is documented for about a sixth and the default is undocumented for nearly half
 - Surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF
 - Fund-name-only remittance is a sponsor default, not a legal requirement
-- Most grants carry no stated purpose; 'restricted' means only that a purpose was entered
+- Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered
 
-**Evidence strength:** medium (7 high, 20 medium-high, 29 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (8 high, 25 medium-high, 29 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1230,15 +1306,35 @@
 
 <a id="DAF-05.03.01.04"></a>
 
-#### DAF-05.03.01.04 — Most grants carry no stated purpose; 'restricted' means only that a purpose was entered
+#### DAF-05.03.01.04 — Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Most grants carry no stated purpose; 'restricted' means only that a purpose was entered
+- What evidence supports, qualifies or contradicts the claim: Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 5 medium-high).
+
+**Supporting research:**
+
+- R-MIS-025 [b4013-b4428-sponsor-published-grant-stats.md](../../../research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md): [§ 0. Answer, L15–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md#L15-L22) (R-MIS-025-F02, supports, medium-high); [§ 0. Answer, L16–16](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md#L16) (R-MIS-025-F03, supports, high); [§ 2.6 What (A) adds to b40n13-01 [I], L114–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4013-b4428-sponsor-published-grant-stats.md#L114-L116) (R-MIS-025-F08, supports, medium-high)
+- R-MIS-039 [b40n13-01-grant-purpose-panel.md](../../../research/mission-2026-11-14/b40n13-01-grant-purpose-panel.md): [§ 0. Bottom line, L9–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-01-grant-purpose-panel.md#L9) (R-MIS-039-F01, context, medium-high)
+- R-MIS-281 [validation-wave35a-report.md](../../../research/mission-2026-11-14/validation-wave35a-report.md): [§ Study 2 findings: Schedule I grant-purpose panel, L99–102](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35a-report.md#L99-L102) (R-MIS-281-F10, qualifies, medium-high)
+- R-MIS-293 [validation-wave39a-report.md](../../../research/mission-2026-11-14/validation-wave39a-report.md): [§ Study 2: sponsor-published grant statistics, L92–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave39a-report.md#L92-L95) (R-MIS-293-F06, qualifies, medium-high)
+
+**Original external evidence:**
+
+- Sponsor first-party publications
+- Fidelity Giving Report footnotes 2021-2025; Vanguard and DAFgiving360 definitions
+- Sponsor reports and FAQs read 2026-11-19; Fidelity FAQ
+- Schedule I PurposeOfGrantTxt; keyword rules
+- Vanguard Charitable press releases
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-281-F10 (qualifies): Sponsor-reported restricted/unrestricted statistics (e.g. '70%+ unrestricted') cannot be tested from Schedule I; repo shares built on purpose text describe reporting practice, not donor restrictions.
+- R-MIS-293-F06 (qualifies): Vanguard Charitable is the one sponsor publishing dollars: unrestricted 48.3% and 51.7% of grant dollars; its 2023-04-26 release gives both bases for 2022 ('more than 50% of total dollars granted and 70% of individual grants'), implying restricted grants are …
 
 <a id="DAF-05.03.02"></a>
 
@@ -2141,9 +2237,9 @@
 - Fuzzy screening of recipient names yields a small number of alerts, most removable by a deterministic rule
 - No public penalty in the period names a charity or donor platform
 - Screening against one sanctions list omits other free consolidated lists
-- Documented screening harm is over-screening rather than missed matches
+- The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors
 
-**Evidence strength:** medium-high (4 high, 3 medium-high, 1 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (6 high, 3 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2225,19 +2321,45 @@
 
 - What evidence supports, qualifies or contradicts the claim: Screening against one sanctions list omits other free consolidated lists
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 1 medium).
+
+**Supporting research:**
+
+- R-CAC-105 [12-evidence-gaps.md](../../../research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md): [§ Legal uncertainties kept open, L17–21](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/12-evidence-gaps.md#L17-L21) (R-CAC-105-F03, qualifies, medium)
+- R-CDP-003 [02-charity-intelligence-sources.md](../../../research/competitive-displacement/02-charity-intelligence-sources.md): [§ 2. What the new sources change, L36–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/02-charity-intelligence-sources.md#L36) (R-CDP-003-F03, supports, high)
+- R-CDP-029 [trackA-notes.md](../../../research/competitive-displacement/data/evidence/trackA-notes.md): [§ 2. Corrections and extensions to prior research, L58–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackA-notes.md#L58) (R-CDP-029-F02, method, high)
+
+**Original external evidence:**
+
+- Gap list
+- trade.gov CSL download
+- data.trade.gov
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-105-F03 (qualifies): Open legal questions kept unresolved: the platform's third-party sender or service-provider role under Nacha rules; redistribution rights for shared charity data; whether screening against CSL, UK sanctions, SAM and FAC lists is legally required.
 
 <a id="DAF-05.05.03.04"></a>
 
-#### DAF-05.05.03.04 — Documented screening harm is over-screening rather than missed matches
+#### DAF-05.05.03.04 — The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Sanctions screening', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Documented screening harm is over-screening rather than missed matches
+- What evidence supports, qualifies or contradicts the claim: The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (2 medium).
+
+**Supporting research:**
+
+- R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 8. Economics, L204–214](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L204-L214) (R-AIN-060-F05, context, medium)
+- R-AIN-061 [landscape-and-evidence.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md): [§ 5. Documented harms and failure evidence, L163–171](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L163-L171) (R-AIN-061-F06, supports, medium)
+
+**Original external evidence:**
+
+- V2 results; EV-106, EV-107
+- Charity & Security Network 2017; FinCEN FIN-2026-NTC2
 
 <a id="DAF-05.06"></a>
 
@@ -2369,7 +2491,7 @@
 - Some routes require a portal registration to be paid
 - Sponsors and recipients apply inconsistent rules on pledges and donor benefits
 
-**Evidence strength:** medium (3 high, 11 medium-high, 9 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (5 high, 14 medium-high, 11 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2459,7 +2581,23 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sponsors and recipients apply inconsistent rules on pledges and donor benefits
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 3 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-107 [direction-gift-office-daf-handling.md](../../../research/mission-2026-11-14/direction-gift-office-daf-handling.md): [§ 0. Answers in brief, L29–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-gift-office-daf-handling.md#L29) (R-MIS-107-F01, supports, medium-high); [§ 3.3 Sponsors, L144–157](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-gift-office-daf-handling.md#L144-L157) (R-MIS-107-F02, supports, medium-high); [§ Validation corrections (wave 26, 2026-11-15) — governing, L237–245](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-gift-office-daf-handling.md#L237-L245) (R-MIS-107-F03, supports, medium-high); [§ 0. Answers in brief, L36–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-gift-office-daf-handling.md#L36-L40) (R-MIS-107-F07, context, medium)
+- R-MIS-044 [b41n16-b42n20-daf-tax-guidance.md](../../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md): [§ 0. Answers in brief, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L26) (R-MIS-044-F01, context, high); [§ 0. Answers in brief, L28–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L28-L29) (R-MIS-044-F03, supports, medium)
+- R-MIS-266 [validation-wave26-report.md](../../../research/mission-2026-11-14/validation-wave26-report.md): [§ Headline, L43–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave26-report.md#L43-L52) (R-MIS-266-F05, supports, high)
+
+**Original external evidence:**
+
+- Notice 2017-73; Federal Register; eCFR Part 53
+- Gift-office and sponsor policy pages
+- First-party gift policy pages read 2026-11-15; some rows search-text only
+- Fidelity pledge FAQ; Vanguard P&G Jan 2026; Daffy Member Agreement snapshot; IRS Notice 2017-73
+- University pages; sponsor guidelines; wave 26 scope corrections
+- Author reading of policies
+- university gift policies; Fidelity FAQs; Vanguard P&G (Jan 2026); Daffy Member Agreement
 
 <a id="DAF-05.07"></a>
 
@@ -2500,7 +2638,7 @@
 - Cheque fraud is a large reported category across the banking system
 - No sponsor publishes a mandatory callback or payee-change control, and no verification method proves both account ownership and authority
 
-**Evidence strength:** medium (8 high, 4 medium-high, 11 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (10 high, 4 medium-high, 15 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -2598,7 +2736,17 @@
 
 - What evidence supports, qualifies or contradicts the claim: Cheque fraud is a large reported category across the banking system
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 1 medium).
+
+**Supporting research:**
+
+- R-CAD-010 [09-charity-network-security.md](../../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md): [§ 2.2 Incidents and statistics, L78–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md#L78) (R-CAD-010-F03, supports, high)
+- R-FIS-006 [05-FILE-FORMAT-INVENTORY.md](../../../research/file-ingestion-and-straight-through-processing/05-FILE-FORMAT-INVENTORY.md): [§ 1.6 Checks: X9.100-187, RDC and lockbox, L124–124](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/05-FILE-FORMAT-INVENTORY.md#L124) (R-FIS-006-F04, supports, medium)
+
+**Original external evidence:**
+
+- FinCEN analysis SEC-007, SEC-008
+- Fed payments study; AFP surveys (FIE-B-017, 018, 023)
 
 <a id="DAF-05.07.01.04"></a>
 
@@ -2610,7 +2758,20 @@
 
 - What evidence supports, qualifies or contradicts the claim: No sponsor publishes a mandatory callback or payee-change control, and no verification method proves both account ownership and authority
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 3 medium).
+
+**Supporting research:**
+
+- R-MIS-210 [queue-batch37-controls-education.md](../../../research/mission-2026-11-14/queue-batch37-controls-education.md): [§ 1. P-PRC-06: how DAF sponsors control grant-payment redirec…, L49–81](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L49-L81) (R-MIS-210-F01, supports, medium); [§ 1.2 What each sponsor or rail publishes, L62–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L62-L80) (R-MIS-210-F02, context, medium)
+- R-CAD-008 [07-payment-network-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md): [§ 2.4 Destination-verification signals (buy, behind one port), L121–135](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/07-payment-network-landscape.md#L121-L135) (R-CAD-008-F07, supports, medium)
+- R-CAD-010 [09-charity-network-security.md](../../../research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md): [§ 4.3 Verification method trade-offs, L209–219](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/09-charity-network-security.md#L209-L219) (R-CAD-010-F05, supports, high)
+
+**Original external evidence:**
+
+- vendor docs PAY-023..029, PAY-034
+- Nacha micro-entry rule; EWS Verify Account documentation
+- Commerce OIG Fraud Alert 2026-07-27; Fidelity Charitable EFT form and nonprofit FAQ
+- Vanguard, NPT, Daffy and Chariot public help/policy pages
 
 <a id="DAF-05.07.02"></a>
 

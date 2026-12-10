@@ -624,7 +624,7 @@
 - A reported state DAF reporting law and form do not exist
 - States touch DAFs through tax credits and disclosure rather than mandates
 
-**Evidence strength:** medium-high (7 high, 6 medium-high, 7 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (8 high, 8 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -703,7 +703,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: States touch DAFs through tax credits and disclosure rather than mandates
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-128 [direction-state-daf-law-tracker.md](../../../research/mission-2026-11-14/direction-state-daf-law-tracker.md): [§ 2.6 AG letters and enforcement touching DAFs (2021–2026), L117–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-state-daf-law-tracker.md#L117-L129) (R-MIS-128-F05, supports, high); [§ 2.4 State tax rules that treat DAF gifts differently, L93–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-state-daf-law-tracker.md#L93-L103) (R-MIS-128-F06, supports, medium-high)
+- R-MIS-159 [gap19-state-law-50-state-check.md](../../../research/mission-2026-11-14/gap19-state-law-50-state-check.md): [§ 4. Findings, L122–125](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L122-L125) (R-MIS-159-F04, qualifies, medium-high); [§ 4. Findings, L126–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-state-law-50-state-check.md#L126-L128) (R-MIS-159-F05, context, medium)
+
+**Original external evidence:**
+
+- State statutes and bills read
+- NY and IL bill texts / snippets
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-159-F04 (qualifies): State tax-credit law treats DAFs inconsistently: Illinois Gives and Kansas K.A.R. 92-12-152 exclude DAF gifts, Endow Mississippi and a proposed North Carolina bill include donor-advised funds in 'endowed fund', and Endow Iowa and North Dakota's credit are sil…
 
 <a id="DAF-08.03.02"></a>
 
@@ -721,7 +735,7 @@
 - State platform and disclosure law is the nearer regulatory exposure for new products
 - State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others
 
-**Evidence strength:** medium (8 high, 4 medium-high, 9 medium, 3 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (9 high, 7 medium-high, 12 medium, 3 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -822,7 +836,29 @@
 
 - What evidence supports, qualifies or contradicts the claim: State charity registration applies to sponsors, and state regulators have acted against one sponsor and written to others
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 3 medium-high, 3 medium).
+
+**Supporting research:**
+
+- R-MIS-077 [b50-02-state-registration.md](../../../research/mission-2026-11-14/b50-02-state-registration.md): [§ 3.1 Shares by state and frame [C], L97–114](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-02-state-registration.md#L97-L114) (R-MIS-077-F02, supports, medium); [§ 1. Headline answers, L33–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-02-state-registration.md#L33) (R-MIS-077-F04, qualifies, medium)
+- R-CDP-029 [trackA-notes.md](../../../research/competitive-displacement/data/evidence/trackA-notes.md): [§ 2. Corrections and extensions to prior research, L64–64](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackA-notes.md#L64) (R-CDP-029-F04, supports, medium)
+- R-MIS-076 [b50-01-daf-litigation.md](../../../research/mission-2026-11-14/b50-01-daf-litigation.md): [§ 3.5 State AG actions, L120–127](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-01-daf-litigation.md#L120-L127) (R-MIS-076-F06, supports, medium-high)
+- R-MIS-128 [direction-state-daf-law-tracker.md](../../../research/mission-2026-11-14/direction-state-daf-law-tracker.md): [§ 2.6 AG letters and enforcement touching DAFs (2021–2026), L117–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-state-daf-law-tracker.md#L117-L129) (R-MIS-128-F04, supports, high)
+- R-MIS-244 [sponsor-mortality-analysis.md](../../../research/mission-2026-11-14/sponsor-mortality-analysis.md): [§ 6. P-FAIL-02: SDG Impact Fund trace, L170–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L170-L179) (R-MIS-244-F09, supports, medium-high)
+- R-MIS-322 [validation-wave50a-report.md](../../../research/mission-2026-11-14/validation-wave50a-report.md): [§ 3. Findings, L148–158](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave50a-report.md#L148-L158) (R-MIS-322-F06, context, medium-high)
+
+**Original external evidence:**
+
+- Loeb summary of NASCO report (Nov 2026)
+- Georgia AG release; Alaska carried from earlier file
+- Colorado FEIN join; Connecticut name join
+- Registry status fields; earlier litigation file
+- IRS BMF, Pub 78, revocation list; WSB-TV 2026-07-20 and 2026-09-25; Chronicle of Philanthropy
+- CO registry payment and approval dates
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-077-F04 (qualifies): No revoked, denied or suspended registration status was found for any of the 100 sampled sponsors in Colorado or Connecticut.
 
 <a id="DAF-08.03.03"></a>
 
@@ -1083,10 +1119,10 @@
 
 - Donor terms examined give no export or transfer right; vendor templates vest data ownership in the sponsor customer but limit export
 - Loss from unauthorised access is placed on the donor
-- Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period
+- Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead
 - Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response
 
-**Evidence strength:** medium (5 high, 9 medium-high, 8 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (8 high, 14 medium-high, 9 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1174,15 +1210,33 @@
 
 <a id="DAF-08.04.02.03"></a>
 
-#### DAF-08.04.02.03 — Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period
+#### DAF-08.04.02.03 — Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Unplanned balances default to the sponsor's general fund at most large sponsors, and inactive accounts are swept after a period
+- What evidence supports, qualifies or contradicts the claim: Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 3 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-073 [b49-03-bequests-legacy-dafs.md](../../../research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md): [§ 3.2 Outflows at death: default disposition, legacy options …, L174–197](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md#L174-L197) (R-MIS-073-F01, supports, medium-high); [§ 3.1 Inflows: published acceptance of estate-type gifts [P], L167–172](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-03-bequests-legacy-dafs.md#L167-L172) (R-MIS-073-F06, context, high)
+- R-DCP-004 [03-curriculum-and-competency-audit.md](../../../research/dafcp-investigation-2026-11-20/03-curriculum-and-competency-audit.md): [§ 2. Legal baseline used for comparison, L73–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/03-curriculum-and-competency-audit.md#L73-L75) (R-DCP-004-F03, context, medium)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 3.2 Asset retention: no fund-level payout rule; sponsor-lev…, L79–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L79-L89) (R-MIS-161-F03, qualifies, medium-high)
+- R-MIS-191 [queue-batch30-legal-circulars.md](../../../research/mission-2026-11-14/queue-batch30-legal-circulars.md): [§ 4. P-STF-04: wealth-captive program circulars (2021+), L164–164](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch30-legal-circulars.md#L164) (R-MIS-191-F07, supports, medium-high)
+
+**Original external evidence:**
+
+- legal-baseline.csv LB rows; negative search
+- Sponsor programme documents
+- Madoff 2026 interview; Fidelity FAQ; DAFRC national study key findings (2024)
+- Program circulars
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-161-F03 (qualifies): There is no statutory DAF payout requirement; inactivity policies are sponsor-chosen (e.g. Fidelity requires a grant every two years, else grants 5% of the balance to a trustee-approved charity), while a DAFRC voluntary sample (111 sponsor programs, 2014–2022…
 
 <a id="DAF-08.04.02.04"></a>
 
@@ -1194,7 +1248,23 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sponsors have exercised their veto over recommended grants for reputational reasons, drawing a multi-state response
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium-high).
+
+**Supporting research:**
+
+- R-MIS-095 [daf-user-complaints-deep-research.md](../../../research/mission-2026-11-14/daf-user-complaints-deep-research.md): [§ 5.3 The 2026 SPLC grant holds, L207–225](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/daf-user-complaints-deep-research.md#L207-L225) (R-MIS-095-F06, supports, medium-high)
+- R-MIS-128 [direction-state-daf-law-tracker.md](../../../research/mission-2026-11-14/direction-state-daf-law-tracker.md): [§ 2.6 AG letters and enforcement touching DAFs (2021–2026), L117–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-state-daf-law-tracker.md#L117-L129) (R-MIS-128-F04, qualifies, high)
+- R-MIS-157 [gap19-second-source-pass.md](../../../research/mission-2026-11-14/gap19-second-source-pass.md): [§ 2. Claim table, L51–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-second-source-pass.md#L51) (R-MIS-157-F05, supports, high)
+- R-MIS-161 [industry-incentives-structural-analysis.md](../../../research/mission-2026-11-14/industry-incentives-structural-analysis.md): [§ 3.4 Sponsor liability: §§4966, 4967, 4958 and the unfinishe…, L140–146](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L140-L146) (R-MIS-161-F07, supports, medium-high)
+
+**Original external evidence:**
+
+- Multistate AG letter, oag.ca.gov
+- California AG release 2026-05-22
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-128-F04 (qualifies): Sixteen attorneys general wrote to Fidelity Charitable, Vanguard Charitable and DAFgiving360 on 2026-05-21 about SPLC payment holds, asserting a donor-intent interest but making no legal demand; no enforcement action against a DAF sponsor for grant discretion…
 
 <a id="DAF-08.05"></a>
 
@@ -1236,7 +1306,7 @@
 - Related-party disclosures are inconsistent across returns of the same group
 - Self-reported governance answers on returns do not discriminate among large sponsors
 
-**Evidence strength:** medium (14 high, 3 medium-high, 6 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (16 high, 4 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1339,7 +1409,22 @@
 
 - What evidence supports, qualifies or contradicts the claim: Self-reported governance answers on returns do not discriminate among large sponsors
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 1 medium-high, 1 medium).
+
+**Supporting research:**
+
+- R-MIS-075 [b49-05-sponsor-governance-quality.md](../../../research/mission-2026-11-14/b49-05-sponsor-governance-quality.md): [§ 3.1 Prevalence by size band (latest return, TY2024) [F/C], L149–181](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-05-sponsor-governance-quality.md#L149-L181) (R-MIS-075-F01, supports, high); [§ 4. Comparison with the compensation and resilience directio…, L388–391](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-05-sponsor-governance-quality.md#L388-L391) (R-MIS-075-F05, supports, medium-high); [§ 3.2 Sponsors that answer "No" to key policies (latest retur…, L252–282](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-05-sponsor-governance-quality.md#L252-L282) (R-MIS-075-F06, qualifies, high); [§ 3.2 Sponsors that answer "No" to key policies (latest retur…, L299–305](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-05-sponsor-governance-quality.md#L299-L305) (R-MIS-075-F07, context, medium)
+
+**Original external evidence:**
+
+- Form 990 Parts VI and XII, TY2024, 150 sponsors
+- Join of governance answers with resilience file
+- Form 990 Part VI line 11a and Schedule O
+- Schedule O regex match
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-075-F06 (qualifies): The top 50 answer 'No' more often than mid-sized sponsors on giving a complete Form 990 to every voting member before filing (82% yes versus 90–94% in the $10m–$1bn bands); Donors Trust distributes it after filing and Bank of America's fund has it prepared an…
 
 <a id="DAF-08.05.02"></a>
 
@@ -1355,9 +1440,9 @@
 
 - A sponsor owns a platform that serves competing sponsors
 - Some platform owners control the charities that hold their users' accounts; other links are vendor and customer relationships
-- A charity prepaying for vendor-owned technology raises a private-benefit question
+- A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found
 
-**Evidence strength:** medium-high (11 high, 6 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (11 high, 6 medium-high, 5 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1451,15 +1536,23 @@
 
 <a id="DAF-08.05.02.03"></a>
 
-#### DAF-08.05.02.03 — A charity prepaying for vendor-owned technology raises a private-benefit question
+#### DAF-08.05.02.03 — A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found
 
-**Editorial purpose:** Establish, qualify or reject this observation within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.
+**Editorial purpose:** Establish, qualify or reject this inference within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: A charity prepaying for vendor-owned technology raises a private-benefit question
+- What evidence supports, qualifies or contradicts the claim: A charity prepaying above fair value for vendor-owned technology raises a private-benefit question; no case or ruling was found
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** inference. **Evidence strength:** medium-high (1 low-medium).
+
+**Supporting research:**
+
+- R-COM-017 [12-incremental-commercial-opportunities.md](../../../research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md): [§ Part 3: customer-funded development, L63–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/12-incremental-commercial-opportunities.md#L63-L72) (R-COM-017-F06, supports, low-medium)
+
+**Original external evidence:**
+
+- analyst reasoning (counsel flagged)
 
 <a id="DAF-08.05.03"></a>
 
@@ -1572,7 +1665,7 @@
 - Organised opposition dominates the comment record
 - In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level
 
-**Evidence strength:** medium (8 high, 22 medium-high, 10 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (8 high, 27 medium-high, 10 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1670,7 +1763,20 @@
 
 - What evidence supports, qualifies or contradicts the claim: In Canada public foundations hold most DAF-like assets and the disbursement quota does not bind at fund level
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (5 medium-high).
+
+**Supporting research:**
+
+- R-MIS-016 [b39n3-0406-canada-netting-dq.md](../../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md): [§ 3.1 Top-20 DAF sponsors, 2025 release [C], L190–213](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L190-L213) (R-MIS-016-F04, supports, medium-high); [§ 3.4 Answer to the P-B39N3-06 test [C/I], L243–250](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L243-L250) (R-MIS-016-F06, supports, medium-high); [§ 3.4 Answer to the P-B39N3-06 test [C/I], L243–250](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L243-L250) (R-MIS-016-F11, supports, medium-high)
+- R-MIS-017 [b39n3-canada-australia.md](../../../research/mission-2026-11-14/b39n3-canada-australia.md): [§ Headline findings, L23–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L23) (R-MIS-017-F03, context, medium-high); [§ 2.1 Totals by release [C], L108–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L108-L115) (R-MIS-017-F09, supports, medium-high)
+
+**Original external evidence:**
+
+- CRA Schedule 8 lines 805-865; T3010
+- CRA Schedule 8 and T3010
+- ITA s.149.1; Schedule 8 structure
+- CRA T3010 2025 release
+- CRA List of charities 2025 release; Blumberg & Pasha (2026-02-10)
 
 <a id="DAF-08.06.02"></a>
 

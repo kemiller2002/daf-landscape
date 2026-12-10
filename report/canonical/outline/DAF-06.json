@@ -300,7 +300,7 @@
   "arguments": [
    "The large custodians publish no readable API reference",
    "No sponsor is named as live on the checkout vendor's provider API",
-   "Adviser portfolio systems receive DAF data through a small number of named feeds"
+   "One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -359,10 +359,10 @@
  },
  {
   "id": "DAF-06.02.01.03",
-  "title": "Adviser portfolio systems receive DAF data through a small number of named feeds",
+  "title": "One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none",
   "purpose": "Establish, qualify or reject this observation within 'Published interfaces', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Adviser portfolio systems receive DAF data through a small number of named feeds"
+   "What evidence supports, qualifies or contradicts the claim: One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none"
   ],
   "arguments": [],
   "contradictory": "",
@@ -703,7 +703,7 @@
   "arguments": [
    "Where switching became routine there was a standard, a guarantee and a clock; DAFs have none",
    "Switching cost is set by governance and contract rather than by difficulty of copying data",
-   "Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists"
+   "Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -762,10 +762,10 @@
  },
  {
   "id": "DAF-06.03.03.03",
-  "title": "Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists",
+  "title": "Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists",
   "purpose": "Establish, qualify or reject this observation within 'What other industries did', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists"
+   "What evidence supports, qualifies or contradicts the claim: Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists"
   ],
   "arguments": [],
   "contradictory": "",

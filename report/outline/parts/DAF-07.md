@@ -880,9 +880,9 @@
 - Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times
 - Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
 - Nationals that run in-house show operating cost in the low tens of basis points
-- Total sponsor operating cost is about two-thirds of 1% of assets, and cost per grant ranges from tens to hundreds of dollars
+- Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
 
-**Evidence strength:** medium (7 high, 19 medium-high, 22 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
+**Evidence strength:** medium (7 high, 21 medium-high, 24 medium, 1 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1039,15 +1039,32 @@
 
 <a id="DAF-07.03.01.04"></a>
 
-#### DAF-07.03.01.04 — Total sponsor operating cost is about two-thirds of 1% of assets, and cost per grant ranges from tens to hundreds of dollars
+#### DAF-07.03.01.04 — Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Total sponsor operating cost is about two-thirds of 1% of assets, and cost per grant ranges from tens to hundreds of dollars
+- What evidence supports, qualifies or contradicts the claim: Total sponsor operating cost is about two-thirds of 1% of assets; whole-organisation cost per grant ranges from tens of dollars at high-volume nationals to hundreds, and above $2,000 at one community foundation on a different basis
 
-**Claim class:** estimate. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** estimate. **Evidence strength:** medium (2 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 4.5 Market-level DAF cost pool, FY2024, L141–153](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L141-L153) (R-MIS-243-F01, supports, medium-high); [§ 4.5 Market-level DAF cost pool, FY2024, L144–151](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L144-L151) (R-MIS-243-F02, qualifies, medium-high); [§ 4.4 Cost per grant (self-reported counts matched to the nea…, L127–139](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L127-L139) (R-MIS-243-F03, supports, medium)
+- R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Grant approval (E2, 200,000 grants per year, 1,359 seeded d…, L47–47](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L47) (R-AIN-097-F02, qualifies, medium)
+
+**Original external evidence:**
+
+- EV-136; model
+- Form 990 Part IX, 5,272 returns re-read; DAFRC panel
+- Form 990 Part IX
+- Form 990 Part IX divided by sponsor self-reported grant counts
+
+**Contradictory and qualifying evidence:** 
+
+- R-AIN-097-F02 (qualifies): Approval labour is a fraction of observed whole-organisation opex per grant ($61 at Fidelity to $2,487 at SVCF in FY2024), so 'approval is not where most cost sits'.
+- R-MIS-243-F02 (qualifies): By sponsor type (FY2024, DAF-allocated operating cost ex-11f): standard nationals 32 bps ($746m; 25 bps excluding Servant Foundation's $141m campaign 'advertising'); community foundations 127–177 bps ($0.81–1.12bn); donation processors 456–805 bps but only $8…
 
 <a id="DAF-07.03.02"></a>
 
@@ -1914,7 +1931,7 @@
 - The research finds no order-of-magnitude advantage over a well-run incumbent
 - Licensing a platform transfers work to the sponsor rather than removing it
 
-**Evidence strength:** low (1 medium-high, 12 medium, 27 low-medium, 40 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
+**Evidence strength:** low (1 medium-high, 14 medium, 28 low-medium, 41 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
 
 **Contradictory and qualifying evidence:** One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects. Registered: [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved), [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
 
@@ -1932,7 +1949,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving
 
-**Claim class:** estimate. **Evidence strength:** low (3 medium, 15 low-medium, 22 low).
+**Claim class:** estimate. **Evidence strength:** low (3 medium, 16 low-medium, 22 low).
 
 **Supporting research:**
 
@@ -1944,24 +1961,24 @@
 - R-COM-021 [16-adversarial-review.md](../../../research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md): [§ Hidden cost ledger, L134–166](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L134-L166) (R-COM-021-F04, qualifies, low-medium); [§ Hidden cost ledger, L168–173](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/16-adversarial-review.md#L168-L173) (R-COM-021-F05, qualifies, low-medium)
 - R-AIN-002 [activity-classification.md](../../../research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md): [§ Disposition, L17–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/01-enterprise-outcomes/activity-classification.md#L17-L32) (R-AIN-002-F02, supports, low-medium)
 - R-AIN-020 [README.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/README.md): [§ The rule: change the mechanism, not the names, L5–20](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/README.md#L5-L20) (R-AIN-020-F01, supports, low-medium)
+- R-AIN-039 [continuous-improvement-system.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md): [§ 5. Improvement recommendation engine: eliminate before acce…, L71–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md#L71-L87) (R-AIN-039-F02, context, low-medium)
 - R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 4. Cost composition and sensitivity, L86–116](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L86-L116) (R-AIN-045-F06, supports, low-medium)
 - R-AIN-093 [agent-opportunity-catalog.md](../../../research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md): [§ 1. Where AI reasoning helps, and where it must not decide, L24–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/06-agent-opportunities/agent-opportunity-catalog.md#L24-L29) (R-AIN-093-F01, supports, low-medium)
 - R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Specialist capacity (E6), L66–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L66-L70) (R-AIN-097-F07, supports, low)
 - R-CAC-058 [events-by-party.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md): [L1–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-by-party.md#L1-L7) (R-CAC-058-F01, context, low-medium)
 - R-CAC-059 [events-categories.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md): [L1–5](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-categories.md#L1-L5) (R-CAC-059-F01, method, low-medium)
-- R-CAC-061 [events-waterfall.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/events-waterfall.md): [L1–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/events-waterfall.md#L1-L7) (R-CAC-061-F01, supports, low-medium)
-- …and 19 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.01`.
+- …and 20 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-07.05.03.01`.
 
 **Original external evidence:**
 
 - legacy-activity-classification.csv; ActivityCensusTests
 - design reasoning over inferred legacy practice
+- industry report section 7 [I]
 - cost-lines.csv; sensitivity-100k.csv
 - design analysis
 - E6 results
 - Recomputation of Phase II event-model assumptions
 - FIE B-005, B-009
-- Model output
 
 **Contradictory and qualifying evidence:** 
 
@@ -2077,4 +2094,16 @@
 
 - What evidence supports, qualifies or contradicts the claim: Licensing a platform transfers work to the sponsor rather than removing it
 
-**Claim class:** estimate. **Evidence strength:** low (no finding-level rows).
+**Claim class:** estimate. **Evidence strength:** low (2 medium, 1 low).
+
+**Supporting research:**
+
+- R-CAC-011 [10-structural-cost-elimination.md](../../../research/competitive-advantage-creation/10-structural-cost-elimination.md): [§ 3. Totals per account-year, L94–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/10-structural-cost-elimination.md#L94-L96) (R-CAC-011-F10, supports, low)
+- R-CAC-099 [06-institutional-growth-scenarios.md](../../../research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md): [§ Sponsor-borne cost (not in Echelon Foundry cost), L52–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/06-institutional-growth-scenarios.md#L52-L63) (R-CAC-099-F03, supports, medium)
+- R-ROOT-016 [challenger-economics-daffy-chariot-charityvest-2026-11-12.md](../../../research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md): [§ Clarity / EDF interpretation, L48–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/challenger-economics-daffy-chariot-charityvest-2026-11-12.md#L48-L49) (R-ROOT-016-F05, context, medium)
+
+**Original external evidence:**
+
+- Phase II MD-5/MD-6 modes
+- Zero-based model
+- Clarity assessment of published prices

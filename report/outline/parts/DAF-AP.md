@@ -1066,7 +1066,7 @@
 
 - The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
-**Evidence strength:** low (4 high, 3 medium-high, 5 medium, 6 low-medium, 10 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
+**Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** echelon-commercial (labelled).
 
 **Additional research required:** none registered.
 
@@ -1080,11 +1080,14 @@
 
 - What evidence supports, qualifies or contradicts the claim: The enterprise and transaction models are scenarios whose parameters are mostly assumptions
 
-**Claim class:** fact. **Evidence strength:** low (4 high, 3 medium-high, 5 medium, 6 low-medium, 10 low).
+**Claim class:** fact. **Evidence strength:** low (4 high, 3 medium-high, 6 medium, 11 low-medium, 19 low).
 
 **Supporting research:**
 
 - R-AIN-023 [wf-contributions.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md): [§ WF-01 Routine cash contribution → routine domestic grant (r…, L24–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md#L24-L40) (R-AIN-023-F01, context, low-medium); [§ WF-01 Routine cash contribution → routine domestic grant (r…, L86–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-contributions.md#L86-L90) (R-AIN-023-F04, context, low)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ 2.1 Tool broker (enforcement point), L50–59](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L50-L59) (R-AIN-030-F02, context, low-medium); [§ 4. Agent-to-agent coordination rules, L116–122](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L116-L122) (R-AIN-030-F06, context, low)
+- R-AIN-033 [canonical-data-model.md](../../../research/ai-native-daf-enterprise/06-data-and-knowledge/canonical-data-model.md): [§ 1. Principles, L5–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/06-data-and-knowledge/canonical-data-model.md#L5-L17) (R-AIN-033-F01, context, low-medium); [§ 6. Projection to the open grant record (standards/daf-grant…, L117–129](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/06-data-and-knowledge/canonical-data-model.md#L117-L129) (R-AIN-033-F03, context, medium)
+- R-AIN-038 [continuous-compliance-and-evidence.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-compliance-and-evidence.md): [§ 2. A reviewable decision record: what an examiner sees for …, L15–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-compliance-and-evidence.md#L15-L40) (R-AIN-038-F01, context, low); [§ 4. Self-audit sampling, L49–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-compliance-and-evidence.md#L49-L60) (R-AIN-038-F03, supports, low)
 - R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 3. The five most serious objections, L94–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L94-L100) (R-AIN-094-F02, supports, medium-high); [§ 5. Experiment audit, L409–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L409-L423) (R-AIN-094-F08, supports, medium-high)
 - R-TEV-013 [scenario-library.md](../../../research/theoretical-enterprise-validation/11-scenarios/scenario-library.md): [§ 3.3 Security and external dependencies: not saturated, and …, L69–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/11-scenarios/scenario-library.md#L69-L80) (R-TEV-013-F01, context, medium-high); [§ 3.3 Security and external dependencies: not saturated, and …, L80–80](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/11-scenarios/scenario-library.md#L80) (R-TEV-013-F02, supports, high)
 - R-AIN-004 [capability-map.md](../../../research/ai-native-daf-enterprise/02-business-capabilities/capability-map.md): [§ Capability table, L71–104](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/capability-map.md#L71-L104) (R-AIN-004-F01, context, low-medium)
@@ -1092,13 +1095,10 @@
 - R-AIN-029 [api-completeness.md](../../../research/ai-native-daf-enterprise/04-enterprise-apis/api-completeness.md): [§ What was missing and was added (2026-11-21), L15–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/04-enterprise-apis/api-completeness.md#L15-L34) (R-AIN-029-F01, context, medium)
 - R-AIN-031 [agent-catalog.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-catalog.md): [§ 1. Agents by category, L7–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-catalog.md#L7-L27) (R-AIN-031-F01, context, low-medium)
 - R-AIN-040 [control-framework.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md): [§ 4. Dual control thresholds, L52–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/control-framework.md#L52-L62) (R-AIN-040-F02, context, low)
+- R-AIN-042 [identity-and-partner-federation.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/identity-and-partner-federation.md): [§ 2. Design principles, L32–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/identity-and-partner-federation.md#L32-L54) (R-AIN-042-F02, context, low-medium)
 - R-AIN-044 [security-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/security-architecture.md): [§ Update (2026-11-21): partner-federated identity and MFA (DD…, L96–106](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/security-architecture.md#L96-L106) (R-AIN-044-F03, context, medium)
 - R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ Financial and staffing models, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L14) (R-AIN-045-F01, supports, high)
-- R-AIN-050 [models-A-B-C-D-comparison.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md): [§ 8. Reconciliation with the financial model (added 2026-11-2…, L121–134](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md#L121-L134) (R-AIN-050-F02, context, medium)
-- R-AIN-051 [digital-twin.md](../../../research/ai-native-daf-enterprise/11-scenarios-and-validation/digital-twin.md): [§ 3. Results at 100,000 accounts (seed 42), L33–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/11-scenarios-and-validation/digital-twin.md#L33-L49) (R-AIN-051-F01, context, low)
-- R-AIN-052 [scenarios.md](../../../research/ai-native-daf-enterprise/11-scenarios-and-validation/scenarios.md): [§ Architecture validation through scenarios, L3–9](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/11-scenarios-and-validation/scenarios.md#L3-L9) (R-AIN-052-F01, supports, high)
-- R-AIN-054 [clarity-edf-analysis.md](../../../research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md): [§ 4.1 What the executive report must soften or drop, L243–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/13-clarity-edf-analysis/clarity-edf-analysis.md#L243-L249) (R-AIN-054-F01, supports, high)
-- …and 11 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.07.03.01`.
+- …and 26 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.07.03.01`.
 
 **Original external evidence:**
 
@@ -1107,9 +1107,9 @@
 - inferred from repo workflow studies; processor rules document $100 check thresholds and monthly batches
 - [T] targets
 - internal coverage CSVs and tests
+- design; tested as invariants in F# model
+- design reasoning
 - agent-catalog.csv
-- design
-- DD-021
 
 <a id="DAF-AP.08"></a>
 
@@ -1231,7 +1231,7 @@
 - R-COM-005 [00-source-baseline.md](../../../research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md): [§ Passes, L17–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/00-source-baseline.md#L17-L35) (R-COM-005-F04, context, high)
 - R-COM-026 [research-ledger.md](../../../research/commercial-opportunity/ai-native-capital-minimization/research-ledger.md): [§ Open items, L3–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/research-ledger.md#L3-L24) (R-COM-026-F01, context, medium)
 - R-COM-033 [evidence-ledger.md](../../../research/commercial-opportunity/evidence/evidence-ledger.md): [§ Commercial-opportunity evidence ledger, L5–13](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/evidence/evidence-ledger.md#L5-L13) (R-COM-033-F01, context, medium)
-- …and 20 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.08.02.01`.
+- …and 21 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-AP.08.02.01`.
 
 **Original external evidence:**
 

@@ -989,7 +989,7 @@
   "arguments": [
    "The vendor market splits between full administration for national programmes and portal or ledger software for community foundations",
    "Foundant leads community foundations by client count",
-   "Some community foundations run general-purpose platforms as their system of record"
+   "Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021"
   ],
   "contradictory": "Foundant client counts of '700+' and about 360 coexist.",
   "strength": "medium-high",
@@ -1048,10 +1048,10 @@
  },
  {
   "id": "DAF-03.05.01.03",
-  "title": "Some community foundations run general-purpose platforms as their system of record",
+  "title": "Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021",
   "purpose": "Establish, qualify or reject this observation within 'Administrators and platforms: who they are', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Some community foundations run general-purpose platforms as their system of record"
+   "What evidence supports, qualifies or contradicts the claim: Eleven sponsors holding about $3.5bn, mostly community foundations, run Salesforce-centred ledgers; five moved to them since 2021"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1304,7 +1304,7 @@
   "arguments": [
    "One platform is almost wholly owned by a competing sponsor and loss-making",
    "Another vendor's owner cannot be confirmed from public documents",
-   "Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor"
+   "Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1363,10 +1363,10 @@
  },
  {
   "id": "DAF-03.06.01.03",
-  "title": "Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor",
+  "title": "Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence",
   "purpose": "Establish, qualify or reject this fact within 'Ownership of platforms', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner, and have not routed their wealth platforms' distribution to their own vendor"
+   "What evidence supports, qualifies or contradicts the claim: Private-equity firms own both main administration platforms, each on its second or third owner; on the evidence available they have not routed their wealth platforms' distribution to their own vendor, which is an inference from absence"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1392,7 +1392,7 @@
   "arguments": [
    "One vendor's loan was amended to payment-in-kind interest and later refinanced",
    "The main alternatives to the largest administrator each carry a continuity risk of their own",
-   "Other vendors' visible debt is at or near par, and several have no visible debt"
+   "Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -1451,10 +1451,10 @@
  },
  {
   "id": "DAF-03.06.02.03",
-  "title": "Other vendors' visible debt is at or near par, and several have no visible debt",
+  "title": "Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt",
   "purpose": "Establish, qualify or reject this observation within 'Debt and financial stress', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Other vendors' visible debt is at or near par, and several have no visible debt"
+   "What evidence supports, qualifies or contradicts the claim: Other vendors' visible debt is marked at or near par, with one exception at 96%; several vendors have no lender visible in public filings, which is not evidence of no debt"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1842,7 +1842,7 @@
    "Distribution and fee-sharing arrangements, not technology, are the binding barrier",
    "Migration cost and audit continuity bind self-administered sponsors",
    "Those who feel operating pain often do not control the purchase",
-   "Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition"
+   "On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants"
   ],
   "contradictory": "The two explanations cannot be separated without win/loss data.",
   "strength": "low-medium",
@@ -1922,10 +1922,10 @@
  },
  {
   "id": "DAF-03.07.04.04",
-  "title": "Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition",
-  "purpose": "Establish, qualify or reject this observation within 'Why displacement is rare', citing the mapped findings and stating its limits.",
+  "title": "On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Why displacement is rare', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Few sponsors are contestable in any year, and incumbents answer with renewal concessions and acquisition"
+   "What evidence supports, qualifies or contradicts the claim: On contract-cycle reasoning few sponsors are contestable in any year; incumbents would be expected to answer with renewal concessions, and acquisition is the observed exit for DAF-technology entrants"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1935,7 +1935,7 @@
   "words": 200,
   "readiness": "needs-research",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "hypothesis",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],

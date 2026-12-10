@@ -74,7 +74,7 @@
    "Education leads; sector-share trends differ by sponsor panel and period and are stated with both",
    "Recipient concentration is falling",
    "Recipient lines of $1m or more are about 2% of filing lines and two-thirds of dollars; a line bundles many grants, and the published median grant is under $1,000",
-   "Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available"
+   "Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants"
   ],
   "contradictory": "A sponsor's published sector share differs from netted filings; academic claims of political over-indexing use different measures.",
   "strength": "medium-high",
@@ -154,10 +154,10 @@
  },
  {
   "id": "DAF-05.01.01.04",
-  "title": "Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available",
-  "purpose": "Establish, qualify or reject this observation within 'Sector and concentration', citing the mapped findings and stating its limits.",
+  "title": "Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants",
+  "purpose": "Establish, qualify or reject this fact within 'Sector and concentration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Recipients' lobbying and campaign activity is a negligible share of dollars on the measure available"
+   "What evidence supports, qualifies or contradicts the claim: Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants"
   ],
   "arguments": [],
   "contradictory": "",
@@ -167,7 +167,7 @@
   "words": 200,
   "readiness": "ready-with-caveats",
   "scope": "independent-industry",
-  "claim_class": "observation",
+  "claim_class": "fact",
   "substantive": true,
   "exclusions": "",
   "acceptance": [],
@@ -346,7 +346,7 @@
   "arguments": [
    "No single IRS file establishes eligibility; group-ruling subordinates and churches are absent from the main list",
    "Status facts are public; control, equivalency and state registration are not",
-   "Dated history of the IRS status files is publicly available"
+   "Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not"
   ],
   "contradictory": "",
   "strength": "high",
@@ -405,10 +405,10 @@
  },
  {
   "id": "DAF-05.02.01.03",
-  "title": "Dated history of the IRS status files is publicly available",
+  "title": "Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not",
   "purpose": "Establish, qualify or reject this fact within 'Public eligibility data and its gaps', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Dated history of the IRS status files is publicly available"
+   "What evidence supports, qualifies or contradicts the claim: Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not"
   ],
   "arguments": [],
   "contradictory": "",
@@ -434,8 +434,8 @@
   "arguments": [
    "Incumbent directories sit inside the same public universe of about two million records",
    "No candidate data asset creates a network effect; only an adopted standard would",
-   "Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units",
-   "Commercial charity-data licences mostly bar AI or automated-decision use"
+   "About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations",
+   "No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -494,10 +494,10 @@
  },
  {
   "id": "DAF-05.02.02.03",
-  "title": "Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units",
+  "title": "About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations",
   "purpose": "Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Charity ratings cover about three-quarters of DAF dollars but about half of recipients, and miss new organisations, churches and government units"
+   "What evidence supports, qualifies or contradicts the claim: About three-quarters of DAF dollars, but about half of recipients, go to organisations eligible for a charity rating; the rest are mainly churches, organisations absent from the IRS file including government units, and new organisations"
   ],
   "arguments": [],
   "contradictory": "",
@@ -515,10 +515,10 @@
  },
  {
   "id": "DAF-05.02.02.04",
-  "title": "Commercial charity-data licences mostly bar AI or automated-decision use",
+  "title": "No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits",
   "purpose": "Establish, qualify or reject this fact within 'A directory is not an advantage', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Commercial charity-data licences mostly bar AI or automated-decision use"
+   "What evidence supports, qualifies or contradicts the claim: No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits"
   ],
   "arguments": [],
   "contradictory": "",
@@ -750,7 +750,7 @@
    "Full donor contact is the documented default at sponsors holding about a third of top-20 assets; withholding is documented for about a sixth and the default is undocumented for nearly half",
    "Surveys of uncertain quality report that most nonprofits cannot tell which donors hold a DAF",
    "Fund-name-only remittance is a sponsor default, not a legal requirement",
-   "Most grants carry no stated purpose; 'restricted' means only that a purpose was entered"
+   "Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -830,10 +830,10 @@
  },
  {
   "id": "DAF-05.03.01.04",
-  "title": "Most grants carry no stated purpose; 'restricted' means only that a purpose was entered",
+  "title": "Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered",
   "purpose": "Establish, qualify or reject this fact within 'Donor identity and acknowledgment', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Most grants carry no stated purpose; 'restricted' means only that a purpose was entered"
+   "What evidence supports, qualifies or contradicts the claim: Most grants by count carry no stated purpose (by dollars the one publishing sponsor reports about half); 'restricted' means only that a purpose was entered"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1425,7 +1425,7 @@
    "Fuzzy screening of recipient names yields a small number of alerts, most removable by a deterministic rule",
    "No public penalty in the period names a charity or donor platform",
    "Screening against one sanctions list omits other free consolidated lists",
-   "Documented screening harm is over-screening rather than missed matches"
+   "The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors"
   ],
   "contradictory": "",
   "strength": "medium-high",
@@ -1505,10 +1505,10 @@
  },
  {
   "id": "DAF-05.05.03.04",
-  "title": "Documented screening harm is over-screening rather than missed matches",
+  "title": "The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors",
   "purpose": "Establish, qualify or reject this observation within 'Sanctions screening', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Documented screening harm is over-screening rather than missed matches"
+   "What evidence supports, qualifies or contradicts the claim: The documented screening harm found is over-screening rather than missed matches, on one 2017 study of bank de-risking rather than DAF sponsors"
   ],
   "arguments": [],
   "contradictory": "",

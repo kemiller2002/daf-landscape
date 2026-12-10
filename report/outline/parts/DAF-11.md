@@ -550,7 +550,7 @@
 - The research's own packages reach conflicting recommendations between advisory and administration
 - An assessor paid by the vendors it rates has an independence conflict
 
-**Evidence strength:** low-medium (1 high, 1 medium-high, 12 medium, 24 low-medium, 16 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
+**Evidence strength:** low-medium (1 high, 1 medium-high, 12 medium, 25 low-medium, 17 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
 
 **Contradictory and qualifying evidence:** The 2026-11-20 package rejects an operating role; the 2026-11-25 studies recommend administration first; neither reconciles with the other. Registered: [CON-015](../../evidence/contradictory-evidence.md#CON-015) (disclosed).
 
@@ -566,7 +566,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Advisory needs least capital and has no evidenced demand; software faces a price floor; administration needs scale; sponsorship needs distribution
 
-**Claim class:** inference. **Evidence strength:** low-medium (1 high, 1 medium-high, 10 medium, 20 low-medium, 15 low).
+**Claim class:** inference. **Evidence strength:** low-medium (1 high, 1 medium-high, 10 medium, 21 low-medium, 16 low).
 
 **Supporting research:**
 
@@ -580,11 +580,11 @@
 - R-AIN-045 [financial-and-staffing-models.md](../../../research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md): [§ 7. Time to scale and capital need (the decisive economics), L146–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/09-financial-models/financial-and-staffing-models.md#L146-L161) (R-AIN-045-F08, supports, low-medium)
 - R-AIN-050 [models-A-B-C-D-comparison.md](../../../research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md): [§ 8. Reconciliation with the financial model (added 2026-11-2…, L121–134](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/10-market-and-business-model/models-A-B-C-D-comparison.md#L121-L134) (R-AIN-050-F02, qualifies, medium)
 - R-AIN-053 [implementation-roadmap.md](../../../research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md): [§ 4. What a working demo does NOT authorize, L251–263](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/12-implementation-roadmap/implementation-roadmap.md#L251-L263) (R-AIN-053-F03, supports, medium)
+- R-AIN-090 [xw-relationships-and-distribution.md](../../../research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-relationships-and-distribution.md): [§ XW-18 Advisor-embedded, invisible DAF, L51–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-relationships-and-distribution.md#L51-L56) (R-AIN-090-F02, context, low)
 - R-AIN-092 [api-opportunity-catalog.md](../../../research/ai-native-daf-enterprise/workflow-innovation/05-api-opportunities/api-opportunity-catalog.md): [§ 3. The strongest independent products, L35–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/05-api-opportunities/api-opportunity-catalog.md#L35-L44) (R-AIN-092-F01, supports, low-medium)
 - R-AIN-098 [prioritization.md](../../../research/ai-native-daf-enterprise/workflow-innovation/10-prioritization/prioritization.md): [§ Ranking 4: most commercially valuable infrastructure capabi…, L69–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/10-prioritization/prioritization.md#L69-L78) (R-AIN-098-F03, supports, low-medium)
-- R-AIN-101 [implementation-roadmap.md](../../../research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md): [§ Deferred or watch, L46–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/12-implementation-proposals/implementation-roadmap.md#L46-L63) (R-AIN-101-F03, context, low-medium)
-- R-CAC-007 [06-customer-acquisition-without-displacement.md](../../../research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md): [§ 4. Does a narrow offering lead to full platform adoption? (…, L92–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/06-customer-acquisition-without-displacement.md#L92-L97) (R-CAC-007-F03, context, low-medium)
-- …and 25 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.03.01.01`.
+- R-AIN-099 [integrated-process-architecture.md](../../../research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md): [§ Attachment rules for ecosystem components, L137–145](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md#L137-L145) (R-AIN-099-F03, context, low-medium)
+- …and 27 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.03.01.01`.
 
 **Original external evidence:**
 
@@ -594,8 +594,8 @@
 - capability-scores.csv
 - 09 outputs
 - regulatory map; b50-02 state registration
+- industry report section 2.2
 - repository vendor evidence; design judgment
-- 09 economics; audit
 
 **Contradictory and qualifying evidence:** 
 
@@ -1094,7 +1094,7 @@
 - R-MIS-280 [validation-wave34s-report.md](../../../research/mission-2026-11-14/validation-wave34s-report.md): [§ 2. Waves 32A–33B: what §0 misses or understates, L41–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L41-L43) (R-MIS-280-F03, context, medium-high); [§ 3. Top-ten items that are overstated, L61–63](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34s-report.md#L61-L63) (R-MIS-280-F05, context, medium)
 - R-TEV-002 [requirements-inventory.md](../../../research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md): [§ 3. Structural problems found in discovery, L37–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md#L37-L39) (R-TEV-002-F02, context, high); [§ 3. Structural problems found in discovery, L44–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/01-discovery/requirements-inventory.md#L44-L45) (R-TEV-002-F03, supports, medium-high)
 - R-TEV-009 [compliance-and-controls.md](../../../research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md): [§ 2. Control template gaps in the baseline, L26–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md#L26-L35) (R-TEV-009-F04, supports, high); [§ 4. Unmapped legal obligations, L180–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/theoretical-enterprise-validation/08-compliance/compliance-and-controls.md#L180-L183) (R-TEV-009-F05, context, medium)
-- …and 31 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.03.01`.
+- …and 32 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-11.04.03.01`.
 
 **Original external evidence:**
 

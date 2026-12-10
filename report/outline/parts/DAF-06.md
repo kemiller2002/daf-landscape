@@ -414,9 +414,9 @@
 
 - The large custodians publish no readable API reference
 - No sponsor is named as live on the checkout vendor's provider API
-- Adviser portfolio systems receive DAF data through a small number of named feeds
+- One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none
 
-**Evidence strength:** medium (3 high, 8 medium-high, 20 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (3 high, 12 medium-high, 20 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -523,15 +523,33 @@
 
 <a id="DAF-06.02.01.03"></a>
 
-#### DAF-06.02.01.03 — Adviser portfolio systems receive DAF data through a small number of named feeds
+#### DAF-06.02.01.03 — One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Published interfaces', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Adviser portfolio systems receive DAF data through a small number of named feeds
+- What evidence supports, qualifies or contradicts the claim: One sponsor has a named feed in public adviser-system directories, and one custodian's feed carries DAF registration codes; other large programmes publish none
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (4 medium-high).
+
+**Supporting research:**
+
+- R-MIS-193 [queue-batch31-filings-feeds.md](../../../research/mission-2026-11-14/queue-batch31-filings-feeds.md): [§ 3. P-B30A-01: does any aggregator sync Fidelity Charitable …, L166–187](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-filings-feeds.md#L166-L187) (R-MIS-193-F05, qualifies, medium-high); [§ 4. P-QA3-03: adviser and donor data feeds at GS PF, MS GIFT…, L191–205](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch31-filings-feeds.md#L191-L205) (R-MIS-193-F06, context, medium-high)
+- R-MIS-195 [queue-batch32-feeds-owners-codebases.md](../../../research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md): [§ 1. P-B31B-03: named DAF feeds in adviser portfolio and repo…, L42–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-feeds-owners-codebases.md#L42-L53) (R-MIS-195-F01, qualifies, medium-high)
+- R-MIS-208 [queue-batch36-anonymity-feeds-fees.md](../../../research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md): [§ 2. P-B32C-02: do custodian feeds carry sponsor-owned DAF ac…, L103–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-anonymity-feeds-fees.md#L103-L115) (R-MIS-208-F04, supports, medium-high)
+
+**Original external evidence:**
+
+- Addepar Integration Center; Empower help JSON; Intuit fidir.txt
+- Sponsor and Ren pages; Addepar feed pages
+- Addepar and Orion directories read in full; eMoney 2023 posts
+- BridgeFT reference updated 2025-10-06
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-193-F05 (qualifies): Fidelity Charitable is the only DAF sponsor with a named data feed in a major adviser portfolio system: Addepar lists 'Fidelity Investments: Charitable Gift Fund/Donor-Advised Fund' (updated 2026-09-09; requires a Fidelity advisory relationship with G-Number)…
+- R-MIS-195-F01 (qualifies): Fidelity Charitable remains the only DAF sponsor with a named feed in a public adviser-system directory: Addepar's 406 portfolio feeds include one DAF sponsor entry, Orion's roughly 110 partners include none, and eMoney names only Fidelity Charitable.
 
 <a id="DAF-06.02.02"></a>
 
@@ -1025,9 +1043,9 @@
 
 - Where switching became routine there was a standard, a guarantee and a clock; DAFs have none
 - Switching cost is set by governance and contract rather than by difficulty of copying data
-- Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists
+- Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists
 
-**Evidence strength:** medium (7 high, 2 medium-high, 13 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (9 high, 2 medium-high, 15 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Additional research required:** none registered.
 
@@ -1103,15 +1121,32 @@
 
 <a id="DAF-06.03.03.03"></a>
 
-#### DAF-06.03.03.03 — Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists
+#### DAF-06.03.03.03 — Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'What other industries did', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Regulators in other sectors limit freezes and exit fees; no DAF equivalent exists
+- What evidence supports, qualifies or contradicts the claim: Regulators in other sectors require notice of freezes, self-service export and orderly-transition terms, but none caps exit fees; no DAF equivalent exists
 
-**Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium).
+
+**Supporting research:**
+
+- R-CDP-031 [trackD-notes.md](../../../research/competitive-displacement/data/evidence/trackD-notes.md): [§ Core banking: exit cost is real money, and it is priced, L26–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackD-notes.md#L26-L27) (R-CDP-031-F02, qualifies, high); [§ Core banking: exit cost is real money, and it is priced, L29–29](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackD-notes.md#L29) (R-CDP-031-F03, context, medium)
+- R-AIN-065 [cross-industry-transfers.md](../../../research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/cross-industry-transfers.md): [§ Cross-industry transfers, L24–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/02-creative-hypotheses/cross-industry-transfers.md#L24-L26) (R-AIN-065-F02, supports, medium)
+- R-CAD-012 [11-cross-industry-migration-research.md](../../../research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md): [§ Summary, L14–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/11-cross-industry-migration-research.md#L14-L18) (R-CAD-012-F07, supports, high)
+
+**Original external evidence:**
+
+- industry report section 3
+- 29 CFR 2520.101-3; Rev. Proc. 2004-53; 45 CFR 170.315(b)(10)
+- OCC 2023-17 / FIL-29-2023 / SR 23-4
+- trade press
+
+**Contradictory and qualifying evidence:** 
+
+- R-CDP-031-F02 (qualifies): US interagency guidance (2023) says bank vendor contracts should allow orderly transition "without prohibitive expense", provide timely return or destruction of data and assign transition costs; no regulator text sets deconversion fee levels.
 
 <a id="DAF-06.04"></a>
 
@@ -1262,7 +1297,7 @@
 - Interagency third-party-risk guidance was proposed in 2026
 - No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
 
-**Evidence strength:** medium (2 high, 3 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 5 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1332,7 +1367,17 @@
 
 - What evidence supports, qualifies or contradicts the claim: No federal AI statute governs grant decisions, and state automated-decision law probably does not reach grants to organisations
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (2 medium-high).
+
+**Supporting research:**
+
+- R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F06, supports, medium-high)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 2. Regulatory and standards baseline, L26–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L26-L43) (R-MIS-005-F03, supports, medium-high)
+
+**Original external evidence:**
+
+- Federal Register API; Colorado SB 26-189
+- Federal Register; PGP via EY summary; FINRA RN 24-09; law-firm summaries
 
 <a id="DAF-06.05"></a>
 
@@ -1552,7 +1597,7 @@
 - Audited public-sector automation realised a fraction of planned savings
 - Outside evidence for AI in vetting is confined to sanctions matching on other data
 
-**Evidence strength:** medium-high (7 high, 3 medium-high, 8 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (7 high, 3 medium-high, 9 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1632,17 +1677,19 @@
 
 - What evidence supports, qualifies or contradicts the claim: Outside evidence for AI in vetting is confined to sanctions matching on other data
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 high, 2 medium-high, 5 medium).
+**Claim class:** fact. **Evidence strength:** medium-high (1 high, 2 medium-high, 6 medium).
 
 **Supporting research:**
 
 - R-AIN-061 [landscape-and-evidence.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md): [§ 0. Bottom line, L28–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L28-L32) (R-AIN-061-F01, supports, medium); [§ 3.1 Vendor false-positive claims (none independently verifi…, L103–115](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L103-L115) (R-AIN-061-F02, qualifies, medium); [§ 8. What is NOT publicly evidenced, L228–239](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/landscape-and-evidence.md#L228-L239) (R-AIN-061-F04, supports, medium)
 - R-MIS-133 [g0401-0103-ai-bd-recut.md](../../../research/mission-2026-11-14/g0401-0103-ai-bd-recut.md): [§ (A) Confidence-band evidence (P-G0401-01), L28–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L28-L33) (R-MIS-133-F01, supports, medium); [§ (A) Confidence-band evidence (P-G0401-01), L35–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-0103-ai-bd-recut.md#L35-L50) (R-MIS-133-F02, supports, medium)
 - R-MIS-289 [validation-wave37c-report.md](../../../research/mission-2026-11-14/validation-wave37c-report.md): [§ Evidence for each parameter, L40–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L40-L48) (R-MIS-289-F02, supports, medium-high); [§ Evidence for each parameter, L52–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave37c-report.md#L52-L57) (R-MIS-289-F04, context, high)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ Update (2026-11-21): public evaluation datasets now exist f…, L143–149](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L143-L149) (R-AIN-030-F05, supports, medium)
 - R-AIN-060 [README.md](../../../research/ai-native-daf-enterprise/charity-vetting-ai/README.md): [§ 2. What vetting actually consists of, L49–62](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/charity-vetting-ai/README.md#L49-L62) (R-AIN-060-F06, context, medium-high)
 
 **Original external evidence:**
 
+- OpenSanctions Pairs; data/charity-vetting-ai/resolution-eval-sample.csv
 - Rev. Proc. 2018-32; experiments; landscape file
 - FEDS 2025-092; arXiv 2603.11051
 - vendor press releases LS-042 to LS-047, LS-087
@@ -1908,7 +1955,7 @@
 - Under the model, workflow redesign and manual improvement lead in every case; routing is the only AI variant that changes a ranking, and assistance is the likely winner in no standard process
 - The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
 
-**Evidence strength:** low (1 high, 4 medium-high, 16 medium, 16 low-medium, 15 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
+**Evidence strength:** low (1 high, 4 medium-high, 16 medium, 17 low-medium, 15 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** mixed.
 
 **Contradictory and qualifying evidence:** A correlated-realisation result contradicts the expectation stated earlier in the same chain.
 
@@ -1976,7 +2023,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
 
-**Claim class:** observation. **Evidence strength:** low (1 high, 2 medium-high, 12 medium, 4 low-medium, 7 low).
+**Claim class:** observation. **Evidence strength:** low (1 high, 2 medium-high, 12 medium, 5 low-medium, 7 low).
 
 **Supporting research:**
 
@@ -1984,6 +2031,7 @@
 - R-MIS-137 [g0403-0105-04-routing-realization-and-correlation.md](../../../research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md): [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L24–24](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L24) (R-MIS-137-F01, supports, medium); [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L26–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L26-L45) (R-MIS-137-F02, supports, low); [§ (A) Realization on the upper half of routing h (P-G0403-01-…, L43–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0105-04-routing-realization-and-correlation.md#L43-L44) (R-MIS-137-F03, supports, low)
 - R-AIN-095 [experiments.md](../../../research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md): [§ E10: AI exception triage, flag-only versus auto-close (DD-0…, L230–241](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L230-L241) (R-AIN-095-F05, supports, low-medium); [§ Summary: what the experiments changed, after audit, L260–272](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/08-experiments/experiments.md#L260-L272) (R-AIN-095-F06, supports, medium)
 - R-MIS-135 [g0403-01-manual-improvement-calibration.md](../../../research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md): [§ Ranking, L57–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md#L57) (R-MIS-135-F06, supports, low); [§ 3.4 Sweep: fixed r_A under BD_FIELD (NAT_LARGE), L245–255](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-01-manual-improvement-calibration.md#L245-L255) (R-MIS-135-F07, qualifies, low)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ 3. Evaluation harness, L103–114](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L103-L114) (R-AIN-030-F03, context, low-medium)
 - R-AIN-094 [adversarial-review.md](../../../research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md): [§ 3. The five most serious objections, L112–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L112-L117) (R-AIN-094-F03, supports, medium-high)
 - R-AIN-097 [economic-validation.md](../../../research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md): [§ Grant approval (E2, 200,000 grants per year, 1,359 seeded d…, L29–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/09-economic-validation/economic-validation.md#L29-L45) (R-AIN-097-F01, supports, low)
 - R-AIN-102 [executive-synthesis.md](../../../research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md): [§ 7. Unresolved questions, L105–112](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/13-executive-synthesis/executive-synthesis.md#L105-L112) (R-AIN-102-F05, context, medium)
@@ -1993,11 +2041,11 @@
 - R-MIS-002 [FINAL-STATUS.md](../../../research/mission-2026-11-14/FINAL-STATUS.md): [§ Counts (refresh 2026-11-19, through PR #59) (superseded by …, L520–520](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/FINAL-STATUS.md#L520) (R-MIS-002-F08, supports, low-medium)
 - R-MIS-003 [ai-economics-replacement-analysis.md](../../../research/mission-2026-11-14/ai-economics-replacement-analysis.md): [§ Red-team corrections (wave 2A, 2026-11-14) — governing, L244–248](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L244-L248) (R-MIS-003-F04, supports, medium)
 - R-MIS-134 [g0401-g0502-ai-routing-and-per-grant.md](../../../research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md): [§ (A) Does C's weakness come from the assist-every-case formu…, L54–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0401-g0502-ai-routing-and-per-grant.md#L54-L57) (R-MIS-134-F02, supports, low)
-- R-MIS-136 [g0403-0104-m-detection-ofac.md](../../../research/mission-2026-11-14/g0403-0104-m-detection-ofac.md): [§ 1. Bottom line, L43–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0403-0104-m-detection-ofac.md#L43-L44) (R-MIS-136-F08, context, medium)
-- …and 6 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.02.02`.
+- …and 7 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.02.02`.
 
 **Original external evidence:**
 
+- design reasoning
 - reviewer re-runs of E2
 - E10 results
 - document
@@ -2005,7 +2053,6 @@
 - Unbound public-data replay
 - Unbound public-data replay; analysis
 - Gerlings & Constantiou 2023; State Dept deck 2024; FSJ Oct 2023; arXiv 2609.20110
-- FinCEN Consent Order 2026-03 (Oct 2026)
 
 **Contradictory and qualifying evidence:** 
 
@@ -2028,7 +2075,7 @@
 - AI value concentrates at the largest sponsors because fixed project cost does not scale down
 - Automation moves authority to those who write rules and set parameters
 
-**Evidence strength:** medium (1 high, 2 medium-high, 27 medium, 15 low-medium, 9 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** mixed.
+**Evidence strength:** medium (1 high, 2 medium-high, 27 medium, 20 low-medium, 14 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** mixed.
 
 **Additional research required:** none registered.
 
@@ -2042,11 +2089,12 @@
 
 - What evidence supports, qualifies or contradicts the claim: A dozen decision classes need an accountable human under the regulatory map
 
-**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 20 medium, 9 low-medium, 7 low).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 20 medium, 12 low-medium, 8 low).
 
 **Supporting research:**
 
 - R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14) (R-MIS-005-F01, supports, medium-high); [§ 3. Failure modes, L49–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L49-L70) (R-MIS-005-F02, context, low-medium); [§ 6. Does AI reduce, redistribute or create risk overall?, L154–161](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L154-L161) (R-MIS-005-F10, context, medium)
+- R-AIN-030 [agent-architecture.md](../../../research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md): [§ 1. The five participation categories, L16–31](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L16-L31) (R-AIN-030-F01, context, low-medium); [§ 5. Category 5: prohibited autonomous actions, L124–141](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/05-agent-architecture/agent-architecture.md#L124-L141) (R-AIN-030-F04, supports, low-medium)
 - R-COM-007 [02-outcome-driven-enterprise-design.md](../../../research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md): [§ Part 1: Outcome register and responsibility matrix, L46–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L46-L58) (R-COM-007-F03, context, low-medium); [§ Part 1: Outcome register and responsibility matrix, L72–85](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/02-outcome-driven-enterprise-design.md#L72-L85) (R-COM-007-F04, supports, medium)
 - R-COM-013 [08-ai-native-operating-architecture.md](../../../research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md): [§ Part 6: AI-native operating architecture and AI capabilities, L5–32](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md#L5-L32) (R-COM-013-F01, supports, low); [§ Part 6: AI-native operating architecture and AI capabilities, L34–39](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/08-ai-native-operating-architecture.md#L34-L39) (R-COM-013-F02, context, low)
 - R-MIS-240 [red-team-wave2a-ai-and-entrant.md](../../../research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md): [§ HIGH-3. The entrant doc and the governance doc contradict e…, L57–61](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L57-L61) (R-MIS-240-F05, supports, medium-high); [§ Do the headline conclusions survive?, L194–206](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/red-team-wave2a-ai-and-entrant.md#L194-L206) (R-MIS-240-F07, supports, medium)
@@ -2059,8 +2107,7 @@
 - R-AIN-025 [wf-grants.md](../../../research/ai-native-daf-enterprise/03-workflow-redesign/wf-grants.md): [§ WF-06 Foreign grant (equivalency determination or expenditu…, L80–109](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/03-workflow-redesign/wf-grants.md#L80-L109) (R-AIN-025-F02, context, low)
 - R-AIN-041 [governance-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md): [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, qualifies, low-medium)
 - R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 12. Obligations that require an accountable human decision, L188–207](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L188-L207) (R-AIN-043-F03, supports, medium)
-- R-AIN-056 [DECISION-LOG.md](../../../research/ai-native-daf-enterprise/DECISION-LOG.md): [L10–10](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/DECISION-LOG.md#L10) (R-AIN-056-F01, qualifies, medium)
-- …and 18 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.03.01`.
+- …and 21 further documents; see `evidence/traceability-matrix.csv` filtered on `DAF-06.06.03.01`.
 
 **Original external evidence:**
 
@@ -2069,9 +2116,9 @@
 - workflows.csv
 - design derivation
 - design reasoning
+- design reasoning; IRC 4966/4967 personal manager liability
 - decision census (activity classification)
 - REG rows
-- IRC 4966(c)(1); Rev. Proc. 2018-32; industry report section 3
 
 **Contradictory and qualifying evidence:** 
 
@@ -2128,7 +2175,21 @@
 
 - What evidence supports, qualifies or contradicts the claim: Automation moves authority to those who write rules and set parameters
 
-**Claim class:** inference. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** inference. **Evidence strength:** medium (2 low-medium, 4 low).
+
+**Supporting research:**
+
+- R-AIN-041 [governance-architecture.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md): [§ 1. Why governance is the hard core of an AI-native sponsor, L5–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L5-L7) (R-AIN-041-F01, supports, low-medium); [§ 7. Concentration-of-authority analysis, L95–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/governance-architecture.md#L95-L108) (R-AIN-041-F04, supports, low)
+- R-AIN-039 [continuous-improvement-system.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md): [§ 4. Guarantees that learning cannot weaken safeguards, L62–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/continuous-improvement-system.md#L62-L69) (R-AIN-039-F01, context, low)
+- R-AIN-081 [cap-governance-oversight.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-governance-oversight.md): [§ Capability: governance and oversight, L18–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/cap-governance-oversight.md#L18-L26) (R-AIN-081-F01, context, low-medium)
+- R-AIN-087 [xw-governance-and-learning.md](../../../research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-governance-and-learning.md): [§ XW-24 Policy compiler change: from law change to deployed, …, L7–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/04-cross-enterprise-workflows/xw-governance-and-learning.md#L7-L45) (R-AIN-087-F01, supports, low)
+- R-AIN-099 [integrated-process-architecture.md](../../../research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md): [§ 6. Organizational architecture (zero-based), L156–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/11-reference-architectures/integrated-process-architecture.md#L156-L179) (R-AIN-099-F02, supports, low)
+
+**Original external evidence:**
+
+- design
+- decision census (activity classification)
+- design reasoning
 
 <a id="DAF-06.07"></a>
 

@@ -158,9 +158,9 @@
 - Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed
 - Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance
 - Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors
-- Giving circles and institutionally hosted funds sit at the definitional edge
+- Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
 
-**Evidence strength:** medium-high (20 high, 7 medium-high, 11 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (25 high, 9 medium-high, 15 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -270,19 +270,60 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 2 medium-high).
+
+**Supporting research:**
+
+- R-MIS-197 [queue-batch32-infund-costs.md](../../../research/mission-2026-11-14/queue-batch32-infund-costs.md): [§ 4.1 The platform-pattern sponsors (filings [F], ratios [C]), L147–168](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch32-infund-costs.md#L147-L168) (R-MIS-197-F08, supports, high)
+- R-MIS-199 [queue-batch33-panel-scans.md](../../../research/mission-2026-11-14/queue-batch33-panel-scans.md): [§ 2. P-B32A-01: sweepstakes and auction gross receipts in DAF…, L127–150](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-panel-scans.md#L127-L150) (R-MIS-199-F04, qualifies, medium-high)
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 5.2 What a Givinga "account" is, L194–218](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L194-L218) (R-MIS-243-F09, supports, medium-high)
+- R-MIS-255 [validation-wave17-report.md](../../../research/mission-2026-11-14/validation-wave17-report.md): [§ Verdicts, L37–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L37-L40) (R-MIS-255-F04, supports, high)
+- R-MIS-256 [validation-wave18-report.md](../../../research/mission-2026-11-14/validation-wave18-report.md): [§ Verdicts, L57–57](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave18-report.md#L57) (R-MIS-256-F04, qualifies, high)
+
+**Original external evidence:**
+
+- Schedule G Part I line 2b; Schedule D; Part IX line 11e
+- Schedule G line 2b joined to DAFRC totals
+- Givinga Form 990s CY2020–24 (Schedule G, Schedule D); GHG press release
+- Form 990 Schedule G Part I; scripts/mission_schedule_g_screen.py
+- sweepstakes-receipts-dafrc-share.csv; Form 990 Schedule G
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-199-F04 (qualifies): Sweepstakes and auction gross receipts are inside published DAF contribution totals but small: $91.5m (0.12%) in FY2022, $70.7m (0.11%) in FY2023 and $41.3m (0.05%) in FY2024, of which agents retained $71.0m, $42.8m and $20.5m that never reached a charity.
+- R-MIS-256-F04 (qualifies): Sweepstakes and auction receipts inside DAF contributions are at most 0.17% of market contributions (FY2022), 0.12% / 0.11% in other years and 0.05% in FY2024.
 
 <a id="DAF-02.01.02.04"></a>
 
-#### DAF-02.01.02.04 — Giving circles and institutionally hosted funds sit at the definitional edge
+#### DAF-02.01.02.04 — Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Giving circles and institutionally hosted funds sit at the definitional edge
+- What evidence supports, qualifies or contradicts the claim: Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
 
-**Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 4 medium, 1 low-medium).
+
+**Supporting research:**
+
+- R-MIS-079 [b50-04-giving-circles.md](../../../research/mission-2026-11-14/b50-04-giving-circles.md): [§ 4. Sizing (Q3), L163–188](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-04-giving-circles.md#L163-L188) (R-MIS-079-F02, qualifies, medium); [§ 3.2 Community foundations, L109–124](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-04-giving-circles.md#L109-L124) (R-MIS-079-F03, context, medium); [§ 3.4 Platform channel in DAF filings, L148–159](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-04-giving-circles.md#L148-L159) (R-MIS-079-F05, supports, high); [§ 3.3 Vehicle: DAF or not?, L141–146](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-04-giving-circles.md#L141-L146) (R-MIS-079-F06, supports, medium)
+- R-MIS-078 [b50-03-institutional-daf-programs.md](../../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md): [§ 2.1 Segment table [C], L74–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L74-L95) (R-MIS-078-F01, context, medium); [§ 4.2 Verbatim quotes [F], L255–269](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L255-L269) (R-MIS-078-F02, qualifies, high); [§ 3.1 Sample table [C], L192–199](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L192-L199) (R-MIS-078-F04, context, low-medium)
+
+**Original external evidence:**
+
+- DAFRC panel with corrections
+- Programme pages and brochures read 2026-11-20
+- Schedule D and Schedule I, 18 returns with positive DAF grants
+- In Abundance (2024)
+- Systematic 1-in-3 sample of top-100 community foundations; sponsor pages
+- Grapevine Giving Foundation Form 990 Schedule D
+- Sponsor and community foundation pages
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-078-F02 (qualifies): Twelve of 18 institutional DAF programme pages read state a minimum share for the host, most often 50% (Stanford, Columbia, Yale, UCLA, Penn Medicine, Harvard, MSU); Mayo Clinic requires 60%, Brown 25%.
+- R-MIS-079-F02 (qualifies): Nearly 4,000 collective-giving groups with about 370,000 participants gave more than $3.1bn between 2017 and 2023; no source splits the dollars by host type, so circle money held in DAF form cannot be sized.
 
 <a id="DAF-02.01.03"></a>
 
@@ -418,6 +459,11 @@
 
 **Claim class:** fact. **Evidence strength:** low (no finding-level rows).
 
+**Supporting research:**
+
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): document-level reference
+- R-MIS-006 [ai-native-entrant-simulation.md](../../../research/mission-2026-11-14/ai-native-entrant-simulation.md): document-level reference
+
 <a id="DAF-02.02.01.02"></a>
 
 #### DAF-02.02.01.02 — Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets
@@ -455,7 +501,7 @@
 - From 2026 the non-itemiser deduction excludes gifts to DAFs
 - A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type
 
-**Evidence strength:** medium (12 high, 11 medium-high, 12 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (13 high, 13 medium-high, 14 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Contradictory and qualifying evidence:** DAFRC and Urban Institute FY2024 contribution totals differ. Registered: [CON-025](../../evidence/contradictory-evidence.md#CON-025) (disclosed).
 
@@ -594,7 +640,25 @@
 
 - What evidence supports, qualifies or contradicts the claim: A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type
 
-**Claim class:** fact. **Evidence strength:** medium (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 2 medium-high, 2 medium).
+
+**Supporting research:**
+
+- R-MIS-104 [direction-donor-tax-scenarios-2026.md](../../../research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md): [§ 1. Answer in brief, L33–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md#L33) (R-MIS-104-F01, supports, medium-high); [§ 4. Results, L163–163](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md#L163) (R-MIS-104-F05, supports, medium); [§ Validation corrections (wave 27, 2026-11-15) — governing, L196–204](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-tax-scenarios-2026.md#L196-L204) (R-MIS-104-F06, qualifies, medium)
+- R-ROOT-038 [donor-tax-personas-2026.md](../../../research/donor-tax-personas-2026.md): [§ The key principle, L9–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/donor-tax-personas-2026.md#L9-L11) (R-ROOT-038-F02, supports, high); [§ Special emphasis: a DAF is not inherently better than direc…, L46–49](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/donor-tax-personas-2026.md#L46-L49) (R-ROOT-038-F04, qualifies, medium-high)
+
+**Original external evidence:**
+
+- Script computation on P.L. 119-21 / IRC section 170 parameters verified 2026-11-15
+- Script output; IRC 170(e)(5), 1(h), 1411
+- Script output; IRC 170(b)(1)(C),(D); wave 27
+- IRS sources T01-T03, T08
+- IRS sources T03, T09
+
+**Contradictory and qualifying evidence:** 
+
+- R-MIS-104-F06 (qualifies): AGI limits bind only for the liquidity-event household: listed stock to a private foundation (20% limit) allows $663k of a $1m gift in 2026 with $337k carried forward, and leaves about $437k-$447k never used at a $1.5m gift; a DAF (30% limit) leaves nothing u…
+- R-ROOT-038-F04 (qualifies): Avoiding embedded capital gains by donating appreciated securities is not DAF-exclusive (charities accepting securities can receive them directly); a donor who already itemises at similar rates each year may gain no additional deduction from routing through a…
 
 <a id="DAF-02.03"></a>
 
@@ -1577,7 +1641,7 @@
 - Netted FY2024 grants are about $58bn on central netting, against gross figures of $64.6bn to $66.4bn depending on the dataset correction
 - One large self-reported filer is unaudited and excluded from market totals
 
-**Evidence strength:** high (11 high, 13 medium-high, 4 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** high (12 high, 16 medium-high, 4 medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Supporting research:**
 
@@ -1698,7 +1762,19 @@
 
 - What evidence supports, qualifies or contradicts the claim: One large self-reported filer is unaudited and excluded from market totals
 
-**Claim class:** fact. **Evidence strength:** high (no finding-level rows).
+**Claim class:** fact. **Evidence strength:** high (1 high, 3 medium-high).
+
+**Supporting research:**
+
+- R-MIS-244 [sponsor-mortality-analysis.md](../../../research/mission-2026-11-14/sponsor-mortality-analysis.md): [§ 6. P-FAIL-02: SDG Impact Fund trace, L153–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L153-L169) (R-MIS-244-F08, supports, high); [§ 6. P-FAIL-02: SDG Impact Fund trace, L170–179](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-mortality-analysis.md#L170-L179) (R-MIS-244-F09, context, medium-high)
+- R-MIS-132 [full-universe-990-harvest-and-corrected-totals.md](../../../research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md): [§ 4. Results: DAF sponsors outside DAFRC (P-MOR-01), L185–185](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L185) (R-MIS-132-F06, supports, medium-high)
+- R-MIS-243 [sponsor-cost-structure-and-sensitivities.md](../../../research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md): [§ 6. Findings: SDG Impact Fund (P-99F-02), L221–237](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/sponsor-cost-structure-and-sensitivities.md#L221-L237) (R-MIS-243-F10, supports, medium-high)
+
+**Original external evidence:**
+
+- SDG Impact Fund FY2021 and FY2022 Form 990s; Georgia SoS/AG actions via failed-daf-startups-deep-research.md
+- SDG Impact Fund Form 990 XMLs TY2019–2022; ProPublica extracts
+- IRS BMF, Pub 78, revocation list; WSB-TV 2026-07-20 and 2026-09-25; Chronicle of Philanthropy
 
 <a id="DAF-02.05.04"></a>
 

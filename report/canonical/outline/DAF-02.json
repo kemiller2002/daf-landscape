@@ -137,7 +137,7 @@
    "Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed",
    "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance",
    "Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors",
-   "Giving circles and institutionally hosted funds sit at the definitional edge"
+   "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
   ],
   "contradictory": "Whether Every.org-style giving credits are DAFs is unresolved in the research.",
   "strength": "medium-high",
@@ -217,10 +217,10 @@
  },
  {
   "id": "DAF-02.01.02.04",
-  "title": "Giving circles and institutionally hosted funds sit at the definitional edge",
+  "title": "Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host",
   "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Giving circles and institutionally hosted funds sit at the definitional edge"
+   "What evidence supports, qualifies or contradicts the claim: Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host"
   ],
   "arguments": [],
   "contradictory": "",
