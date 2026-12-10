@@ -1217,5 +1217,23 @@
    ],
    "result": "Summary file read: 65 closures of 315 unmapped, by confidence low 44, high 15, medium 6."
   }
+ },
+ {
+  "id": "CON-052",
+  "topic": "Fidelity Charitable's FY2025 payment to its affiliated manager",
+  "sides": [
+   "$159.9m paid to the affiliated manager (R-MIS-250-F03)",
+   "$179.9m at Part IX line 11a, management fees, for the same year (source table of the compensation note, R-MIS-125-F01)"
+  ],
+  "refs": [
+   "R-MIS-250-F03",
+   "R-MIS-125-F01"
+  ],
+  "status": "disclosed",
+  "governing": "Not reconciled. The two figures may be different lines of the same return (payment to one named contractor against total management fees); the research does not say, and the return was not re-read. A draft that prints either figure names the form line it comes from and does not describe it as the whole cost of administration. Found by the Part 2 draft review on 2026-12-10.",
+  "outline_ids": [
+   "DAF-02.03.03"
+  ],
+  "gap_ids": []
  }
 ]
