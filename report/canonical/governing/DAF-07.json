@@ -113,8 +113,8 @@
  },
  {
   "outline_id": "DAF-07.03.01.02",
-  "governing": "R-MIS-324-F06",
-  "governing_note": "CON-038: the re-computed elasticities govern: community-foundation operating cost 0.636 on DAF assets (0.556 full universe). Whole-foundation result: 0.78 on total assets, DAF terms 0.03 (R-MIS-083-F02).",
+  "governing": "R-MIS-083-F01",
+  "governing_note": "A 1% larger community foundation has 0.64% more operating cost (SE 0.05; 113 foundations); with total assets in the model the elasticity is 0.78 and DAF terms 0.03 (R-MIS-083-F02); re-computed 0.636 (CON-038).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "A panel regression on DAF-only cost; FY2025 returns."
  },
@@ -253,8 +253,8 @@
  },
  {
   "outline_id": "DAF-07.05.03.03",
-  "governing": "R-ZBE-021-F03",
-  "governing_note": "CON-016: the comparison re-check governs: the model 'does not suggest an order-of-magnitude AI-native cost advantage over a well-run incumbent'; modelled gap about $11-71 per account-year (R-CAC-014-F05).",
+  "governing": "R-CAC-014-F05",
+  "governing_note": "Modelled advantage over a well-automated incumbent is about $11-71 per account-year, 2.2-14.2% of a 20 bps fee on a $250k account; unmeasured. A re-check finds no order-of-magnitude advantage (R-ZBE-021-F03; CON-016).",
   "evidence_basis": "model-estimate",
   "would_change": "A measured incumbent cost per account."
  },
