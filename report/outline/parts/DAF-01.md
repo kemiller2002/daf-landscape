@@ -46,7 +46,7 @@
 
 **Research limitations:** A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Derived from the gap register. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
-**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 <a id="DAF-01.01.01"></a>
 
@@ -73,9 +73,11 @@
 
 **Evidence strength:** low (5 high, 6 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,000 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 12 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
-**Depends on:** [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-02.05.02](../../../report/outline/parts/DAF-02.md#DAF-02.05.02), [DAF-02.05.03](../../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-02.04.02](../../../report/outline/parts/DAF-02.md#DAF-02.04.02), [DAF-05.03.01](../../../report/outline/parts/DAF-05.md#DAF-05.03.01), [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-04.08.01](../../../report/outline/parts/DAF-04.md#DAF-04.08.01), [DAF-06.03.02](../../../report/outline/parts/DAF-06.md#DAF-06.03.02), [DAF-04.08.02](../../../report/outline/parts/DAF-04.md#DAF-04.08.02), [DAF-06.04.01](../../../report/outline/parts/DAF-06.md#DAF-06.04.01), [DAF-03.02.01](../../../report/outline/parts/DAF-03.md#DAF-03.02.01), [DAF-03.04.01](../../../report/outline/parts/DAF-03.md#DAF-03.04.01), [DAF-04.04.03](../../../report/outline/parts/DAF-04.md#DAF-04.04.03), [DAF-07.01.01](../../../report/outline/parts/DAF-07.md#DAF-07.01.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.02](../../../report/outline/parts/DAF-10.md#DAF-10.02), [DAF-10.03](../../../report/outline/parts/DAF-10.md#DAF-10.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 **Additional research required:** none registered.
 
@@ -90,6 +92,8 @@
 - What evidence supports, qualifies or contradicts the claim: Published headline figures overstate grants reaching operating charities and the number of ongoing accounts: FY2024 grants are about $58bn netted against $64.6bn to $66.4bn gross, and accounts are 3.3m corrected, or under 1m excluding micro-account processors
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 medium-high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -115,6 +119,8 @@
 
 **Claim class:** inference. **Evidence strength:** low-medium (1 medium-high).
 
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-278 [validation-wave34a-report.md](../../../research/mission-2026-11-14/validation-wave34a-report.md): [§ 2. Donor-information defaults, L139–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34a-report.md#L139-L148) (R-MIS-278-F07, supports, medium-high)
@@ -135,6 +141,8 @@
 
 **Claim class:** hypothesis. **Evidence strength:** low (1 medium-high).
 
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 3.1 Scale elasticities (sum of DAF-asset and DAF-account co…, L146–169](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L146-L169) (R-MIS-083-F02, qualifies, medium-high)
@@ -149,7 +157,7 @@
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Candidate diagnosis that does not meet the observed-outcome test; support is mainly models built for the commissioning party (GAP-002). No modelled figure appears in Part 1.
 
-**Depends on:** [DAF-02.06.01](../../../report/outline/parts/DAF-02.md#DAF-02.06.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
+**Depends on:** [DAF-02.06.01](../../../report/outline/parts/DAF-07.md#DAF-02.06.01), [DAF-07.04.01](../../../report/outline/parts/DAF-07.md#DAF-07.04.01), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07)
 
 <a id="DAF-01.01.01.04"></a>
 
@@ -163,11 +171,13 @@
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 medium).
 
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L28–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55) (R-MIS-245-F04, supports, medium)
 
-**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: legal review and right of reply required before publication. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).
+**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: disposition recorded in the publication risk register. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).
 
 **Depends on:** [DAF-03.05.02](../../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-02.03.03](../../../report/outline/parts/DAF-02.md#DAF-02.03.03), [DAF-10.06](../../../report/outline/parts/DAF-10.md#DAF-10.06)
 
@@ -182,6 +192,8 @@
 - What evidence supports, qualifies or contradicts the claim: Among the minority of community foundations that publish fee schedules, the median administrative fee is about 100 basis points at $100,000, a multiple of the national sponsors' rate that widens with balance
 
 **Claim class:** observation. **Evidence strength:** high (1 high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -204,6 +216,8 @@
 - What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, from 4 days to about 9 weeks; the history carried over is negotiated and sometimes cut to a few years
 
 **Claim class:** observation. **Evidence strength:** medium-high (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -229,6 +243,8 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high).
 
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-236 [queue-state-filings-transfer-terms.md](../../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md): [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, supports, high)
@@ -250,6 +266,8 @@
 - What evidence supports, qualifies or contradicts the claim: None of 13 vendors read publishes a scoped assurance report; five state a report type without public period or scope
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -273,6 +291,8 @@
 
 **Claim class:** observation. **Evidence strength:** medium-high (2 high).
 
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-111 [direction-league-table-concentration.md](../../../research/mission-2026-11-14/direction-league-table-concentration.md): [§ Top-50 aggregates, L123–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-league-table-concentration.md#L123-L130) (R-MIS-111-F02, supports, high)
@@ -295,6 +315,8 @@
 - What evidence supports, qualifies or contradicts the claim: About 8% of Schedule I recipient lines and 12% of dollars at top-50 sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, and what review sponsors actually perform is unmeasured
 
 **Claim class:** estimate. **Evidence strength:** medium (1 medium-high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -323,6 +345,8 @@
 
 **Evidence strength:** high (3 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Derived from the gap register. Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them.
 
 **Depends on:** [DAF-AP.03.01](../../../report/outline/parts/DAF-AP.md#DAF-AP.03.01), [DAF-AP.04.01](../../../report/outline/parts/DAF-AP.md#DAF-AP.04.01)
@@ -342,6 +366,8 @@
 - What evidence supports, qualifies or contradicts the claim: No interview, executed contract, measured operating data, product test or authenticated system access informs the report
 
 **Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -368,6 +394,8 @@
 - What evidence supports, qualifies or contradicts the claim: Checks described as validation were re-runs by agents of one model family, re-checked within the research programme; no independent human or expert reviewed the findings
 
 **Claim class:** observation. **Evidence strength:** high (2 high).
+
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -399,9 +427,11 @@
 
 **Evidence strength:** low (2 high, 1 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. The commissioning party should see and sign this statement before publication.
 
-**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-11.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
+**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-AP.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
 
 **Additional research required:** none registered.
 
@@ -417,6 +447,8 @@
 
 **Claim class:** observation. **Evidence strength:** low (2 high).
 
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-AIN-001 [research-inventory.md](../../../research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md): [§ 4.3 Commercial-opportunity agenda (2026-11-20) — explicitly…, L305–310](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/00-research-inventory/research-inventory.md#L305-L310) (R-AIN-001-F10, context, high)
@@ -429,7 +461,7 @@
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Shares are of 'supports' rows in the traceability matrix from the venture research packages, by part: 02 6%, 03 14%, 04 25%, 05 24%, 06 31%, 07 49%, 08 12%, 09 23-26%, 10 33%, 11 82%; recompute at publication. Name the chapters: DAF-04.04.02, DAF-06.06, DAF-07.05, DAF-10.05, DAF-10.07 (two candidate diagnoses resting mainly on the venture's models and design baseline), DAF-11.01 to DAF-11.04. The sentence 'a reader who removes those sections loses no industry finding' is not to be used.
 
-**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-11.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-06.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
+**Depends on:** [DAF-11.04](../../../report/outline/parts/DAF-AP.md#DAF-11.04), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-06.06](../../../report/outline/parts/DAF-AP.md#DAF-06.06), [DAF-04.04.02](../../../report/outline/parts/DAF-04.md#DAF-04.04.02)
 
 <a id="DAF-01.01.03.02"></a>
 
@@ -442,6 +474,8 @@
 - What evidence supports, qualifies or contradicts the claim: Question selection, not only conclusions, reflects that interest; several options discussed in Part 11 coincide with the commissioning party's approved product direction
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium).
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -481,7 +515,7 @@
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05](../../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-04](../../../report/outline/parts/DAF-04.md#DAF-04), [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-07](../../../report/outline/parts/DAF-07.md#DAF-07), [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05), [DAF-08.02](../../../report/outline/parts/DAF-08.md#DAF-08.02), [DAF-08.05](../../../report/outline/parts/DAF-08.md#DAF-08.05), [DAF-08.07](../../../report/outline/parts/DAF-08.md#DAF-08.07), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
+**Depends on:** [DAF-12.02](../../../report/outline/parts/DAF-12.md#DAF-12.02), [DAF-02.05](../../../report/outline/parts/DAF-02.md#DAF-02.05), [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-04](../../../report/outline/parts/DAF-04.md#DAF-04), [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-07](../../../report/outline/parts/DAF-07.md#DAF-07), [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05), [DAF-08.02](../../../report/outline/parts/DAF-08.md#DAF-08.02), [DAF-08.05](../../../report/outline/parts/DAF-08.md#DAF-08.05), [DAF-08.07](../../../report/outline/parts/DAF-08.md#DAF-08.07), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
 
 <a id="DAF-01.02.01"></a>
 
@@ -498,6 +532,8 @@
 - For sponsors and community foundations the most relevant material is the operating lifecycle, the cost evidence and the risk register
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -516,6 +552,8 @@
 - What evidence supports, qualifies or contradicts the claim: For sponsors and community foundations the most relevant material is the operating lifecycle, the cost evidence and the risk register
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -538,6 +576,8 @@
 
 **Evidence strength:** medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
@@ -556,6 +596,8 @@
 
 **Claim class:** observation. **Evidence strength:** medium (no finding-level rows).
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-07.01](../../../report/outline/parts/DAF-07.md#DAF-07.01), [DAF-06.03](../../../report/outline/parts/DAF-06.md#DAF-06.03), [DAF-09.02](../../../report/outline/parts/DAF-09.md#DAF-09.02)
@@ -571,6 +613,8 @@
 - What evidence supports, qualifies or contradicts the claim: For banks, trust companies and broker-dealers deciding whether to build, white-label or refer, the relevant material is the sponsor-of-record evidence, exit and export terms and the cutover record; published sponsor-of-record terms have not been compared side by side
 
 **Claim class:** observation. **Evidence strength:** gap (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own. The comparison this reader needs does not exist in the research: half the top twenty sponsors' terms were unread and migration cost was not measured.
 
@@ -592,6 +636,8 @@
 
 **Evidence strength:** low-medium (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
 **Depends on:** [DAF-05.03](../../../report/outline/parts/DAF-05.md#DAF-05.03), [DAF-05.04](../../../report/outline/parts/DAF-05.md#DAF-05.04), [DAF-05.06](../../../report/outline/parts/DAF-05.md#DAF-05.06)
@@ -609,6 +655,8 @@
 - What evidence supports, qualifies or contradicts the claim: For nonprofits and recipient-side platforms the most relevant material is recipient identity, payment rails and intermediary cost
 
 **Claim class:** observation. **Evidence strength:** low-medium (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -630,9 +678,11 @@
 
 **Evidence strength:** low (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05)
+**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05)
 
 **Additional research required:** none registered.
 
@@ -648,9 +698,11 @@
 
 **Claim class:** observation. **Evidence strength:** low (no finding-level rows).
 
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
-**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-07.md#DAF-07.05)
+**Depends on:** [DAF-03.05](../../../report/outline/parts/DAF-03.md#DAF-03.05), [DAF-03.07](../../../report/outline/parts/DAF-03.md#DAF-03.07), [DAF-07.05](../../../report/outline/parts/DAF-AP.md#DAF-07.05)
 
 <a id="DAF-01.02.05"></a>
 
@@ -667,6 +719,8 @@
 - For regulators, researchers and journalists the most relevant material is what the numbers count, the enforcement data and the governance findings
 
 **Evidence strength:** medium-high (no finding-level rows). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 
@@ -685,6 +739,8 @@
 - What evidence supports, qualifies or contradicts the claim: For regulators, researchers and journalists the most relevant material is what the numbers count, the enforcement data and the governance findings
 
 **Claim class:** observation. **Evidence strength:** medium-high (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Research limitations:** Editorial convention or navigation aid, not an evidential claim; it carries no evidence strength of its own.
 

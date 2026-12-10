@@ -4,7 +4,7 @@
 
 Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https://github.com/kemiller2002/daf-landscape/commit/d09da332d9d6ae49f395832d0a635d30a07e2758) (2026-12-10).
 
-13 parts, 84 chapters, 229 sections and 545 analytical arguments; about 140,260 words. Every item links to its detailed entry, which carries purpose, questions, evidence links, contradictory evidence, limitations, dependencies, exhibits, length and readiness. The machine-readable form is [outline.json](outline.json); both are generated from `report/canonical/`.
+13 parts, 84 chapters, 229 sections and 545 analytical arguments; about 141,460 words. Every item links to its detailed entry, which carries purpose, questions, evidence links, contradictory evidence, limitations, dependencies, exhibits, length and readiness. The machine-readable form is [outline.json](outline.json); both are generated from `report/canonical/`.
 
 ## Contents
 
@@ -41,7 +41,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-01.02.05](../../report/outline/parts/DAF-01.md#DAF-01.02.05) — Regulators, researchers and journalists · evidence medium-high · ready-with-caveats
       - [DAF-01.02.05.01](../../report/outline/parts/DAF-01.md#DAF-01.02.05.01) — For regulators, researchers and journalists the most relevant material is what the numbers count, the enforcement data and the governance findings
 
-### [DAF-02](../../report/outline/parts/DAF-02.md#DAF-02) — The DAF system: roles, flows and what the numbers count (10,960 words)
+### [DAF-02](../../report/outline/parts/DAF-02.md#DAF-02) — The DAF system: roles, flows and what the numbers count (9,810 words)
 
 - **[DAF-02.01](../../report/outline/parts/DAF-02.md#DAF-02.01) — What a donor-advised fund is** (1,900 words)
     - [DAF-02.01.01](../../report/outline/parts/DAF-02.md#DAF-02.01.01) — Statutory definition and legal control · evidence medium-high · ready-with-caveats
@@ -101,13 +101,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-02.05.04.01](../../report/outline/parts/DAF-02.md#DAF-02.05.04.01) — The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely
       - [DAF-02.05.04.02](../../report/outline/parts/DAF-02.md#DAF-02.05.04.02) — In the compiler's voluntary sample (111 programmes, about 50,000 accounts, 2020 to 2022) the median account paid out about 9% over three years, far below the aggregate rate
       - [DAF-02.05.04.03](../../report/outline/parts/DAF-02.md#DAF-02.05.04.03) — Every payout figure in this report is stated with its definition, numerator, denominator and year
-- **[DAF-02.06](../../report/outline/parts/DAF-02.md#DAF-02.06) — Incentives: who is paid for what** (1,300 words)
-    - [DAF-02.06.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01) — Asset-based fees: the base on which sponsors, advisers and vendors are paid · evidence medium · ready-with-caveats
-      - [DAF-02.06.01.01](../../report/outline/parts/DAF-02.md#DAF-02.06.01.01) — Administrative and advisory fees are charged mainly on assets
-      - [DAF-02.06.01.02](../../report/outline/parts/DAF-02.md#DAF-02.06.01.02) — Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
-    - [DAF-02.06.02](../../report/outline/parts/DAF-02.md#DAF-02.06.02) — Who pays on the grant side · evidence medium-high · ready-with-caveats
-      - [DAF-02.06.02.01](../../report/outline/parts/DAF-02.md#DAF-02.06.02.01) — Sponsors do not charge recipients; processors and checkout intermediaries do
-      - [DAF-02.06.02.02](../../report/outline/parts/DAF-02.md#DAF-02.06.02.02) — Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open
+- DAF-02.06 — Incentives: who is paid for what: relocated to Part 7; see [DAF-02.06](../../report/outline/parts/DAF-07.md#DAF-02.06) (pointer, 150 words)
 
 ### [DAF-03](../../report/outline/parts/DAF-03.md#DAF-03) — Market structure and competition (17,530 words)
 
@@ -393,7 +387,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-05.07.03](../../report/outline/parts/DAF-05.md#DAF-05.07.03) — New payment-network obligations · evidence medium-high · ready
       - [DAF-05.07.03.01](../../report/outline/parts/DAF-05.md#DAF-05.07.03.01) — From 2026, originators and their service providers must monitor for fraud under network rules
 
-### [DAF-06](../../report/outline/parts/DAF-06.md#DAF-06) — Technology, data and artificial intelligence (11,400 words)
+### [DAF-06](../../report/outline/parts/DAF-06.md#DAF-06) — Technology, data and artificial intelligence (10,000 words)
 
 - **[DAF-06.01](../../report/outline/parts/DAF-06.md#DAF-06.01) — The technology stack** (1,700 words)
     - [DAF-06.01.01](../../report/outline/parts/DAF-06.md#DAF-06.01.01) — Layers and build-or-buy · evidence medium · ready-with-caveats
@@ -451,17 +445,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-06.05.03](../../report/outline/parts/DAF-06.md#DAF-06.05.03) — What deterministic methods already achieve · evidence medium-high · ready-with-caveats
       - [DAF-06.05.03.01](../../report/outline/parts/DAF-06.md#DAF-06.05.03.01) — Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample
       - [DAF-06.05.03.02](../../report/outline/parts/DAF-06.md#DAF-06.05.03.02) — In models built for the commissioning party, most of the saving attributed to AI comes from workflow redesign and exception prevention; the models share inputs and are a single model family, not independent corroboration
-- **[DAF-06.06](../../report/outline/parts/DAF-06.md#DAF-06.06) — AI economics and limits** (1,700 words)
-    - [DAF-06.06.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01) — The value at stake · evidence low · ready-with-caveats
-      - [DAF-06.06.01.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01.01) — A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
-      - [DAF-06.06.01.02](../../report/outline/parts/DAF-06.md#DAF-06.06.01.02) — Every dollar pool rests on uncalibrated priors for handling time and error cost
-    - [DAF-06.06.02](../../report/outline/parts/DAF-06.md#DAF-06.06.02) — Where AI wins and where it does not · evidence low · ready-with-caveats
-      - [DAF-06.06.02.01](../../report/outline/parts/DAF-06.md#DAF-06.06.02.01) — Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
-      - [DAF-06.06.02.02](../../report/outline/parts/DAF-06.md#DAF-06.06.02.02) — The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
-    - [DAF-06.06.03](../../report/outline/parts/DAF-06.md#DAF-06.06.03) — Decisions that need an accountable human · evidence medium · ready-with-caveats
-      - [DAF-06.06.03.01](../../report/outline/parts/DAF-06.md#DAF-06.06.03.01) — A dozen decision classes need an accountable human under the regulatory map
-      - [DAF-06.06.03.02](../../report/outline/parts/DAF-06.md#DAF-06.06.03.02) — AI value concentrates at the largest sponsors because fixed project cost does not scale down
-      - [DAF-06.06.03.03](../../report/outline/parts/DAF-06.md#DAF-06.06.03.03) — Automation moves authority to those who write rules and set parameters
+- DAF-06.06 — AI economics and limits: relocated to the appendices; see [DAF-06.06](../../report/outline/parts/DAF-AP.md#DAF-06.06) (pointer, 300 words)
 - **[DAF-06.07](../../report/outline/parts/DAF-06.md#DAF-06.07) — Agents and delegated giving** (1,500 words)
     - [DAF-06.07.01](../../report/outline/parts/DAF-06.md#DAF-06.07.01) — No role in contract · evidence medium · ready-with-caveats
       - [DAF-06.07.01.01](../../report/outline/parts/DAF-06.md#DAF-06.07.01.01) — No contract examined defines an AI agent as a role
@@ -473,7 +457,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-06.07.03.01](../../report/outline/parts/DAF-06.md#DAF-06.07.03.01) — Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error
       - [DAF-06.07.03.02](../../report/outline/parts/DAF-06.md#DAF-06.07.03.02) — A donor-consented, recommendation-only write with staff review already exists in ledger software
 
-### [DAF-07](../../report/outline/parts/DAF-07.md#DAF-07) — Economics of sponsorship and administration (9,400 words)
+### [DAF-07](../../report/outline/parts/DAF-07.md#DAF-07) — Economics of sponsorship and administration (9,000 words)
 
 - **[DAF-07.01](../../report/outline/parts/DAF-07.md#DAF-07.01) — What donors pay** (1,900 words)
     - [DAF-07.01.01](../../report/outline/parts/DAF-07.md#DAF-07.01.01) — Published administrative fees · evidence high · ready
@@ -521,21 +505,16 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-07.04.03](../../report/outline/parts/DAF-07.md#DAF-07.04.03) — Processor and intermediary take · evidence medium-high · ready-with-caveats
       - [DAF-07.04.03.01](../../report/outline/parts/DAF-07.md#DAF-07.04.03.01) — One workplace platform received $54m from its pass-through charity in the year to March 2025 and $46m the year before
       - [DAF-07.04.03.02](../../report/outline/parts/DAF-07.md#DAF-07.04.03.02) — Processor take is a far higher share of grants than sponsor-side administration cost
-- **[DAF-07.05](../../report/outline/parts/DAF-07.md#DAF-07.05) — Scale economics** (2,000 words)
-    - [DAF-07.05.01](../../report/outline/parts/DAF-07.md#DAF-07.05.01) — The unit mismatch · evidence low-medium · ready-with-caveats
-      - [DAF-07.05.01.01](../../report/outline/parts/DAF-07.md#DAF-07.05.01.01) — Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
-      - [DAF-07.05.01.02](../../report/outline/parts/DAF-07.md#DAF-07.05.01.02) — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-      - [DAF-07.05.01.03](../../report/outline/parts/DAF-07.md#DAF-07.05.01.03) — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
-    - [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02) — Fixed obligations and minimum scale · evidence low · ready-with-caveats
-      - [DAF-07.05.02.01](../../report/outline/parts/DAF-07.md#DAF-07.05.02.01) — In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
-      - [DAF-07.05.02.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02.02) — Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
-    - [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03) — What automation changes · evidence low · ready-with-caveats
-      - [DAF-07.05.03.01](../../report/outline/parts/DAF-07.md#DAF-07.05.03.01) — Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
-      - [DAF-07.05.03.02](../../report/outline/parts/DAF-07.md#DAF-07.05.03.02) — In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
-      - [DAF-07.05.03.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03.03) — None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
-      - [DAF-07.05.03.04](../../report/outline/parts/DAF-07.md#DAF-07.05.03.04) — Licensing a platform transfers work to the sponsor rather than removing it
+- **[DAF-02.06](../../report/outline/parts/DAF-07.md#DAF-02.06) — Incentives: who is paid for what** (1,300 words) — relocated from Part 2 (identifier unchanged)
+    - [DAF-02.06.01](../../report/outline/parts/DAF-07.md#DAF-02.06.01) — Asset-based fees: the base on which sponsors, advisers and vendors are paid · evidence medium · ready-with-caveats
+      - [DAF-02.06.01.01](../../report/outline/parts/DAF-07.md#DAF-02.06.01.01) — Administrative and advisory fees are charged mainly on assets
+      - [DAF-02.06.01.02](../../report/outline/parts/DAF-07.md#DAF-02.06.01.02) — Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
+    - [DAF-02.06.02](../../report/outline/parts/DAF-07.md#DAF-02.06.02) — Who pays on the grant side · evidence medium-high · ready-with-caveats
+      - [DAF-02.06.02.01](../../report/outline/parts/DAF-07.md#DAF-02.06.02.01) — Sponsors do not charge recipients; processors and checkout intermediaries do
+      - [DAF-02.06.02.02](../../report/outline/parts/DAF-07.md#DAF-02.06.02.02) — Charities that add a checkout intermediary pay a fee on DAF gifts that sponsors do not charge; that part of the fee buys donor attribution is the research's inference, and whether charities in practice pay the list fee is open
+- DAF-07.05 — Scale economics: relocated to the appendices; see [DAF-07.05](../../report/outline/parts/DAF-AP.md#DAF-07.05) (pointer, 300 words)
 
-### [DAF-08](../../report/outline/parts/DAF-08.md#DAF-08) — Regulation, governance and risk (10,600 words)
+### [DAF-08](../../report/outline/parts/DAF-08.md#DAF-08) — Regulation, governance and risk (11,800 words)
 
 - **[DAF-08.01](../../report/outline/parts/DAF-08.md#DAF-08.01) — The federal framework** (2,100 words)
     - [DAF-08.01.01](../../report/outline/parts/DAF-08.md#DAF-08.01.01) — Statute and guidance · evidence high · ready
@@ -582,6 +561,16 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-08.04.02.02](../../report/outline/parts/DAF-08.md#DAF-08.04.02.02) — Loss from unauthorised access is placed on the donor
       - [DAF-08.04.02.03](../../report/outline/parts/DAF-08.md#DAF-08.04.02.03) — Unplanned balances default to the sponsor's own fund at 11 of 15 large sponsors whose terms are known; three wealth-firm programmes sweep inactive accounts after five years, while the largest sponsor forces a grant instead
       - [DAF-08.04.02.04](../../report/outline/parts/DAF-08.md#DAF-08.04.02.04) — After a charity's federal indictment in April 2026, three national sponsors stopped or restricted grants to it; sixteen attorneys general wrote on 21 May 2026 asking them to reconsider, with no legal demand; the sponsors' reasons and whether the restriction continued are not in the record read
+- **[DAF-10.08](../../report/outline/parts/DAF-08.md#DAF-10.08) — Structural constraint, historical habit or mixed: how the research classifies common practices** (1,200 words) — relocated from Part 10 (identifier unchanged)
+    - [DAF-10.08.01](../../report/outline/parts/DAF-08.md#DAF-10.08.01) — Practices the research classifies as habit or mixed · evidence low-medium · ready-with-caveats
+      - [DAF-10.08.01.01](../../report/outline/parts/DAF-08.md#DAF-10.08.01.01) — The research classes paper cheques and fund-name-only remittance as mixed, leaning habit; manual review of listed public charities as mixed; year-end timing as structural and its handling as habit; gross reporting as held in place by return design and a coordination gap
+      - [DAF-10.08.01.02](../../report/outline/parts/DAF-08.md#DAF-10.08.01.02) — Sponsor portals read give an authorised user the full account with no narrower role; the research reads this as a design choice; whether a software agent can hold advisory privileges is an open legal question
+      - [DAF-10.08.01.03](../../report/outline/parts/DAF-08.md#DAF-10.08.01.03) — No rule requires periodic re-review of a listed public charity and reliance turns on the charity's status when the grant is made; how sponsors re-check status between grants is unmeasured
+      - [DAF-10.08.01.04](../../report/outline/parts/DAF-08.md#DAF-10.08.01.04) — Bars on using DAF grants to pay pledges are classed as mixed with a regulatory origin: of thirty large university and medical gift offices, two follow the 2017 notice, eight refuse or treat DAF commitments as non-binding and twenty are unclear
+    - [DAF-10.08.02](../../report/outline/parts/DAF-08.md#DAF-10.08.02) — Constraints the research classifies as structural · evidence medium · ready-with-caveats
+      - [DAF-10.08.02.01](../../report/outline/parts/DAF-08.md#DAF-10.08.02.01) — Exclusive legal control and fund-manager liability are statutory; assurance expectations are not statute but bind in practice until an auditor accepts an alternative, which is untested; the research also classes the absence of a payout rule and edge-case grant review as structural
+      - [DAF-10.08.02.02](../../report/outline/parts/DAF-08.md#DAF-10.08.02.02) — Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence
+      - [DAF-10.08.02.03](../../report/outline/parts/DAF-08.md#DAF-10.08.02.03) — Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it
 - **[DAF-08.05](../../report/outline/parts/DAF-08.md#DAF-08.05) — Governance and control of sponsors** (1,500 words)
     - [DAF-08.05.01](../../report/outline/parts/DAF-08.md#DAF-08.05.01) — Affiliation and independence · evidence medium · ready-with-caveats
       - [DAF-08.05.01.01](../../report/outline/parts/DAF-08.md#DAF-08.05.01.01) — Affiliated sponsors rely on affiliates for staff, systems and distribution
@@ -677,7 +666,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-09.07.01.02](../../report/outline/parts/DAF-09.md#DAF-09.07.01.02) — Sponsor influence is structurally enabled, not demonstrated
       - [DAF-09.07.01.03](../../report/outline/parts/DAF-09.md#DAF-09.07.01.03) — No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
 
-### [DAF-10](../../report/outline/parts/DAF-10.md#DAF-10) — Structural weaknesses: a diagnosis (12,300 words)
+### [DAF-10](../../report/outline/parts/DAF-10.md#DAF-10) — Structural weaknesses: a diagnosis (11,250 words)
 
 - **[DAF-10.01](../../report/outline/parts/DAF-10.md#DAF-10.01) — How the diagnosis is built** (900 words)
     - [DAF-10.01.01](../../report/outline/parts/DAF-10.md#DAF-10.01.01) — The diagnostic method · evidence medium · ready
@@ -752,23 +741,14 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-10.07.03](../../report/outline/parts/DAF-10.md#DAF-10.07.03) — What would have to be observed · evidence low · ready-with-caveats
       - [DAF-10.07.03.01](../../report/outline/parts/DAF-10.md#DAF-10.07.03.01) — Per-account or activity pricing is a candidate only: in the US it is rare at sponsor level and appears in administration as minimums and activity charges; whether it would track cost better is untested because cost is unmeasured
       - [DAF-10.07.03.02](../../report/outline/parts/DAF-10.md#DAF-10.07.03.02) — Diagnostic sufficiency: insufficient for any recommendation; the price basis is observed but cost behaviour is a model premise, and measured cost by account and grant is the observation needed
-- **[DAF-10.08](../../report/outline/parts/DAF-10.md#DAF-10.08) — Structural constraint, historical habit or mixed: how the research classifies common practices** (1,200 words)
-    - [DAF-10.08.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01) — Practices the research classifies as habit or mixed · evidence low-medium · ready-with-caveats
-      - [DAF-10.08.01.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01.01) — The research classes paper cheques and fund-name-only remittance as mixed, leaning habit; manual review of listed public charities as mixed; year-end timing as structural and its handling as habit; gross reporting as held in place by return design and a coordination gap
-      - [DAF-10.08.01.02](../../report/outline/parts/DAF-10.md#DAF-10.08.01.02) — Sponsor portals read give an authorised user the full account with no narrower role; the research reads this as a design choice; whether a software agent can hold advisory privileges is an open legal question
-      - [DAF-10.08.01.03](../../report/outline/parts/DAF-10.md#DAF-10.08.01.03) — No rule requires periodic re-review of a listed public charity and reliance turns on the charity's status when the grant is made; how sponsors re-check status between grants is unmeasured
-      - [DAF-10.08.01.04](../../report/outline/parts/DAF-10.md#DAF-10.08.01.04) — Bars on using DAF grants to pay pledges are classed as mixed with a regulatory origin: of thirty large university and medical gift offices, two follow the 2017 notice, eight refuse or treat DAF commitments as non-binding and twenty are unclear
-    - [DAF-10.08.02](../../report/outline/parts/DAF-10.md#DAF-10.08.02) — Constraints the research classifies as structural · evidence medium · ready-with-caveats
-      - [DAF-10.08.02.01](../../report/outline/parts/DAF-10.md#DAF-10.08.02.01) — Exclusive legal control and fund-manager liability are statutory; assurance expectations are not statute but bind in practice until an auditor accepts an alternative, which is untested; the research also classes the absence of a payout rule and edge-case grant review as structural
-      - [DAF-10.08.02.02](../../report/outline/parts/DAF-10.md#DAF-10.08.02.02) — Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence
-      - [DAF-10.08.02.03](../../report/outline/parts/DAF-10.md#DAF-10.08.02.03) — Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it
+- DAF-10.08 — Structural constraint, historical habit or mixed: how the research classifies common practices: relocated to Part 8; see [DAF-10.08](../../report/outline/parts/DAF-08.md#DAF-10.08) (pointer, 150 words)
 - **[DAF-10.09](../../report/outline/parts/DAF-10.md#DAF-10.09) — Control points of the four diagnoses compared** (600 words)
     - [DAF-10.09.01](../../report/outline/parts/DAF-10.md#DAF-10.09.01) — Comparison · evidence low-medium · ready-with-caveats
       - [DAF-10.09.01.01](../../report/outline/parts/DAF-10.md#DAF-10.09.01.01) — A netted statistical series, a common remittance standard and a transfer standard would each reach many sponsors at once, and each needs a compiler, several sponsors or a rule-maker to act; none has an owner today
       - [DAF-10.09.01.02](../../report/outline/parts/DAF-10.md#DAF-10.09.01.02) — Changes a single sponsor can make alone and reverse are documenting and publishing its donor-disclosure default, publishing an outbound transfer procedure and disclosing its administrator arrangements
       - [DAF-10.09.01.03](../../report/outline/parts/DAF-10.md#DAF-10.09.01.03) — The two standards are also the changes the research says would help an entrant more than an incumbent, and a migration service and a draft grant-record schema belong to the commissioning party's programme; readers should weigh the comparison with that in mind
 
-### [DAF-11](../../report/outline/parts/DAF-11.md#DAF-11) — Opportunities and market entry (6,800 words)
+### [DAF-11](../../report/outline/parts/DAF-11.md#DAF-11) — Opportunities and market entry (5,000 words)
 
 - **[DAF-11.01](../../report/outline/parts/DAF-11.md#DAF-11.01) — Options for existing participants** (2,000 words)
     - [DAF-11.01.01](../../report/outline/parts/DAF-11.md#DAF-11.01.01) — Sponsors and community foundations · evidence medium · ready-with-caveats
@@ -799,19 +779,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-11.03.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02) — Demand evidence · evidence low · needs-research
       - [DAF-11.03.02.01](../../report/outline/parts/DAF-11.md#DAF-11.03.02.01) — No buyer interview, tender or quoted price supporting any entry model was found in the research read
       - [DAF-11.03.02.02](../../report/outline/parts/DAF-11.md#DAF-11.03.02.02) — Ability to pay was at first read as willingness; the research corrected this
-- **[DAF-11.04](../../report/outline/parts/DAF-11.md#DAF-11.04) — Labelled case study: the commissioning party's venture analysis** (2,100 words)
-    - [DAF-11.04.01](../../report/outline/parts/DAF-11.md#DAF-11.04.01) — The venture as analysed · evidence medium-high · ready
-      - [DAF-11.04.01.01](../../report/outline/parts/DAF-11.md#DAF-11.04.01.01) — The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
-      - [DAF-11.04.01.02](../../report/outline/parts/DAF-11.md#DAF-11.04.01.02) — The 20 basis-point price is an owner assumption above some observed comparators
-    - [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02) — What the models concluded · evidence low · ready-with-caveats
-      - [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01) — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
-      - [DAF-11.04.02.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02.02) — Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
-      - [DAF-11.04.02.03](../../report/outline/parts/DAF-11.md#DAF-11.04.02.03) — The cost models in the corpus disagree on core parameters and are not reconciled line by line
-    - [DAF-11.04.03](../../report/outline/parts/DAF-11.md#DAF-11.04.03) — What the self-review found · evidence medium-high · ready
-      - [DAF-11.04.03.01](../../report/outline/parts/DAF-11.md#DAF-11.04.03.01) — Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
-      - [DAF-11.04.03.02](../../report/outline/parts/DAF-11.md#DAF-11.04.03.02) — The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
-    - [DAF-11.04.04](../../report/outline/parts/DAF-11.md#DAF-11.04.04) — What the case does and does not show · evidence low-medium · ready-with-caveats
-      - [DAF-11.04.04.01](../../report/outline/parts/DAF-11.md#DAF-11.04.04.01) — In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
+- DAF-11.04 — Labelled case study: the commissioning party's venture analysis: relocated to the appendices; see [DAF-11.04](../../report/outline/parts/DAF-AP.md#DAF-11.04) (pointer, 300 words)
 - **[DAF-11.05](../../report/outline/parts/DAF-11.md#DAF-11.05) — What a buyer should ask** (600 words)
     - [DAF-11.05.01](../../report/outline/parts/DAF-11.md#DAF-11.05.01) — Questions for any provider · evidence medium · ready-with-caveats
       - [DAF-11.05.01.01](../../report/outline/parts/DAF-11.md#DAF-11.05.01.01) — Before signing, ask a provider for its assurance report with period, scope and system named, its exit and export terms, its cutover history, which system is the system of record, who owns the provider and how it is financed, and measured exception rates
@@ -851,7 +819,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
     - [DAF-12.04.01](../../report/outline/parts/DAF-12.md#DAF-12.04.01) — Priority research · evidence medium · ready-with-caveats
       - [DAF-12.04.01.01](../../report/outline/parts/DAF-12.md#DAF-12.04.01.01) — The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points
 
-### [DAF-AP](../../report/outline/parts/DAF-AP.md#DAF-AP) — Appendices (20,000 words)
+### [DAF-AP](../../report/outline/parts/DAF-AP.md#DAF-AP) — Appendices (25,800 words)
 
 - **[DAF-AP.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01) — Methodology and source hierarchy** (1,500 words)
     - [DAF-AP.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.01.01) — Method and assurance standards · evidence high · ready
@@ -886,7 +854,7 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.01.01) — Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
     - [DAF-AP.06.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02) — Applicability map · evidence medium · ready-with-caveats
       - [DAF-AP.06.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.01) — A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel
-      - [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02) — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel
+      - [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02) — Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs
 - **[DAF-AP.07](../../report/outline/parts/DAF-AP.md#DAF-AP.07) — Model documentation** (3,500 words)
     - [DAF-AP.07.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01) — AI-economics model · evidence medium · ready-with-caveats
       - [DAF-AP.07.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.01.01) — The model's priors, calibration attempts and withdrawn anchors are documented
@@ -895,6 +863,43 @@ Research baseline: `kemiller2002/daf-landscape` at commit [`d09da332d9d6`](https
       - [DAF-AP.07.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02.02) — The models disagree on core inputs: conventional handling of about 183 or about 260 minutes per account-year (and 50.7 before redesign in a third document), grants per account-year of 7.1, 8, 9 or 10, and an AI share of the modelled saving from about 6% to about half
     - [DAF-AP.07.03](../../report/outline/parts/DAF-AP.md#DAF-AP.07.03) — Enterprise and transaction models · evidence low · ready-with-caveats
       - [DAF-AP.07.03.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.03.01) — The enterprise and transaction models are scenarios whose parameters are mostly assumptions
+- **[DAF-06.06](../../report/outline/parts/DAF-AP.md#DAF-06.06) — AI economics and limits** (1,700 words) — relocated from Part 6 (identifier unchanged)
+    - [DAF-06.06.01](../../report/outline/parts/DAF-AP.md#DAF-06.06.01) — The value at stake · evidence low · ready-with-caveats
+      - [DAF-06.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-06.06.01.01) — A model for a large national sponsor puts the gross yearly value of AI assistance in review at about $0.4m (interquartile range $0.15m to $1.1m) and of confidence-gated routing at $1.1m to $1.4m ($0.55m to $2.6m), falling to about $44,000 at a high assumed error cost
+      - [DAF-06.06.01.02](../../report/outline/parts/DAF-AP.md#DAF-06.06.01.02) — Every dollar pool rests on uncalibrated priors for handling time and error cost
+    - [DAF-06.06.02](../../report/outline/parts/DAF-AP.md#DAF-06.06.02) — Where AI wins and where it does not · evidence low · ready-with-caveats
+      - [DAF-06.06.02.01](../../report/outline/parts/DAF-AP.md#DAF-06.06.02.01) — Under the research's model, workflow redesign or manual improvement is the most likely winner in all 15 modelled processes; routing is the only AI variant that raises AI's chance of ranking first, and assistance is the most likely winner in none
+      - [DAF-06.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-06.06.02.02) — The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates
+    - [DAF-06.06.03](../../report/outline/parts/DAF-AP.md#DAF-06.06.03) — Decisions that need an accountable human · evidence medium · ready-with-caveats
+      - [DAF-06.06.03.01](../../report/outline/parts/DAF-AP.md#DAF-06.06.03.01) — A dozen decision classes need an accountable human under the regulatory map
+      - [DAF-06.06.03.02](../../report/outline/parts/DAF-AP.md#DAF-06.06.03.02) — AI value concentrates at the largest sponsors because fixed project cost does not scale down
+      - [DAF-06.06.03.03](../../report/outline/parts/DAF-AP.md#DAF-06.06.03.03) — Automation moves authority to those who write rules and set parameters
+- **[DAF-07.05](../../report/outline/parts/DAF-AP.md#DAF-07.05) — Scale economics** (2,000 words) — relocated from Part 7 (identifier unchanged)
+    - [DAF-07.05.01](../../report/outline/parts/DAF-AP.md#DAF-07.05.01) — The unit mismatch · evidence low-medium · ready-with-caveats
+      - [DAF-07.05.01.01](../../report/outline/parts/DAF-AP.md#DAF-07.05.01.01) — Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
+      - [DAF-07.05.01.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.01.02) — Sponsors averaging under $10,000 per account hold most accounts and almost no assets
+      - [DAF-07.05.01.03](../../report/outline/parts/DAF-AP.md#DAF-07.05.01.03) — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+    - [DAF-07.05.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02) — Fixed obligations and minimum scale · evidence low · ready-with-caveats
+      - [DAF-07.05.02.01](../../report/outline/parts/DAF-AP.md#DAF-07.05.02.01) — In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
+      - [DAF-07.05.02.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02.02) — Three models built for the commissioning party put break-even assets, at 20 basis points and a $250,000 mean balance, at $0.33bn, $1.4bn–$1.9bn and $2.5bn–$2.9bn; they are not reconciled; at a $100,000 balance they give $1.6bn–$9.8bn and the zero-based model never breaks even at $50,000 or below
+    - [DAF-07.05.03](../../report/outline/parts/DAF-AP.md#DAF-07.05.03) — What automation changes · evidence low · ready-with-caveats
+      - [DAF-07.05.03.01](../../report/outline/parts/DAF-AP.md#DAF-07.05.03.01) — Two models built for the commissioning party disagree on AI's share of the modelled handling-time saving, from about 6% to about half, depending on whether workflow redesign or AI is applied first; both are single-family outputs on assumed minutes
+      - [DAF-07.05.03.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.03.02) — In the models automation lowers variable cost but not the fixed floor; that basis-point-priced incumbents would keep the saving as margin is the commissioning party's expectation, not an observation
+      - [DAF-07.05.03.03](../../report/outline/parts/DAF-AP.md#DAF-07.05.03.03) — None of the commissioning party's models finds an order-of-magnitude cost advantage over a well-run incumbent; the models share inputs and no incumbent's cost was measured
+      - [DAF-07.05.03.04](../../report/outline/parts/DAF-AP.md#DAF-07.05.03.04) — Licensing a platform transfers work to the sponsor rather than removing it
+- **[DAF-11.04](../../report/outline/parts/DAF-AP.md#DAF-11.04) — Labelled case study: the commissioning party's venture analysis** (2,100 words) — relocated from Part 11 (identifier unchanged)
+    - [DAF-11.04.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.01) — The venture as analysed · evidence medium-high · ready
+      - [DAF-11.04.01.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.01.01) — The venture has a reference model but no production system, customer or measured productivity, and one person holds every role, on its own documents
+      - [DAF-11.04.01.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.01.02) — The 20 basis-point price is an owner assumption above some observed comparators
+    - [DAF-11.04.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.02) — What the models concluded · evidence low · ready-with-caveats
+      - [DAF-11.04.02.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.01) — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn, $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+      - [DAF-11.04.02.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.02) — Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
+      - [DAF-11.04.02.03](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.03) — The cost models in the corpus disagree on core parameters and are not reconciled line by line
+    - [DAF-11.04.03](../../report/outline/parts/DAF-AP.md#DAF-11.04.03) — What the self-review found · evidence medium-high · ready
+      - [DAF-11.04.03.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.03.01) — Internal reviews found most claimed saving came from assumptions, that simulations restate their parameters and that no measured claim of faster, safer or cheaper operation is supported
+      - [DAF-11.04.03.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.03.02) — The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
+    - [DAF-11.04.04](../../report/outline/parts/DAF-AP.md#DAF-11.04.04) — What the case does and does not show · evidence low-medium · ready-with-caveats
+      - [DAF-11.04.04.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.04.01) — In these models the result turns on fixed obligations, customer size and mean balance more than on automation; the case shows what the models assume and does not show what any entrant would achieve
 - **[DAF-AP.08](../../report/outline/parts/DAF-AP.md#DAF-AP.08) — Research process record** (1,000 words)
     - [DAF-AP.08.01](../../report/outline/parts/DAF-AP.md#DAF-AP.08.01) — Framework application · evidence high · ready
       - [DAF-AP.08.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.08.01.01) — The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states

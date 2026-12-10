@@ -111,7 +111,9 @@ let private gap e : Gap =
       ExistingEvidence = str e "existing_evidence"
       Question = str e "question"
       Investigation = str e "investigation"
-      Disclosure = str e "disclosure" }
+      Disclosure = str e "disclosure"
+      CompensatingEvidence = str e "compensating_evidence"
+      WouldChange = str e "would_change" }
 
 let private contradiction e : Contradiction =
     { Id = str e "id"
@@ -121,7 +123,50 @@ let private contradiction e : Contradiction =
       Status = str e "status"
       Governing = str e "governing"
       OutlineIds = strs e "outline_ids"
-      GapIds = strs e "gap_ids" }
+      GapIds = strs e "gap_ids"
+      Reread = prop e "reread" |> Option.filter (fun r -> r.ValueKind = JsonValueKind.Object) |> Option.map (fun r -> { Date = str r "date"; Sources = strs r "sources"; Result = str r "result" }) }
+
+let private governing e : GoverningEntry =
+    { OutlineId = str e "outline_id"
+      Governing = (str e "governing").Trim()
+      Note = str e "governing_note"
+      Basis = str e "evidence_basis"
+      WouldChange = str e "would_change" }
+
+let private placement e : Placement =
+    { Id = str e "id"
+      PlacedIn = str e "placed_in"
+      After = str e "after"
+      PointerWords = int' e "pointer_words"
+      Reason = str e "reason"
+      ReviewFindings = strs e "review_findings" }
+
+let private risk e : PublicationRisk =
+    { Id = str e "id"
+      OutlineIds = strs e "outline_ids"
+      Chapter = str e "chapter"
+      Subject = str e "subject"
+      Category = str e "category"
+      Claim = str e "claim"
+      Supporting = strs e "supporting"
+      Contrary = strs e "contrary"
+      Harm = str e "harm"
+      Strength = str e "strength"
+      Mitigation = str e "mitigation"
+      Residual = str e "residual"
+      Disposition = str e "disposition" }
+
+let private calculation e : Calculation =
+    { Id = str e "id"
+      Quantity = str e "quantity"
+      OutlineIds = strs e "outline_ids"
+      Refs = strs e "refs"
+      Inputs = strs e "inputs"
+      Method = str e "method"
+      Reported = str e "reported"
+      Reproduced = str e "reproduced"
+      Status = str e "status"
+      Note = str e "note" }
 
 let private synthesis e : Synthesis =
     { Id = str e "id"
@@ -141,6 +186,18 @@ let private jsonl (path: string) =
 
 let private jsonArray (path: string) =
     if File.Exists path then (parse (File.ReadAllText path)).EnumerateArray() |> List.ofSeq else []
+
+/// Optional inputs written by hand: a missing file is empty, an unparsable one is reported, never fatal.
+let private optionalArray (root: string) (path: string) : JsonElement list * string list =
+    if not (File.Exists path) then
+        [], []
+    else
+        try
+            (parse (File.ReadAllText path)).EnumerateArray() |> List.ofSeq, []
+        with ex ->
+            [], [ sprintf "%s: %s" (Path.GetRelativePath(root, path).Replace('\\', '/')) ex.Message ]
+
+let private draftPattern = System.Text.RegularExpressions.Regex(@"^report/draft/part-[^/]+/DAF-[^/]+\.md$")
 
 let private git (root: string) (args: string) =
     let info = ProcessStartInfo("git", args, WorkingDirectory = root, RedirectStandardOutput = true, UseShellExecute = false)
@@ -177,6 +234,11 @@ let model (root: string) : Model =
 
     let canon = Path.Combine(root, "report", "canonical")
     let b = parse (File.ReadAllText(Path.Combine(canon, "baseline.json")))
+    let optional name = optionalArray root (Path.Combine(canon, name))
+    let governingFiles = files (Path.Combine(canon, "governing")) "*.json" |> List.map (fun f -> Path.GetFileNameWithoutExtension f, optionalArray root f)
+    let placements, placementErrors = optional "placements.json"
+    let risks, riskErrors = optional "publication-risks.json"
+    let calculations, calculationErrors = optional "calculations.json"
 
     { Baseline = { Repository = str b "repository"; Commit = str b "commit"; Date = str b "date" }
       Research =
@@ -201,6 +263,19 @@ let model (root: string) : Model =
       Overrides =
         jsonArray (Path.Combine(canon, "dispositions.json"))
         |> List.map (fun e -> { ResearchId = str e "research_id"; Disposition = str e "disposition"; Reason = str e "reason" })
+      Governing = governingFiles |> List.collect (fun (_, (xs, _)) -> xs |> List.map governing)
+      GoverningParts = governingFiles |> List.filter (fun (_, (_, errors)) -> errors.IsEmpty) |> List.map fst |> Set.ofList
+      Placements = placements |> List.map placement
+      Risks = risks |> List.map risk
+      Calculations = calculations |> List.map calculation
+      Drafts =
+        tracked
+        |> Map.toList
+        |> List.map fst
+        |> List.filter draftPattern.IsMatch
+        |> List.map (fun rel -> rel, File.ReadAllText(Path.Combine(root, rel)))
+        |> Map.ofList
+      LoadErrors = (governingFiles |> List.collect (fun (_, (_, errors)) -> errors)) @ placementErrors @ riskErrors @ calculationErrors
       Files = tracked
       Headings =
         tracked

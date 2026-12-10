@@ -189,7 +189,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** open
 - **Governing reading:** No model governs across packages. Report the range across named models (see CON-027): $0.33bn in the rebuilt zero-based model, $1.4bn to $1.9bn lean and $2.5bn to $2.9bn full scope at $250,000 balances, $1.6bn to $9.8bn at $100,000.
 - **Evidence:** [R-COM-046-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/00-source-baseline.md#L25-L33), [R-COM-023-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L7-L9), [R-CDP-021-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58), [R-ZBE-024](../../research/zero-based-operational-economics/23-adversarial-review.md), [R-ZBE-036](../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md), [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46)
-- **Outline items:** [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02), [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02)
+- **Outline items:** [DAF-07.05.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02), [DAF-11.04.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.02)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
 
 <a id="CON-015"></a>
@@ -215,7 +215,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** resolved
 - **Governing reading:** The comparison report governs; the summary line rests on a stale comparator.
 - **Evidence:** [R-ZBE-001-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L60-L62), [R-ZBE-021-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/20-competitive-comparison.md#L38), [R-AIN-094-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/07-adversarial-reviews/adversarial-review.md#L112-L117)
-- **Outline items:** [DAF-07.05.03](../../report/outline/parts/DAF-07.md#DAF-07.05.03), [DAF-11.04.02](../../report/outline/parts/DAF-11.md#DAF-11.04.02)
+- **Outline items:** [DAF-07.05.03](../../report/outline/parts/DAF-AP.md#DAF-07.05.03), [DAF-11.04.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.02)
 
 <a id="CON-017"></a>
 
@@ -288,7 +288,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** resolved
 - **Governing reading:** Both sides are commissioning-party material. R-CAC-033-F03 governs: the practice is not observed. No rule requires periodic re-review; how sponsors re-check is unmeasured (GAP-002).
 - **Evidence:** [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46), [R-CDP-006-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L56-L63), [R-CDP-026](../../research/competitive-displacement/25-owner-approval-record.md), [R-COM-050-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L94-L125), [R-CAC-033-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md#L23)
-- **Outline items:** [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01), [DAF-10.08.01](../../report/outline/parts/DAF-10.md#DAF-10.08.01), [DAF-04.04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.04.02.01)
+- **Outline items:** [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01), [DAF-10.08.01](../../report/outline/parts/DAF-08.md#DAF-10.08.01), [DAF-04.04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.04.02.01)
 - **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002), [GAP-027](../planning/research-gaps.md#GAP-027)
 
 <a id="CON-023"></a>
@@ -354,7 +354,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** open
 - **Governing reading:** Unreconciled. Until a line-by-line reconciliation exists, every break-even statement gives the range and names the models.
 - **Evidence:** [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-COM-012-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30), [R-COM-019-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60)
-- **Outline items:** [DAF-07.05.02.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01), [DAF-AP.07.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02.01)
+- **Outline items:** [DAF-07.05.02.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.01), [DAF-AP.07.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02.01)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
 
 <a id="CON-028"></a>
@@ -484,7 +484,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** disclosed
 - **Governing reading:** No single mean governs; every use states its account basis. The models' $250,000 is an assumption about a target customer, not an industry mean.
 - **Evidence:** [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-CDP-011-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L83-L92)
-- **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-07.05.02](../../report/outline/parts/DAF-07.md#DAF-07.05.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-11.md#DAF-11.04.02.01)
+- **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-07.05.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.01)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
 
 <a id="CON-038"></a>
@@ -509,7 +509,7 @@ Curated: 47 (12 resolved, 23 disclosed, 12 open). Document-level records: 937.
 - **Status:** disclosed
 - **Governing reading:** The share depends on the order in which changes are attributed; neither is measured. State both with the order used.
 - **Evidence:** [R-CDP-011-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/10-zero-touch-administration-economics.md#L46-L56), [R-COM-050-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L49-L54)
-- **Outline items:** [DAF-06.06.01](../../report/outline/parts/DAF-06.md#DAF-06.06.01), [DAF-AP.07.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02)
+- **Outline items:** [DAF-06.06.01](../../report/outline/parts/DAF-AP.md#DAF-06.06.01), [DAF-AP.07.02](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02)
 - **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002)
 
 <a id="CON-040"></a>

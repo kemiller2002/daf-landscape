@@ -62,6 +62,8 @@
 
 **Evidence strength:** low-medium (6 high, 2 medium-high, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** [GAP-034](../../planning/research-gaps.md#GAP-034) (significant) Primary legal texts unread: proposed-regulation text, comment letters and one state order and complaint
 
 <a id="DAF-12.01.01.01"></a>
@@ -75,6 +77,8 @@
 - What evidence supports, qualifies or contradicts the claim: Finalisation, withdrawal or continued delay of the 2023 proposed regulations each imply different operating changes; the signal is the tax authority's guidance plan and any final rule
 
 **Claim class:** hypothesis. **Evidence strength:** low-medium (6 high, 2 medium-high, 1 low).
+
+**Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -116,6 +120,8 @@
 
 **Evidence strength:** low-medium (2 high, 7 medium-high, 8 medium, 4 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 22 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** none registered.
 
 <a id="DAF-12.01.02.01"></a>
@@ -129,6 +135,8 @@
 - What evidence supports, qualifies or contradicts the claim: Continued concentration of assets through the adviser channel is the base case; the signal is the adviser-managed share in the largest sponsors' annual returns
 
 **Claim class:** hypothesis. **Evidence strength:** low-medium (1 high, 1 medium-high, 2 medium).
+
+**Evidence base:** 4 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -160,6 +168,8 @@
 - What evidence supports, qualifies or contradicts the claim: A change of ownership or a failure at a large vendor is the main discontinuity; signals are a refinancing, a sale or a missed assurance report
 
 **Claim class:** hypothesis. **Evidence strength:** low-medium (1 high, 6 medium-high, 6 medium, 4 low-medium, 1 low).
+
+**Evidence base:** 18 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -194,7 +204,7 @@
 
 - R-MIS-195-F04 (qualifies): A Blackbaud change of control would be a vendor-side risk (pricing, product rationalisation, data access) for YourCause and Financial Edge users, not a risk to charitable assets, because Blackbaud Giving Fund is a separate 501(c)(3).
 
-**Research limitations:** Vendor financial condition is partly unknown (GAP-023). Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Vendor financial condition is partly unknown (GAP-023). Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-12.01.03"></a>
 
@@ -213,6 +223,8 @@
 
 **Evidence strength:** low (2 high, 2 medium-high, 5 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 12 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** [GAP-007](../../planning/research-gaps.md#GAP-007) (significant) FY2025 and FY2026 filings incomplete
 
 <a id="DAF-12.01.03.01"></a>
@@ -226,6 +238,8 @@
 - What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access exists at a few sponsors and an open grant-record standard exists only as a draft; the signal would be a sponsor or vendor adopting either
 
 **Claim class:** hypothesis. **Evidence strength:** low (1 high, 2 medium-high, 2 medium, 1 low-medium).
+
+**Evidence base:** 6 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -263,6 +277,8 @@
 - What evidence supports, qualifies or contradicts the claim: Contributions may fall in 2026 if giving was brought forward into 2025; the signal is FY2026 contribution lines, and no monthly data yet shows it
 
 **Claim class:** hypothesis. **Evidence strength:** low (1 high, 3 medium, 2 low-medium).
+
+**Evidence base:** 6 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -328,6 +344,8 @@
 
 **Evidence strength:** medium (4 high, 3 medium-high). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 7 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Contradictory and qualifying evidence:**  Registered: [CON-043](../../evidence/contradictory-evidence.md#CON-043) (resolved).
 
 **Additional research required:** [GAP-004](../../planning/research-gaps.md#GAP-004) (critical) All validation was performed by AI agents of one model family; no independent human or expert review
@@ -343,6 +361,8 @@
 - What evidence supports, qualifies or contradicts the claim: On the published FY2024 panel the three largest sponsors hold about 45% of DAF assets and the top fifty 83% to 86%; about four in five sponsors hold under $50m
 
 **Claim class:** observation. **Evidence strength:** medium-high (1 high).
+
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -368,6 +388,8 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high).
 
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ 0. Headline answers, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L35) (R-MIS-098-F01, supports, high)
@@ -389,6 +411,8 @@
 - What evidence supports, qualifies or contradicts the claim: All six platform cutovers found with public donor notices froze grant processing, for between 4 days and about 9 weeks
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -414,6 +438,8 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high).
 
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-236 [queue-state-filings-transfer-terms.md](../../../research/mission-2026-11-14/queue-state-filings-transfer-terms.md): [§ 3. P-QA3-02: published outbound, closing and history terms, L79–96](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-state-filings-transfer-terms.md#L79-L96) (R-MIS-236-F01, supports, high)
@@ -437,6 +463,8 @@
 - What evidence supports, qualifies or contradicts the claim: None of thirteen vendors read publishes an assurance report with its period and scope; five state a report type only
 
 **Claim class:** observation. **Evidence strength:** medium (1 medium-high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -467,6 +495,8 @@
 
 **Evidence strength:** low-medium (1 high, 4 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 6 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Contradictory and qualifying evidence:**  Registered: [CON-046](../../evidence/contradictory-evidence.md#CON-046) (disclosed).
 
 **Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates
@@ -482,6 +512,8 @@
 - What evidence supports, qualifies or contradicts the claim: Published headline figures exceed their netted equivalents: FY2024 grants are about $58bn after removing sponsor-to-sponsor transfers against about $66bn gross, and corrected accounts are 3.3m, or under 1m without micro-account processors
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 high, 1 medium-high).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -509,6 +541,8 @@
 
 **Claim class:** inference. **Evidence strength:** low-medium (1 medium-high).
 
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-278 [validation-wave34a-report.md](../../../research/mission-2026-11-14/validation-wave34a-report.md): [§ 2. Donor-information defaults, L139–148](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave34a-report.md#L139-L148) (R-MIS-278-F07, supports, medium-high)
@@ -527,11 +561,13 @@
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 medium).
 
+**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-245 [strategic-synthesis.md](../../../research/mission-2026-11-14/strategic-synthesis.md): [§ 0. Current A–G and top ten (governing, 2026-11-19), L28–55](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55) (R-MIS-245-F04, supports, medium)
 
-**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.05.02, DAF-02.03.03 and DAF-10.06. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-03.05.02, DAF-02.03.03 and DAF-10.06. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-12.02.02.04"></a>
 
@@ -544,6 +580,8 @@
 - What evidence supports, qualifies or contradicts the claim: About 7% to 8% of recipient lines and 11% to 12% of dollars at top-fifty sponsors go to recipient types that plausibly need non-routine review; this is a screen of recipients, not a measured exception rate
 
 **Claim class:** estimate. **Evidence strength:** medium (2 medium-high).
+
+**Evidence base:** 2 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -573,6 +611,8 @@
 
 **Evidence strength:** low (1 medium-high, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** none registered.
 
 <a id="DAF-12.02.03.01"></a>
@@ -586,6 +626,8 @@
 - What evidence supports, qualifies or contradicts the claim: Open: whether review effort is out of proportion to risk, whether cost follows accounts while price follows assets, why incumbents are stable, whether there is demand for new services, and what AI saves; each rests on models or on no evidence
 
 **Claim class:** hypothesis. **Evidence strength:** low (1 medium-high, 1 low-medium).
+
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -603,7 +645,7 @@
 
 **Research limitations:** Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Summarises DAF-10.05, DAF-10.07, DAF-11.03.02 and DAF-06.06. Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement.
 
-**Depends on:** [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-11.03.02](../../../report/outline/parts/DAF-11.md#DAF-11.03.02), [DAF-06.06](../../../report/outline/parts/DAF-06.md#DAF-06.06)
+**Depends on:** [DAF-10.05](../../../report/outline/parts/DAF-10.md#DAF-10.05), [DAF-10.07](../../../report/outline/parts/DAF-10.md#DAF-10.07), [DAF-11.03.02](../../../report/outline/parts/DAF-11.md#DAF-11.03.02), [DAF-06.06](../../../report/outline/parts/DAF-AP.md#DAF-06.06)
 
 <a id="DAF-12.03"></a>
 
@@ -639,6 +681,8 @@
 
 **Evidence strength:** medium (2 high, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** none registered.
 
 <a id="DAF-12.03.01.01"></a>
@@ -652,6 +696,8 @@
 - What evidence supports, qualifies or contradicts the claim: The conclusions should be revisited if netted grant growth departs from gross growth for two consecutive filing years, a top-ten sponsor publishes an outbound transfer procedure, an executed administrator contract or measured exception data is obtained, or final regulations change what counts as a distribution
 
 **Claim class:** recommendation. **Evidence strength:** medium (2 high, 1 low-medium).
+
+**Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -700,6 +746,8 @@
 
 **Evidence strength:** medium (1 high, 1 medium-high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** none registered.
 
 <a id="DAF-12.04.01.01"></a>
@@ -713,6 +761,8 @@
 - What evidence supports, qualifies or contradicts the claim: The research that would most change this report is primary interviews, measured operating data from sponsors, review by people independent of the research programme, and counsel's opinion on the open legal points
 
 **Claim class:** recommendation. **Evidence strength:** medium (1 high, 1 medium-high, 1 medium).
+
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 

@@ -71,6 +71,8 @@
 
 **Evidence strength:** low (3 high, 2 medium-high, 9 medium, 1 low-medium). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 15 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-ROOT-038 [donor-tax-personas-2026.md](../../../research/donor-tax-personas-2026.md): [§ Personas, ranked by *potential tax fit*, not by wealth, L27–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/donor-tax-personas-2026.md#L27-L42) (R-ROOT-038-F03, context, medium)
@@ -95,6 +97,14 @@
 
 **Claim class:** observation. **Evidence strength:** low (2 medium).
 
+**Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 1.4 Age, generation and women, L77–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L77-L88) (R-MIS-102-F01, industry-reported-claim, medium) — No DAF sponsor publishes donor age or gender; the only holder figure is a 2026 bank survey of 1,431 respondents with at least $3m investable.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A sponsor publishing donor age, gender or wealth distributions for its account holders.
+
 **Supporting research:**
 
 - R-MIS-102 [direction-donor-behaviour-crises.md](../../../research/mission-2026-11-14/direction-donor-behaviour-crises.md): [§ 1.4 Age, generation and women, L77–88](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L77-L88) (R-MIS-102-F01, supports, medium)
@@ -116,6 +126,14 @@
 - What evidence supports, qualifies or contradicts the claim: Survey evidence is from convenience samples, some sponsor-funded
 
 **Claim class:** industry-claim. **Evidence strength:** low (3 high, 2 medium-high, 6 medium, 1 low-medium).
+
+**Evidence base:** 12 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 3. P-ANL-04: does a probability sample measure DAF ownershi…, L106–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L106-L119) (R-MIS-210-F06, direct-observation, medium) — No probability-sample survey measuring DAF ownership was found; the 2022 Survey of Consumer Finances has no DAF item, so penetration figures come from convenience samples.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A probability-sample household survey with a DAF item (SCF, PSID or HRS).
 
 **Supporting research:**
 
@@ -160,6 +178,8 @@
 
 **Evidence strength:** medium (1 high, 6 medium-high, 12 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
+**Evidence base:** 19 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-102 [direction-donor-behaviour-crises.md](../../../research/mission-2026-11-14/direction-donor-behaviour-crises.md): [§ 2.1 Fidelity Charitable [P], L96–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L96-L117) (R-MIS-102-F03, supports, medium); [§ 0. Answers in brief, L30–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-behaviour-crises.md#L30-L34) (R-MIS-102-F07, context, medium)
@@ -184,6 +204,14 @@
 - What evidence supports, qualifies or contradicts the claim: The industry dataset's voluntary sample (111 programmes, about 50,000 accounts, 2020–2022) reports a median three-year account payout of about 9%, or 15% excluding inactive accounts, far below the aggregate rate
 
 **Claim class:** industry-claim. **Evidence strength:** medium (1 high, 6 medium-high, 6 medium).
+
+**Evidence base:** 13 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 6. Limits, L207–211](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md#L207-L211) (R-MIS-022-F10, industry-reported-claim, medium) — Median three-year account payout 9% (15% excluding inactive; mean 18%), voluntary sample of 111 programmes and just over 50,000 accounts, 2020-22, denominator unstated, against 685,120 non-processor accounts.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** Account-level payout data from a national sponsor or a stated denominator from the dataset's authors.
 
 **Supporting research:**
 
@@ -234,6 +262,14 @@
 
 **Claim class:** estimate. **Evidence strength:** medium (3 medium).
 
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 5.1 FY2023, excluding processors, matched sample (n = 1,417…, L164–190](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md#L164-L190) (R-MIS-022-F04, inference, medium) — Of the 14.9-point FY2023 gap between 23.9% aggregate and 9% median account payout, a 6.6-point residual (44%) is not attributable to processors, denominator or sponsor weighting.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Within-sponsor account payout distributions from one or more large sponsors.
+
 **Supporting research:**
 
 - R-MIS-022 [b39n8-01-payout-definition-bridge.md](../../../research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md): [§ 5.1 FY2023, excluding processors, matched sample (n = 1,417…, L164–190](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md#L164-L190) (R-MIS-022-F04, supports, medium); [§ 5.1 FY2023, excluding processors, matched sample (n = 1,417…, L181–190](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n8-01-payout-definition-bridge.md#L181-L190) (R-MIS-022-F11, qualifies, medium)
@@ -264,6 +300,8 @@
 - Sponsors' tax pages and calculators contain errors and lag 2026 law
 
 **Evidence strength:** low-medium (7 high, 11 medium-high, 10 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
+
+**Evidence base:** 30 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
 
 **Supporting research:**
 
@@ -299,6 +337,14 @@
 - What evidence supports, qualifies or contradicts the claim: Feature availability varies and over half the comparison cells could not be assessed publicly
 
 **Claim class:** observation. **Evidence strength:** low-medium (5 high, 1 medium-high, 6 medium, 2 low-medium).
+
+**Evidence base:** 14 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 5. Limitations, L231–236](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-donor-feature-census.md#L231-L236) (R-MIS-103-F05, direct-observation, high) — 267 of 476 sponsor-feature cells (28 sponsors, 17 features) could not be assessed from readable public pages; six sponsor sites could not be read at all.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Logged-in product access or sponsor-supplied feature lists for the unread cells.
 
 **Supporting research:**
 
@@ -337,6 +383,14 @@
 
 **Claim class:** observation. **Evidence strength:** low-medium (5 medium-high, 2 medium).
 
+**Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 0. Answers in brief, L34–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L34) (R-MIS-044-F07, direct-observation, medium-high) — Three of the seven fully read top-10 sponsors carry a misstatement on 2026 tax pages (examples: a $655 against $2,450 arithmetic error; a deduction wrongly called inflation-adjusted).
+
+**Evidence basis:** web-observation
+
+**Would change if:** A re-read after sponsors update pages for 2026 law, or a correction published by a named sponsor.
+
 **Supporting research:**
 
 - R-MIS-044 [b41n16-b42n20-daf-tax-guidance.md](../../../research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md): [§ 0. Answers in brief, L33–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L33) (R-MIS-044-F06, supports, medium-high); [§ 0. Answers in brief, L34–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L34) (R-MIS-044-F07, supports, medium-high); [§ 5.2 Calculators compared with H1–H3 (3-year totals, cash, m…, L201–215](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L201-L215) (R-MIS-044-F11, supports, medium-high)
@@ -357,7 +411,7 @@
 
 - R-MIS-314-F04 (qualifies): Tax pages at sponsors ranked 11-25: of 58 audited statements 18 correct, 13 outdated, 1 arithmetic error, 10 ambiguous against 2026 law; one sponsor's tax calculator overstates savings by 7-69% in hand-checked cases; DonorsTrust's guide predates the 4 July 20…
 
-**Research limitations:** Two bases for the rank 11–25 tax-page audit (42 classified findings; 58 audited statements) carry the same result counts and are registered as a contradiction; state the base used. Errors were recorded, not reported to sponsors. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Two bases for the rank 11–25 tax-page audit (42 classified findings; 58 audited statements) carry the same result counts and are registered as a contradiction; state the base used. Errors were recorded, not reported to sponsors. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-09.02"></a>
 
@@ -401,6 +455,8 @@
 
 **Evidence strength:** medium-high (10 high, 5 medium-high, 11 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
+**Evidence base:** 29 trace rows; 15 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-ROOT-006 [batch-1a-relationship-retention-fee-waterfall-2026-11-12.md](../../../research/batch-1a-relationship-retention-fee-waterfall-2026-11-12.md): [§ Fee continuity: test the *net* effect, not headline DAF AUM, L31–53](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/batch-1a-relationship-retention-fee-waterfall-2026-11-12.md#L31-L53) (R-ROOT-006-F03, context, low)
@@ -428,6 +484,14 @@
 - What evidence supports, qualifies or contradicts the claim: Policies on adviser pay from charitable assets range from nothing to 200 basis points
 
 **Claim class:** fact. **Evidence strength:** medium-high (3 high, 3 medium-high, 6 medium, 2 low-medium).
+
+**Evidence base:** 14 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 1.2 Fees observed in RIA disclosures (2025–2026), L56–70](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-adviser-fees-pools-npact.md#L56-L70) (R-MIS-179-F02, direct-observation, medium) — Adviser fees on DAF assets in six 2025-26 Form ADV documents range from 0% to a 2.00% general-schedule ceiling; DAF-specific rates sit at or below 1%.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Executed adviser-fee agreements or a sponsor disclosing fees actually paid per account.
 
 **Supporting research:**
 
@@ -472,6 +536,14 @@
 
 **Claim class:** fact. **Evidence strength:** medium-high (4 high, 1 medium).
 
+**Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 0. Headline answers, L21–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0702-b4531-national-990-reads.md#L21-L22) (R-MIS-143-F04, established-fact, high) — Form 990 Part VII-B top-five contractor lines: $5.93m (FY2021) to $11.76m (FY2025) to one wealth firm at the largest sponsor; $1.67m-$2.92m a year at another. Purpose of payment not stated.
+
+**Evidence basis:** filed-document
+
+**Would change if:** The underlying service contracts, or a sponsor statement of what the contractor lines pay for.
+
 **Supporting research:**
 
 - R-CAD-023 [22-adversarial-review.md](../../../research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md): [§ Claims verified (10 checked), L410–423](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/22-adversarial-review.md#L410-L423) (R-CAD-023-F03, supports, high)
@@ -507,6 +579,14 @@
 - What evidence supports, qualifies or contradicts the claim: Advisers are becoming the investment layer of the largest sponsor while running competing programmes
 
 **Claim class:** inference. **Evidence strength:** medium-high (2 high, 1 medium-high, 4 medium).
+
+**Evidence base:** 7 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 0. Headline answers, L17–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g0702-b4531-national-990-reads.md#L17) (R-MIS-143-F01, established-fact, high) — Inference from: adviser-managed programme held $37.14bn of $79.23bn investments at the largest sponsor (46.9%, June 2025), up from 40.4% in 2022, per audited statements.
+
+**Evidence basis:** filed-document
+
+**Would change if:** A fall in the adviser-managed share in later audits, or evidence the same advisers do not run rival programmes.
 
 **Supporting research:**
 
@@ -547,6 +627,8 @@
 
 **Evidence strength:** medium (7 high, 16 medium-high, 9 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 32 trace rows; 13 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Contradictory and qualifying evidence:** A reported asset figure for one firm's programme is unverifiable.
 
 **Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable
@@ -562,6 +644,14 @@
 - What evidence supports, qualifies or contradicts the claim: Wealth firms offer DAFs through captive sponsors or white-label programmes
 
 **Claim class:** observation. **Evidence strength:** medium (5 high, 12 medium-high, 5 medium).
+
+**Evidence base:** 22 trace rows; 11 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 3. Entry economics and barriers for a new bank or entrant, L84–108](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md#L84-L108) (R-COM-043-F05, direct-observation, medium-high) — Three routes for a wealth firm: refer to an open-architecture national sponsor, white-label on a sponsor of record, or form an affiliated charity (scale players only); from public programme documents.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Executed sponsor-of-record agreements showing who controls the programme in practice.
 
 **Supporting research:**
 
@@ -608,6 +698,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 4 medium-high, 3 medium).
 
+**Evidence base:** 8 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 0. Bottom line, L17–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L17-L23) (R-MIS-152-F01, direct-observation, medium-high) — No 2021+ filing or page read (five 10-Ks, three 10-Qs, ADV brochures, Form CRS, sponsor audits FY2021-24, CY2024 Form 990) names the sponsor, administrator or vendor of the firm's private DAF.
+
+**Evidence basis:** filed-document
+
+**Would change if:** A filing, programme circular or firm statement naming the legal sponsor.
+
 **Supporting research:**
 
 - R-MIS-152 [gap19-edward-jones-wealth-channels.md](../../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md): [§ 0. Bottom line, L17–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L17-L23) (R-MIS-152-F01, supports, medium-high); [§ 2.3 Edward Jones pages, L131–135](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L131-L135) (R-MIS-152-F07, supports, medium-high)
@@ -640,6 +738,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium).
 
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4. Bank and wirehouse channel check (P-GAP19-08, part 2), L204–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L204-L249) (R-MIS-152-F10, established-fact, high) — Form 990 top-five contractor lines show banks and wealth firms paid $185,314 to $967,803 a year as investment managers or custodians at five community foundations; fees cover the whole foundation.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Returns or contracts that split manager and custodian fees between DAF and non-DAF funds.
+
 **Supporting research:**
 
 - R-MIS-152 [gap19-edward-jones-wealth-channels.md](../../../research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md): [§ 4. Bank and wirehouse channel check (P-GAP19-08, part 2), L204–249](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L204-L249) (R-MIS-152-F10, supports, high); [§ 4.3 PNC, L233–237](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-edward-jones-wealth-channels.md#L233-L237) (R-MIS-152-F11, supports, medium)
@@ -660,6 +766,14 @@
 - What evidence supports, qualifies or contradicts the claim: Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread
 
 **Claim class:** observation. **Evidence strength:** low (no finding-level rows).
+
+**Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** none — Gap-only item with no traced finding: the comparison is compiled from findings mapped to DAF-07.01, DAF-09.02.01, DAF-05.03.01 and DAF-08.04.02.
+
+**Evidence basis:** editorial
+
+**Would change if:** Reading the unread half of the top-twenty sponsors' programme terms.
 
 **Research limitations:** A comparison table for an institution choosing a sponsor of record can be compiled from findings already mapped to DAF-07.01, DAF-09.02.01, DAF-05.03.01 and DAF-08.04.02; no term is inferred where it was not read.
 
@@ -683,6 +797,8 @@
 
 **Evidence strength:** low (3 medium-high, 11 medium, 1 low-medium, 2 low). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 17 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** [GAP-011](../../planning/research-gaps.md#GAP-011) (significant) Donor behaviour and demographics lack probability-sample evidence
 
 <a id="DAF-09.02.03.01"></a>
@@ -696,6 +812,14 @@
 - What evidence supports, qualifies or contradicts the claim: Evidence that DAFs improve retention is stated preference only
 
 **Claim class:** industry-claim. **Evidence strength:** low (7 medium, 2 low).
+
+**Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 2. How DAFs affect retention and AUM economics (evidence, n…, L65–76](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/prospect-profiles/wealth-and-entrants-notes.md#L65-L76) (R-COM-043-F04, direct-observation, medium) — Retention evidence is one sponsor-funded stated-preference survey (75% of high-net-worth clients more likely to choose a philanthropy-knowledgeable adviser); no longitudinal or causal study found.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** A matched longitudinal cohort comparing client retention with and without a DAF.
 
 **Supporting research:**
 
@@ -735,6 +859,14 @@
 
 **Claim class:** industry-claim. **Evidence strength:** low (1 medium-high, 4 medium).
 
+**Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4.1 Adviser adoption and behaviour, L85–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/analyst-and-education-landscape.md#L85-L89) (R-MIS-007-F02, industry-reported-claim, medium) — 2026 adviser study: convenience sample of 669 advisers, unweighted, funded by a national sponsor; 35% recommend DAFs most of the time or always.
+
+**Evidence basis:** secondary-report
+
+**Would change if:** A probability sample of advisers, or weighting to a known adviser population.
+
 **Supporting research:**
 
 - R-MIS-007 [analyst-and-education-landscape.md](../../../research/mission-2026-11-14/analyst-and-education-landscape.md): [§ 4.1 Adviser adoption and behaviour, L85–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/analyst-and-education-landscape.md#L85-L89) (R-MIS-007-F02, supports, medium); [§ Validation corrections (wave 22, 2026-11-15) — governing, L308–313](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/analyst-and-education-landscape.md#L308-L313) (R-MIS-007-F08, supports, medium)
@@ -761,6 +893,14 @@
 - What evidence supports, qualifies or contradicts the claim: Adviser curricula omit payout, fees and portability
 
 **Claim class:** observation. **Evidence strength:** low (2 medium-high, 1 low-medium).
+
+**Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4. P-ANL-06: curricula audit against repo findings, L123–137](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch37-controls-education.md#L123-L137) (R-MIS-210-F07, direct-observation, medium-high) — Across 11 public adviser-education outlines, payout distribution, fees, portability and inactivity rules are absent as teaching items; paid course content was not inspected.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Inspection of the paid course materials behind the public outlines.
 
 **Supporting research:**
 
@@ -812,6 +952,8 @@
 
 **Evidence strength:** medium (3 high, 3 medium-high, 13 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
+**Evidence base:** 24 trace rows; 13 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Contradictory and qualifying evidence:** Whether community foundations are attractive customers is disputed within the research. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed).
 
 **Additional research required:** [GAP-019](../../planning/research-gaps.md#GAP-019) (significant) Tail-cost estimates conflict and rest on few fee schedules
@@ -827,6 +969,14 @@
 - What evidence supports, qualifies or contradicts the claim: Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 
 **Claim class:** estimate. **Evidence strength:** low-medium (3 medium, 5 low-medium).
+
+**Evidence base:** 8 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only); the 81 bps realised fee (94% imputed) is from R-MIS-057-F03. The 61 bps lower bound is not in this finding.
+
+**Evidence basis:** model-estimate
+
+**Would change if:** A time study or audited functional-cost allocation at one or more tail community foundations.
 
 **Supporting research:**
 
@@ -865,6 +1015,14 @@
 - What evidence supports, qualifies or contradicts the claim: DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 3 medium-high, 10 medium).
+
+**Evidence base:** 16 trace rows; 11 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 2. Community foundations as DAF sponsors, L55–69](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/breadth-community-faith-infrastructure-emerging.md#L55-L69) (R-MIS-085-F05, direct-observation, high) — DAF value is about 78% of total assets at one large community foundation ($9.58bn of $12.30bn, CY2024) and about 15% at another ($493m of $3.29bn).
+
+**Evidence basis:** filed-document
+
+**Would change if:** Community-foundation returns or audits reporting cost and grants separately for DAFs.
 
 **Supporting research:**
 
@@ -910,6 +1068,8 @@
 
 **Evidence strength:** medium (2 high, 5 medium-high). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** independent-industry.
 
+**Evidence base:** 7 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** none registered.
 
 <a id="DAF-09.03.02.01"></a>
@@ -923,6 +1083,14 @@
 - What evidence supports, qualifies or contradicts the claim: Counts of community-foundation exits differ by frame: two dozen exit returns across all filers in the period, five within the 803-foundation panel
 
 **Claim class:** observation. **Evidence strength:** medium (2 high, 5 medium-high).
+
+**Evidence base:** 7 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 1. Bottom line, L24–25](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap1915-b4011-filing-frames.md#L24-L25) (R-MIS-160-F04, direct-observation, medium-high) — 24 geographic community foundations filed an exit return in 2021-2026, 19 outside the industry panel; within the 803-filer panel only 5 flagged a disposition or final return (R-MIS-098-F05).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A complete community-foundation register, so the name/NTEE screen and 2026 returns can be closed.
 
 **Supporting research:**
 
@@ -982,6 +1150,8 @@
 
 **Evidence strength:** medium (5 high, 6 medium-high, 6 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 17 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-078 [b50-03-institutional-daf-programs.md](../../../research/mission-2026-11-14/b50-03-institutional-daf-programs.md): [§ 2.1 Segment table [C], L85–93](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L85-L93) (R-MIS-078-F06, context, medium-high)
@@ -1005,6 +1175,14 @@
 - What evidence supports, qualifies or contradicts the claim: Faith-based sponsors are spread across several platforms; one owns a platform that serves others
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 5 medium-high, 6 medium).
+
+**Evidence base:** 14 trace rows; 5 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 3.2 Platform families by FY2024 DAF assets, L117–130](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L117-L130) (R-MIS-198-F06, estimate, medium) — The $20.18bn faith-affiliated segment (186 sponsors, FY2024) shares no common platform: largest shares 27.1%, about 14.8% and 9.7%; 14-18% unresolved. Platform ownership is from Schedule R (R-MIS-166-F03).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** Sponsor confirmation of platform for the unresolved 14-18%, or ledger-level rather than portal-level evidence.
 
 **Supporting research:**
 
@@ -1040,7 +1218,7 @@
 - R-MIS-256-F11 (contradicts): Faith segment: 186 sponsors hold $20.18bn of DAF assets (FY2024) with no common platform; NCF's $5.46bn and The Signatry's $0.40bn are DAFRC-imputed values; five pass-through sponsors made about $4.378bn of FY2024 DAF grants, of which PayPal Giving Fund's (69…
 - R-MIS-258-F10 (qualifies): JCF New York reports IT expense of $478,777 / $479,026 (FY6/2024, FY6/2025) with no technology vendor in Part VII-B; of eight faith-sponsor platforms claimed resolved, wave 20 re-confirmed three (HJCF, CCF Memphis, Knights of Columbus) and four sites returned…
 
-**Research limitations:** The platform-ownership finding is stated once at DAF-03.06.01.01. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** The platform-ownership finding is stated once at DAF-03.06.01.01. Named-party statement: disposition recorded in the publication risk register.
 
 **Depends on:** [DAF-03.06.01.01](../../../report/outline/parts/DAF-03.md#DAF-03.06.01.01)
 
@@ -1055,6 +1233,14 @@
 - What evidence supports, qualifies or contradicts the claim: Some executives are reported by two related filers
 
 **Claim class:** observation. **Evidence strength:** medium (1 high).
+
+**Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 3. Top 50: latest TY2024 return (top officer), L150–220](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-sponsor-executive-compensation.md#L150-L220) (R-MIS-125-F13, direct-observation, high) — The same person and pay are filed on two Form 990 returns at two pairs of related sponsors (TY2024), so summing officer pay across sponsors double-counts.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Schedule J or related-organisation disclosures showing the pay is split, not duplicated.
 
 **Supporting research:**
 
@@ -1100,6 +1286,8 @@
 
 **Evidence strength:** medium (17 high, 9 medium-high, 10 medium, 4 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 42 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-046 [b41n18-01-corporate-daf-segment.md](../../../research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md): [§ 0. Answers in brief, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L22) (R-MIS-046-F01, supports, medium-high); [§ 4. Bounded estimate, L150–158](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L150-L158) (R-MIS-046-F02, supports, medium); [§ 4. Bounded estimate, L164–178](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L164-L178) (R-MIS-046-F03, context, low); [§ 4. Bounded estimate, L160–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L160-L162) (R-MIS-046-F04, qualifies, medium) …+3 more
@@ -1137,6 +1325,14 @@
 - What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities controlled by platform owners
 
 **Claim class:** fact. **Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 1 low-medium).
+
+**Evidence base:** 15 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4.2 The processors' own descriptions [F], L185–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md#L185-L203) (R-MIS-040-F10, direct-observation, high) — A workplace-giving processor's service terms name a foundation as its US giving vehicle; the foundation describes a micro-donation model whose donors give without ongoing advisory privileges.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Governance documents showing the pass-through charities' boards are independent of the platform owners.
 
 **Supporting research:**
 
@@ -1178,6 +1374,14 @@
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 1 medium, 1 low-medium, 1 low).
 
+**Evidence base:** 6 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 2.1 Shares [C], L74–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L74-L89) (R-MIS-072-F01, direct-observation, medium) — Of 68 Fortune 100 matching-gift employers, 10 (14.7%) state DAF grants can be matched, 6 (8.8%) exclude them, 12 are silent and 40 (58.8%) publish no guideline text.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Guideline text from the 40 employers that publish none, or processor data on matched DAF grants.
+
 **Supporting research:**
 
 - R-MIS-072 [b49-02-matching-gifts-dafs.md](../../../research/mission-2026-11-14/b49-02-matching-gifts-dafs.md): [§ 2.1 Shares [C], L74–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L74-L89) (R-MIS-072-F01, supports, medium); [§ 2.2 Companies with a DAF clause, L91–117](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L91-L117) (R-MIS-072-F02, supports, high); [§ 2.3 Sponsor side (SP01–SP04), L119–128](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L119-L128) (R-MIS-072-F04, context, high); [§ 0. Answers in brief, L26–26](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L26) (R-MIS-072-F05, context, high)
@@ -1203,6 +1407,14 @@
 - What evidence supports, qualifies or contradicts the claim: Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 1 medium-high, 2 medium, 1 low-medium).
+
+**Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4. Bounded estimate, L150–158](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n18-01-corporate-daf-segment.md#L150-L158) (R-MIS-046-F02, estimate, medium) — Corporate DAFs are 3.9% (CY2024) and 3.4% (CY2025) of grants pooled across the two sponsors that publish a split; share-funded programmes are 15 of 49 (R-MIS-100-F05).
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** More sponsors publishing a corporate split, or any sponsor publishing corporate-advised assets.
 
 **Supporting research:**
 
@@ -1242,6 +1454,8 @@
 
 **Evidence strength:** medium (1 high, 3 medium-high, 4 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 10 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Synthesised insights (inference):** [SYN-009](../../reviews/cross-disciplinary-synthesis.md#SYN-009)
 
 **Additional research required:** none registered.
@@ -1257,6 +1471,14 @@
 - What evidence supports, qualifies or contradicts the claim: Thresholds, batching and redirection are written policy
 
 **Claim class:** fact. **Evidence strength:** medium (1 high, 3 medium-high).
+
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4. Comparison with sponsor rules, L178–180](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/g1913-processor-disbursement-rules.md#L178-L180) (R-MIS-145-F01, established-fact, high) — Processors' published terms hold small balances by rule: one pays an unenrolled charity by cheque only at $100 and sweeps $20+ balances about yearly. Home statement: DAF-05.04.03.01.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Operational data showing actual holding periods and redirected amounts, not policy text.
 
 **Supporting research:**
 
@@ -1284,6 +1506,14 @@
 - What evidence supports, qualifies or contradicts the claim: A widely quoted decline-rate improvement measures match requests, not charity vetting
 
 **Claim class:** industry-claim. **Evidence strength:** medium (4 medium, 1 low-medium).
+
+**Evidence base:** 6 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 5. P-QA2-06: can Match Assurance AI approve eligibility wit…, L147–163](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-agent-terms-controls.md#L147-L163) (R-MIS-207-F08, industry-reported-claim, medium) — The cited fall in decline rate from 30% to under 3% is a vendor figure for matching requests at one client; it is not a false-approval or charity-vetting rate.
+
+**Evidence basis:** vendor-claim
+
+**Would change if:** Independent measurement of the product's error rates across clients.
 
 **Supporting research:**
 
@@ -1345,6 +1575,8 @@
 
 **Evidence strength:** low (2 high, 4 medium-high, 2 medium). **Publication readiness:** needs-research. **Estimated length:** 500 words. **Scope:** independent-industry.
 
+**Evidence base:** 8 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Additional research required:** [GAP-001](../../planning/research-gaps.md#GAP-001) (critical) No primary interviews with any market participant; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model
 
 <a id="DAF-09.06.01.01"></a>
@@ -1358,6 +1590,14 @@
 - What evidence supports, qualifies or contradicts the claim: The decision often sits with a distribution owner rather than with operations
 
 **Claim class:** observation. **Evidence strength:** low (2 medium-high, 2 medium).
+
+**Evidence base:** 4 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ Segment table, L19–19](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/buyer-segments/segment-analysis.md#L19) (R-COM-027-F01, inference, medium-high) — Inference from: at the three affiliated national sponsors technology is run by the parent firm and purchasing decisions sit there, read from Form 990 cost lines; no buyer was interviewed.
+
+**Evidence basis:** filed-document
+
+**Would change if:** Interviews with buyers or procurement records showing who signs technology contracts.
 
 **Supporting research:**
 
@@ -1381,6 +1621,14 @@
 - What evidence supports, qualifies or contradicts the claim: No buyer was interviewed in any of the research
 
 **Claim class:** observation. **Evidence strength:** low (2 high, 2 medium-high).
+
+**Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ Research ledger: DAF servicing economics (2026-11-25), L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/research-ledger.md#L14) (R-COM-060-F01, direct-observation, high) — Research log: buyer pricing conversations, a time study and other permissioned or primary data were not obtained; no interview, survey, RFP response or quote exists for any segment.
+
+**Evidence basis:** editorial
+
+**Would change if:** Any documented buyer interview, quote or RFP response.
 
 **Supporting research:**
 
@@ -1415,6 +1663,8 @@
 
 **Evidence strength:** low-medium (6 high, 7 medium-high, 8 medium, 5 low-medium). **Publication readiness:** needs-research. **Estimated length:** 400 words. **Scope:** independent-industry.
 
+**Evidence base:** 26 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-MIS-323 [validation-wave50b-report.md](../../../research/mission-2026-11-14/validation-wave50b-report.md): [§ 3. Findings, L81–84](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave50b-report.md#L81-L84) (R-MIS-323-F02, context, high)
@@ -1436,6 +1686,14 @@
 - What evidence supports, qualifies or contradicts the claim: A small share of large education and health charities show a DAF signal
 
 **Claim class:** observation. **Evidence strength:** low-medium (4 medium-high, 3 medium, 1 low-medium).
+
+**Evidence base:** 8 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4.1 Charitable institutions (can sponsor), L154–165](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L154-L165) (R-CAC-006-F03, direct-observation, medium-high) — 99 of 3,056 education and health public charities with at least $100m total assets (3%) show any DAF signal; 159 of 7,233 at $10m or more.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A direct census of institutional programme pages rather than a filing-based signal.
 
 **Supporting research:**
 
@@ -1473,6 +1731,14 @@
 - What evidence supports, qualifies or contradicts the claim: Demand among the rest is unmeasured
 
 **Claim class:** assumption. **Evidence strength:** low-medium (1 high, 2 medium-high, 5 medium, 3 low-medium).
+
+**Evidence base:** 11 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4.1 Charitable institutions (can sponsor), L167–170](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L167-L170) (R-CAC-006-F08, direct-observation, medium) — No public evidence shows institutions without a programme want one; the institutional segment's assets grew 11% over FY2021-24 against 38% for the market.
+
+**Evidence basis:** computed-from-public-data
+
+**Would change if:** A survey of, or interviews with, institutions that have no DAF programme.
 
 **Supporting research:**
 
@@ -1513,6 +1779,14 @@
 
 **Claim class:** inference. **Evidence strength:** low-medium (1 high, 1 medium-high).
 
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L7) (R-CAC-006-F01, established-fact, high) — Research's reading of IRC 4966(d)(1): a sponsoring organisation must be a section 170(c) organisation, not a governmental unit or private foundation, so banks and advisory firms cannot sponsor.
+
+**Evidence basis:** desk-legal-reading
+
+**Would change if:** IRS guidance or a ruling treating a for-profit financial institution as a sponsoring organisation.
+
 **Supporting research:**
 
 - R-CAC-006 [05-untapped-institutional-markets.md](../../../research/competitive-advantage-creation/05-untapped-institutional-markets.md): [§ Answer in brief, L7–7](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L7) (R-CAC-006-F01, supports, high); [§ 4.2 Financial and commercial institutions (cannot sponsor; …, L174–183](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L174-L183) (R-CAC-006-F09, supports, medium-high)
@@ -1535,6 +1809,14 @@
 - What evidence supports, qualifies or contradicts the claim: Institutions that host DAFs set minimum shares for the host
 
 **Claim class:** observation. **Evidence strength:** low-medium (3 high, 1 low-medium).
+
+**Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4.2 Verbatim quotes [F], L255–269](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b50-03-institutional-daf-programs.md#L255-L269) (R-MIS-078-F02, direct-observation, high) — Twelve of 18 institutional DAF programme pages read state a minimum share for the host, most often 50%; range 25% to 60%.
+
+**Evidence basis:** first-party-documentation
+
+**Would change if:** Filings or programme data showing what share actually stays with the host.
 
 **Supporting research:**
 
@@ -1590,6 +1872,8 @@
 
 **Evidence strength:** medium (11 high, 13 medium-high, 25 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** independent-industry.
 
+**Evidence base:** 52 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
 **Supporting research:**
 
 - R-DCP-002 [01-executive-investigation-report.md](../../../research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md): [§ 1. Bottom line, L10–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L10-L17) (R-DCP-002-F01, context, high); [§ 1. Bottom line, L30–33](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L30-L33) (R-DCP-002-F04, supports, medium-high); [§ 1. Bottom line, L35–38](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L35-L38) (R-DCP-002-F05, context, medium-high)
@@ -1634,6 +1918,14 @@
 
 **Claim class:** observation. **Evidence strength:** low-medium (3 high, 3 medium-high, 3 medium, 1 low-medium).
 
+**Evidence base:** 10 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 3. Faculty composition (all 22 names on the DAFCP page), L57–72](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/04-industry-relationships-and-influence-map.md#L57-L72) (R-DCP-005-F01, direct-observation, medium-high) — Of 22 named experts by current affiliation: 6 at one administrator firm, 2 at national sponsors, 2 at a community foundation or international provider (6+2+2 = 10). The 0-68% bound is from R-MIS-213-F09.
+
+**Evidence basis:** web-observation
+
+**Would change if:** The college publishing employers for all 22 named people.
+
 **Supporting research:**
 
 - R-EDU-006 [dafcp-syllabus-findings.md](../../../research/education/dafcp-syllabus-findings.md): [§ 1. What the DAFCP 200 syllabus establishes, L15–15](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/dafcp-syllabus-findings.md#L15) (R-EDU-006-F01, supports, high); [§ 1. What the DAFCP 200 syllabus establishes, L16–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/education/dafcp-syllabus-findings.md#L16-L17) (R-EDU-006-F02, supports, high)
@@ -1664,7 +1956,7 @@
 - R-MIS-213-F09 (qualifies): College-published employers exist for only 7 of 22 DAFCP instructors (0 at a DAF sponsor, 1 running a DAF administrator - Charitable Solutions LLC, paid $4,425,428 by Dechomai Foundation in TY2024); sponsor exposure bounds are 0-68%.
 - R-ROOT-003-F03 (qualifies): DAFCP designation (American College): succeeds a 2025 certificate developed with Fidelity Charitable, NPT, Vanguard Charitable and DAFgiving360; 10 of 22 named experts work at a DAF sponsor or sponsor's administrator; the public curriculum omits fees, payout …
 
-**Research limitations:** Some titles come from search snippets; the page prints no employers. No individual is named or made identifiable by description (GAP-006). Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Some titles come from search snippets; the page prints no employers. No individual is named or made identifiable by description (GAP-006). Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-09.07.01.02"></a>
 
@@ -1677,6 +1969,14 @@
 - What evidence supports, qualifies or contradicts the claim: Sponsor influence is structurally enabled, not demonstrated
 
 **Claim class:** observation. **Evidence strength:** medium (3 high, 5 medium-high, 8 medium, 1 low-medium).
+
+**Evidence base:** 17 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling high. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 4. What the relationships do and do not show, L94–94](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/04-industry-relationships-and-influence-map.md#L94) (R-DCP-005-F03, direct-observation, medium-high) — Inference from: the credential is marketed as neutral but shows no expert employers and publishes no conflict-of-interest or content-governance policy; a governance gap, not evidence of biased content.
+
+**Evidence basis:** web-observation
+
+**Would change if:** A published content-governance policy, or documented sponsor review of course content.
 
 **Supporting research:**
 
@@ -1709,7 +2009,7 @@
 - R-DCP-005-F04 (qualifies): No DAF technology vendor (Ren, TIFIN Give, Chariot, Daffy, Foundation Source, DonorFirstX/iPhi) has an institutional role in DAFCP or the College's Forum, while such vendors do appear at an independent DAF summit; no current Fidelity Charitable or Vanguard Ch…
 - R-DCP-013-F01 (qualifies): Public sources cannot answer: paid curriculum content and pass rates, enrolment and holder data, Forum/certificate sponsorship amounts and any attached content-review rights, how the College manages conflicts for experts employed by sponsors or administrators…
 
-**Research limitations:** Structural possibility only; no influence on content is demonstrated. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Structural possibility only; no influence on content is demonstrated. Named-party statement: disposition recorded in the publication risk register.
 
 <a id="DAF-09.07.01.03"></a>
 
@@ -1722,6 +2022,14 @@
 - What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
 
 **Claim class:** observation. **Evidence strength:** low (1 high, 1 medium-high, 6 medium, 1 low-medium).
+
+**Evidence base:** 9 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium. Restatements, syntheses, validation re-checks, indexes, plans, process logs and internal-process documents are not counted as independent.
+
+**Governing finding:** [§ 1. Bottom line, L40–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/dafcp-investigation-2026-11-20/01-executive-investigation-report.md#L40-L42) (R-DCP-002-F06, direct-observation, medium) — As of 2026-11-20 no enrolment, completion or holder figure had been published; two people self-identify as holders and an inaugural cohort of 70 is unverified.
+
+**Evidence basis:** web-observation
+
+**Would change if:** Published enrolment or holder counts, or job postings naming the credential.
 
 **Supporting research:**
 
@@ -1748,4 +2056,4 @@
 
 - R-DCP-013-F01 (qualifies): Public sources cannot answer: paid curriculum content and pass rates, enrolment and holder data, Forum/certificate sponsorship amounts and any attached content-review rights, how the College manages conflicts for experts employed by sponsors or administrators…
 
-**Research limitations:** Absence of published figures at eleven weeks is not evidence of no value. Named-party statement: legal review and right of reply required before publication.
+**Research limitations:** Absence of published figures at eleven weeks is not evidence of no value. Named-party statement: disposition recorded in the publication risk register.
