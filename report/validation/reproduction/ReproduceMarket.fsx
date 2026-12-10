@@ -1066,7 +1066,10 @@ let toJson (i: int) (c: Calc) =
           (if c.Missing.IsEmpty then [] else [ "Not recomputed: " + String.concat " " c.Missing ]) ]
         |> List.concat
         |> String.concat " "
-    let reported = if c.Checks.IsEmpty then "as stated in the outline; see note" else reportedText c.Checks
+    let reported =
+        if c.Checks.IsEmpty then "as stated in the outline; see note"
+        elif c.Quantity = calcBreakEvenCommon.Quantity then "none: no source states these figures (new common-basis computation)"
+        else reportedText c.Checks
     let reproduced = if c.Checks.IsEmpty then "" else reproducedText c.Checks
     String.concat "\n"
         [ " {"
