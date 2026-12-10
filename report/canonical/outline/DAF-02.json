@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "DAF-02",
+  "title": "The DAF system: roles, flows and what the numbers count",
+  "purpose": "Give every later chapter a shared model of who does what, how money moves and what each published number measures.",
+  "questions": [
+   "What makes an account a donor-advised fund in law?",
+   "How did the present structure come about?",
+   "Which roles exist, and which can be combined in one organisation?",
+   "Who holds the money at each stage?",
+   "Which sources underlie market statistics and what does each miss?",
+   "On what base is each participant paid?"
+  ],
+  "arguments": [
+   "What a donor-advised fund is",
+   "Origins and growth",
+   "Participants and roles",
+   "How money moves",
+   "What the numbers count",
+   "Incentives: who is paid for what"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 11600,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01",
+  "title": "What a donor-advised fund is",
+  "purpose": "Define the vehicle by legal control rather than by marketing vocabulary, and mark the boundary cases.",
+  "questions": [
+   "What makes an account a donor-advised fund in law?",
+   "Which products are reported as DAFs by choice rather than by necessity?",
+   "Which terms must be fixed so that figures from different sources can be compared?"
+  ],
+  "arguments": [
+   "Statutory definition and legal control",
+   "Boundary cases: what is counted as a DAF and what is not",
+   "Vocabulary used in this report"
+  ],
+  "contradictory": "Whether Every.org-style giving credits are DAFs is unresolved in the research.",
+  "strength": "medium-high",
+  "limitations": "Legal readings are researcher readings of primary text, not counsel's opinion. Classification rests on filings and published terms.",
+  "depends_on": [],
+  "words": 1900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.01",
+  "title": "Statutory definition and legal control",
+  "purpose": "Set out the section 4966 definition and the fact that the sponsor, not the donor, owns and controls the assets.",
+  "questions": [
+   "What makes an account a donor-advised fund in law?",
+   "What does 'advisory privilege' leave the donor without?"
+  ],
+  "arguments": [
+   "A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only",
+   "Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "Legal readings are researcher readings of primary text, not counsel's opinion.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.01.01",
+  "title": "A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only",
+  "purpose": "Establish, qualify or reject this fact within 'Statutory definition and legal control', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.01.02",
+  "title": "Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy",
+  "purpose": "Establish, qualify or reject this fact within 'Statutory definition and legal control', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Exclusive legal control and fund-manager liability are statutory; many operating controls are auditor expectation or policy"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.02",
+  "title": "Boundary cases: what is counted as a DAF and what is not",
+  "purpose": "Show that workplace micro-accounts, giving credits and pass-through charities sit on the definitional edge and that filers choose how to report them.",
+  "questions": [
+   "Which products are reported as DAFs by choice rather than by necessity?"
+  ],
+  "arguments": [
+   "Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed",
+   "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance"
+  ],
+  "contradictory": "Whether Every.org-style giving credits are DAFs is unresolved in the research.",
+  "strength": "medium-high",
+  "limitations": "Classification rests on filings and published terms.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.02.01",
+  "title": "Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed",
+  "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that at least one processor has reversed"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.02.02",
+  "title": "Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance",
+  "purpose": "Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some giving-credit products appear to meet the statutory tests while being booked differently; this is an open classification question, not a finding of non-compliance"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.03",
+  "title": "Vocabulary used in this report",
+  "purpose": "Fix the terms (sponsor, programme, administrator, platform, processor, account, grant line) that the research uses inconsistently.",
+  "questions": [
+   "Which terms must be fixed so that figures from different sources can be compared?"
+  ],
+  "arguments": [
+   "Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings",
+   "The report adopts a nine-role classification and a staged workflow vocabulary from the research"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.03.01",
+  "title": "Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings",
+  "purpose": "Establish, qualify or reject this fact within 'Vocabulary used in this report', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Published sources use 'account', 'fund', 'grant' and 'sponsor' with different meanings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.01.03.02",
+  "title": "The report adopts a nine-role classification and a staged workflow vocabulary from the research",
+  "purpose": "Establish, qualify or reject this recommendation within 'Vocabulary used in this report', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The report adopts a nine-role classification and a staged workflow vocabulary from the research"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02",
+  "title": "Origins and growth",
+  "purpose": "Give only the history needed to explain present structure; the research deliberately concentrates on 2021 onward.",
+  "questions": [
+   "How did the present structure come about?",
+   "What explains contribution growth and volatility since 2021?"
+  ],
+  "arguments": [
+   "A short history to 2020",
+   "Growth drivers since 2021"
+  ],
+  "contradictory": "DAFRC and Urban Institute FY2024 contribution totals differ.",
+  "strength": "low",
+  "limitations": "The repository's research scope begins in 2021; pre-2021 history is thin and must be re-sourced before drafting. No causal identification of growth drivers exists in the research.",
+  "depends_on": [],
+  "words": 1300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.01",
+  "title": "A short history to 2020",
+  "purpose": "Summarise the origin of the vehicle and the 2006 statutory framework.",
+  "questions": [
+   "How did the present structure come about?"
+  ],
+  "arguments": [
+   "The modern statutory framework dates from the Pension Protection Act of 2006",
+   "Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "The repository's research scope begins in 2021; pre-2021 history is thin and must be re-sourced before drafting.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.01.01",
+  "title": "The modern statutory framework dates from the Pension Protection Act of 2006",
+  "purpose": "Establish, qualify or reject this fact within 'A short history to 2020', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The modern statutory framework dates from the Pension Protection Act of 2006"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.01.02",
+  "title": "Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets",
+  "purpose": "Establish, qualify or reject this observation within 'A short history to 2020', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Commercially affiliated national sponsors overtook community foundations as the main holders of DAF assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.02",
+  "title": "Growth drivers since 2021",
+  "purpose": "Identify what the evidence says drove contributions and what it cannot separate.",
+  "questions": [
+   "What explains contribution growth and volatility since 2021?"
+  ],
+  "arguments": [
+   "Contributions track market conditions and tax-law changes",
+   "Part of reported growth is the same dollars circulating between sponsors",
+   "From 2026 the non-itemiser deduction excludes gifts to DAFs"
+  ],
+  "contradictory": "DAFRC and Urban Institute FY2024 contribution totals differ.",
+  "strength": "medium",
+  "limitations": "No causal identification of growth drivers exists in the research.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.02.01",
+  "title": "Contributions track market conditions and tax-law changes",
+  "purpose": "Establish, qualify or reject this observation within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Contributions track market conditions and tax-law changes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.02.02",
+  "title": "Part of reported growth is the same dollars circulating between sponsors",
+  "purpose": "Establish, qualify or reject this inference within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Part of reported growth is the same dollars circulating between sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.02.02.03",
+  "title": "From 2026 the non-itemiser deduction excludes gifts to DAFs",
+  "purpose": "Establish, qualify or reject this fact within 'Growth drivers since 2021', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: From 2026 the non-itemiser deduction excludes gifts to DAFs"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03",
+  "title": "Participants and roles",
+  "purpose": "Describe the roles in the system independently of the organisations that fill them, because one organisation often fills several and filings hide which.",
+  "questions": [
+   "Which roles exist, and which can be combined in one organisation?",
+   "How should sponsors be grouped so that like is compared with like?",
+   "Which dependencies cannot be seen in public filings?"
+  ],
+  "arguments": [
+   "Nine roles",
+   "Sponsor types",
+   "Roles that filings do not show"
+  ],
+  "contradictory": "Two analyses assign Servant and Signatry to different segments.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.01",
+  "title": "Nine roles",
+  "purpose": "Present the role classification: sponsor of record, programme brand, administrator, technology platform, custodian, investment adviser, payment processor, recipient-side platform, data provider.",
+  "questions": [
+   "Which roles exist, and which can be combined in one organisation?"
+  ],
+  "arguments": [
+   "The roles are separable and are bought separately by large sponsors",
+   "The brand a donor sees is often not the sponsor of record"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.01.01",
+  "title": "The roles are separable and are bought separately by large sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Nine roles', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The roles are separable and are bought separately by large sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.01.02",
+  "title": "The brand a donor sees is often not the sponsor of record",
+  "purpose": "Establish, qualify or reject this observation within 'Nine roles', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The brand a donor sees is often not the sponsor of record"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.02",
+  "title": "Sponsor types",
+  "purpose": "Define the sponsor segments used throughout: commercially affiliated nationals, independent nationals, community foundations, faith-based and single-issue sponsors, workplace processors and pass-through charities.",
+  "questions": [
+   "How should sponsors be grouped so that like is compared with like?"
+  ],
+  "arguments": [
+   "Segment membership changes the meaning of account, payout and cost figures",
+   "Segment definitions differ between analyses in the research and must be fixed once"
+  ],
+  "contradictory": "Two analyses assign Servant and Signatry to different segments.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.02.01",
+  "title": "Segment membership changes the meaning of account, payout and cost figures",
+  "purpose": "Establish, qualify or reject this observation within 'Sponsor types', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Segment membership changes the meaning of account, payout and cost figures"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.02.02",
+  "title": "Segment definitions differ between analyses in the research and must be fixed once",
+  "purpose": "Establish, qualify or reject this observation within 'Sponsor types', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Segment definitions differ between analyses in the research and must be fixed once"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.03",
+  "title": "Roles that filings do not show",
+  "purpose": "Explain which relationships are invisible in Form 990 data and why.",
+  "questions": [
+   "Which dependencies cannot be seen in public filings?"
+  ],
+  "arguments": [
+   "Whether a vendor appears in a sponsor's return is the filer's choice",
+   "Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.03.01",
+  "title": "Whether a vendor appears in a sponsor's return is the filer's choice",
+  "purpose": "Establish, qualify or reject this observation within 'Roles that filings do not show', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Whether a vendor appears in a sponsor's return is the filer's choice"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.03.03.02",
+  "title": "Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost",
+  "purpose": "Establish, qualify or reject this observation within 'Roles that filings do not show', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several large sponsors report zero employees and no paid top officer because an affiliate bears the cost"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04",
+  "title": "How money moves",
+  "purpose": "Trace a dollar from contribution to recipient and show where it can circulate without leaving the system.",
+  "questions": [
+   "Who holds the money at each stage?",
+   "How much of reported granting is a transfer to another DAF sponsor?",
+   "Where do net grants go?"
+  ],
+  "arguments": [
+   "Contribution to grant: the basic path",
+   "Circulation between sponsors",
+   "Where the money ends up"
+  ],
+  "contradictory": "The California Attorney General's 18% figure for community foundations exceeds filing-based estimates.; Different bases give different foreign-grant shares.",
+  "strength": "medium-high",
+  "limitations": "Schedule I shows one line per recipient; attachment-only filers hide part of the flow.",
+  "depends_on": [
+   "DAF-02.03"
+  ],
+  "words": 2100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.01",
+  "title": "Contribution to grant: the basic path",
+  "purpose": "Describe the stages a gift passes through and who holds the money at each.",
+  "questions": [
+   "Who holds the money at each stage?"
+  ],
+  "arguments": [
+   "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+   "Intake is pooled receipt followed by attribution to a fund"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.01.01",
+  "title": "A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation",
+  "purpose": "Establish, qualify or reject this fact within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.01.02",
+  "title": "Intake is pooled receipt followed by attribution to a fund",
+  "purpose": "Establish, qualify or reject this observation within 'Contribution to grant: the basic path', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Intake is pooled receipt followed by attribution to a fund"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.02",
+  "title": "Circulation between sponsors",
+  "purpose": "Quantify sponsor-to-sponsor transfers and their effect on headline flows.",
+  "questions": [
+   "How much of reported granting is a transfer to another DAF sponsor?"
+  ],
+  "arguments": [
+   "Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions",
+   "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+   "Private foundations pay material sums into DAF sponsors"
+  ],
+  "contradictory": "The California Attorney General's 18% figure for community foundations exceeds filing-based estimates.",
+  "strength": "medium-high",
+  "limitations": "Schedule I shows one line per recipient; attachment-only filers hide part of the flow.",
+  "depends_on": [],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.02.01",
+  "title": "Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions",
+  "purpose": "Establish, qualify or reject this estimate within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-to-sponsor transfers remove roughly $4bn to $8bn a year from both grants and contributions"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.02.02",
+  "title": "Transfers are large and lumpy, and a single filing line can conceal many transfers",
+  "purpose": "Establish, qualify or reject this observation within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Transfers are large and lumpy, and a single filing line can conceal many transfers"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.02.03",
+  "title": "Private foundations pay material sums into DAF sponsors",
+  "purpose": "Establish, qualify or reject this observation within 'Circulation between sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Private foundations pay material sums into DAF sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.03",
+  "title": "Where the money ends up",
+  "purpose": "Give the first-order picture of destination by sector and geography, to be developed in Part 5.",
+  "questions": [
+   "Where do net grants go?"
+  ],
+  "arguments": [
+   "Net grants are diffuse across recipients, with education the largest sector",
+   "A small share goes abroad directly"
+  ],
+  "contradictory": "Different bases give different foreign-grant shares.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.03.01",
+  "title": "Net grants are diffuse across recipients, with education the largest sector",
+  "purpose": "Establish, qualify or reject this observation within 'Where the money ends up', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Net grants are diffuse across recipients, with education the largest sector"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.04.03.02",
+  "title": "A small share goes abroad directly",
+  "purpose": "Establish, qualify or reject this observation within 'Where the money ends up', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A small share goes abroad directly"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05",
+  "title": "What the numbers count",
+  "purpose": "Tell the reader what each headline statistic measures, which corrections apply and which figure the report treats as governing.",
+  "questions": [
+   "Which sources underlie market statistics and what does each miss?",
+   "How many DAF accounts are there on a like-for-like basis?",
+   "What are the governing totals for assets, contributions and grants?",
+   "What is the payout rate, and for whom?"
+  ],
+  "arguments": [
+   "Sources and their coverage",
+   "Accounts",
+   "Assets, contributions and grants",
+   "Payout"
+  ],
+  "contradictory": "An anomalous filed NPT FY2023 value persists in published tables.",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2900,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each headline figure names its source, year, basis and the superseded value it replaces"
+  ],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.01",
+  "title": "Sources and their coverage",
+  "purpose": "Describe Form 990 and Schedule D, Schedule I, the DAFRC dataset and sponsor reports, with their known defects.",
+  "questions": [
+   "Which sources underlie market statistics and what does each miss?"
+  ],
+  "arguments": [
+   "Sponsor counts depend on which Form 990 field is used",
+   "The DAFRC dataset contains imputations and coding choices that have been corrected in the research",
+   "The industry dataset is funded in part by sponsors and vendors"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.01.01",
+  "title": "Sponsor counts depend on which Form 990 field is used",
+  "purpose": "Establish, qualify or reject this fact within 'Sources and their coverage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor counts depend on which Form 990 field is used"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.01.02",
+  "title": "The DAFRC dataset contains imputations and coding choices that have been corrected in the research",
+  "purpose": "Establish, qualify or reject this fact within 'Sources and their coverage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The DAFRC dataset contains imputations and coding choices that have been corrected in the research"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.01.03",
+  "title": "The industry dataset is funded in part by sponsors and vendors",
+  "purpose": "Establish, qualify or reject this observation within 'Sources and their coverage', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The industry dataset is funded in part by sponsors and vendors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.02",
+  "title": "Accounts",
+  "purpose": "Show why raw account counts are not a usable measure of the market.",
+  "questions": [
+   "How many DAF accounts are there on a like-for-like basis?"
+  ],
+  "arguments": [
+   "A small number of micro-account processors hold most reported accounts and a negligible share of assets",
+   "Corrected counts range from about 3.3 million to under 1 million depending on what is excluded"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.02.01",
+  "title": "A small number of micro-account processors hold most reported accounts and a negligible share of assets",
+  "purpose": "Establish, qualify or reject this fact within 'Accounts', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A small number of micro-account processors hold most reported accounts and a negligible share of assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.02.02",
+  "title": "Corrected counts range from about 3.3 million to under 1 million depending on what is excluded",
+  "purpose": "Establish, qualify or reject this estimate within 'Accounts', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Corrected counts range from about 3.3 million to under 1 million depending on what is excluded"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.03",
+  "title": "Assets, contributions and grants",
+  "purpose": "State the corrected totals and the netting adjustment.",
+  "questions": [
+   "What are the governing totals for assets, contributions and grants?"
+  ],
+  "arguments": [
+   "Corrected FY2024 assets are about $323bn against a published $328bn",
+   "Netted FY2024 grants are about $58bn against about $66bn gross"
+  ],
+  "contradictory": "An anomalous filed NPT FY2023 value persists in published tables.",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.03.01",
+  "title": "Corrected FY2024 assets are about $323bn against a published $328bn",
+  "purpose": "Establish, qualify or reject this fact within 'Assets, contributions and grants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Corrected FY2024 assets are about $323bn against a published $328bn"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.03.02",
+  "title": "Netted FY2024 grants are about $58bn against about $66bn gross",
+  "purpose": "Establish, qualify or reject this estimate within 'Assets, contributions and grants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Netted FY2024 grants are about $58bn against about $66bn gross"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.04",
+  "title": "Payout",
+  "purpose": "Explain why three payout figures coexist and what each means.",
+  "questions": [
+   "What is the payout rate, and for whom?"
+  ],
+  "arguments": [
+   "The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely",
+   "The median account pays out far less than the aggregate rate implies",
+   "Every payout figure in the report carries its definition"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.04.01",
+  "title": "The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely",
+  "purpose": "Establish, qualify or reject this fact within 'Payout', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The aggregate rate, the rate net of inter-sponsor transfers and the median sponsor rate differ widely"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.04.02",
+  "title": "The median account pays out far less than the aggregate rate implies",
+  "purpose": "Establish, qualify or reject this observation within 'Payout', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The median account pays out far less than the aggregate rate implies"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.05.04.03",
+  "title": "Every payout figure in the report carries its definition",
+  "purpose": "Establish, qualify or reject this recommendation within 'Payout', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Every payout figure in the report carries its definition"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06",
+  "title": "Incentives: who is paid for what",
+  "purpose": "Map how each participant is paid, since later diagnosis depends on incentives rather than intent.",
+  "questions": [
+   "On what base is each participant paid?",
+   "Who bears the cost of getting a grant to a charity?"
+  ],
+  "arguments": [
+   "Asset-based fees and what they reward",
+   "Who pays on the grant side"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Incentive effects are inferred from fee structures; no behavioural evidence is available.",
+  "depends_on": [
+   "DAF-02.03",
+   "DAF-02.04"
+  ],
+  "words": 1300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.01",
+  "title": "Asset-based fees and what they reward",
+  "purpose": "Show that sponsors, administrators and advisers are mostly paid on assets held.",
+  "questions": [
+   "On what base is each participant paid?"
+  ],
+  "arguments": [
+   "Administrative and advisory fees are charged mainly on assets",
+   "Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Incentive effects are inferred from fee structures; no behavioural evidence is available.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.01.01",
+  "title": "Administrative and advisory fees are charged mainly on assets",
+  "purpose": "Establish, qualify or reject this observation within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Administrative and advisory fees are charged mainly on assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.01.02",
+  "title": "Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment",
+  "purpose": "Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises, and fee bases that include unpaid grants reward slow payment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.02",
+  "title": "Who pays on the grant side",
+  "purpose": "Show that sponsors charge recipients nothing while intermediaries do.",
+  "questions": [
+   "Who bears the cost of getting a grant to a charity?"
+  ],
+  "arguments": [
+   "Sponsors do not charge recipients; processors and checkout intermediaries do",
+   "Recipients pay intermediaries for donor identity rather than for payment"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.02.01",
+  "title": "Sponsors do not charge recipients; processors and checkout intermediaries do",
+  "purpose": "Establish, qualify or reject this fact within 'Who pays on the grant side', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors do not charge recipients; processors and checkout intermediaries do"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-02.06.02.02",
+  "title": "Recipients pay intermediaries for donor identity rather than for payment",
+  "purpose": "Establish, qualify or reject this inference within 'Who pays on the grant side', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipients pay intermediaries for donor identity rather than for payment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

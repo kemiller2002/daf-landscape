@@ -1,0 +1,1829 @@
+[
+ {
+  "id": "DAF-04",
+  "title": "Operating a donor-advised fund",
+  "purpose": "Follow one account through its life, separating what is observed, what is published policy and what is assumed, because almost no operating measurement is public.",
+  "questions": [
+   "What does it take to open a DAF, and who initiates it?",
+   "How does a sponsor know which fund a payment belongs to?",
+   "How are balances invested and what cost sits inside the pools?",
+   "What happens between a donor's recommendation and approval?",
+   "How are grants paid?",
+   "What is the system of record and what must it reconcile?",
+   "What goes wrong, on the record?",
+   "What happens to donors and grants during a platform change?"
+  ],
+  "arguments": [
+   "Opening and onboarding",
+   "Contributions and non-cash assets",
+   "Investment pools and custody",
+   "From recommendation to approval",
+   "Grant payment",
+   "Accounting, reconciliation and reporting",
+   "Service, errors and complaints",
+   "Migration and platform change"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 13600,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01",
+  "title": "Opening and onboarding",
+  "purpose": "Describe how accounts are opened and how books of accounts are brought on.",
+  "questions": [
+   "What does it take to open a DAF, and who initiates it?",
+   "How does a wealth firm or employer get a DAF programme?"
+  ],
+  "arguments": [
+   "Opening an account",
+   "Bringing on a programme or a book"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Onboarding is among the thinnest areas of the research; no observed onboarding data. Template terms only; no executed agreement.",
+  "depends_on": [
+   "DAF-02.03"
+  ],
+  "words": 1100,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.01",
+  "title": "Opening an account",
+  "purpose": "Describe minimums, documents and the adviser's part in opening.",
+  "questions": [
+   "What does it take to open a DAF, and who initiates it?"
+  ],
+  "arguments": [
+   "Published minimums and opening terms vary by sponsor segment",
+   "Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Onboarding is among the thinnest areas of the research; no observed onboarding data.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.01.01",
+  "title": "Published minimums and opening terms vary by sponsor segment",
+  "purpose": "Establish, qualify or reject this fact within 'Opening an account', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Published minimums and opening terms vary by sponsor segment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.01.02",
+  "title": "Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Opening an account', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Claims about who initiates the charitable conversation rest on dated or sponsor-funded surveys"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.02",
+  "title": "Bringing on a programme or a book",
+  "purpose": "Describe how a branded programme or adviser book is onboarded to a sponsor of record.",
+  "questions": [
+   "How does a wealth firm or employer get a DAF programme?"
+  ],
+  "arguments": [
+   "Sub-scale wealth firms white-label through a sponsor of record rather than form their own",
+   "Published template contracts show what a programme sponsor commits to"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Template terms only; no executed agreement.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.02.01",
+  "title": "Sub-scale wealth firms white-label through a sponsor of record rather than form their own",
+  "purpose": "Establish, qualify or reject this observation within 'Bringing on a programme or a book', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sub-scale wealth firms white-label through a sponsor of record rather than form their own"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.01.02.02",
+  "title": "Published template contracts show what a programme sponsor commits to",
+  "purpose": "Establish, qualify or reject this observation within 'Bringing on a programme or a book', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Published template contracts show what a programme sponsor commits to"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02",
+  "title": "Contributions and non-cash assets",
+  "purpose": "Describe how gifts arrive and are attributed, including complex assets.",
+  "questions": [
+   "How does a sponsor know which fund a payment belongs to?",
+   "Who handles non-cash gifts and on what terms?",
+   "What must a sponsor tell the donor at the time of gift?"
+  ],
+  "arguments": [
+   "Cash and securities intake",
+   "Non-cash and complex assets",
+   "Acknowledgment and substantiation"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Thin evidence; terms from published pages only.",
+  "depends_on": [
+   "DAF-02.04"
+  ],
+  "words": 1600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.01",
+  "title": "Cash and securities intake",
+  "purpose": "Describe pooled receipt and attribution and the handling of unidentified gifts.",
+  "questions": [
+   "How does a sponsor know which fund a payment belongs to?"
+  ],
+  "arguments": [
+   "Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts",
+   "No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.01.01",
+  "title": "Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts",
+  "purpose": "Establish, qualify or reject this observation within 'Cash and securities intake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Intake is pooled receipt followed by free-text attribution, with a small set of documented responses to unidentified gifts"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.01.02",
+  "title": "No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake",
+  "purpose": "Establish, qualify or reject this fact within 'Cash and securities intake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes intake exception or straight-through rates, and none documents structured bulk intake"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.02",
+  "title": "Non-cash and complex assets",
+  "purpose": "Describe complex-asset acceptance, vendors and terms.",
+  "questions": [
+   "Who handles non-cash gifts and on what terms?"
+  ],
+  "arguments": [
+   "Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams",
+   "No API-capable vendor exists for non-cash processing"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Thin evidence; terms from published pages only.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.02.01",
+  "title": "Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams",
+  "purpose": "Establish, qualify or reject this observation within 'Non-cash and complex assets', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Complex-asset acceptance is handled by a small set of specialist vendors and sponsor teams"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.02.02",
+  "title": "No API-capable vendor exists for non-cash processing",
+  "purpose": "Establish, qualify or reject this fact within 'Non-cash and complex assets', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No API-capable vendor exists for non-cash processing"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.03",
+  "title": "Acknowledgment and substantiation",
+  "purpose": "State the legal acknowledgment requirement and how it is met.",
+  "questions": [
+   "What must a sponsor tell the donor at the time of gift?"
+  ],
+  "arguments": [
+   "Section 170(f)(18) requires specific acknowledgment wording on exclusive legal control"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.02.03.01",
+  "title": "Section 170(f)(18) requires specific acknowledgment wording on exclusive legal control",
+  "purpose": "Establish, qualify or reject this fact within 'Acknowledgment and substantiation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Section 170(f)(18) requires specific acknowledgment wording on exclusive legal control"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03",
+  "title": "Investment pools and custody",
+  "purpose": "Describe how balances are invested and what that costs.",
+  "questions": [
+   "How are balances invested and what cost sits inside the pools?",
+   "How much of DAF assets do outside advisers manage?",
+   "What non-standard investment options exist?"
+  ],
+  "arguments": [
+   "Pools, custody and in-fund cost",
+   "Adviser-managed accounts",
+   "Impact and alternative pools"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Investments are thinly researched; performance comparison covers few sponsors.",
+  "depends_on": [],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.01",
+  "title": "Pools, custody and in-fund cost",
+  "purpose": "Describe pool menus and the cost carried inside the funds.",
+  "questions": [
+   "How are balances invested and what cost sits inside the pools?"
+  ],
+  "arguments": [
+   "In-fund and wrap fees sit outside the sponsor's expense statement",
+   "One large sponsor's pools trail benchmarks by about the embedded fee"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Investments are thinly researched; performance comparison covers few sponsors.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.01.01",
+  "title": "In-fund and wrap fees sit outside the sponsor's expense statement",
+  "purpose": "Establish, qualify or reject this fact within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: In-fund and wrap fees sit outside the sponsor's expense statement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.01.02",
+  "title": "One large sponsor's pools trail benchmarks by about the embedded fee",
+  "purpose": "Establish, qualify or reject this observation within 'Pools, custody and in-fund cost', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One large sponsor's pools trail benchmarks by about the embedded fee"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.02",
+  "title": "Adviser-managed accounts",
+  "purpose": "Describe the growth of adviser-managed balances.",
+  "questions": [
+   "How much of DAF assets do outside advisers manage?"
+  ],
+  "arguments": [
+   "At the largest sponsor nearly half of investments are adviser-managed and the share is rising",
+   "At another large sponsor the share is known only within a wide bound"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.02.01",
+  "title": "At the largest sponsor nearly half of investments are adviser-managed and the share is rising",
+  "purpose": "Establish, qualify or reject this fact within 'Adviser-managed accounts', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: At the largest sponsor nearly half of investments are adviser-managed and the share is rising"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.02.02",
+  "title": "At another large sponsor the share is known only within a wide bound",
+  "purpose": "Establish, qualify or reject this estimate within 'Adviser-managed accounts', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: At another large sponsor the share is known only within a wide bound"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.03",
+  "title": "Impact and alternative pools",
+  "purpose": "Describe impact pools and their terms.",
+  "questions": [
+   "What non-standard investment options exist?"
+  ],
+  "arguments": [
+   "Impact pools exist at a minority of sponsors with heterogeneous terms"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.03.03.01",
+  "title": "Impact pools exist at a minority of sponsors with heterogeneous terms",
+  "purpose": "Establish, qualify or reject this observation within 'Impact and alternative pools', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Impact pools exist at a minority of sponsors with heterogeneous terms"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04",
+  "title": "From recommendation to approval",
+  "purpose": "Describe grant due diligence, how much of the flow is non-routine and which review practices are law and which are habit.",
+  "questions": [
+   "What happens between a donor's recommendation and approval?",
+   "Which review steps are legally required?",
+   "What share of grants needs more than routine review?",
+   "How much do sponsors verify the same charities?"
+  ],
+  "arguments": [
+   "The approval workflow",
+   "What the law requires and what sponsors add",
+   "How much of the flow is non-routine",
+   "Shared recipients across sponsors"
+  ],
+  "contradictory": "The research recommended dropping the 180-day cycle; the owner's design kept it as a ceiling.; Earlier text carried a 2.5% to 3% share on a different basis; filing-based rates are biased toward large grants.",
+  "strength": "medium",
+  "limitations": "Desk research; a number of points are unconfirmed by counsel.",
+  "depends_on": [
+   "DAF-02.01"
+  ],
+  "words": 3200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "The review-need proxy is never described as an observed exception rate"
+  ],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.01",
+  "title": "The approval workflow",
+  "purpose": "Describe the stages from recommendation to approved grant.",
+  "questions": [
+   "What happens between a donor's recommendation and approval?"
+  ],
+  "arguments": [
+   "Approval combines eligibility checks, policy checks and release controls, described in a staged workflow",
+   "Approval cadence is published by few sponsors and stated inconsistently by one"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.01.01",
+  "title": "Approval combines eligibility checks, policy checks and release controls, described in a staged workflow",
+  "purpose": "Establish, qualify or reject this observation within 'The approval workflow', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Approval combines eligibility checks, policy checks and release controls, described in a staged workflow"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.01.02",
+  "title": "Approval cadence is published by few sponsors and stated inconsistently by one",
+  "purpose": "Establish, qualify or reject this fact within 'The approval workflow', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Approval cadence is published by few sponsors and stated inconsistently by one"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02",
+  "title": "What the law requires and what sponsors add",
+  "purpose": "Separate statutory duties from auditor expectation and policy.",
+  "questions": [
+   "Which review steps are legally required?"
+  ],
+  "arguments": [
+   "The legal checks attach at approval and release; periodic re-verification is policy",
+   "Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute",
+   "Several commonly assumed requirements do not legally apply"
+  ],
+  "contradictory": "The research recommended dropping the 180-day cycle; the owner's design kept it as a ceiling.",
+  "strength": "medium",
+  "limitations": "Desk research; a number of points are unconfirmed by counsel.",
+  "depends_on": [],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.01",
+  "title": "The legal checks attach at approval and release; periodic re-verification is policy",
+  "purpose": "Establish, qualify or reject this fact within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The legal checks attach at approval and release; periodic re-verification is policy"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.02",
+  "title": "Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute",
+  "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two-person release, independent reconciliation and per-grant human sign-off are auditor expectation or interpretation, not statute"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.02.03",
+  "title": "Several commonly assumed requirements do not legally apply",
+  "purpose": "Establish, qualify or reject this observation within 'What the law requires and what sponsors add', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several commonly assumed requirements do not legally apply"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.03",
+  "title": "How much of the flow is non-routine",
+  "purpose": "Present the review-need proxy and what it does and does not measure.",
+  "questions": [
+   "What share of grants needs more than routine review?"
+  ],
+  "arguments": [
+   "On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review",
+   "This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time",
+   "Identity defects, not eligibility law, drive most of the non-routine volume"
+  ],
+  "contradictory": "Earlier text carried a 2.5% to 3% share on a different basis; filing-based rates are biased toward large grants.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.03.01",
+  "title": "On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review",
+  "purpose": "Establish, qualify or reject this estimate within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: On top-50 filings about 8% of grant lines and 12% of dollars fall in categories that plausibly need non-routine review"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.03.02",
+  "title": "This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time",
+  "purpose": "Establish, qualify or reject this fact within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: This is a screen of recipients, not an observation of review; no sponsor publishes routing or handling time"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.03.03",
+  "title": "Identity defects, not eligibility law, drive most of the non-routine volume",
+  "purpose": "Establish, qualify or reject this observation within 'How much of the flow is non-routine', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Identity defects, not eligibility law, drive most of the non-routine volume"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.04",
+  "title": "Shared recipients across sponsors",
+  "purpose": "Show how much verification work is duplicated across sponsors.",
+  "questions": [
+   "How much do sponsors verify the same charities?"
+  ],
+  "arguments": [
+   "Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds",
+   "A shared record would avoid about half of pair verifications, with benefit depending heavily on join order"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.04.01",
+  "title": "Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds",
+  "purpose": "Establish, qualify or reject this fact within 'Shared recipients across sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most top-50 grant lines and dollars go to charities that another top-50 sponsor also funds"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.04.04.02",
+  "title": "A shared record would avoid about half of pair verifications, with benefit depending heavily on join order",
+  "purpose": "Establish, qualify or reject this estimate within 'Shared recipients across sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A shared record would avoid about half of pair verifications, with benefit depending heavily on join order"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05",
+  "title": "Grant payment",
+  "purpose": "Describe how approved grants are paid, how long it takes and what goes wrong.",
+  "questions": [
+   "How are grants paid?",
+   "How long does a grant take to arrive?",
+   "What happens to a grant cheque that is never cashed?",
+   "Is the December deadline a legal one?"
+  ],
+  "arguments": [
+   "Rails in use",
+   "Timing",
+   "Voids, reissues and uncashed cheques",
+   "The year-end peak"
+  ],
+  "contradictory": "The effective date of the electronic-only rule is secondary-sourced.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-04.04"
+  ],
+  "words": 2300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01",
+  "title": "Rails in use",
+  "purpose": "Describe cheque, ACH and intermediary rails by sponsor.",
+  "questions": [
+   "How are grants paid?"
+  ],
+  "arguments": [
+   "A third of the largest sponsor's grants still go by cheque",
+   "Cheque-only or cheque-default payment at some programmes is a programme choice",
+   "The announced move to electronic-only payment at the largest sponsor is not in force"
+  ],
+  "contradictory": "The effective date of the electronic-only rule is secondary-sourced.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01.01",
+  "title": "A third of the largest sponsor's grants still go by cheque",
+  "purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A third of the largest sponsor's grants still go by cheque"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01.02",
+  "title": "Cheque-only or cheque-default payment at some programmes is a programme choice",
+  "purpose": "Establish, qualify or reject this fact within 'Rails in use', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Cheque-only or cheque-default payment at some programmes is a programme choice"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.01.03",
+  "title": "The announced move to electronic-only payment at the largest sponsor is not in force",
+  "purpose": "Establish, qualify or reject this observation within 'Rails in use', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The announced move to electronic-only payment at the largest sponsor is not in force"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.02",
+  "title": "Timing",
+  "purpose": "State what is known about elapsed time from approval to receipt.",
+  "questions": [
+   "How long does a grant take to arrive?"
+  ],
+  "arguments": [
+   "No sponsor publishes a timing commitment",
+   "Measured timing data are published by the seller of a competing rail"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.02.01",
+  "title": "No sponsor publishes a timing commitment",
+  "purpose": "Establish, qualify or reject this fact within 'Timing', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes a timing commitment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.02.02",
+  "title": "Measured timing data are published by the seller of a competing rail",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Timing', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Measured timing data are published by the seller of a competing rail"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.03",
+  "title": "Voids, reissues and uncashed cheques",
+  "purpose": "Describe void rules, escheat treatment and observed void rates.",
+  "questions": [
+   "What happens to a grant cheque that is never cashed?"
+  ],
+  "arguments": [
+   "Where a rule is published the grant returns to the donor's fund after about 90 days",
+   "No sponsor states an escheat treatment",
+   "Voids run at a fraction of 1% where itemised"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.03.01",
+  "title": "Where a rule is published the grant returns to the donor's fund after about 90 days",
+  "purpose": "Establish, qualify or reject this fact within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Where a rule is published the grant returns to the donor's fund after about 90 days"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.03.02",
+  "title": "No sponsor states an escheat treatment",
+  "purpose": "Establish, qualify or reject this fact within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor states an escheat treatment"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.03.03",
+  "title": "Voids run at a fraction of 1% where itemised",
+  "purpose": "Establish, qualify or reject this estimate within 'Voids, reissues and uncashed cheques', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Voids run at a fraction of 1% where itemised"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.04",
+  "title": "The year-end peak",
+  "purpose": "Describe seasonality and the December service expectation.",
+  "questions": [
+   "Is the December deadline a legal one?"
+  ],
+  "arguments": [
+   "Paying grants by 31 December is a service expectation, not a legal deadline",
+   "Evidence on seasonality is dated press coverage"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.04.01",
+  "title": "Paying grants by 31 December is a service expectation, not a legal deadline",
+  "purpose": "Establish, qualify or reject this fact within 'The year-end peak', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Paying grants by 31 December is a service expectation, not a legal deadline"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.05.04.02",
+  "title": "Evidence on seasonality is dated press coverage",
+  "purpose": "Establish, qualify or reject this industry-claim within 'The year-end peak', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Evidence on seasonality is dated press coverage"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06",
+  "title": "Accounting, reconciliation and reporting",
+  "purpose": "Describe fund accounting, the ledger and what is reported to donors and regulators.",
+  "questions": [
+   "What is the system of record and what must it reconcile?",
+   "What can and cannot be learned from a sponsor's filings?",
+   "What do sponsors' audits say about operations?"
+  ],
+  "arguments": [
+   "Fund accounting and the system of record",
+   "What sponsors report, and what their filings omit",
+   "Audit and assurance of operations"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "No observation of reconciliation practice.",
+  "depends_on": [],
+  "words": 1600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.01",
+  "title": "Fund accounting and the system of record",
+  "purpose": "Describe the ledger function and state vocabulary for balances and grants.",
+  "questions": [
+   "What is the system of record and what must it reconcile?"
+  ],
+  "arguments": [
+   "Fund accounting requires reconciling pooled cash and investments to individual fund balances",
+   "General ledgers at many large community foundations cannot be identified from public sources"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "No observation of reconciliation practice.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.01.01",
+  "title": "Fund accounting requires reconciling pooled cash and investments to individual fund balances",
+  "purpose": "Establish, qualify or reject this observation within 'Fund accounting and the system of record', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Fund accounting requires reconciling pooled cash and investments to individual fund balances"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.01.02",
+  "title": "General ledgers at many large community foundations cannot be identified from public sources",
+  "purpose": "Establish, qualify or reject this fact within 'Fund accounting and the system of record', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: General ledgers at many large community foundations cannot be identified from public sources"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.02",
+  "title": "What sponsors report, and what their filings omit",
+  "purpose": "Describe Form 990 reporting and its known omissions.",
+  "questions": [
+   "What can and cannot be learned from a sponsor's filings?"
+  ],
+  "arguments": [
+   "Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading",
+   "Some filings fail their own roll-forward or contain apparent filer errors"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.02.01",
+  "title": "Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading",
+  "purpose": "Establish, qualify or reject this fact within 'What sponsors report, and what their filings omit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Attachment-only Schedule I filings hide over a billion dollars of grants a year from machine reading"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.02.02",
+  "title": "Some filings fail their own roll-forward or contain apparent filer errors",
+  "purpose": "Establish, qualify or reject this fact within 'What sponsors report, and what their filings omit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some filings fail their own roll-forward or contain apparent filer errors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.03",
+  "title": "Audit and assurance of operations",
+  "purpose": "Describe what audits and audit notes disclose.",
+  "questions": [
+   "What do sponsors' audits say about operations?"
+  ],
+  "arguments": [
+   "Several large sponsors publish no audit notes",
+   "Audit expectations shape controls more than statute does"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.03.01",
+  "title": "Several large sponsors publish no audit notes",
+  "purpose": "Establish, qualify or reject this fact within 'Audit and assurance of operations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several large sponsors publish no audit notes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.06.03.02",
+  "title": "Audit expectations shape controls more than statute does",
+  "purpose": "Establish, qualify or reject this observation within 'Audit and assurance of operations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Audit expectations shape controls more than statute does"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07",
+  "title": "Service, errors and complaints",
+  "purpose": "Describe what is known about operating failures.",
+  "questions": [
+   "What goes wrong, on the record?",
+   "Do sponsors publish service levels or meet accessibility norms?"
+  ],
+  "arguments": [
+   "Recorded failures",
+   "Accessibility and service levels"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Automated scans only; several sites unreadable.",
+  "depends_on": [
+   "DAF-04.05"
+  ],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.01",
+  "title": "Recorded failures",
+  "purpose": "Catalogue documented operational failures and their causes.",
+  "questions": [
+   "What goes wrong, on the record?"
+  ],
+  "arguments": [
+   "Recorded failures stem from deterministic data plumbing and third-party vendors",
+   "Grant delay is the leading complaint category and most recent records concern processors"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.01.01",
+  "title": "Recorded failures stem from deterministic data plumbing and third-party vendors",
+  "purpose": "Establish, qualify or reject this observation within 'Recorded failures', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recorded failures stem from deterministic data plumbing and third-party vendors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.01.02",
+  "title": "Grant delay is the leading complaint category and most recent records concern processors",
+  "purpose": "Establish, qualify or reject this fact within 'Recorded failures', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Grant delay is the leading complaint category and most recent records concern processors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.02",
+  "title": "Accessibility and service levels",
+  "purpose": "Report accessibility scans and published service levels.",
+  "questions": [
+   "Do sponsors publish service levels or meet accessibility norms?"
+  ],
+  "arguments": [
+   "Published service levels are rare",
+   "Automated accessibility scans find defects on sponsor sites"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Automated scans only; several sites unreadable.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.02.01",
+  "title": "Published service levels are rare",
+  "purpose": "Establish, qualify or reject this fact within 'Accessibility and service levels', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Published service levels are rare"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.07.02.02",
+  "title": "Automated accessibility scans find defects on sponsor sites",
+  "purpose": "Establish, qualify or reject this observation within 'Accessibility and service levels', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Automated accessibility scans find defects on sponsor sites"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08",
+  "title": "Migration and platform change",
+  "purpose": "Describe what happens operationally when a sponsor changes platform or administrator.",
+  "questions": [
+   "What happens to donors and grants during a platform change?",
+   "What do contracts say about data on exit?"
+  ],
+  "arguments": [
+   "Cutovers observed",
+   "Exit terms"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Templates only; no executed contract examined.",
+  "depends_on": [
+   "DAF-03.07"
+  ],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.01",
+  "title": "Cutovers observed",
+  "purpose": "Report freezes, credential resets and history carried over.",
+  "questions": [
+   "What happens to donors and grants during a platform change?"
+  ],
+  "arguments": [
+   "Every observed cutover froze operations, from days to about nine weeks",
+   "History carried over is negotiated and sometimes truncated to a few years"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.01.01",
+  "title": "Every observed cutover froze operations, from days to about nine weeks",
+  "purpose": "Establish, qualify or reject this fact within 'Cutovers observed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Every observed cutover froze operations, from days to about nine weeks"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.01.02",
+  "title": "History carried over is negotiated and sometimes truncated to a few years",
+  "purpose": "Establish, qualify or reject this fact within 'Cutovers observed', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: History carried over is negotiated and sometimes truncated to a few years"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.02",
+  "title": "Exit terms",
+  "purpose": "Report what published template contracts say about leaving.",
+  "questions": [
+   "What do contracts say about data on exit?"
+  ],
+  "arguments": [
+   "Public template terms give short post-termination access and paid export",
+   "Incumbents deliver deep history when paid to"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Templates only; no executed contract examined.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.02.01",
+  "title": "Public template terms give short post-termination access and paid export",
+  "purpose": "Establish, qualify or reject this fact within 'Exit terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Public template terms give short post-termination access and paid export"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-04.08.02.02",
+  "title": "Incumbents deliver deep history when paid to",
+  "purpose": "Establish, qualify or reject this observation within 'Exit terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Incumbents deliver deep history when paid to"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

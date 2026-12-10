@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "DAF-07",
+  "title": "Economics of sponsorship and administration",
+  "purpose": "Establish what DAFs cost to run, what is charged, who is paid and where published accounts mislead, keeping observed prices apart from modelled costs.",
+  "questions": [
+   "What do sponsors charge, by size of account?",
+   "Why do public filings understate sponsors' cost?",
+   "What does it cost to run a DAF programme?",
+   "What does outsourced administration cost?",
+   "Why does a flat basis-point price misfit both small and large accounts?"
+  ],
+  "arguments": [
+   "What donors pay",
+   "Sponsor accounts and hidden economics",
+   "Cost structure and staffing",
+   "The price of administration and software",
+   "Scale economics"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 9400,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01",
+  "title": "What donors pay",
+  "purpose": "Build the all-in cost of holding a DAF.",
+  "questions": [
+   "What do sponsors charge, by size of account?",
+   "What does a donor pay in total?",
+   "Do fee schedules show what the sponsor or administrator earns?"
+  ],
+  "arguments": [
+   "Published administrative fees",
+   "The all-in stack",
+   "Headline against realised fees"
+  ],
+  "contradictory": "Average adviser-fee layers differ between two sponsors and both are inferred; a withdrawn fee label for one sponsor persists in older text.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-02.06"
+  ],
+  "words": 1900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.01",
+  "title": "Published administrative fees",
+  "purpose": "Compare fee schedules across segments.",
+  "questions": [
+   "What do sponsors charge, by size of account?"
+  ],
+  "arguments": [
+   "Community foundations charge a median of about 100 basis points at $100,000, a multiple of the nationals that widens with balance",
+   "Community-foundation fee medians did not change over the tracking period"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.01.01",
+  "title": "Community foundations charge a median of about 100 basis points at $100,000, a multiple of the nationals that widens with balance",
+  "purpose": "Establish, qualify or reject this fact within 'Published administrative fees', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community foundations charge a median of about 100 basis points at $100,000, a multiple of the nationals that widens with balance"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.01.02",
+  "title": "Community-foundation fee medians did not change over the tracking period",
+  "purpose": "Establish, qualify or reject this fact within 'Published administrative fees', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community-foundation fee medians did not change over the tracking period"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.02",
+  "title": "The all-in stack",
+  "purpose": "Add in-fund, wrap and adviser fees.",
+  "questions": [
+   "What does a donor pay in total?"
+  ],
+  "arguments": [
+   "All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser",
+   "No sponsor publishes a numeric cap on adviser fees",
+   "Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF"
+  ],
+  "contradictory": "Average adviser-fee layers differ between two sponsors and both are inferred; a withdrawn fee label for one sponsor persists in older text.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.02.01",
+  "title": "All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser",
+  "purpose": "Establish, qualify or reject this estimate within 'The all-in stack', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: All-in cost at $250,000 ranges from about a quarter of 1% to over 2% depending on sponsor and adviser"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.02.02",
+  "title": "No sponsor publishes a numeric cap on adviser fees",
+  "purpose": "Establish, qualify or reject this fact within 'The all-in stack', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor publishes a numeric cap on adviser fees"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.02.03",
+  "title": "Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF",
+  "purpose": "Establish, qualify or reject this estimate within 'The all-in stack', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Booked adviser fees imply only part of adviser-managed assets pays a fee inside the DAF"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.03",
+  "title": "Headline against realised fees",
+  "purpose": "Compare schedules with what administrators actually earn.",
+  "questions": [
+   "Do fee schedules show what the sponsor or administrator earns?"
+  ],
+  "arguments": [
+   "Realised administrative yield is well below the first-tier schedule rate at the sponsors examined"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.01.03.01",
+  "title": "Realised administrative yield is well below the first-tier schedule rate at the sponsors examined",
+  "purpose": "Establish, qualify or reject this fact within 'Headline against realised fees', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Realised administrative yield is well below the first-tier schedule rate at the sponsors examined"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02",
+  "title": "Sponsor accounts and hidden economics",
+  "purpose": "Show what sponsors' public accounts reveal and conceal.",
+  "questions": [
+   "Why do public filings understate sponsors' cost?",
+   "Where does sponsors' money go?",
+   "Do sponsors hold reserves of their own?",
+   "What do sponsors spend to win accounts?"
+  ],
+  "arguments": [
+   "What Form 990 hides",
+   "Payments to affiliates and channels",
+   "Reserves and resilience",
+   "Marketing and acquisition spend"
+  ],
+  "contradictory": "An operating-signal reading of net-asset change was withdrawn against audits.",
+  "strength": "medium",
+  "limitations": "No published customer-acquisition cost in any segment.",
+  "depends_on": [
+   "DAF-03.03"
+  ],
+  "words": 2200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.01",
+  "title": "What Form 990 hides",
+  "purpose": "Describe the filing patterns that hide cost and revenue.",
+  "questions": [
+   "Why do public filings understate sponsors' cost?"
+  ],
+  "arguments": [
+   "DAF fee income is not separately visible on the return",
+   "Most affiliated sponsors report no paid top officer; affiliate pay never appears",
+   "Cost benchmarks that compare affiliated nationals with community foundations are biased"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.01.01",
+  "title": "DAF fee income is not separately visible on the return",
+  "purpose": "Establish, qualify or reject this fact within 'What Form 990 hides', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: DAF fee income is not separately visible on the return"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.01.02",
+  "title": "Most affiliated sponsors report no paid top officer; affiliate pay never appears",
+  "purpose": "Establish, qualify or reject this fact within 'What Form 990 hides', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most affiliated sponsors report no paid top officer; affiliate pay never appears"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.01.03",
+  "title": "Cost benchmarks that compare affiliated nationals with community foundations are biased",
+  "purpose": "Establish, qualify or reject this inference within 'What Form 990 hides', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Cost benchmarks that compare affiliated nationals with community foundations are biased"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.02",
+  "title": "Payments to affiliates and channels",
+  "purpose": "Report payments to parents, advisers and administrators.",
+  "questions": [
+   "Where does sponsors' money go?"
+  ],
+  "arguments": [
+   "Affiliated sponsors' cost sits in fees paid to affiliates, at tens of basis points",
+   "Captive and channel payments exceed administration payments at the programmes examined"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.02.01",
+  "title": "Affiliated sponsors' cost sits in fees paid to affiliates, at tens of basis points",
+  "purpose": "Establish, qualify or reject this fact within 'Payments to affiliates and channels', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Affiliated sponsors' cost sits in fees paid to affiliates, at tens of basis points"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.02.02",
+  "title": "Captive and channel payments exceed administration payments at the programmes examined",
+  "purpose": "Establish, qualify or reject this fact within 'Payments to affiliates and channels', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Captive and channel payments exceed administration payments at the programmes examined"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.03",
+  "title": "Reserves and resilience",
+  "purpose": "Report sponsors' own net assets and months of cover.",
+  "questions": [
+   "Do sponsors hold reserves of their own?"
+  ],
+  "arguments": [
+   "Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress",
+   "Months of cover vary from years to negative"
+  ],
+  "contradictory": "An operating-signal reading of net-asset change was withdrawn against audits.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.03.01",
+  "title": "Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress",
+  "purpose": "Establish, qualify or reject this fact within 'Reserves and resilience', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Several nationals show zero or negative own net assets; most apparent deficits are mechanical, not distress"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.03.02",
+  "title": "Months of cover vary from years to negative",
+  "purpose": "Establish, qualify or reject this observation within 'Reserves and resilience', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Months of cover vary from years to negative"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.04",
+  "title": "Marketing and acquisition spend",
+  "purpose": "Report advertising and acquisition cost evidence.",
+  "questions": [
+   "What do sponsors spend to win accounts?"
+  ],
+  "arguments": [
+   "Reported advertising is negligible at affiliated sponsors, and growth occurs without it",
+   "Digital-first sponsors route acquisition cost through other lines"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "No published customer-acquisition cost in any segment.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.04.01",
+  "title": "Reported advertising is negligible at affiliated sponsors, and growth occurs without it",
+  "purpose": "Establish, qualify or reject this fact within 'Marketing and acquisition spend', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Reported advertising is negligible at affiliated sponsors, and growth occurs without it"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.02.04.02",
+  "title": "Digital-first sponsors route acquisition cost through other lines",
+  "purpose": "Establish, qualify or reject this observation within 'Marketing and acquisition spend', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Digital-first sponsors route acquisition cost through other lines"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03",
+  "title": "Cost structure and staffing",
+  "purpose": "Report what is known about cost to serve.",
+  "questions": [
+   "What does it cost to run a DAF programme?",
+   "How many people and at what cost?",
+   "Is there any measured cost-to-serve data?"
+  ],
+  "arguments": [
+   "Cost by segment",
+   "Labour",
+   "What is not measured"
+  ],
+  "contradictory": "Earlier text carried a 27-fold gap, since withdrawn.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-07.02"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.01",
+  "title": "Cost by segment",
+  "purpose": "Compare cost per account and per dollar across segments on a like-for-like basis.",
+  "questions": [
+   "What does it cost to run a DAF programme?"
+  ],
+  "arguments": [
+   "Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times",
+   "Community-foundation cost rises less than proportionately with size",
+   "Nationals that run in-house show operating cost in the low tens of basis points"
+  ],
+  "contradictory": "Earlier text carried a 27-fold gap, since withdrawn.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.01.01",
+  "title": "Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times",
+  "purpose": "Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Like-for-like, community-foundation staff cost is several times that of self-staffed nationals, not tens of times"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.01.02",
+  "title": "Community-foundation cost rises less than proportionately with size",
+  "purpose": "Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community-foundation cost rises less than proportionately with size"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.01.03",
+  "title": "Nationals that run in-house show operating cost in the low tens of basis points",
+  "purpose": "Establish, qualify or reject this fact within 'Cost by segment', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Nationals that run in-house show operating cost in the low tens of basis points"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.02",
+  "title": "Labour",
+  "purpose": "Report headcount, pay and loaded rates.",
+  "questions": [
+   "How many people and at what cost?"
+  ],
+  "arguments": [
+   "Fourteen of the top fifty sponsors report zero employees",
+   "Loaded labour rates differ by sponsor size, which changes any automation case"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.02.01",
+  "title": "Fourteen of the top fifty sponsors report zero employees",
+  "purpose": "Establish, qualify or reject this fact within 'Labour', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Fourteen of the top fifty sponsors report zero employees"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.02.02",
+  "title": "Loaded labour rates differ by sponsor size, which changes any automation case",
+  "purpose": "Establish, qualify or reject this estimate within 'Labour', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Loaded labour rates differ by sponsor size, which changes any automation case"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.03",
+  "title": "What is not measured",
+  "purpose": "State the absence of time studies and activity data.",
+  "questions": [
+   "Is there any measured cost-to-serve data?"
+  ],
+  "arguments": [
+   "No time study of any DAF activity has been published; every model minute in the research is an assumption"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.03.03.01",
+  "title": "No time study of any DAF activity has been published; every model minute in the research is an assumption",
+  "purpose": "Establish, qualify or reject this fact within 'What is not measured', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity has been published; every model minute in the research is an assumption"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04",
+  "title": "The price of administration and software",
+  "purpose": "Report observed prices for outsourced administration and software.",
+  "questions": [
+   "What does outsourced administration cost?",
+   "What does DAF software cost?",
+   "What do grant-side intermediaries earn?"
+  ],
+  "arguments": [
+   "Staffed administration",
+   "Software licences",
+   "Processor and intermediary take"
+  ],
+  "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
+  "strength": "medium-high",
+  "limitations": "Derived from filings; no price list or executed contract. The per-account software comparator is a single inferred point.",
+  "depends_on": [
+   "DAF-03.05"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.01",
+  "title": "Staffed administration",
+  "purpose": "Report observed administration prices in basis points and per account.",
+  "questions": [
+   "What does outsourced administration cost?"
+  ],
+  "arguments": [
+   "Observed staffed administration runs roughly 15 to 40 basis points, or several hundred dollars per account-year",
+   "The per-account figure is more stable than the basis-point figure",
+   "The anchor observation is one wealth-firm programme with no employees paying its administrator about $15m"
+  ],
+  "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
+  "strength": "medium-high",
+  "limitations": "Derived from filings; no price list or executed contract.",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.01.01",
+  "title": "Observed staffed administration runs roughly 15 to 40 basis points, or several hundred dollars per account-year",
+  "purpose": "Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Observed staffed administration runs roughly 15 to 40 basis points, or several hundred dollars per account-year"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.01.02",
+  "title": "The per-account figure is more stable than the basis-point figure",
+  "purpose": "Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The per-account figure is more stable than the basis-point figure"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.01.03",
+  "title": "The anchor observation is one wealth-firm programme with no employees paying its administrator about $15m",
+  "purpose": "Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The anchor observation is one wealth-firm programme with no employees paying its administrator about $15m"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.02",
+  "title": "Software licences",
+  "purpose": "Report observed software prices.",
+  "questions": [
+   "What does DAF software cost?"
+  ],
+  "arguments": [
+   "Software-only licences are observed at single-digit basis points with an apparent six-figure floor",
+   "Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "The per-account software comparator is a single inferred point.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.02.01",
+  "title": "Software-only licences are observed at single-digit basis points with an apparent six-figure floor",
+  "purpose": "Establish, qualify or reject this fact within 'Software licences', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Software-only licences are observed at single-digit basis points with an apparent six-figure floor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.02.02",
+  "title": "Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums",
+  "purpose": "Establish, qualify or reject this fact within 'Software licences', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Mid-size community foundations pay platform vendors and outside IT firms comparable six-figure sums"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.03",
+  "title": "Processor and intermediary take",
+  "purpose": "Report what processors and checkout vendors take.",
+  "questions": [
+   "What do grant-side intermediaries earn?"
+  ],
+  "arguments": [
+   "One workplace platform takes over $50m a year from its pass-through charity",
+   "Processor take is a far higher share of grants than sponsor-side administration cost"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.03.01",
+  "title": "One workplace platform takes over $50m a year from its pass-through charity",
+  "purpose": "Establish, qualify or reject this fact within 'Processor and intermediary take', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One workplace platform takes over $50m a year from its pass-through charity"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.04.03.02",
+  "title": "Processor take is a far higher share of grants than sponsor-side administration cost",
+  "purpose": "Establish, qualify or reject this estimate within 'Processor and intermediary take', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Processor take is a far higher share of grants than sponsor-side administration cost"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05",
+  "title": "Scale economics",
+  "purpose": "Explain why scale matters, using models only as labelled illustration.",
+  "questions": [
+   "Why does a flat basis-point price misfit both small and large accounts?",
+   "What sets the minimum viable scale?",
+   "Does automation change the economics?"
+  ],
+  "arguments": [
+   "The unit mismatch",
+   "Fixed obligations and minimum scale",
+   "What automation changes"
+  ],
+  "contradictory": "Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons.; One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.",
+  "strength": "low",
+  "limitations": "Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.",
+  "depends_on": [
+   "DAF-07.03",
+   "DAF-07.04"
+  ],
+  "words": 2000,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Modelled figures appear only with scenario, price assumption and the statement that no input is measured"
+  ],
+  "reviews": [
+   "financial/economic analyst",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-07.05.01",
+  "title": "The unit mismatch",
+  "purpose": "Show that revenue is priced on assets while cost follows accounts and activity.",
+  "questions": [
+   "Why does a flat basis-point price misfit both small and large accounts?"
+  ],
+  "arguments": [
+   "The industry prices on assets and incurs cost on accounts and grants",
+   "Sponsors averaging under $10,000 per account hold most accounts and almost no assets",
+   "At the industry's mean balance no administration mode is comfortable on basis-point pricing"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.01.01",
+  "title": "The industry prices on assets and incurs cost on accounts and grants",
+  "purpose": "Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The industry prices on assets and incurs cost on accounts and grants"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.01.02",
+  "title": "Sponsors averaging under $10,000 per account hold most accounts and almost no assets",
+  "purpose": "Establish, qualify or reject this fact within 'The unit mismatch', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors averaging under $10,000 per account hold most accounts and almost no assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.01.03",
+  "title": "At the industry's mean balance no administration mode is comfortable on basis-point pricing",
+  "purpose": "Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: At the industry's mean balance no administration mode is comfortable on basis-point pricing"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.02",
+  "title": "Fixed obligations and minimum scale",
+  "purpose": "Identify the fixed costs that set minimum scale.",
+  "questions": [
+   "What sets the minimum viable scale?"
+  ],
+  "arguments": [
+   "Legal and assurance obligations and indivisible dual control, not software, set the floor",
+   "Modelled break-even for a staffed servicer at 20 basis points is of the order of $1.5bn to $2.5bn of assets"
+  ],
+  "contradictory": "Successive models gave break-evens from under $0.5bn to $2.65bn; the later zero-based model governs and found the earlier total right for the wrong reasons.",
+  "strength": "low",
+  "limitations": "Break-even figures are modelled by same-family agents for a hypothetical firm at an owner-assumed price.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.02.01",
+  "title": "Legal and assurance obligations and indivisible dual control, not software, set the floor",
+  "purpose": "Establish, qualify or reject this inference within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Legal and assurance obligations and indivisible dual control, not software, set the floor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.02.02",
+  "title": "Modelled break-even for a staffed servicer at 20 basis points is of the order of $1.5bn to $2.5bn of assets",
+  "purpose": "Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Modelled break-even for a staffed servicer at 20 basis points is of the order of $1.5bn to $2.5bn of assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.03",
+  "title": "What automation changes",
+  "purpose": "State what redesign and AI do to cost in the models.",
+  "questions": [
+   "Does automation change the economics?"
+  ],
+  "arguments": [
+   "Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving",
+   "Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin",
+   "The research finds no order-of-magnitude advantage over a well-run incumbent"
+  ],
+  "contradictory": "One executive summary still claims a two- to three-fold cost advantage that its own comparison report rejects.",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.03.01",
+  "title": "Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving",
+  "purpose": "Establish, qualify or reject this estimate within 'What automation changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Modelled handling time falls mainly through workflow redesign; AI is a small share of the saving"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.03.02",
+  "title": "Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin",
+  "purpose": "Establish, qualify or reject this inference within 'What automation changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Automation lowers variable cost but not the fixed floor, and savings accrue to basis-point-priced incumbents as margin"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-07.05.03.03",
+  "title": "The research finds no order-of-magnitude advantage over a well-run incumbent",
+  "purpose": "Establish, qualify or reject this observation within 'What automation changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research finds no order-of-magnitude advantage over a well-run incumbent"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

@@ -1,0 +1,1588 @@
+[
+ {
+  "id": "DAF-08",
+  "title": "Regulation, governance and risk",
+  "purpose": "Set out the rules as they are, how they are enforced, where they are unsettled and what risks the system carries.",
+  "questions": [
+   "What does federal law require of sponsors and donors?",
+   "How often are the DAF rules enforced?",
+   "Does any state regulate DAF payout or reporting?",
+   "What rights does a donor have against a sponsor?",
+   "How independent are sponsors from their commercial affiliates?",
+   "What reforms are proposed, and what do other countries do?",
+   "Which operational risks have materialised?"
+  ],
+  "arguments": [
+   "The federal framework",
+   "Enforcement in practice",
+   "State law",
+   "Litigation and donor rights",
+   "Governance and control of sponsors",
+   "The policy debate",
+   "System risk register"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 10600,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01",
+  "title": "The federal framework",
+  "purpose": "Describe federal law and pending rules.",
+  "questions": [
+   "What does federal law require of sponsors and donors?",
+   "What is the status of the proposed DAF regulations?",
+   "What changed in 2026?",
+   "How do DAF grants count toward a recipient's public support?"
+  ],
+  "arguments": [
+   "Statute and guidance",
+   "The 2023 proposed regulations",
+   "2026 tax-law changes",
+   "Public support and earmarking"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "The 2026 docket letters could not be read.",
+  "depends_on": [
+   "DAF-02.01"
+  ],
+  "words": 2100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "regulatory/risk",
+   "research editor"
+  ]
+ },
+ {
+  "id": "DAF-08.01.01",
+  "title": "Statute and guidance",
+  "purpose": "Summarise sections 4966 and 4967 and related guidance.",
+  "questions": [
+   "What does federal law require of sponsors and donors?"
+  ],
+  "arguments": [
+   "Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement",
+   "Reliance procedures for charity status were revised, with a transition ending in January 2027"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.01.01",
+  "title": "Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement",
+  "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Federal law taxes prohibited distributions and benefits; it sets no payout or account-level reporting requirement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.01.02",
+  "title": "Reliance procedures for charity status were revised, with a transition ending in January 2027",
+  "purpose": "Establish, qualify or reject this fact within 'Statute and guidance', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Reliance procedures for charity status were revised, with a transition ending in January 2027"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.02",
+  "title": "The 2023 proposed regulations",
+  "purpose": "Report status and the unresolved questions.",
+  "questions": [
+   "What is the status of the proposed DAF regulations?"
+  ],
+  "arguments": [
+   "The 2023 proposed regulations are neither final nor withdrawn",
+   "Their treatment of advisers' fees and of the definition of a DAF would affect current practice"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "The 2026 docket letters could not be read.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.02.01",
+  "title": "The 2023 proposed regulations are neither final nor withdrawn",
+  "purpose": "Establish, qualify or reject this fact within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The 2023 proposed regulations are neither final nor withdrawn"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.02.02",
+  "title": "Their treatment of advisers' fees and of the definition of a DAF would affect current practice",
+  "purpose": "Establish, qualify or reject this observation within 'The 2023 proposed regulations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Their treatment of advisers' fees and of the definition of a DAF would affect current practice"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.03",
+  "title": "2026 tax-law changes",
+  "purpose": "Report changes taking effect in 2026.",
+  "questions": [
+   "What changed in 2026?"
+  ],
+  "arguments": [
+   "The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.03.01",
+  "title": "The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction",
+  "purpose": "Establish, qualify or reject this fact within '2026 tax-law changes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The 2026 deduction parameters are confirmed in primary text, including exclusion of DAF gifts from the non-itemiser deduction"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.04",
+  "title": "Public support and earmarking",
+  "purpose": "Explain the unresolved question on how DAF grants count for recipients.",
+  "questions": [
+   "How do DAF grants count toward a recipient's public support?"
+  ],
+  "arguments": [
+   "Whether DAF grants escape the 2% limit turns on an unresolved earmarking question"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.01.04.01",
+  "title": "Whether DAF grants escape the 2% limit turns on an unresolved earmarking question",
+  "purpose": "Establish, qualify or reject this observation within 'Public support and earmarking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Whether DAF grants escape the 2% limit turns on an unresolved earmarking question"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02",
+  "title": "Enforcement in practice",
+  "purpose": "Report how much enforcement there is.",
+  "questions": [
+   "How often are the DAF rules enforced?",
+   "Has sanctions enforcement reached charities or donor platforms?"
+  ],
+  "arguments": [
+   "Examination and excise tax",
+   "Sanctions enforcement"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-08.01"
+  ],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.01",
+  "title": "Examination and excise tax",
+  "purpose": "Report examination coverage and excise-tax incidence.",
+  "questions": [
+   "How often are the DAF rules enforced?"
+  ],
+  "arguments": [
+   "Examination coverage of exempt returns is a fraction of 1% a year",
+   "A handful of returns a year report sponsor-level excise tax, in small amounts",
+   "No donor-level penalty count is published"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.01.01",
+  "title": "Examination coverage of exempt returns is a fraction of 1% a year",
+  "purpose": "Establish, qualify or reject this fact within 'Examination and excise tax', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Examination coverage of exempt returns is a fraction of 1% a year"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.01.02",
+  "title": "A handful of returns a year report sponsor-level excise tax, in small amounts",
+  "purpose": "Establish, qualify or reject this fact within 'Examination and excise tax', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A handful of returns a year report sponsor-level excise tax, in small amounts"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.01.03",
+  "title": "No donor-level penalty count is published",
+  "purpose": "Establish, qualify or reject this fact within 'Examination and excise tax', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No donor-level penalty count is published"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.02",
+  "title": "Sanctions enforcement",
+  "purpose": "Report sanctions enforcement history relevant to charities.",
+  "questions": [
+   "Has sanctions enforcement reached charities or donor platforms?"
+  ],
+  "arguments": [
+   "No sanctions penalty in the period names a charity or donor platform",
+   "The exposure is a low-probability, high-severity tail"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.02.01",
+  "title": "No sanctions penalty in the period names a charity or donor platform",
+  "purpose": "Establish, qualify or reject this fact within 'Sanctions enforcement', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sanctions penalty in the period names a charity or donor platform"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.02.02.02",
+  "title": "The exposure is a low-probability, high-severity tail",
+  "purpose": "Establish, qualify or reject this inference within 'Sanctions enforcement', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The exposure is a low-probability, high-severity tail"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03",
+  "title": "State law",
+  "purpose": "Describe state-level rules.",
+  "questions": [
+   "Does any state regulate DAF payout or reporting?",
+   "When does a sponsor become a regulated 'platform'?",
+   "Do uncashed grant cheques escheat?",
+   "Could shared infrastructure be a money transmitter?"
+  ],
+  "arguments": [
+   "No general mandate",
+   "Platform and solicitation law",
+   "Unclaimed property",
+   "Money transmission"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "One jurisdiction was not checked.",
+  "depends_on": [
+   "DAF-08.01"
+  ],
+  "words": 1700,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.01",
+  "title": "No general mandate",
+  "purpose": "Report the 50-state check.",
+  "questions": [
+   "Does any state regulate DAF payout or reporting?"
+  ],
+  "arguments": [
+   "No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists",
+   "A reported state DAF reporting law and form do not exist"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "One jurisdiction was not checked.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.01.01",
+  "title": "No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists",
+  "purpose": "Establish, qualify or reject this fact within 'No general mandate', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No state imposes a general DAF payout, reporting or donor-intent mandate; one narrow exception exists"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.01.02",
+  "title": "A reported state DAF reporting law and form do not exist",
+  "purpose": "Establish, qualify or reject this fact within 'No general mandate', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A reported state DAF reporting law and form do not exist"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.02",
+  "title": "Platform and solicitation law",
+  "purpose": "Report charitable-platform statutes.",
+  "questions": [
+   "When does a sponsor become a regulated 'platform'?"
+  ],
+  "arguments": [
+   "Two states regulate a sponsor as a platform if it lists charities to non-account-holders",
+   "State platform and disclosure law is the nearer regulatory exposure for new products"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.02.01",
+  "title": "Two states regulate a sponsor as a platform if it lists charities to non-account-holders",
+  "purpose": "Establish, qualify or reject this fact within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two states regulate a sponsor as a platform if it lists charities to non-account-holders"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.02.02",
+  "title": "State platform and disclosure law is the nearer regulatory exposure for new products",
+  "purpose": "Establish, qualify or reject this inference within 'Platform and solicitation law', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: State platform and disclosure law is the nearer regulatory exposure for new products"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.03",
+  "title": "Unclaimed property",
+  "purpose": "Report the escheat position for grant cheques.",
+  "questions": [
+   "Do uncashed grant cheques escheat?"
+  ],
+  "arguments": [
+   "No enforcement history on escheat of grant cheques was found",
+   "The 90-day void matches a model-statute defence but is not a legal requirement"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.03.01",
+  "title": "No enforcement history on escheat of grant cheques was found",
+  "purpose": "Establish, qualify or reject this fact within 'Unclaimed property', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No enforcement history on escheat of grant cheques was found"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.03.02",
+  "title": "The 90-day void matches a model-statute defence but is not a legal requirement",
+  "purpose": "Establish, qualify or reject this observation within 'Unclaimed property', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The 90-day void matches a model-statute defence but is not a legal requirement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.04",
+  "title": "Money transmission",
+  "purpose": "State the open question for shared payment infrastructure.",
+  "questions": [
+   "Could shared infrastructure be a money transmitter?"
+  ],
+  "arguments": [
+   "Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.03.04.01",
+  "title": "Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Money transmission', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Shared infrastructure holding funds for several sponsors is probably a money transmitter; no counsel opinion exists"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04",
+  "title": "Litigation and donor rights",
+  "purpose": "Report what courts have decided.",
+  "questions": [
+   "What rights does a donor have against a sponsor?",
+   "What do sponsor agreements give a donor?"
+  ],
+  "arguments": [
+   "Donor suits",
+   "Contract terms that allocate risk"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-08.01"
+  ],
+  "words": 1100,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.01",
+  "title": "Donor suits",
+  "purpose": "Report the litigation record.",
+  "questions": [
+   "What rights does a donor have against a sponsor?"
+  ],
+  "arguments": [
+   "No donor has won a post-2021 suit against a sponsor",
+   "The leading fee case is limited to disclosed, agreed fees",
+   "One donor-standing case was pending at the research date"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.01.01",
+  "title": "No donor has won a post-2021 suit against a sponsor",
+  "purpose": "Establish, qualify or reject this fact within 'Donor suits', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No donor has won a post-2021 suit against a sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.01.02",
+  "title": "The leading fee case is limited to disclosed, agreed fees",
+  "purpose": "Establish, qualify or reject this fact within 'Donor suits', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The leading fee case is limited to disclosed, agreed fees"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.01.03",
+  "title": "One donor-standing case was pending at the research date",
+  "purpose": "Establish, qualify or reject this fact within 'Donor suits', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One donor-standing case was pending at the research date"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.02",
+  "title": "Contract terms that allocate risk",
+  "purpose": "Summarise what sponsor terms give and withhold.",
+  "questions": [
+   "What do sponsor agreements give a donor?"
+  ],
+  "arguments": [
+   "Terms examined give no data ownership, export right or transfer right",
+   "Loss from unauthorised access is placed on the donor"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.02.01",
+  "title": "Terms examined give no data ownership, export right or transfer right",
+  "purpose": "Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Terms examined give no data ownership, export right or transfer right"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.04.02.02",
+  "title": "Loss from unauthorised access is placed on the donor",
+  "purpose": "Establish, qualify or reject this fact within 'Contract terms that allocate risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Loss from unauthorised access is placed on the donor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05",
+  "title": "Governance and control of sponsors",
+  "purpose": "Examine independence and control.",
+  "questions": [
+   "How independent are sponsors from their commercial affiliates?",
+   "Where do sponsors and vendors own or control each other?",
+   "Can a sponsor lose public-charity status?"
+  ],
+  "arguments": [
+   "Affiliation and independence",
+   "Vendor ownership of, and by, sponsors",
+   "The public-support cliff"
+  ],
+  "contradictory": "One sponsor's related-organisation schedule conflicts with payments reported by its overseas affiliate.",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [
+   "DAF-03.06"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.01",
+  "title": "Affiliation and independence",
+  "purpose": "Describe how affiliated sponsors are governed and paid for.",
+  "questions": [
+   "How independent are sponsors from their commercial affiliates?"
+  ],
+  "arguments": [
+   "Affiliated sponsors rely on affiliates for staff, systems and distribution",
+   "Related-party disclosures are inconsistent across returns of the same group"
+  ],
+  "contradictory": "One sponsor's related-organisation schedule conflicts with payments reported by its overseas affiliate.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.01.01",
+  "title": "Affiliated sponsors rely on affiliates for staff, systems and distribution",
+  "purpose": "Establish, qualify or reject this fact within 'Affiliation and independence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Affiliated sponsors rely on affiliates for staff, systems and distribution"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.01.02",
+  "title": "Related-party disclosures are inconsistent across returns of the same group",
+  "purpose": "Establish, qualify or reject this observation within 'Affiliation and independence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Related-party disclosures are inconsistent across returns of the same group"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.02",
+  "title": "Vendor ownership of, and by, sponsors",
+  "purpose": "Describe ownership links between sponsors and vendors.",
+  "questions": [
+   "Where do sponsors and vendors own or control each other?"
+  ],
+  "arguments": [
+   "A sponsor owns a platform that serves competing sponsors",
+   "Platform owners control the charities that hold their users' accounts"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.02.01",
+  "title": "A sponsor owns a platform that serves competing sponsors",
+  "purpose": "Establish, qualify or reject this fact within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A sponsor owns a platform that serves competing sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.02.02",
+  "title": "Platform owners control the charities that hold their users' accounts",
+  "purpose": "Establish, qualify or reject this fact within 'Vendor ownership of, and by, sponsors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Platform owners control the charities that hold their users' accounts"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.03",
+  "title": "The public-support cliff",
+  "purpose": "Describe public-support test failures.",
+  "questions": [
+   "Can a sponsor lose public-charity status?"
+  ],
+  "arguments": [
+   "A sponsor failed the public-support test and moved over a billion dollars to other sponsors",
+   "A screen finds few other candidates"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.03.01",
+  "title": "A sponsor failed the public-support test and moved over a billion dollars to other sponsors",
+  "purpose": "Establish, qualify or reject this fact within 'The public-support cliff', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A sponsor failed the public-support test and moved over a billion dollars to other sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.05.03.02",
+  "title": "A screen finds few other candidates",
+  "purpose": "Establish, qualify or reject this observation within 'The public-support cliff', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A screen finds few other candidates"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06",
+  "title": "The policy debate",
+  "purpose": "Describe reform proposals and the evidence around them.",
+  "questions": [
+   "What reforms are proposed, and what do other countries do?",
+   "What do polls and research say?",
+   "Who funds the debate?"
+  ],
+  "arguments": [
+   "Payout and transparency proposals",
+   "Public opinion and academic evidence",
+   "Lobbying and influence"
+  ],
+  "contradictory": "Poll results conflict by sponsor of the poll.",
+  "strength": "medium",
+  "limitations": "Personal names in lobbying material must be removed.",
+  "depends_on": [
+   "DAF-08.01",
+   "DAF-02.05"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.01",
+  "title": "Payout and transparency proposals",
+  "purpose": "Summarise proposals and comparators.",
+  "questions": [
+   "What reforms are proposed, and what do other countries do?"
+  ],
+  "arguments": [
+   "Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not",
+   "Organised opposition dominates the comment record"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.01.01",
+  "title": "Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not",
+  "purpose": "Establish, qualify or reject this fact within 'Payout and transparency proposals', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two comparable jurisdictions impose payout floors on similar vehicles; the US and UK do not"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.01.02",
+  "title": "Organised opposition dominates the comment record",
+  "purpose": "Establish, qualify or reject this observation within 'Payout and transparency proposals', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Organised opposition dominates the comment record"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.02",
+  "title": "Public opinion and academic evidence",
+  "purpose": "Assess polls and the literature.",
+  "questions": [
+   "What do polls and research say?"
+  ],
+  "arguments": [
+   "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+   "No causal evidence on crowd-out exists, and there is no academic work on the vendor layer"
+  ],
+  "contradictory": "Poll results conflict by sponsor of the poll.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.02.01",
+  "title": "Advocate-run polls show majority support for a payout rule; the one probability survey points the other way",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Public opinion and academic evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Advocate-run polls show majority support for a payout rule; the one probability survey points the other way"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.02.02",
+  "title": "No causal evidence on crowd-out exists, and there is no academic work on the vendor layer",
+  "purpose": "Establish, qualify or reject this fact within 'Public opinion and academic evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No causal evidence on crowd-out exists, and there is no academic work on the vendor layer"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.03",
+  "title": "Lobbying and influence",
+  "purpose": "Report lobbying disclosures and industry funding of research and education.",
+  "questions": [
+   "Who funds the debate?"
+  ],
+  "arguments": [
+   "Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential",
+   "Reform risk is latent and event-driven"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Personal names in lobbying material must be removed.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.03.01",
+  "title": "Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential",
+  "purpose": "Establish, qualify or reject this observation within 'Lobbying and influence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors and their trade bodies fund lobbying, the main industry dataset and the sector's credential"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.06.03.02",
+  "title": "Reform risk is latent and event-driven",
+  "purpose": "Establish, qualify or reject this inference within 'Lobbying and influence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Reform risk is latent and event-driven"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07",
+  "title": "System risk register",
+  "purpose": "Consolidate risks with likelihood and severity as far as evidence allows.",
+  "questions": [
+   "Which operational risks have materialised?",
+   "What happens if a major administrator or platform fails?",
+   "Which regulatory outcomes would change operations most?"
+  ],
+  "arguments": [
+   "Operational and fraud risk",
+   "Dependency and continuity risk",
+   "Regulatory and reputational risk"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-08.02",
+   "DAF-05.07",
+   "DAF-03.06"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.01",
+  "title": "Operational and fraud risk",
+  "purpose": "Summarise operational and fraud risks.",
+  "questions": [
+   "Which operational risks have materialised?"
+  ],
+  "arguments": [
+   "Materialised losses are payee-detail fraud and intermediary failure, not eligibility error"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.01.01",
+  "title": "Materialised losses are payee-detail fraud and intermediary failure, not eligibility error",
+  "purpose": "Establish, qualify or reject this observation within 'Operational and fraud risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Materialised losses are payee-detail fraud and intermediary failure, not eligibility error"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.02",
+  "title": "Dependency and continuity risk",
+  "purpose": "Summarise concentration and vendor continuity risk.",
+  "questions": [
+   "What happens if a major administrator or platform fails?"
+  ],
+  "arguments": [
+   "Concentration risk is under-measured because the largest dependencies are invisible in filings",
+   "Exit terms and migration evidence imply weeks of frozen operations"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.02.01",
+  "title": "Concentration risk is under-measured because the largest dependencies are invisible in filings",
+  "purpose": "Establish, qualify or reject this inference within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Concentration risk is under-measured because the largest dependencies are invisible in filings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.02.02",
+  "title": "Exit terms and migration evidence imply weeks of frozen operations",
+  "purpose": "Establish, qualify or reject this observation within 'Dependency and continuity risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Exit terms and migration evidence imply weeks of frozen operations"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.03",
+  "title": "Regulatory and reputational risk",
+  "purpose": "Summarise regulatory and reputational exposure.",
+  "questions": [
+   "Which regulatory outcomes would change operations most?"
+  ],
+  "arguments": [
+   "Finalisation of the proposed regulations and state platform law are the main regulatory exposures",
+   "Review effort is not proportional to enforced risk"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.03.01",
+  "title": "Finalisation of the proposed regulations and state platform law are the main regulatory exposures",
+  "purpose": "Establish, qualify or reject this inference within 'Regulatory and reputational risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Finalisation of the proposed regulations and state platform law are the main regulatory exposures"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-08.07.03.02",
+  "title": "Review effort is not proportional to enforced risk",
+  "purpose": "Establish, qualify or reject this inference within 'Regulatory and reputational risk', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Review effort is not proportional to enforced risk"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

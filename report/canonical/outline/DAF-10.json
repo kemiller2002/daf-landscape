@@ -1,0 +1,1769 @@
+[
+ {
+  "id": "DAF-10",
+  "title": "Structural weaknesses: a diagnosis",
+  "purpose": "Diagnose a small number of observed outcomes with the Echelon Diagnostic Framework, separating structural constraint from habit and stating confidence.",
+  "questions": [
+   "How were weaknesses identified and tested?",
+   "In what ways do headline statistics overstate activity?",
+   "What does the recipient fail to learn, and what does it cost?",
+   "How do we know accounts and platforms rarely move?",
+   "Is review effort proportionate to the risks that materialise?",
+   "Which dependencies and costs cannot be seen, and how do we know they exist?",
+   "What follows from pricing on assets while incurring cost on activity?",
+   "Which practices persist without legal necessity?",
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "How the diagnosis is built",
+   "Published measures overstate activity",
+   "The recipient does not know who gave",
+   "Accounts and platforms do not move",
+   "Review effort is disconnected from enforced risk",
+   "Dependencies and costs are hidden",
+   "Price follows assets, cost follows activity",
+   "Convention and necessity",
+   "Ranking of control points"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 12300,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01",
+  "title": "How the diagnosis is built",
+  "purpose": "Explain the method so the reader can audit it.",
+  "questions": [
+   "How were weaknesses identified and tested?",
+   "Why these outcomes and not others?"
+  ],
+  "arguments": [
+   "The diagnostic method",
+   "Selection of outcomes"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-02.06"
+  ],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.01.01",
+  "title": "The diagnostic method",
+  "purpose": "Describe the framework, its claim states and why only observed outcomes are diagnosed.",
+  "questions": [
+   "How were weaknesses identified and tested?"
+  ],
+  "arguments": [
+   "Diagnoses are opened only on observed outcomes and carry claim states and confidence levels",
+   "The framework is the commissioning party's own; its labels are internal, not an industry standard"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.01.01",
+  "title": "Diagnoses are opened only on observed outcomes and carry claim states and confidence levels",
+  "purpose": "Establish, qualify or reject this fact within 'The diagnostic method', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Diagnoses are opened only on observed outcomes and carry claim states and confidence levels"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.01.02",
+  "title": "The framework is the commissioning party's own; its labels are internal, not an industry standard",
+  "purpose": "Establish, qualify or reject this fact within 'The diagnostic method', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The framework is the commissioning party's own; its labels are internal, not an industry standard"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02",
+  "title": "Selection of outcomes",
+  "purpose": "Explain which outcomes were chosen and which were rejected.",
+  "questions": [
+   "Why these outcomes and not others?"
+  ],
+  "arguments": [
+   "Six outcomes meet the test of being observed, material and cross-cutting",
+   "Candidate weaknesses that rest only on absence of public documentation were rejected"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02.01",
+  "title": "Six outcomes meet the test of being observed, material and cross-cutting",
+  "purpose": "Establish, qualify or reject this recommendation within 'Selection of outcomes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Six outcomes meet the test of being observed, material and cross-cutting"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.01.02.02",
+  "title": "Candidate weaknesses that rest only on absence of public documentation were rejected",
+  "purpose": "Establish, qualify or reject this observation within 'Selection of outcomes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Candidate weaknesses that rest only on absence of public documentation were rejected"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02",
+  "title": "Published measures overstate activity",
+  "purpose": "Diagnose why size, payout and account statistics overstate activity in the same direction.",
+  "questions": [
+   "In what ways do headline statistics overstate activity?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "Whether overstatement is incentive-driven or inertial cannot be settled from public evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.02.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "In what ways do headline statistics overstate activity?"
+  ],
+  "arguments": [
+   "Gross grants, account counts and payout each exceed their netted or corrected equivalents"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.01.01",
+  "title": "Gross grants, account counts and payout each exceed their netted or corrected equivalents",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Gross grants, account counts and payout each exceed their netted or corrected equivalents"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them",
+   "Those who compile the statistics are funded by those the statistics describe",
+   "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+  ],
+  "contradictory": "Whether overstatement is incentive-driven or inertial cannot be settled from public evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.01",
+  "title": "Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Inter-sponsor transfers and near-empty accounts are counted because filings and the industry dataset do not net them"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.02",
+  "title": "Those who compile the statistics are funded by those the statistics describe",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Those who compile the statistics are funded by those the statistics describe"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.02.03",
+  "title": "Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: the conventions predate the growth of transfers and processors and persist by inertia"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Netted reporting by the dataset compiler or by the largest sponsors would correct most of the overstatement"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.02.03.01",
+  "title": "Netted reporting by the dataset compiler or by the largest sponsors would correct most of the overstatement",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Netted reporting by the dataset compiler or by the largest sponsors would correct most of the overstatement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03",
+  "title": "The recipient does not know who gave",
+  "purpose": "Diagnose the identity gap on the grant side.",
+  "questions": [
+   "What does the recipient fail to learn, and what does it cost?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Nonprofit-side evidence is vendor-sourced. Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.03.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "What does the recipient fail to learn, and what does it cost?"
+  ],
+  "arguments": [
+   "Most sponsors withhold donor contact details by default and charities cannot identify DAF holders",
+   "Charities pay intermediaries a premium for attribution"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Nonprofit-side evidence is vendor-sourced.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.01.01",
+  "title": "Most sponsors withhold donor contact details by default and charities cannot identify DAF holders",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most sponsors withhold donor contact details by default and charities cannot identify DAF holders"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.01.02",
+  "title": "Charities pay intermediaries a premium for attribution",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Charities pay intermediaries a premium for attribution"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "The binding constraint is a missing data standard, a coordination gap, not a payments gap",
+   "Default withholding is sponsor policy, not law or donor choice",
+   "Competing explanation: sponsors withhold to protect the donor relationship"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.01",
+  "title": "The binding constraint is a missing data standard, a coordination gap, not a payments gap",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The binding constraint is a missing data standard, a coordination gap, not a payments gap"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.02",
+  "title": "Default withholding is sponsor policy, not law or donor choice",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Default withholding is sponsor policy, not law or donor choice"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.02.03",
+  "title": "Competing explanation: sponsors withhold to protect the donor relationship",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: sponsors withhold to protect the donor relationship"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "A default-disclosure setting and an open remittance standard are the control points; both sit with sponsors"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.03.03.01",
+  "title": "A default-disclosure setting and an open remittance standard are the control points; both sit with sponsors",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A default-disclosure setting and an open remittance standard are the control points; both sit with sponsors"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04",
+  "title": "Accounts and platforms do not move",
+  "purpose": "Diagnose the absence of routine portability.",
+  "questions": [
+   "How do we know accounts and platforms rarely move?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "Persona-based reasoning about why buyers stay is not evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.04.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "How do we know accounts and platforms rarely move?"
+  ],
+  "arguments": [
+   "No published transfer procedure, narrow exit terms, frozen cutovers and almost no switching among national programmes"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.01.01",
+  "title": "No published transfer procedure, narrow exit terms, frozen cutovers and almost no switching among national programmes",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No published transfer procedure, narrow exit terms, frozen cutovers and almost no switching among national programmes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Switching cost is set by contract, audit continuity and distribution arrangements rather than by data",
+   "Competing explanation: low switching reflects satisfaction; no win/loss data distinguishes the two"
+  ],
+  "contradictory": "Persona-based reasoning about why buyers stay is not evidence.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02.01",
+  "title": "Switching cost is set by contract, audit continuity and distribution arrangements rather than by data",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Switching cost is set by contract, audit continuity and distribution arrangements rather than by data"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.02.02",
+  "title": "Competing explanation: low switching reflects satisfaction; no win/loss data distinguishes the two",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: low switching reflects satisfaction; no win/loss data distinguishes the two"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "A transfer standard with a time limit, as in other industries, is the control point; no body currently owns it"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.04.03.01",
+  "title": "A transfer standard with a time limit, as in other industries, is the control point; no body currently owns it",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A transfer standard with a time limit, as in other industries, is the control point; no body currently owns it"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05",
+  "title": "Review effort is disconnected from enforced risk",
+  "purpose": "Diagnose the mismatch between review practice and enforcement.",
+  "questions": [
+   "Is review effort proportionate to the risks that materialise?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "No observed review rate, time or error rate exists. Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.05.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "Is review effort proportionate to the risks that materialise?"
+  ],
+  "arguments": [
+   "Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare",
+   "Recorded losses arise from payee-detail fraud, which eligibility review does not address"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "No observed review rate, time or error rate exists.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.01.01",
+  "title": "Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Periodic full re-verification and per-grant sign-off persist while enforcement is minimal and status change is rare"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.01.02",
+  "title": "Recorded losses arise from payee-detail fraud, which eligibility review does not address",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recorded losses arise from payee-detail fraud, which eligibility review does not address"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Audit expectation and fear of excise tax, more than statute, sustain exhaustive review",
+   "Competing explanation: low enforcement reflects effective review; the counterfactual is unobserved",
+   "The unresolved proposed regulations discourage change"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.01",
+  "title": "Audit expectation and fear of excise tax, more than statute, sustain exhaustive review",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Audit expectation and fear of excise tax, more than statute, sustain exhaustive review"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.02",
+  "title": "Competing explanation: low enforcement reflects effective review; the counterfactual is unobserved",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: low enforcement reflects effective review; the counterfactual is unobserved"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.02.03",
+  "title": "The unresolved proposed regulations discourage change",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The unresolved proposed regulations discourage change"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Auditor acceptance of change-driven verification is the control point and is untested"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.05.03.01",
+  "title": "Auditor acceptance of change-driven verification is the control point and is untested",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Auditor acceptance of change-driven verification is the control point and is untested"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06",
+  "title": "Dependencies and costs are hidden",
+  "purpose": "Diagnose why key dependencies and costs are invisible.",
+  "questions": [
+   "Which dependencies and costs cannot be seen, and how do we know they exist?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "The largest inferred dependency has no second source.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.06.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "Which dependencies and costs cannot be seen, and how do we know they exist?"
+  ],
+  "arguments": [
+   "Large administrator relationships, affiliate-borne costs and in-fund fees do not appear in sponsors' returns"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.01.01",
+  "title": "Large administrator relationships, affiliate-borne costs and in-fund fees do not appear in sponsors' returns",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Large administrator relationships, affiliate-borne costs and in-fund fees do not appear in sponsors' returns"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Return design leaves vendor and affiliate disclosure to the filer",
+   "Affiliated structures place cost in the parent",
+   "Competing explanation: inferred relationships are weaker than hosting evidence suggests"
+  ],
+  "contradictory": "The largest inferred dependency has no second source.",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.01",
+  "title": "Return design leaves vendor and affiliate disclosure to the filer",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Return design leaves vendor and affiliate disclosure to the filer"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.02",
+  "title": "Affiliated structures place cost in the parent",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Affiliated structures place cost in the parent"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.02.03",
+  "title": "Competing explanation: inferred relationships are weaker than hosting evidence suggests",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: inferred relationships are weaker than hosting evidence suggests"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Disclosure of administrator and affiliate payments is the control point; it sits with filers and the regulator"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.06.03.01",
+  "title": "Disclosure of administrator and affiliate payments is the control point; it sits with filers and the regulator",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Disclosure of administrator and affiliate payments is the control point; it sits with filers and the regulator"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07",
+  "title": "Price follows assets, cost follows activity",
+  "purpose": "Diagnose the pricing mismatch and its consequences.",
+  "questions": [
+   "What follows from pricing on assets while incurring cost on activity?",
+   "What produces the outcome, and what else could?",
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Outcome and manifestations",
+   "Origin network and propagation",
+   "Control points and sufficiency"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Cost-side evidence is modelled. Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [
+   "DAF-10.01"
+  ],
+  "words": 1600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "Each diagnosis follows the canonical EDF order: system context, outcome, manifestations, origin network, propagation, evidence, control points, ranking, sufficiency",
+   "Each origin carries a claim state and a confidence, and is marked structural constraint, historical habit or mixed",
+   "No diagnosis is opened on an outcome that is not observed"
+  ],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.07.01",
+  "title": "Outcome and manifestations",
+  "purpose": "State the observed outcome and where it shows.",
+  "questions": [
+   "What follows from pricing on assets while incurring cost on activity?"
+  ],
+  "arguments": [
+   "Small programmes are unserved by outsourcers; high-balance accounts cross-subsidise; payout reduces the servicer's revenue"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Cost-side evidence is modelled.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.01.01",
+  "title": "Small programmes are unserved by outsourcers; high-balance accounts cross-subsidise; payout reduces the servicer's revenue",
+  "purpose": "Establish, qualify or reject this observation within 'Outcome and manifestations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Small programmes are unserved by outsourcers; high-balance accounts cross-subsidise; payout reduces the servicer's revenue"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02",
+  "title": "Origin network and propagation",
+  "purpose": "Set out candidate origins, how they propagate and the competing explanations.",
+  "questions": [
+   "What produces the outcome, and what else could?"
+  ],
+  "arguments": [
+   "Asset-based pricing is inherited from investment management through the adviser channel",
+   "It persists because those who set price are paid on assets",
+   "Competing explanation: asset pricing is what donors accept and understand"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "Origins are inferred from public evidence; none is confirmed by participants.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.01",
+  "title": "Asset-based pricing is inherited from investment management through the adviser channel",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Asset-based pricing is inherited from investment management through the adviser channel"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.02",
+  "title": "It persists because those who set price are paid on assets",
+  "purpose": "Establish, qualify or reject this inference within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: It persists because those who set price are paid on assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.02.03",
+  "title": "Competing explanation: asset pricing is what donors accept and understand",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Origin network and propagation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Competing explanation: asset pricing is what donors accept and understand"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.03",
+  "title": "Control points and sufficiency",
+  "purpose": "Identify where the outcome could be changed and whether the diagnosis is sufficient to act on.",
+  "questions": [
+   "Where could the outcome be changed, by whom, and is the evidence sufficient?"
+  ],
+  "arguments": [
+   "Per-account or activity pricing is the control point; observed only at the software layer"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.07.03.01",
+  "title": "Per-account or activity pricing is the control point; observed only at the software layer",
+  "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Per-account or activity pricing is the control point; observed only at the software layer"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08",
+  "title": "Convention and necessity",
+  "purpose": "Register the practices the research tested against law and found to be habit, and those found to be real constraints.",
+  "questions": [
+   "Which practices persist without legal necessity?",
+   "Which apparent habits are real constraints?"
+  ],
+  "arguments": [
+   "Practices that are habit",
+   "Constraints that are real"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Findings are desk readings of law, not legal advice.",
+  "depends_on": [
+   "DAF-04.04",
+   "DAF-08.01"
+  ],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader",
+   "regulatory/risk"
+  ]
+ },
+ {
+  "id": "DAF-10.08.01",
+  "title": "Practices that are habit",
+  "purpose": "List practices with no legal basis found.",
+  "questions": [
+   "Which practices persist without legal necessity?"
+  ],
+  "arguments": [
+   "Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions",
+   "Human-only delegation and unscoped access are drafting and design choices"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Findings are desk readings of law, not legal advice.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.01",
+  "title": "Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions",
+  "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Periodic 180-day re-verification, cheque payment, fund-name-only remittance, year-end deadlines, cash-only transfers, paid export and gross reporting are conventions"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.01.02",
+  "title": "Human-only delegation and unscoped access are drafting and design choices",
+  "purpose": "Establish, qualify or reject this observation within 'Practices that are habit', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Human-only delegation and unscoped access are drafting and design choices"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02",
+  "title": "Constraints that are real",
+  "purpose": "List apparent habits that turn out to be structural.",
+  "questions": [
+   "Which apparent habits are real constraints?"
+  ],
+  "arguments": [
+   "Exclusive legal control, fund-manager liability and assurance obligations are binding",
+   "Recipient enrolment limits the retreat from cheques; part of the community-foundation fee gap is structural cost"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02.01",
+  "title": "Exclusive legal control, fund-manager liability and assurance obligations are binding",
+  "purpose": "Establish, qualify or reject this observation within 'Constraints that are real', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Exclusive legal control, fund-manager liability and assurance obligations are binding"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.08.02.02",
+  "title": "Recipient enrolment limits the retreat from cheques; part of the community-foundation fee gap is structural cost",
+  "purpose": "Establish, qualify or reject this observation within 'Constraints that are real', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Recipient enrolment limits the retreat from cheques; part of the community-foundation fee gap is structural cost"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09",
+  "title": "Ranking of control points",
+  "purpose": "Rank the control points by leverage and tractability, with dissent recorded.",
+  "questions": [
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "Ranking"
+  ],
+  "contradictory": "Reviewers disagree on whether standards are achievable without regulation.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-10.02",
+   "DAF-10.03",
+   "DAF-10.04",
+   "DAF-10.05",
+   "DAF-10.06",
+   "DAF-10.07"
+  ],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "EDF reviewer",
+   "DAF industry expert",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-10.09.01",
+  "title": "Ranking",
+  "purpose": "Rank control points across the six diagnoses.",
+  "questions": [
+   "Which changes would matter most, and who could make them?"
+  ],
+  "arguments": [
+   "Standards for remittance data and transfer, and netted reporting, rank highest on leverage; each needs collective action",
+   "Sponsor-level defaults on donor disclosure and payee verification are the most tractable"
+  ],
+  "contradictory": "Reviewers disagree on whether standards are achievable without regulation.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09.01.01",
+  "title": "Standards for remittance data and transfer, and netted reporting, rank highest on leverage; each needs collective action",
+  "purpose": "Establish, qualify or reject this inference within 'Ranking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Standards for remittance data and transfer, and netted reporting, rank highest on leverage; each needs collective action"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-10.09.01.02",
+  "title": "Sponsor-level defaults on donor disclosure and payee verification are the most tractable",
+  "purpose": "Establish, qualify or reject this inference within 'Ranking', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor-level defaults on donor disclosure and payee verification are the most tractable"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

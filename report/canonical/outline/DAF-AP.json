@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "DAF-AP",
+  "title": "Appendices",
+  "purpose": "Hold the method, reference tables, model documentation and process record that support the main text without interrupting it.",
+  "questions": [
+   "How was the research done and graded?",
+   "Which datasets underlie the exhibits?",
+   "How were claims checked, and by whom?",
+   "Was any material gathered against a site's access rules?",
+   "What are the key facts for each major sponsor?",
+   "Where is each rule found?",
+   "How does the AI-economics model work and what are its priors?",
+   "How were the frameworks applied?",
+   "What do the report's terms mean?"
+  ],
+  "arguments": [
+   "Methodology and source hierarchy",
+   "Data dictionary and reproducibility",
+   "Validation history and corrections log",
+   "Compliance, access and privacy notes",
+   "Sponsor and vendor reference profiles",
+   "Legal and regulatory reference",
+   "Model documentation",
+   "Research process record",
+   "Glossary"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 20000,
+  "readiness": "blocked",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01",
+  "title": "Methodology and source hierarchy",
+  "purpose": "Document how the research was done.",
+  "questions": [
+   "How was the research done and graded?",
+   "What was deliberately left out?"
+  ],
+  "arguments": [
+   "Method and assurance standards",
+   "Scope decisions"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01.01",
+  "title": "Method and assurance standards",
+  "purpose": "Describe research method, source hierarchy and evidence labels.",
+  "questions": [
+   "How was the research done and graded?"
+  ],
+  "arguments": [
+   "The research used public sources only, graded by a stated hierarchy, with successive correction waves"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01.01.01",
+  "title": "The research used public sources only, graded by a stated hierarchy, with successive correction waves",
+  "purpose": "Establish, qualify or reject this fact within 'Method and assurance standards', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive correction waves"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01.02",
+  "title": "Scope decisions",
+  "purpose": "Record owner scope rules, including the 2021-onward focus.",
+  "questions": [
+   "What was deliberately left out?"
+  ],
+  "arguments": [
+   "Pre-2021 history was deliberately deprioritised"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.01.02.01",
+  "title": "Pre-2021 history was deliberately deprioritised",
+  "purpose": "Establish, qualify or reject this fact within 'Scope decisions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Pre-2021 history was deliberately deprioritised"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.02",
+  "title": "Data dictionary and reproducibility",
+  "purpose": "Document datasets and scripts.",
+  "questions": [
+   "Which datasets underlie the exhibits?",
+   "Can the analyses be reproduced?"
+  ],
+  "arguments": [
+   "Datasets",
+   "Reproduction notes"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2000,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.02.01",
+  "title": "Datasets",
+  "purpose": "List datasets, provenance and known defects.",
+  "questions": [
+   "Which datasets underlie the exhibits?"
+  ],
+  "arguments": [
+   "Each exhibit dataset is listed with provenance and known defects"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.02.01.01",
+  "title": "Each exhibit dataset is listed with provenance and known defects",
+  "purpose": "Establish, qualify or reject this fact within 'Datasets', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Each exhibit dataset is listed with provenance and known defects"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.02.02",
+  "title": "Reproduction notes",
+  "purpose": "Describe how analyses can be re-run.",
+  "questions": [
+   "Can the analyses be reproduced?"
+  ],
+  "arguments": [
+   "Reproduction notes exist for the main filing analyses"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.02.02.01",
+  "title": "Reproduction notes exist for the main filing analyses",
+  "purpose": "Establish, qualify or reject this fact within 'Reproduction notes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Reproduction notes exist for the main filing analyses"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03",
+  "title": "Validation history and corrections log",
+  "purpose": "Record what was corrected, when and by what.",
+  "questions": [
+   "How were claims checked, and by whom?",
+   "Which figures in earlier documents must not be reused?"
+  ],
+  "arguments": [
+   "Validation waves",
+   "Superseded figures"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2000,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03.01",
+  "title": "Validation waves",
+  "purpose": "Summarise the validation waves and their verdicts.",
+  "questions": [
+   "How were claims checked, and by whom?"
+  ],
+  "arguments": [
+   "Validation was internal re-checking by the same model family; no independent human review occurred",
+   "Lists of corrections exist that were not applied to all affected documents"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03.01.01",
+  "title": "Validation was internal re-checking by the same model family; no independent human review occurred",
+  "purpose": "Establish, qualify or reject this fact within 'Validation waves', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Validation was internal re-checking by the same model family; no independent human review occurred"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03.01.02",
+  "title": "Lists of corrections exist that were not applied to all affected documents",
+  "purpose": "Establish, qualify or reject this fact within 'Validation waves', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Lists of corrections exist that were not applied to all affected documents"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03.02",
+  "title": "Superseded figures",
+  "purpose": "Table of superseded figures and their replacements.",
+  "questions": [
+   "Which figures in earlier documents must not be reused?"
+  ],
+  "arguments": [
+   "A register of superseded figures and governing replacements is maintained"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.03.02.01",
+  "title": "A register of superseded figures and governing replacements is maintained",
+  "purpose": "Establish, qualify or reject this fact within 'Superseded figures', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A register of superseded figures and governing replacements is maintained"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.04",
+  "title": "Compliance, access and privacy notes",
+  "purpose": "Disclose access-rule lapses and privacy handling.",
+  "questions": [
+   "Was any material gathered against a site's access rules?",
+   "Does any dataset contain personal names?"
+  ],
+  "arguments": [
+   "Access rules and withdrawn material",
+   "Personal data"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "blocked",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.04.01",
+  "title": "Access rules and withdrawn material",
+  "purpose": "Disclose robots.txt and site-terms issues and what was withdrawn.",
+  "questions": [
+   "Was any material gathered against a site's access rules?"
+  ],
+  "arguments": [
+   "Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "blocked",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.04.01.01",
+  "title": "Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision",
+  "purpose": "Establish, qualify or reject this fact within 'Access rules and withdrawn material', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some material was read from hosts that disallow automated access; part was withdrawn and part awaits an owner decision"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "blocked",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.04.02",
+  "title": "Personal data",
+  "purpose": "Record the handling of personal names in datasets.",
+  "questions": [
+   "Does any dataset contain personal names?"
+  ],
+  "arguments": [
+   "Individual names remain in some datasets and must be redacted before use"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "blocked",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.04.02.01",
+  "title": "Individual names remain in some datasets and must be redacted before use",
+  "purpose": "Establish, qualify or reject this fact within 'Personal data', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Individual names remain in some datasets and must be redacted before use"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "blocked",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.05",
+  "title": "Sponsor and vendor reference profiles",
+  "purpose": "Provide reference profiles.",
+  "questions": [
+   "What are the key facts for each major sponsor?",
+   "What are the key facts for each vendor?"
+  ],
+  "arguments": [
+   "Sponsor profiles",
+   "Vendor profiles"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 5500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.05.01",
+  "title": "Sponsor profiles",
+  "purpose": "Profiles of the largest sponsors.",
+  "questions": [
+   "What are the key facts for each major sponsor?"
+  ],
+  "arguments": [
+   "Profiles compile filed figures, platforms, rails and terms for each major sponsor"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 3000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.05.01.01",
+  "title": "Profiles compile filed figures, platforms, rails and terms for each major sponsor",
+  "purpose": "Establish, qualify or reject this fact within 'Sponsor profiles', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Profiles compile filed figures, platforms, rails and terms for each major sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 3000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.05.02",
+  "title": "Vendor profiles",
+  "purpose": "Profiles of vendors with evidence tiers.",
+  "questions": [
+   "What are the key facts for each vendor?"
+  ],
+  "arguments": [
+   "Profiles compile ownership, clients by evidence tier, terms and claims for each vendor"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.05.02.01",
+  "title": "Profiles compile ownership, clients by evidence tier, terms and claims for each vendor",
+  "purpose": "Establish, qualify or reject this fact within 'Vendor profiles', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Profiles compile ownership, clients by evidence tier, terms and claims for each vendor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06",
+  "title": "Legal and regulatory reference",
+  "purpose": "Provide reference tables.",
+  "questions": [
+   "Where is each rule found?",
+   "Which assumed requirements apply?"
+  ],
+  "arguments": [
+   "Federal and state tables",
+   "Applicability map"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 2500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06.01",
+  "title": "Federal and state tables",
+  "purpose": "Tables of federal provisions and state instruments.",
+  "questions": [
+   "Where is each rule found?"
+  ],
+  "arguments": [
+   "Tables list federal provisions, pending rules and state instruments"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06.01.01",
+  "title": "Tables list federal provisions, pending rules and state instruments",
+  "purpose": "Establish, qualify or reject this fact within 'Federal and state tables', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06.02",
+  "title": "Applicability map",
+  "purpose": "The law-versus-convention map of commonly assumed requirements.",
+  "questions": [
+   "Which assumed requirements apply?"
+  ],
+  "arguments": [
+   "A map classifies commonly assumed requirements as law, auditor expectation or convention"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.06.02.01",
+  "title": "A map classifies commonly assumed requirements as law, auditor expectation or convention",
+  "purpose": "Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A map classifies commonly assumed requirements as law, auditor expectation or convention"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1000,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07",
+  "title": "Model documentation",
+  "purpose": "Document the models cited as labelled analysis.",
+  "questions": [
+   "How does the AI-economics model work and what are its priors?",
+   "How do the cost models differ and which governs?",
+   "What are the remaining models and how far can they be relied on?"
+  ],
+  "arguments": [
+   "AI-economics model",
+   "Servicing and zero-based models",
+   "Enterprise and transaction models"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 3500,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.01",
+  "title": "AI-economics model",
+  "purpose": "Document structure, priors and sensitivity.",
+  "questions": [
+   "How does the AI-economics model work and what are its priors?"
+  ],
+  "arguments": [
+   "The model's priors, calibration attempts and withdrawn anchors are documented"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.01.01",
+  "title": "The model's priors, calibration attempts and withdrawn anchors are documented",
+  "purpose": "Establish, qualify or reject this fact within 'AI-economics model', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The model's priors, calibration attempts and withdrawn anchors are documented"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.02",
+  "title": "Servicing and zero-based models",
+  "purpose": "Document the cost models and their supersession chain.",
+  "questions": [
+   "How do the cost models differ and which governs?"
+  ],
+  "arguments": [
+   "The zero-based model governs; earlier models are superseded and must not be cited by component"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.02.01",
+  "title": "The zero-based model governs; earlier models are superseded and must not be cited by component",
+  "purpose": "Establish, qualify or reject this fact within 'Servicing and zero-based models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The zero-based model governs; earlier models are superseded and must not be cited by component"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.03",
+  "title": "Enterprise and transaction models",
+  "purpose": "Document the enterprise design and transaction-evolution models as scenario material.",
+  "questions": [
+   "What are the remaining models and how far can they be relied on?"
+  ],
+  "arguments": [
+   "The enterprise and transaction models are scenarios whose parameters are mostly assumptions"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.07.03.01",
+  "title": "The enterprise and transaction models are scenarios whose parameters are mostly assumptions",
+  "purpose": "Establish, qualify or reject this fact within 'Enterprise and transaction models', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The enterprise and transaction models are scenarios whose parameters are mostly assumptions"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 800,
+  "readiness": "ready-with-caveats",
+  "scope": "echelon-commercial (labelled)",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08",
+  "title": "Research process record",
+  "purpose": "Record the research governance and framework application.",
+  "questions": [
+   "How were the frameworks applied?",
+   "What process documents exist?"
+  ],
+  "arguments": [
+   "Framework application",
+   "Process documents"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1000,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08.01",
+  "title": "Framework application",
+  "purpose": "Record how Clarity and EDF were applied in the research and in this architecture.",
+  "questions": [
+   "How were the frameworks applied?"
+  ],
+  "arguments": [
+   "The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08.01.01",
+  "title": "The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions",
+  "purpose": "Establish, qualify or reject this fact within 'Framework application', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the frameworks; this architecture applies the current canonical versions"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08.02",
+  "title": "Process documents",
+  "purpose": "List process, queue and governance documents and their disposition.",
+  "questions": [
+   "What process documents exist?"
+  ],
+  "arguments": [
+   "Process documents are inventoried and dispositioned as apparatus"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.08.02.01",
+  "title": "Process documents are inventoried and dispositioned as apparatus",
+  "purpose": "Establish, qualify or reject this fact within 'Process documents', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Process documents are inventoried and dispositioned as apparatus"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.09",
+  "title": "Glossary",
+  "purpose": "Define terms.",
+  "questions": [
+   "What do the report's terms mean?"
+  ],
+  "arguments": [
+   "Terms"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.09.01",
+  "title": "Terms",
+  "purpose": "Define the report's terms and state vocabulary.",
+  "questions": [
+   "What do the report's terms mean?"
+  ],
+  "arguments": [
+   "Terms follow the report vocabulary and the research's state glossary"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-AP.09.01.01",
+  "title": "Terms follow the report vocabulary and the research's state glossary",
+  "purpose": "Establish, qualify or reject this fact within 'Terms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Terms follow the report vocabulary and the research's state glossary"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

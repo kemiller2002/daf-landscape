@@ -1,0 +1,540 @@
+[
+ {
+  "id": "DAF-12",
+  "title": "Outlook, conclusions and what would change them",
+  "purpose": "Close with scenarios, conclusions graded by confidence, and the evidence that would overturn them.",
+  "questions": [
+   "What could regulation do next, and what would signal it?",
+   "What can be stated with high confidence?",
+   "Which new facts would overturn a conclusion?",
+   "What should be researched next?"
+  ],
+  "arguments": [
+   "Scenarios",
+   "Conclusions by confidence",
+   "Reconsideration criteria",
+   "Research agenda"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 3900,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01",
+  "title": "Scenarios",
+  "purpose": "Set out a small number of scenarios with their signals.",
+  "questions": [
+   "What could regulation do next, and what would signal it?",
+   "How could structure change?",
+   "How could technology change the system?"
+  ],
+  "arguments": [
+   "Regulatory scenarios",
+   "Market-structure scenarios",
+   "Technology scenarios"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-08.06",
+   "DAF-06.07",
+   "DAF-03.02"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.01",
+  "title": "Regulatory scenarios",
+  "purpose": "Describe outcomes for the proposed regulations and state law.",
+  "questions": [
+   "What could regulation do next, and what would signal it?"
+  ],
+  "arguments": [
+   "Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.01.01",
+  "title": "Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Regulatory scenarios', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Finalisation, withdrawal or continued limbo of the proposed regulations each imply different operating changes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.02",
+  "title": "Market-structure scenarios",
+  "purpose": "Describe consolidation, adviser-channel and vendor-continuity scenarios.",
+  "questions": [
+   "How could structure change?"
+  ],
+  "arguments": [
+   "Continued asset concentration through the adviser channel is the base case",
+   "A vendor ownership change or failure is the main discontinuity"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.02.01",
+  "title": "Continued asset concentration through the adviser channel is the base case",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Market-structure scenarios', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Continued asset concentration through the adviser channel is the base case"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.02.02",
+  "title": "A vendor ownership change or failure is the main discontinuity",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Market-structure scenarios', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A vendor ownership change or failure is the main discontinuity"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.03",
+  "title": "Technology scenarios",
+  "purpose": "Describe agent access and standards scenarios.",
+  "questions": [
+   "How could technology change the system?"
+  ],
+  "arguments": [
+   "Sanctioned delegated access and an open standard are possible but have no present sponsor",
+   "A post-2025 contribution hangover would test growth assumptions"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.03.01",
+  "title": "Sanctioned delegated access and an open standard are possible but have no present sponsor",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sanctioned delegated access and an open standard are possible but have no present sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.01.03.02",
+  "title": "A post-2025 contribution hangover would test growth assumptions",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Technology scenarios', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A post-2025 contribution hangover would test growth assumptions"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02",
+  "title": "Conclusions by confidence",
+  "purpose": "State conclusions in three tiers.",
+  "questions": [
+   "What can be stated with high confidence?",
+   "What is probably true?",
+   "What remains unsettled?"
+  ],
+  "arguments": [
+   "Established",
+   "Probable",
+   "Open"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-10.09",
+   "DAF-11.01"
+  ],
+  "words": 1400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01",
+  "title": "Established",
+  "purpose": "State conclusions resting on filings and primary documents.",
+  "questions": [
+   "What can be stated with high confidence?"
+  ],
+  "arguments": [
+   "Measurement, concentration, fee and enforcement findings rest on primary filings"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.01.01",
+  "title": "Measurement, concentration, fee and enforcement findings rest on primary filings",
+  "purpose": "Establish, qualify or reject this fact within 'Established', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Measurement, concentration, fee and enforcement findings rest on primary filings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.02",
+  "title": "Probable",
+  "purpose": "State inferences with competing explanations noted.",
+  "questions": [
+   "What is probably true?"
+  ],
+  "arguments": [
+   "Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.02.01",
+  "title": "Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence",
+  "purpose": "Establish, qualify or reject this inference within 'Probable', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Hidden dependency, identity-gap and incentive findings are inferences from converging public evidence"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.03",
+  "title": "Open",
+  "purpose": "State what remains hypothesis.",
+  "questions": [
+   "What remains unsettled?"
+  ],
+  "arguments": [
+   "Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.02.03.01",
+  "title": "Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses",
+  "purpose": "Establish, qualify or reject this hypothesis within 'Open', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Causes of incumbent stability, demand for new services and the economics of AI remain hypotheses"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "hypothesis",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.03",
+  "title": "Reconsideration criteria",
+  "purpose": "Name the evidence that would change each main conclusion.",
+  "questions": [
+   "Which new facts would overturn a conclusion?"
+  ],
+  "arguments": [
+   "What would change the conclusions"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-12.02"
+  ],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": [
+   "Clarity reviewer"
+  ]
+ },
+ {
+  "id": "DAF-12.03.01",
+  "title": "What would change the conclusions",
+  "purpose": "List reconsideration triggers under the Clarity framework.",
+  "questions": [
+   "Which new facts would overturn a conclusion?"
+  ],
+  "arguments": [
+   "FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.03.01.01",
+  "title": "FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers",
+  "purpose": "Establish, qualify or reject this recommendation within 'What would change the conclusions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: FY2025 and FY2026 filings, an executed administrator contract, measured exception data, buyer interviews and final regulations are the named triggers"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.04",
+  "title": "Research agenda",
+  "purpose": "Set out the research that would most improve the next edition.",
+  "questions": [
+   "What should be researched next?"
+  ],
+  "arguments": [
+   "Priority research"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-12.03"
+  ],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.04.01",
+  "title": "Priority research",
+  "purpose": "List the priority investigations from the gap register.",
+  "questions": [
+   "What should be researched next?"
+  ],
+  "arguments": [
+   "Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-12.04.01.01",
+  "title": "Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda",
+  "purpose": "Establish, qualify or reject this recommendation within 'Priority research', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Primary interviews, measured operations data, independent human review and counsel's opinion on open legal points lead the agenda"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

@@ -1,0 +1,1151 @@
+[
+ {
+  "id": "DAF-09",
+  "title": "Donors, advisers and institutions",
+  "purpose": "Describe the people and institutions that use and buy DAF services, and be plain about how little direct evidence of their behaviour exists.",
+  "questions": [
+   "Who are DAF donors?",
+   "How are advisers paid on charitable assets?",
+   "Can community foundations sustain DAF programmes?",
+   "How are faith-based sponsors organised and served?",
+   "How do workplace programmes use DAFs?",
+   "Who decides which platform or administrator is used?",
+   "What professional education exists for DAF practice?"
+  ],
+  "arguments": [
+   "Donors",
+   "Advisers and wealth firms",
+   "Community foundations as institutions",
+   "Faith-based and single-issue sponsors",
+   "Workplace and corporate giving",
+   "Institutions as buyers",
+   "Professional education and credentials"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 6900,
+  "readiness": "needs-research",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01",
+  "title": "Donors",
+  "purpose": "Report what is known about donors.",
+  "questions": [
+   "Who are DAF donors?",
+   "How do donors use their accounts?",
+   "What features do sponsors offer donors?"
+  ],
+  "arguments": [
+   "Who holds DAFs",
+   "How donors behave",
+   "What donors are offered"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "No probability-sample survey of DAF donors exists in the research.",
+  "depends_on": [
+   "DAF-02.05"
+  ],
+  "words": 1500,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.01",
+  "title": "Who holds DAFs",
+  "purpose": "Report demographic evidence.",
+  "questions": [
+   "Who are DAF donors?"
+  ],
+  "arguments": [
+   "Sponsors do not publish donor demographics",
+   "Survey evidence is from convenience samples, some sponsor-funded"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "No probability-sample survey of DAF donors exists in the research.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.01.01",
+  "title": "Sponsors do not publish donor demographics",
+  "purpose": "Establish, qualify or reject this fact within 'Who holds DAFs', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors do not publish donor demographics"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.01.02",
+  "title": "Survey evidence is from convenience samples, some sponsor-funded",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Who holds DAFs', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Survey evidence is from convenience samples, some sponsor-funded"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.02",
+  "title": "How donors behave",
+  "purpose": "Report account-level behaviour.",
+  "questions": [
+   "How do donors use their accounts?"
+  ],
+  "arguments": [
+   "The median account pays out about 9% over three years, far below the aggregate rate",
+   "Much of the gap between median account and aggregate payout is unexplained"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.02.01",
+  "title": "The median account pays out about 9% over three years, far below the aggregate rate",
+  "purpose": "Establish, qualify or reject this fact within 'How donors behave', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The median account pays out about 9% over three years, far below the aggregate rate"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.02.02",
+  "title": "Much of the gap between median account and aggregate payout is unexplained",
+  "purpose": "Establish, qualify or reject this estimate within 'How donors behave', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Much of the gap between median account and aggregate payout is unexplained"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.03",
+  "title": "What donors are offered",
+  "purpose": "Report the donor-feature comparison.",
+  "questions": [
+   "What features do sponsors offer donors?"
+  ],
+  "arguments": [
+   "Feature availability varies and over half the comparison cells could not be assessed publicly"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.01.03.01",
+  "title": "Feature availability varies and over half the comparison cells could not be assessed publicly",
+  "purpose": "Establish, qualify or reject this observation within 'What donors are offered', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Feature availability varies and over half the comparison cells could not be assessed publicly"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02",
+  "title": "Advisers and wealth firms",
+  "purpose": "Describe the adviser channel.",
+  "questions": [
+   "How are advisers paid on charitable assets?",
+   "How do wealth firms offer DAFs?",
+   "Do DAFs help advisers retain assets?"
+  ],
+  "arguments": [
+   "The adviser's economic position",
+   "Wealth-firm programmes",
+   "Evidence on adviser demand"
+  ],
+  "contradictory": "A reported asset figure for one firm's programme is unverifiable.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-04.03"
+  ],
+  "words": 1600,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.01",
+  "title": "The adviser's economic position",
+  "purpose": "Describe how advisers are paid in relation to DAFs.",
+  "questions": [
+   "How are advisers paid on charitable assets?"
+  ],
+  "arguments": [
+   "Policies on adviser pay from charitable assets range from nothing to 200 basis points",
+   "Sponsors pay wealth firms directly, in the millions of dollars",
+   "Advisers are becoming the investment layer of the largest sponsor while running competing programmes"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.01.01",
+  "title": "Policies on adviser pay from charitable assets range from nothing to 200 basis points",
+  "purpose": "Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Policies on adviser pay from charitable assets range from nothing to 200 basis points"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.01.02",
+  "title": "Sponsors pay wealth firms directly, in the millions of dollars",
+  "purpose": "Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsors pay wealth firms directly, in the millions of dollars"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.01.03",
+  "title": "Advisers are becoming the investment layer of the largest sponsor while running competing programmes",
+  "purpose": "Establish, qualify or reject this inference within 'The adviser's economic position', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Advisers are becoming the investment layer of the largest sponsor while running competing programmes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.02",
+  "title": "Wealth-firm programmes",
+  "purpose": "Describe branded programmes at wealth firms.",
+  "questions": [
+   "How do wealth firms offer DAFs?"
+  ],
+  "arguments": [
+   "Wealth firms offer DAFs through captive sponsors or white-label programmes",
+   "One large firm's private sponsor is opaque in public data"
+  ],
+  "contradictory": "A reported asset figure for one firm's programme is unverifiable.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.02.01",
+  "title": "Wealth firms offer DAFs through captive sponsors or white-label programmes",
+  "purpose": "Establish, qualify or reject this observation within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Wealth firms offer DAFs through captive sponsors or white-label programmes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.02.02",
+  "title": "One large firm's private sponsor is opaque in public data",
+  "purpose": "Establish, qualify or reject this fact within 'Wealth-firm programmes', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One large firm's private sponsor is opaque in public data"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.03",
+  "title": "Evidence on adviser demand",
+  "purpose": "Assess claims that DAFs help advisers retain clients.",
+  "questions": [
+   "Do DAFs help advisers retain assets?"
+  ],
+  "arguments": [
+   "Evidence that DAFs improve retention is stated preference only",
+   "The industry adviser survey is a sponsor-funded convenience sample"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.03.01",
+  "title": "Evidence that DAFs improve retention is stated preference only",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Evidence on adviser demand', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Evidence that DAFs improve retention is stated preference only"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.02.03.02",
+  "title": "The industry adviser survey is a sponsor-funded convenience sample",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Evidence on adviser demand', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The industry adviser survey is a sponsor-funded convenience sample"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03",
+  "title": "Community foundations as institutions",
+  "purpose": "Describe community foundations' position.",
+  "questions": [
+   "Can community foundations sustain DAF programmes?",
+   "Are small community foundations leaving?"
+  ],
+  "arguments": [
+   "Economics and operations",
+   "Exits and consolidation"
+  ],
+  "contradictory": "Whether community foundations are attractive customers is disputed within the research.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-03.03",
+   "DAF-07.03"
+  ],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03.01",
+  "title": "Economics and operations",
+  "purpose": "Summarise fees, cost and technology at community foundations.",
+  "questions": [
+   "Can community foundations sustain DAF programmes?"
+  ],
+  "arguments": [
+   "At the tail, cost of DAF administration exceeds realised DAF fees",
+   "DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead"
+  ],
+  "contradictory": "Whether community foundations are attractive customers is disputed within the research.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03.01.01",
+  "title": "At the tail, cost of DAF administration exceeds realised DAF fees",
+  "purpose": "Establish, qualify or reject this estimate within 'Economics and operations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: At the tail, cost of DAF administration exceeds realised DAF fees"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03.01.02",
+  "title": "DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead",
+  "purpose": "Establish, qualify or reject this observation within 'Economics and operations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03.02",
+  "title": "Exits and consolidation",
+  "purpose": "Report exits among small foundations.",
+  "questions": [
+   "Are small community foundations leaving?"
+  ],
+  "arguments": [
+   "Two dozen small community foundations filed exit returns in the period"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.03.02.01",
+  "title": "Two dozen small community foundations filed exit returns in the period",
+  "purpose": "Establish, qualify or reject this fact within 'Exits and consolidation', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Two dozen small community foundations filed exit returns in the period"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.04",
+  "title": "Faith-based and single-issue sponsors",
+  "purpose": "Describe mission-defined sponsors.",
+  "questions": [
+   "How are faith-based sponsors organised and served?"
+  ],
+  "arguments": [
+   "Structure and platforms"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-03.03"
+  ],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.04.01",
+  "title": "Structure and platforms",
+  "purpose": "Describe the faith-based sponsors and their platforms.",
+  "questions": [
+   "How are faith-based sponsors organised and served?"
+  ],
+  "arguments": [
+   "Faith-based sponsors cluster on particular platforms and include a platform owner",
+   "Some executives are reported by two related filers"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.04.01.01",
+  "title": "Faith-based sponsors cluster on particular platforms and include a platform owner",
+  "purpose": "Establish, qualify or reject this observation within 'Structure and platforms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Faith-based sponsors cluster on particular platforms and include a platform owner"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.04.01.02",
+  "title": "Some executives are reported by two related filers",
+  "purpose": "Establish, qualify or reject this fact within 'Structure and platforms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Some executives are reported by two related filers"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05",
+  "title": "Workplace and corporate giving",
+  "purpose": "Describe workplace programmes.",
+  "questions": [
+   "How do workplace programmes use DAFs?",
+   "What do workplace programmes mean for recipients?"
+  ],
+  "arguments": [
+   "Programme structure",
+   "Effects on recipients"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-05.04"
+  ],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.01",
+  "title": "Programme structure",
+  "purpose": "Describe how workplace giving uses DAF-like accounts.",
+  "questions": [
+   "How do workplace programmes use DAFs?"
+  ],
+  "arguments": [
+   "Workplace giving runs through pass-through charities controlled by platform owners",
+   "Matching policies treat DAF gifts inconsistently"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.01.01",
+  "title": "Workplace giving runs through pass-through charities controlled by platform owners",
+  "purpose": "Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities controlled by platform owners"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.01.02",
+  "title": "Matching policies treat DAF gifts inconsistently",
+  "purpose": "Establish, qualify or reject this observation within 'Programme structure', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Matching policies treat DAF gifts inconsistently"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.02",
+  "title": "Effects on recipients",
+  "purpose": "Summarise recipient effects of processor rules.",
+  "questions": [
+   "What do workplace programmes mean for recipients?"
+  ],
+  "arguments": [
+   "Thresholds, batching and redirection are written policy",
+   "A widely quoted decline-rate improvement measures match requests, not charity vetting"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.02.01",
+  "title": "Thresholds, batching and redirection are written policy",
+  "purpose": "Establish, qualify or reject this fact within 'Effects on recipients', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Thresholds, batching and redirection are written policy"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.05.02.02",
+  "title": "A widely quoted decline-rate improvement measures match requests, not charity vetting",
+  "purpose": "Establish, qualify or reject this industry-claim within 'Effects on recipients', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A widely quoted decline-rate improvement measures match requests, not charity vetting"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "industry-claim",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06",
+  "title": "Institutions as buyers",
+  "purpose": "Describe how institutions buy DAF services and what is unknown about demand.",
+  "questions": [
+   "Who decides which platform or administrator is used?",
+   "Are there institutions that could sponsor DAFs and do not?"
+  ],
+  "arguments": [
+   "Who decides",
+   "Unserved institutions"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [
+   "DAF-03.07"
+  ],
+  "words": 900,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.01",
+  "title": "Who decides",
+  "purpose": "Describe the purchase decision.",
+  "questions": [
+   "Who decides which platform or administrator is used?"
+  ],
+  "arguments": [
+   "The decision often sits with a distribution owner rather than with operations",
+   "No buyer was interviewed in any of the research"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.01.01",
+  "title": "The decision often sits with a distribution owner rather than with operations",
+  "purpose": "Establish, qualify or reject this observation within 'Who decides', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The decision often sits with a distribution owner rather than with operations"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.01.02",
+  "title": "No buyer was interviewed in any of the research",
+  "purpose": "Establish, qualify or reject this fact within 'Who decides', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No buyer was interviewed in any of the research"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.02",
+  "title": "Unserved institutions",
+  "purpose": "Report large charities without a visible DAF programme.",
+  "questions": [
+   "Are there institutions that could sponsor DAFs and do not?"
+  ],
+  "arguments": [
+   "A small share of large education and health charities show a DAF signal",
+   "Demand among the rest is unmeasured"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.02.01",
+  "title": "A small share of large education and health charities show a DAF signal",
+  "purpose": "Establish, qualify or reject this fact within 'Unserved institutions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A small share of large education and health charities show a DAF signal"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.06.02.02",
+  "title": "Demand among the rest is unmeasured",
+  "purpose": "Establish, qualify or reject this assumption within 'Unserved institutions', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Demand among the rest is unmeasured"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "needs-research",
+  "scope": "independent-industry",
+  "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.07",
+  "title": "Professional education and credentials",
+  "purpose": "Describe the sector's credential and its independence.",
+  "questions": [
+   "What professional education exists for DAF practice?"
+  ],
+  "arguments": [
+   "The credential"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Several documents linked from the education research do not exist in the repository.",
+  "depends_on": [
+   "DAF-08.06"
+  ],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.07.01",
+  "title": "The credential",
+  "purpose": "Describe the DAF credential, syllabus and governance.",
+  "questions": [
+   "What professional education exists for DAF practice?"
+  ],
+  "arguments": [
+   "Nearly half the credential's named experts are sponsor-side, and one wrote the required text",
+   "Sponsor influence is structurally enabled, not demonstrated",
+   "The credential shows no measurable commercial value"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Several documents linked from the education research do not exist in the repository.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.07.01.01",
+  "title": "Nearly half the credential's named experts are sponsor-side, and one wrote the required text",
+  "purpose": "Establish, qualify or reject this fact within 'The credential', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Nearly half the credential's named experts are sponsor-side, and one wrote the required text"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.07.01.02",
+  "title": "Sponsor influence is structurally enabled, not demonstrated",
+  "purpose": "Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Sponsor influence is structurally enabled, not demonstrated"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-09.07.01.03",
+  "title": "The credential shows no measurable commercial value",
+  "purpose": "Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The credential shows no measurable commercial value"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

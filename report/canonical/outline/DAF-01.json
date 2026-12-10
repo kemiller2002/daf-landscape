@@ -1,0 +1,554 @@
+[
+ {
+  "id": "DAF-01",
+  "title": "Executive intelligence",
+  "purpose": "Give each audience the findings, their confidence and their limits in a form that can be read alone, without importing any claim that the body does not evidence.",
+  "questions": [
+   "Which findings change a decision, and how certain is each?",
+   "What should a sponsor executive read first?"
+  ],
+  "arguments": [
+   "The report in brief",
+   "Reader guides"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 3500,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01",
+  "title": "The report in brief",
+  "purpose": "State what the report establishes, in order of confidence, and what it cannot establish.",
+  "questions": [
+   "Which findings change a decision, and how certain is each?",
+   "Which conclusions rest on public documents alone, and what primary evidence is missing?",
+   "Who commissioned the research and where could that interest have shaped it?"
+  ],
+  "arguments": [
+   "Ten findings and how far each can be trusted",
+   "What the evidence cannot say",
+   "Independence statement"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "A summary; every statement must be traceable to an evidenced item in Parts 2 to 12. Derived from the gap register.",
+  "depends_on": [
+   "DAF-12.02"
+  ],
+  "words": 2000,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [
+   "Every sentence resolves to an outline item in Parts 2 to 12",
+   "No modelled figure appears without its label"
+  ],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.01",
+  "title": "Ten findings and how far each can be trusted",
+  "purpose": "Summarise the ten findings that most change how a reader should think about the market, each with its claim class and confidence.",
+  "questions": [
+   "Which findings change a decision, and how certain is each?"
+  ],
+  "arguments": [
+   "Headline size, payout and account figures overstate activity in the same direction",
+   "The recipient-side problem is identity and data, not money movement",
+   "Price follows assets while cost follows accounts and grants",
+   "Dependencies on a small number of vendors are larger than filings show"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "A summary; every statement must be traceable to an evidenced item in Parts 2 to 12.",
+  "depends_on": [],
+  "words": 1200,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.01.01",
+  "title": "Headline size, payout and account figures overstate activity in the same direction",
+  "purpose": "Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Headline size, payout and account figures overstate activity in the same direction"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.01.02",
+  "title": "The recipient-side problem is identity and data, not money movement",
+  "purpose": "Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The recipient-side problem is identity and data, not money movement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.01.03",
+  "title": "Price follows assets while cost follows accounts and grants",
+  "purpose": "Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Price follows assets while cost follows accounts and grants"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.01.04",
+  "title": "Dependencies on a small number of vendors are larger than filings show",
+  "purpose": "Establish, qualify or reject this inference within 'Ten findings and how far each can be trusted', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Dependencies on a small number of vendors are larger than filings show"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "inference",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.02",
+  "title": "What the evidence cannot say",
+  "purpose": "Disclose the critical gaps before the reader meets any conclusion.",
+  "questions": [
+   "Which conclusions rest on public documents alone, and what primary evidence is missing?"
+  ],
+  "arguments": [
+   "No interview, executed contract, measured operating data or authenticated system access informs the report",
+   "Validation was performed by agents of one model family, not by independent human reviewers"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "Derived from the gap register.",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.02.01",
+  "title": "No interview, executed contract, measured operating data or authenticated system access informs the report",
+  "purpose": "Establish, qualify or reject this fact within 'What the evidence cannot say', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No interview, executed contract, measured operating data or authenticated system access informs the report"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.02.02",
+  "title": "Validation was performed by agents of one model family, not by independent human reviewers",
+  "purpose": "Establish, qualify or reject this fact within 'What the evidence cannot say', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Validation was performed by agents of one model family, not by independent human reviewers"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.03",
+  "title": "Independence statement",
+  "purpose": "Explain the commissioning interest and how commercial analysis is kept apart from industry analysis.",
+  "questions": [
+   "Who commissioned the research and where could that interest have shaped it?"
+  ],
+  "arguments": [
+   "The research was commissioned by a party exploring a DAF venture; commercial analysis is confined to one labelled chapter",
+   "Question selection, not only conclusions, reflects that interest"
+  ],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.03.01",
+  "title": "The research was commissioned by a party exploring a DAF venture; commercial analysis is confined to one labelled chapter",
+  "purpose": "Establish, qualify or reject this fact within 'Independence statement', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The research was commissioned by a party exploring a DAF venture; commercial analysis is confined to one labelled chapter"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.01.03.02",
+  "title": "Question selection, not only conclusions, reflects that interest",
+  "purpose": "Establish, qualify or reject this fact within 'Independence statement', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Question selection, not only conclusions, reflects that interest"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 150,
+  "readiness": "ready",
+  "scope": "method-and-apparatus",
+  "claim_class": "fact",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02",
+  "title": "Reader guides",
+  "purpose": "Route each audience to the chapters that answer its questions.",
+  "questions": [
+   "What should a sponsor executive read first?",
+   "What should an adviser or donor read first?",
+   "What should a nonprofit read first?",
+   "What should a vendor or investor read first?",
+   "What should a policy reader read first?"
+  ],
+  "arguments": [
+   "Sponsors and community foundations",
+   "Advisers, wealth firms and donors",
+   "Nonprofits and recipient-side platforms",
+   "Vendors, investors and entrants",
+   "Regulators, researchers and journalists"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-12.02"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.01",
+  "title": "Sponsors and community foundations",
+  "purpose": "Point sponsor executives to operating, economic and risk findings.",
+  "questions": [
+   "What should a sponsor executive read first?"
+  ],
+  "arguments": [
+   "Start with the operating lifecycle, the cost evidence and the risk register"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.01.01",
+  "title": "Start with the operating lifecycle, the cost evidence and the risk register",
+  "purpose": "Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Start with the operating lifecycle, the cost evidence and the risk register"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.02",
+  "title": "Advisers, wealth firms and donors",
+  "purpose": "Point advisers and donors to fees, portability and adviser-channel findings.",
+  "questions": [
+   "What should an adviser or donor read first?"
+  ],
+  "arguments": [
+   "Start with all-in cost, portability and adviser-fee evidence"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.02.01",
+  "title": "Start with all-in cost, portability and adviser-fee evidence",
+  "purpose": "Establish, qualify or reject this recommendation within 'Advisers, wealth firms and donors', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Start with all-in cost, portability and adviser-fee evidence"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.03",
+  "title": "Nonprofits and recipient-side platforms",
+  "purpose": "Point recipients to the grant-side findings.",
+  "questions": [
+   "What should a nonprofit read first?"
+  ],
+  "arguments": [
+   "Start with recipient identity, rails and intermediary cost"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.03.01",
+  "title": "Start with recipient identity, rails and intermediary cost",
+  "purpose": "Establish, qualify or reject this recommendation within 'Nonprofits and recipient-side platforms', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Start with recipient identity, rails and intermediary cost"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.04",
+  "title": "Vendors, investors and entrants",
+  "purpose": "Point commercial readers to structure, displacement and economics.",
+  "questions": [
+   "What should a vendor or investor read first?"
+  ],
+  "arguments": [
+   "Start with vendor structure, switching evidence and scale economics"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.04.01",
+  "title": "Start with vendor structure, switching evidence and scale economics",
+  "purpose": "Establish, qualify or reject this recommendation within 'Vendors, investors and entrants', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Start with vendor structure, switching evidence and scale economics"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.05",
+  "title": "Regulators, researchers and journalists",
+  "purpose": "Point policy readers to measurement, regulation and governance.",
+  "questions": [
+   "What should a policy reader read first?"
+  ],
+  "arguments": [
+   "Start with what the numbers count, enforcement data and governance findings"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-01.02.05.01",
+  "title": "Start with what the numbers count, enforcement data and governance findings",
+  "purpose": "Establish, qualify or reject this recommendation within 'Regulators, researchers and journalists', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Start with what the numbers count, enforcement data and governance findings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "method-and-apparatus",
+  "claim_class": "recommendation",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]

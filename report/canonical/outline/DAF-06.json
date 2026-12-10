@@ -1,0 +1,1631 @@
+[
+ {
+  "id": "DAF-06",
+  "title": "Technology, data and artificial intelligence",
+  "purpose": "Describe the systems the market runs on, how open they are, and what AI does and does not change, keeping field evidence apart from models.",
+  "questions": [
+   "What systems does a sponsor run, and which does it buy?",
+   "Which systems can other software connect to?",
+   "Can a donor or sponsor get their data out?",
+   "What independent assurance exists over DAF systems?",
+   "What AI is in production in the DAF market?",
+   "How much could AI save in grant operations?",
+   "Do any terms recognise a software agent?"
+  ],
+  "arguments": [
+   "The technology stack",
+   "Integration and access",
+   "Data standards and portability",
+   "Security and assurance",
+   "AI in DAF operations today",
+   "AI economics and limits",
+   "Agents and delegated giving"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 11000,
+  "readiness": "ready-with-caveats",
+  "scope": "",
+  "claim_class": "",
+  "substantive": false,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01",
+  "title": "The technology stack",
+  "purpose": "Describe the layers and what sponsors spend on them.",
+  "questions": [
+   "What systems does a sponsor run, and which does it buy?",
+   "How much do sponsors spend on technology?",
+   "How do sponsors buy technology?"
+  ],
+  "arguments": [
+   "Layers and build-or-buy",
+   "What sponsors spend",
+   "How technology is bought"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "'Outside services' lines include audit and legal.",
+  "depends_on": [
+   "DAF-03.05"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.01",
+  "title": "Layers and build-or-buy",
+  "purpose": "Describe portal, ledger, payment and data layers and who builds in-house.",
+  "questions": [
+   "What systems does a sponsor run, and which does it buy?"
+  ],
+  "arguments": [
+   "Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals",
+   "One codebase underlies many branded national programmes"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.01.01",
+  "title": "Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals",
+  "purpose": "Establish, qualify or reject this observation within 'Layers and build-or-buy', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Large nationals run in-house or on a codebase built by an administrator; smaller sponsors buy packaged portals"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.01.02",
+  "title": "One codebase underlies many branded national programmes",
+  "purpose": "Establish, qualify or reject this fact within 'Layers and build-or-buy', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One codebase underlies many branded national programmes"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 350,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.02",
+  "title": "What sponsors spend",
+  "purpose": "Report observed technology payments and spend by size.",
+  "questions": [
+   "How much do sponsors spend on technology?"
+  ],
+  "arguments": [
+   "Observed core-platform payments run from low six figures per sponsor",
+   "Community-foundation IT spend rises steeply with DAF assets"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "'Outside services' lines include audit and legal.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.02.01",
+  "title": "Observed core-platform payments run from low six figures per sponsor",
+  "purpose": "Establish, qualify or reject this fact within 'What sponsors spend', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Observed core-platform payments run from low six figures per sponsor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.02.02",
+  "title": "Community-foundation IT spend rises steeply with DAF assets",
+  "purpose": "Establish, qualify or reject this fact within 'What sponsors spend', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Community-foundation IT spend rises steeply with DAF assets"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.03",
+  "title": "How technology is bought",
+  "purpose": "Report the absence of public procurement and analyst coverage.",
+  "questions": [
+   "How do sponsors buy technology?"
+  ],
+  "arguments": [
+   "No public tender, analyst coverage or contract price was found for the period",
+   "The absence may indicate relationship selling or weak demand; the evidence cannot say which"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.03.01",
+  "title": "No public tender, analyst coverage or contract price was found for the period",
+  "purpose": "Establish, qualify or reject this fact within 'How technology is bought', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No public tender, analyst coverage or contract price was found for the period"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.01.03.02",
+  "title": "The absence may indicate relationship selling or weak demand; the evidence cannot say which",
+  "purpose": "Establish, qualify or reject this inference within 'How technology is bought', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The absence may indicate relationship selling or weak demand; the evidence cannot say which"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02",
+  "title": "Integration and access",
+  "purpose": "Assess how open sponsor systems are to other software.",
+  "questions": [
+   "Which systems can other software connect to?",
+   "Do sponsors permit software to act for a donor?",
+   "What automated access exists today?"
+  ],
+  "arguments": [
+   "Published interfaces",
+   "Restrictions on automated access",
+   "Unsanctioned access in practice"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Half of the top twenty sponsors' terms were not read.",
+  "depends_on": [
+   "DAF-06.01"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.01",
+  "title": "Published interfaces",
+  "purpose": "Report which vendors and sponsors publish an API.",
+  "questions": [
+   "Which systems can other software connect to?"
+  ],
+  "arguments": [
+   "The large custodians publish no readable API reference",
+   "No sponsor is named as live on the checkout vendor's provider API"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.01.01",
+  "title": "The large custodians publish no readable API reference",
+  "purpose": "Establish, qualify or reject this fact within 'Published interfaces', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The large custodians publish no readable API reference"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.01.02",
+  "title": "No sponsor is named as live on the checkout vendor's provider API",
+  "purpose": "Establish, qualify or reject this fact within 'Published interfaces', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor is named as live on the checkout vendor's provider API"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.02",
+  "title": "Restrictions on automated access",
+  "purpose": "Report terms that bar automated or third-party access.",
+  "questions": [
+   "Do sponsors permit software to act for a donor?"
+  ],
+  "arguments": [
+   "Six of the top twenty sponsors restrict automated or third-party access",
+   "No top-twenty document lets a donor appoint a software service",
+   "Contract bans can be overridden by order form"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Half of the top twenty sponsors' terms were not read.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.02.01",
+  "title": "Six of the top twenty sponsors restrict automated or third-party access",
+  "purpose": "Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Six of the top twenty sponsors restrict automated or third-party access"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.02.02",
+  "title": "No top-twenty document lets a donor appoint a software service",
+  "purpose": "Establish, qualify or reject this fact within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No top-twenty document lets a donor appoint a software service"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.02.03",
+  "title": "Contract bans can be overridden by order form",
+  "purpose": "Establish, qualify or reject this observation within 'Restrictions on automated access', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Contract bans can be overridden by order form"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.03",
+  "title": "Unsanctioned access in practice",
+  "purpose": "Describe the access that exists despite the terms.",
+  "questions": [
+   "What automated access exists today?"
+  ],
+  "arguments": [
+   "Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor",
+   "One platform requires registered clients, showing scoped access is a design choice"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.03.01",
+  "title": "Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor",
+  "purpose": "Establish, qualify or reject this fact within 'Unsanctioned access in practice', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Third-party wrappers hold unscoped keys at one sponsor that can move money, with loss on the donor"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.02.03.02",
+  "title": "One platform requires registered clients, showing scoped access is a design choice",
+  "purpose": "Establish, qualify or reject this observation within 'Unsanctioned access in practice', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One platform requires registered clients, showing scoped access is a design choice"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03",
+  "title": "Data standards and portability",
+  "purpose": "Assess whether data and accounts can move.",
+  "questions": [
+   "Can a donor or sponsor get their data out?",
+   "Can a donor move a DAF to another sponsor?",
+   "How did other industries make switching routine?"
+  ],
+  "arguments": [
+   "Export and history",
+   "Moving an account",
+   "What other industries did"
+  ],
+  "contradictory": "One sponsor's guidelines give view-only rights while its licence permits third-party export.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-04.08"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.01",
+  "title": "Export and history",
+  "purpose": "Report what donors and sponsors can export.",
+  "questions": [
+   "Can a donor or sponsor get their data out?"
+  ],
+  "arguments": [
+   "One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one",
+   "No public export schema exists for the main platforms"
+  ],
+  "contradictory": "One sponsor's guidelines give view-only rights while its licence permits third-party export.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.01.01",
+  "title": "One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one",
+  "purpose": "Establish, qualify or reject this fact within 'Export and history', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One national sponsor documents a spreadsheet export; no other top-ten sponsor documents a machine-readable one"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.01.02",
+  "title": "No public export schema exists for the main platforms",
+  "purpose": "Establish, qualify or reject this fact within 'Export and history', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No public export schema exists for the main platforms"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.02",
+  "title": "Moving an account",
+  "purpose": "Report outbound transfer policy.",
+  "questions": [
+   "Can a donor move a DAF to another sponsor?"
+  ],
+  "arguments": [
+   "No sponsor examined publishes an outbound transfer procedure",
+   "Cash-only transfer is convention; in-kind transfers occur"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.02.01",
+  "title": "No sponsor examined publishes an outbound transfer procedure",
+  "purpose": "Establish, qualify or reject this fact within 'Moving an account', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No sponsor examined publishes an outbound transfer procedure"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.02.02",
+  "title": "Cash-only transfer is convention; in-kind transfers occur",
+  "purpose": "Establish, qualify or reject this observation within 'Moving an account', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Cash-only transfer is convention; in-kind transfers occur"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.03",
+  "title": "What other industries did",
+  "purpose": "Compare with switching regimes elsewhere.",
+  "questions": [
+   "How did other industries make switching routine?"
+  ],
+  "arguments": [
+   "Where switching became routine there was a standard, a guarantee and a clock; DAFs have none",
+   "Switching cost is set by governance and contract rather than by difficulty of copying data"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.03.01",
+  "title": "Where switching became routine there was a standard, a guarantee and a clock; DAFs have none",
+  "purpose": "Establish, qualify or reject this observation within 'What other industries did', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Where switching became routine there was a standard, a guarantee and a clock; DAFs have none"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.03.03.02",
+  "title": "Switching cost is set by governance and contract rather than by difficulty of copying data",
+  "purpose": "Establish, qualify or reject this inference within 'What other industries did', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Switching cost is set by governance and contract rather than by difficulty of copying data"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04",
+  "title": "Security and assurance",
+  "purpose": "Assess published evidence of control.",
+  "questions": [
+   "What independent assurance exists over DAF systems?",
+   "Which outside control expectations reach DAF operations?"
+  ],
+  "arguments": [
+   "Assurance reports",
+   "Third-party risk expectations"
+  ],
+  "contradictory": "One vendor's assurance report type is stated three ways.",
+  "strength": "medium",
+  "limitations": "Applicability to sponsors is indirect, through bank and broker affiliates.",
+  "depends_on": [
+   "DAF-06.02"
+  ],
+  "words": 900,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.01",
+  "title": "Assurance reports",
+  "purpose": "Report what assurance vendors and sponsors publish.",
+  "questions": [
+   "What independent assurance exists over DAF systems?"
+  ],
+  "arguments": [
+   "No vendor publishes a scoped assurance report, and stated report types are inconsistent",
+   "Assurance statements at a sponsor are its administrator's boilerplate"
+  ],
+  "contradictory": "One vendor's assurance report type is stated three ways.",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.01.01",
+  "title": "No vendor publishes a scoped assurance report, and stated report types are inconsistent",
+  "purpose": "Establish, qualify or reject this fact within 'Assurance reports', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No vendor publishes a scoped assurance report, and stated report types are inconsistent"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.01.02",
+  "title": "Assurance statements at a sponsor are its administrator's boilerplate",
+  "purpose": "Establish, qualify or reject this observation within 'Assurance reports', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Assurance statements at a sponsor are its administrator's boilerplate"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.02",
+  "title": "Third-party risk expectations",
+  "purpose": "Describe emerging third-party-risk and model-risk guidance relevant to sponsors' partners.",
+  "questions": [
+   "Which outside control expectations reach DAF operations?"
+  ],
+  "arguments": [
+   "Bank model-risk guidance was replaced in 2026 and excludes generative AI",
+   "Interagency third-party-risk guidance was proposed in 2026"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Applicability to sponsors is indirect, through bank and broker affiliates.",
+  "depends_on": [],
+  "words": 400,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.02.01",
+  "title": "Bank model-risk guidance was replaced in 2026 and excludes generative AI",
+  "purpose": "Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Bank model-risk guidance was replaced in 2026 and excludes generative AI"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.04.02.02",
+  "title": "Interagency third-party-risk guidance was proposed in 2026",
+  "purpose": "Establish, qualify or reject this fact within 'Third-party risk expectations', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Interagency third-party-risk guidance was proposed in 2026"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05",
+  "title": "AI in DAF operations today",
+  "purpose": "Report what AI is deployed, on evidence.",
+  "questions": [
+   "What AI is in production in the DAF market?",
+   "What do field studies say AI saves in comparable work?",
+   "How much of the problem needs AI at all?"
+  ],
+  "arguments": [
+   "Product census",
+   "Evidence from outside the sector",
+   "What deterministic methods already achieve"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "Ratings against the research's own control framework are an internal benchmark.",
+  "depends_on": [
+   "DAF-04.04"
+  ],
+  "words": 1800,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.01",
+  "title": "Product census",
+  "purpose": "Report the census of AI products touching DAFs.",
+  "questions": [
+   "What AI is in production in the DAF market?"
+  ],
+  "arguments": [
+   "Of thirty products, two move DAF money, both with sponsor approval downstream",
+   "Large platforms ship no generative AI; hiring data agree",
+   "No readable sponsor document describes AI in approval or money movement"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "Ratings against the research's own control framework are an internal benchmark.",
+  "depends_on": [],
+  "words": 700,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.01.01",
+  "title": "Of thirty products, two move DAF money, both with sponsor approval downstream",
+  "purpose": "Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Of thirty products, two move DAF money, both with sponsor approval downstream"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.01.02",
+  "title": "Large platforms ship no generative AI; hiring data agree",
+  "purpose": "Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Large platforms ship no generative AI; hiring data agree"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.01.03",
+  "title": "No readable sponsor document describes AI in approval or money movement",
+  "purpose": "Establish, qualify or reject this fact within 'Product census', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No readable sponsor document describes AI in approval or money movement"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.02",
+  "title": "Evidence from outside the sector",
+  "purpose": "Report field studies and audited automation outcomes.",
+  "questions": [
+   "What do field studies say AI saves in comparable work?"
+  ],
+  "arguments": [
+   "Field studies show single-digit to low-teens time savings",
+   "Audited public-sector automation realised a fraction of planned savings",
+   "Outside evidence for AI in vetting is confined to sanctions matching on other data"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.02.01",
+  "title": "Field studies show single-digit to low-teens time savings",
+  "purpose": "Establish, qualify or reject this fact within 'Evidence from outside the sector', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Field studies show single-digit to low-teens time savings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.02.02",
+  "title": "Audited public-sector automation realised a fraction of planned savings",
+  "purpose": "Establish, qualify or reject this fact within 'Evidence from outside the sector', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Audited public-sector automation realised a fraction of planned savings"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.02.03",
+  "title": "Outside evidence for AI in vetting is confined to sanctions matching on other data",
+  "purpose": "Establish, qualify or reject this fact within 'Evidence from outside the sector', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Outside evidence for AI in vetting is confined to sanctions matching on other data"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 200,
+  "readiness": "ready",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.03",
+  "title": "What deterministic methods already achieve",
+  "purpose": "Report measured results of non-AI methods on recipient data.",
+  "questions": [
+   "How much of the problem needs AI at all?"
+  ],
+  "arguments": [
+   "Deterministic name resolution covers about three-quarters of labelled lines at very high precision",
+   "Most of the saving attributed to AI comes from workflow redesign and exception prevention"
+  ],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.03.01",
+  "title": "Deterministic name resolution covers about three-quarters of labelled lines at very high precision",
+  "purpose": "Establish, qualify or reject this fact within 'What deterministic methods already achieve', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Deterministic name resolution covers about three-quarters of labelled lines at very high precision"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.05.03.02",
+  "title": "Most of the saving attributed to AI comes from workflow redesign and exception prevention",
+  "purpose": "Establish, qualify or reject this inference within 'What deterministic methods already achieve', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Most of the saving attributed to AI comes from workflow redesign and exception prevention"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium-high",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06",
+  "title": "AI economics and limits",
+  "purpose": "Present the modelled value of AI as a labelled model, with its sensitivity and self-criticism.",
+  "questions": [
+   "How much could AI save in grant operations?",
+   "Which operating designs does the model favour?",
+   "Which decisions must a person own?"
+  ],
+  "arguments": [
+   "The value at stake",
+   "Where AI wins and where it does not",
+   "Decisions that need an accountable human"
+  ],
+  "contradictory": "A correlated-realisation result contradicts the expectation stated earlier in the same chain.",
+  "strength": "low",
+  "limitations": "Model output; no measured handling time, exception rate or error cost.",
+  "depends_on": [
+   "DAF-06.05"
+  ],
+  "words": 1700,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [
+   "No modelled figure is stated without the word 'modelled' and its scenario",
+   "The chapter reports the model's unfavourable results as prominently as its favourable ones"
+  ],
+  "reviews": [
+   "financial/economic analyst",
+   "technology/operations",
+   "skeptical external reader"
+  ]
+ },
+ {
+  "id": "DAF-06.06.01",
+  "title": "The value at stake",
+  "purpose": "Present the modelled value pool and what it rests on.",
+  "questions": [
+   "How much could AI save in grant operations?"
+  ],
+  "arguments": [
+   "The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied",
+   "Every dollar pool rests on uncalibrated priors for handling time and error cost"
+  ],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "Model output; no measured handling time, exception rate or error cost.",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.01.01",
+  "title": "The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied",
+  "purpose": "Establish, qualify or reject this estimate within 'The value at stake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The modelled value pool for AI assistance in review is small, under half a million dollars a year in the scenario studied"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.01.02",
+  "title": "Every dollar pool rests on uncalibrated priors for handling time and error cost",
+  "purpose": "Establish, qualify or reject this assumption within 'The value at stake', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Every dollar pool rests on uncalibrated priors for handling time and error cost"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "assumption",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.02",
+  "title": "Where AI wins and where it does not",
+  "purpose": "Report the model's routing result.",
+  "questions": [
+   "Which operating designs does the model favour?"
+  ],
+  "arguments": [
+   "Under the model, flagging for human review dominates; assistance wins no back-office process",
+   "The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates"
+  ],
+  "contradictory": "A correlated-realisation result contradicts the expectation stated earlier in the same chain.",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 600,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.02.01",
+  "title": "Under the model, flagging for human review dominates; assistance wins no back-office process",
+  "purpose": "Establish, qualify or reject this estimate within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Under the model, flagging for human review dominates; assistance wins no back-office process"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "estimate",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.02.02",
+  "title": "The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates",
+  "purpose": "Establish, qualify or reject this observation within 'Where AI wins and where it does not', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: The modelled advantage depends on unaudited auto-close rates and disappears when AI recall equals human catch rates"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low",
+  "limitations": "",
+  "depends_on": [],
+  "words": 300,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.03",
+  "title": "Decisions that need an accountable human",
+  "purpose": "Report the decision classes that cannot be delegated.",
+  "questions": [
+   "Which decisions must a person own?"
+  ],
+  "arguments": [
+   "A dozen decision classes need an accountable human under the regulatory map",
+   "AI value concentrates at the largest sponsors because fixed project cost does not scale down"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.03.01",
+  "title": "A dozen decision classes need an accountable human under the regulatory map",
+  "purpose": "Establish, qualify or reject this observation within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A dozen decision classes need an accountable human under the regulatory map"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.06.03.02",
+  "title": "AI value concentrates at the largest sponsors because fixed project cost does not scale down",
+  "purpose": "Establish, qualify or reject this inference within 'Decisions that need an accountable human', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: AI value concentrates at the largest sponsors because fixed project cost does not scale down"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "mixed",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07",
+  "title": "Agents and delegated giving",
+  "purpose": "Assess the state of software acting for donors.",
+  "questions": [
+   "Do any terms recognise a software agent?",
+   "Do agentic giving products work?",
+   "If an agent errs, who pays?"
+  ],
+  "arguments": [
+   "No role in contract",
+   "Products and their evidence",
+   "Who underwrites agent error"
+  ],
+  "contradictory": "One product's risk rating is disputed between study and validator.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [
+   "DAF-06.02"
+  ],
+  "words": 1500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.01",
+  "title": "No role in contract",
+  "purpose": "Report how sponsor and vendor terms treat software agents.",
+  "questions": [
+   "Do any terms recognise a software agent?"
+  ],
+  "arguments": [
+   "No contract examined defines an AI agent as a role",
+   "Human-only delegation reflects drafting, not statute"
+  ],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.01.01",
+  "title": "No contract examined defines an AI agent as a role",
+  "purpose": "Establish, qualify or reject this fact within 'No role in contract', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No contract examined defines an AI agent as a role"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.01.02",
+  "title": "Human-only delegation reflects drafting, not statute",
+  "purpose": "Establish, qualify or reject this observation within 'No role in contract', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Human-only delegation reflects drafting, not statute"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.02",
+  "title": "Products and their evidence",
+  "purpose": "Report agentic giving products and the evidence for outcomes.",
+  "questions": [
+   "Do agentic giving products work?"
+  ],
+  "arguments": [
+   "No agentic giving product has independent outcome evidence and none touches sponsor approval",
+   "One product has no documented control"
+  ],
+  "contradictory": "One product's risk rating is disputed between study and validator.",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.02.01",
+  "title": "No agentic giving product has independent outcome evidence and none touches sponsor approval",
+  "purpose": "Establish, qualify or reject this fact within 'Products and their evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: No agentic giving product has independent outcome evidence and none touches sponsor approval"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "fact",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.02.02",
+  "title": "One product has no documented control",
+  "purpose": "Establish, qualify or reject this observation within 'Products and their evidence', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: One product has no documented control"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.03",
+  "title": "Who underwrites agent error",
+  "purpose": "Set out the allocation of loss.",
+  "questions": [
+   "If an agent errs, who pays?"
+  ],
+  "arguments": [
+   "Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error",
+   "A donor-consented, recommendation-only write with staff review already exists in ledger software"
+  ],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 500,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.03.01",
+  "title": "Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error",
+  "purpose": "Establish, qualify or reject this inference within 'Who underwrites agent error', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: Terms push loss to donors while audits and vendor assurance are silent, so nobody publicly underwrites agent error"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "inference",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ },
+ {
+  "id": "DAF-06.07.03.02",
+  "title": "A donor-consented, recommendation-only write with staff review already exists in ledger software",
+  "purpose": "Establish, qualify or reject this observation within 'Who underwrites agent error', citing the mapped findings and stating its limits.",
+  "questions": [
+   "What evidence supports, qualifies or contradicts the claim: A donor-consented, recommendation-only write with staff review already exists in ledger software"
+  ],
+  "arguments": [],
+  "contradictory": "",
+  "strength": "low-medium",
+  "limitations": "",
+  "depends_on": [],
+  "words": 250,
+  "readiness": "ready-with-caveats",
+  "scope": "independent-industry",
+  "claim_class": "observation",
+  "substantive": true,
+  "exclusions": "",
+  "acceptance": [],
+  "reviews": []
+ }
+]
