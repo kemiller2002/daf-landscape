@@ -317,7 +317,7 @@
  {
   "outline_id": "DAF-04.05.03.03",
   "governing": "R-MIS-186-F04",
-  "governing_note": "Where itemised (n=70 returns), void or refund items are a median 0.30% of grants paid per disclosing return (IQR 0.13-1.05%); excluding accrual reversals the maximum is 4.6%. Dollars, not counts.",
+  "governing_note": "Where itemised (n=70 returns), void or refund items are a median 0.30% of grants paid per disclosing return (IQR 0.13-1.05%; maximum 4.6% excluding accrual reversals). Disclosers: at least 34 of 200 after re-check, 29 at first scan (R-MIS-186-F03).",
   "evidence_basis": "computed-from-public-data",
   "would_change": "Count-based void and reissue data by rail from any sponsor."
  },
