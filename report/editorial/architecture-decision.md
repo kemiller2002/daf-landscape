@@ -41,7 +41,7 @@
 
 ## Why this structure is superior
 
-1. **Evidence coverage.** Every inventoried topic has a home in the main text or an appendix; the trial mapping for Alternative B left about a third of the independent-industry research outside the narrative.
+1. **Evidence coverage.** Every inventoried topic has a home in the main text or an appendix; Alternative B would have pushed descriptive research that serves no named problem into appendices.
 2. **Argument without advocacy.** The diagnosis is concentrated in Part 10, where each weakness is built from findings already presented neutrally in Parts 2–9. A sponsor can read the descriptive parts without accepting the diagnosis.
 3. **Parallel production.** Parts 3–9 draw on mostly distinct research clusters and depend only on Part 2's definitions and figures. Parts 10–12 and Part 1 are written last.
 4. **Non-linear reading.** Conventional part titles make the contents page navigable; each part opens with its own findings box.

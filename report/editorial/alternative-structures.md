@@ -41,7 +41,7 @@ Organised around structural inefficiencies and the opportunities they create.
 
 **Strengths.** Highest differentiation and analytical depth; follows the repository's own governing synthesis (beliefs that may be wrong, top ten discoveries); every chapter has an argument.
 
-**Weaknesses.** A reader who does not already know the industry has to learn it from an appendix. Reference use is poor: a sponsor looking for "grant processing" finds it under four problems. It selects evidence by whether it supports a problem, so descriptive research (segment profiles, workflow detail, tax scenarios, international comparison) is orphaned; a trial mapping left roughly a third of independent-industry documents without a home in the main text. The framing invites a charge of advocacy, which weakens neutrality for sponsors and regulators. Maintenance is hard because problems change shape as evidence arrives.
+**Weaknesses.** A reader who does not already know the industry has to learn it from an appendix. Reference use is poor: a sponsor looking for "grant processing" finds it under four problems. It selects evidence by whether it supports a problem, so descriptive research (segment profiles, workflow detail, tax scenarios, international comparison) is orphaned; by construction, research that does not serve one of the named problems has no home in the main text. The framing invites a charge of advocacy, which weakens neutrality for sponsors and regulators. Maintenance is hard because problems change shape as evidence arrives.
 
 ## Alternative C — Ecosystem and systems-driven report
 
