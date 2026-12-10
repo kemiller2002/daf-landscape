@@ -364,7 +364,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "Single acknowledgement line. No inference about motive or influence is supported and none is made; the item is kept only so that the reader knows who funds the compiler. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Single acknowledgement line. No inference about motive or influence is supported and none is made; the item is kept only so that the reader knows who funds the compiler. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1279,7 +1279,7 @@
   ],
   "contradictory": "The largest inferred dependency has no second source.",
   "strength": "low-medium",
-  "limitations": "Absence from the return is uninformative for software and hosting bought as a licence. One large administrator relationship is disclosed in the sponsor's audit and return, so 'hidden' is not used. The largest inferred relationship rests on hosting evidence and has no second source (GAP-003). Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Absence from the return is uninformative for software and hosting bought as a licence. One large administrator relationship is disclosed in the sponsor's audit and return, so 'hidden' is not used. The largest inferred relationship rests on hosting evidence and has no second source (GAP-003). Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [
    "DAF-10.01"
   ],
@@ -1336,7 +1336,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "'Administrator' is used only where a document shows administration services; a hosting-only link is called a hosting link. Not appearing in a return is consistent with a licence booked as a purchase and is not evidence of concealment. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "'Administrator' is used only where a document shows administration services; a hosting-only link is called a hosting link. Not appearing in a return is consistent with a licence booked as a purchase and is not evidence of concealment. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",

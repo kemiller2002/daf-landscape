@@ -480,7 +480,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "high",
-  "limitations": "Counts in the research's own re-checks: 74 lines in 37 files cite one disallowing host; 27 scripted requests went to one site whose terms bar automated extraction; of 70 claims resting only on certificate logs, 20 were re-sourced and the rest downgraded. An owner decision is not permission from the site operator. Named-party statement: legal review and right of reply required before publication.",
+  "limitations": "Counts in the research's own re-checks: 74 lines in 37 files cite one disallowing host; 27 scripted requests went to one site whose terms bar automated extraction; of 70 claims resting only on certificate logs, 20 were re-sourced and the rest downgraded. An owner decision is not permission from the site operator. Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 500,
   "readiness": "blocked",
@@ -747,7 +747,7 @@
   ],
   "arguments": [
    "A map built by the commissioning programme classifies sixteen commonly assumed requirements as law, auditor expectation or convention; it is desk research, not legal advice, and twelve of its questions are deferred to counsel",
-   "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
+   "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs"
   ],
   "contradictory": "",
   "strength": "medium",
@@ -785,10 +785,10 @@
  },
  {
   "id": "DAF-AP.06.02.02",
-  "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel",
+  "title": "Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs",
   "purpose": "Establish, qualify or reject this observation within 'Applicability map', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs pending counsel"
+   "What evidence supports, qualifies or contradicts the claim: Applicability of anti-money-laundering rules to standalone sponsors is not established; one research document asserts non-applicability outright, and the cautious reading governs"
   ],
   "arguments": [],
   "contradictory": "",

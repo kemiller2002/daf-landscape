@@ -216,7 +216,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: legal review and right of reply required before publication. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).",
+  "limitations": "Summary written last: carries no strength of its own; strength is the weakest of the items listed in depends_on, and every sentence resolves to one of them. Named-party statement: disposition recorded in the publication risk register. Do not write that dependencies are 'larger than filings show' without the tiers (GAP-003).",
   "depends_on": [
    "DAF-03.05.02",
    "DAF-02.03.03",

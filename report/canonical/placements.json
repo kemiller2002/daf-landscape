@@ -1,0 +1,56 @@
+[
+ {
+  "id": "DAF-02.06",
+  "placed_in": "DAF-07",
+  "after": "DAF-07.04",
+  "pointer_words": 150,
+  "reason": "The chapter states who is paid on what base. Reviewers found that in Part 2 it introduced the report's inferences before the evidence; as the closing chapter of the economics part it follows the fee, cost and price evidence it draws on. Part 2 keeps a short pointer.",
+  "review_findings": [
+   "ED-10"
+  ]
+ },
+ {
+  "id": "DAF-10.08",
+  "placed_in": "DAF-08",
+  "after": "DAF-08.04",
+  "pointer_words": 150,
+  "reason": "A register of what is law and what is convention is descriptive and is an input to the diagnoses, not a diagnosis. It sits with the regulatory material; each Part 10 diagnosis carries its own classification.",
+  "review_findings": [
+   "EF-08"
+  ]
+ },
+ {
+  "id": "DAF-06.06",
+  "placed_in": "DAF-AP",
+  "after": "DAF-AP.07",
+  "pointer_words": 300,
+  "reason": "The chapter is model documentation: its figures are outputs of models built for the commissioning party and no product was tested. Part 6 keeps one bounded summary with a pointer.",
+  "review_findings": [
+   "TO-02",
+   "FN-02"
+  ]
+ },
+ {
+  "id": "DAF-07.05",
+  "placed_in": "DAF-AP",
+  "after": "DAF-06.06",
+  "pointer_words": 300,
+  "reason": "Scale economics rests almost wholly on models built for the commissioning party (88% of supporting rows). Part 7 keeps a bounded summary that gives break-even as a range across named models, with a pointer.",
+  "review_findings": [
+   "FN-02",
+   "ED-02",
+   "SK-02"
+  ]
+ },
+ {
+  "id": "DAF-11.04",
+  "placed_in": "DAF-AP",
+  "after": "DAF-07.05",
+  "pointer_words": 300,
+  "reason": "The venture case study is the commissioning party's own analysis. Reviewers asked that it leave the body; Part 11 keeps a half-page pointer and nothing in the body depends on it.",
+  "review_findings": [
+   "ED-02",
+   "CU-02"
+  ]
+ }
+]
