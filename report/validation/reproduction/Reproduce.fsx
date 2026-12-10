@@ -89,9 +89,9 @@ type Row =
       Source: string
       Note: string }
 
-/// A recomputed value reproduces a source value when within 0.5% (engine re-runs are expected to match to rounding;
-/// closed forms from stated inputs are held to the same test and usually fail it).
-let tolerance = 0.005
+/// A recomputed value reproduces a source value when within 0.05% (rounding of the published figure). Engine
+/// re-runs are expected to match; closed forms from stated inputs are held to the same test and usually fail it.
+let tolerance = 0.0005
 
 let judge (recomputed: float option) (source: float option option) =
     match source with
@@ -812,6 +812,8 @@ let bridgeLines : (string * float * float * string) list =
       "per-event external cost (payment rails, screening, mail)", 0.0, zbeAt.Views.ExternalCash,
       sprintf "constraint-led places payment-rail fees with the sponsor (%s a year at this point); enterprise charges per-event external cost to the servicer" (usd cacSponsorPayments)
       "infrastructure and charity-data upkeep", cacInfra, zbeAt.Views.InfraCash + zbeAt.Views.CharityDataUpkeep, "cloud, monitoring, AI inference, public-data pipeline"
+      "recruiting and turnover of dedicated staff", 0.0, zbeAt.Views.LabourCash - (zbeAt.Staffing.Pools |> List.sumBy (fun p -> p.Cost)),
+      sprintf "enterprise: $8,000 a year for each of %.0f dedicated staff; constraint-led carries $6,000 per employee inside its role costs" zbeAt.Staffing.DedicatedFte
       "other fixed lines", cacOther, zbeOtherFixed, "tooling, administration, sales programme, risk retainers, escrow, key-person cover" ]
 
 printfn ""
@@ -840,6 +842,18 @@ printfn "  constraint-led labour cash per paid hour %s; sponsor-borne cost %s a 
 printfn "  capital-minimisation F5+adjustments: employees %.1f, contracted FTE %.1f, account-level minutes per account %.1f"
     capAt.Headcount capAt.ContractedFte capAt.HumanMinutesPerAccount
 printfn "  grants per account: enterprise %.2f; constraint-led 9.00 (common profile)" (zbeAt.Counts.Grants / pointAccounts)
+
+// Labour difference split into volume (hours) and price (cost per paid hour, which carries minimum staffing and idle capacity).
+let zbeStaffedHours = zbeAt.Staffing.Pools |> List.sumBy (fun p -> p.Hours)
+let zbePaidHours = zbeStaffedHours - (zbeAt.Staffing.Pools |> List.sumBy (fun p -> p.FounderHours))
+let cacPaidHours = cacHours - cacAt.FounderHours
+let cacRate = cacAt.LaborCash / cacPaidHours
+let zbeRate = zbeAt.Views.LabourCash / zbePaidHours
+printfn "  labour cash: enterprise %s on %.0f paid hours (%s an hour); constraint-led %s on %.0f paid hours (%s an hour)" (usd zbeAt.Views.LabourCash) zbePaidHours (usd zbeRate) (usd cacAt.LaborCash) cacPaidHours (usd cacRate)
+printfn "  labour difference %s = hours effect %s (extra paid hours at the constraint-led rate) + rate and capacity effect %s (enterprise hours at the rate difference)"
+    (usd (zbeAt.Views.LabourCash - cacAt.LaborCash)) (usd ((zbePaidHours - cacPaidHours) * cacRate)) (usd (zbePaidHours * (zbeRate - cacRate)))
+printfn "  dedicated capacity: enterprise %.0f FTE for %.0f staffed hours (%.0f hours per FTE); constraint-led %d employees plus %.0f contract hours"
+    zbeAt.Staffing.DedicatedFte zbeStaffedHours (zbeStaffedHours / zbeAt.Staffing.DedicatedFte) cacAt.Employees cacAt.ContractHours
 
 // Break-even bridge: start from the constraint-led cash cost curve (common definition, 20 bps, $250k) and add each
 // category difference measured at the operating point as a fixed annual charge, cumulatively.
