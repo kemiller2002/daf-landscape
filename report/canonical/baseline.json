@@ -1,0 +1,9 @@
+{
+  "repository": "kemiller2002/daf-landscape",
+  "commit": "d09da332d9d6ae49f395832d0a635d30a07e2758",
+  "date": "2026-12-10",
+  "frameworks": {
+    "clarity": { "repository": "kemiller2002/clarity-framework", "commit": "200a9ebf029c051eac625bb5185929b20c8d5aed" },
+    "edf": { "repository": "kemiller2002/echelon-diagnostic-framework", "commit": "2ec513eea083ffcba24141e093331c9272d35180" }
+  }
+}
