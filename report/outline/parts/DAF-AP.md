@@ -68,7 +68,7 @@
 
 - The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
-**Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (12 high, 7 medium-high, 18 medium, 1 low). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 38 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -84,7 +84,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research used public sources only, graded by a stated hierarchy, with successive rounds of re-checking within the research programme
 
-**Claim class:** observation. **Evidence strength:** high (12 high, 7 medium-high, 18 medium, 1 low).
+**Claim class:** observation. **Evidence strength:** low (12 high, 7 medium-high, 18 medium, 1 low).
 
 **Evidence base:** 38 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -149,7 +149,7 @@
 - Pre-2021 history was deliberately deprioritised
 - The ranking of research tasks carried a commercial-impact term
 
-**Evidence strength:** high (1 high, 4 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (1 high, 4 medium). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -165,7 +165,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Pre-2021 history was deliberately deprioritised
 
-**Claim class:** observation. **Evidence strength:** high (1 high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 3 medium).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -197,7 +197,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The ranking of research tasks carried a commercial-impact term
 
-**Claim class:** observation. **Evidence strength:** high (1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium).
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -247,7 +247,7 @@
 
 - Each exhibit dataset is listed with provenance and known defects
 
-**Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (11 high, 10 medium-high, 5 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 28 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -263,7 +263,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Each exhibit dataset is listed with provenance and known defects
 
-**Claim class:** observation. **Evidence strength:** medium-high (11 high, 10 medium-high, 5 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low (11 high, 10 medium-high, 5 medium, 1 low-medium).
 
 **Evidence base:** 28 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -320,7 +320,7 @@
 
 - Reproduction notes exist for the main filing analyses
 
-**Evidence strength:** medium (7 high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (7 high, 1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -336,7 +336,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Reproduction notes exist for the main filing analyses
 
-**Claim class:** observation. **Evidence strength:** medium (7 high, 1 medium).
+**Claim class:** observation. **Evidence strength:** low (7 high, 1 medium).
 
 **Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -406,7 +406,7 @@
 - All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 - Lists of corrections exist that were not applied to all affected documents
 
-**Evidence strength:** high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (78 high, 17 medium-high, 13 medium). **Publication readiness:** ready. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 111 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -428,7 +428,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: All re-checking was done within the research programme by the same model family; no independent human or expert review occurred
 
-**Claim class:** observation. **Evidence strength:** high (67 high, 11 medium-high, 10 medium).
+**Claim class:** observation. **Evidence strength:** low (67 high, 11 medium-high, 10 medium).
 
 **Evidence base:** 89 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -483,7 +483,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Lists of corrections exist that were not applied to all affected documents
 
-**Claim class:** observation. **Evidence strength:** high (11 high, 6 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (11 high, 6 medium-high, 3 medium).
 
 **Evidence base:** 21 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -536,7 +536,7 @@
 
 - A register of superseded figures and governing replacements is maintained
 
-**Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium-high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low). **Publication readiness:** ready. **Estimated length:** 800 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 175 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -552,7 +552,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A register of superseded figures and governing replacements is maintained
 
-**Claim class:** observation. **Evidence strength:** high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
+**Claim class:** observation. **Evidence strength:** medium-high (41 high, 56 medium-high, 52 medium, 10 low-medium, 14 low).
 
 **Evidence base:** 175 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -630,7 +630,7 @@
 - Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 - One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
 
-**Evidence strength:** high (21 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (21 high, 3 medium-high, 4 medium, 2 low-medium). **Publication readiness:** blocked. **Estimated length:** 500 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 30 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -646,7 +646,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Some material was read from hosts whose robots rules or terms disallow automated access; part was withdrawn, and from 2026-11-20 the owner authorised fetching named pages despite site terms; the sites' terms did not change, and withdrawn material remains in the repository history
 
-**Claim class:** observation. **Evidence strength:** high (19 high, 3 medium-high, 4 medium, 2 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (19 high, 3 medium-high, 4 medium, 2 low-medium).
 
 **Evidence base:** 28 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -697,7 +697,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: One research script sent a user-agent string disclosing the project name to an outside service, and some hosts recorded as blocked by robots rules were in fact refusing the study's user-agent with an HTTP 403
 
-**Claim class:** observation. **Evidence strength:** high (2 high).
+**Claim class:** observation. **Evidence strength:** low (2 high).
 
 **Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -730,7 +730,7 @@
 
 - Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
-**Evidence strength:** high (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (2 high, 1 low-medium). **Publication readiness:** blocked. **Estimated length:** 300 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -746,7 +746,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Names of natural persons remain in datasets and notes: donors and other private individuals, who must be removed, and officers, directors and employees named in public filings, whose inclusion needs a recorded decision
 
-**Claim class:** observation. **Evidence strength:** high (2 high, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 1 low-medium).
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -877,9 +877,9 @@
 
 - Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 2,500 words. **Scope:** independent-industry.
 
-**Evidence base:** 16 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 17 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Additional research required:** [GAP-031](../../planning/research-gaps.md#GAP-031) (critical) Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered
 
@@ -893,11 +893,11 @@
 
 - What evidence supports, qualifies or contradicts the claim: Profiles compile ownership, clients by evidence tier, terms and claims for each vendor
 
-**Claim class:** fact. **Evidence strength:** medium (7 high, 2 medium-high, 4 medium, 2 low-medium, 1 low).
+**Claim class:** fact. **Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 2 low-medium, 1 low).
 
-**Evidence base:** 16 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 17 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, established-fact, medium-high) — Example, from a re-check within the research programme: one vendor received growth investments in July 2023 and October 2025, per public announcements.
+**Governing finding:** [§ 4. Ownership and financing chronology, L79–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-contract-durability-concentration-2026-11-11.md#L79-L87) (R-ROOT-062-F03, established-fact, medium-high) — Example of profile content: one vendor received investments on 2023-07-26 and a growth investment on 2025-10-28, per public announcements (ownership chronology).
 
 **Evidence basis:** secondary-report
 
@@ -907,7 +907,7 @@
 
 - R-MIS-129 [evidence-quadrant-methodology.md](../../../research/mission-2026-11-14/evidence-quadrant-methodology.md): [§ 1. Market areas (each scored separately; never compare acro…, L12–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L12-L22) (R-MIS-129-F01, method, high); [§ 4. Computation (`scripts/mission_quadrants.py`), L56–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L56-L67) (R-MIS-129-F02, method, high); [§ 3. Evidence admissibility (a score needs at least one of th…, L49–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/evidence-quadrant-methodology.md#L49-L54) (R-MIS-129-F03, method, high)
 - R-MIS-255 [validation-wave17-report.md](../../../research/mission-2026-11-14/validation-wave17-report.md): [§ Verdicts, L51–51](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L51) (R-MIS-255-F07, context, high); [§ Verdicts, L50–50](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave17-report.md#L50) (R-MIS-255-F08, context, high)
-- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, supports, medium-high)
+- R-CAC-034 [REV1-incumbent-competitor-executive.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md): [§ 7. Your time window is shorter than you think, and my fundi…, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-incumbent-competitor-executive.md#L44) (R-CAC-034-F02, qualifies, medium-high)
 - R-CAD-003 [02-ren-network-decomposition.md](../../../research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md): [§ 5. How the network grows, L113–119](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/02-ren-network-decomposition.md#L113-L119) (R-CAD-003-F09, context, medium)
 - R-MIS-162 [monitoring-sweep-2026-11-19.md](../../../research/mission-2026-11-14/monitoring-sweep-2026-11-19.md): [§ Per-item results, L95–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/monitoring-sweep-2026-11-19.md#L95) (R-MIS-162-F03, context, medium)
 - R-MIS-248 [validation-wave10-report.md](../../../research/mission-2026-11-14/validation-wave10-report.md): [§ Verdicts, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave10-report.md#L14) (R-MIS-248-F07, context, high)
@@ -916,6 +916,7 @@
 - R-ROOT-034 [daf-vendor-dns-cname-reconnaissance-2026-11-11.md](../../../research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md): [§ Repeatable public-DNS workflow, L35–42](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/daf-vendor-dns-cname-reconnaissance-2026-11-11.md#L35-L42) (R-ROOT-034-F04, method, medium)
 - R-ROOT-042 [expanded-daf-ecosystem-2026-11-11.md](../../../research/expanded-daf-ecosystem-2026-11-11.md): [§ 4. GivingTech DAFtech: an emerging operational-platform can…, L52–56](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/expanded-daf-ecosystem-2026-11-11.md#L52-L56) (R-ROOT-042-F11, context, low)
 - R-ROOT-057 [phase-1-four-provider-comparison-2026-11-12.md](../../../research/phase-1-four-provider-comparison-2026-11-12.md): [§ TIFIN Give, L17–17](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/phase-1-four-provider-comparison-2026-11-12.md#L17) (R-ROOT-057-F03, context, low-medium)
+- R-ROOT-062 [ren-contract-durability-concentration-2026-11-11.md](../../../research/ren-contract-durability-concentration-2026-11-11.md): [§ 4. Ownership and financing chronology, L79–87](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-contract-durability-concentration-2026-11-11.md#L79-L87) (R-ROOT-062-F03, supports, medium-high)
 - R-ROOT-068 [ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md](../../../research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md): [§ Entity mapping, L41–46](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-legal-entities-public-msa-contract-portability-audit-2026-11-12.md#L41-L46) (R-ROOT-068-F02, context, medium-high)
 - R-ROOT-070 [ren-tifin-chariot-deep-dive-2026-11-11.md](../../../research/ren-tifin-chariot-deep-dive-2026-11-11.md): [§ 5. Scale, adoption, and claims that cannot be fairly ranked, L99–100](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ren-tifin-chariot-deep-dive-2026-11-11.md#L99-L100) (R-ROOT-070-F05, context, low-medium)
 
@@ -929,6 +930,10 @@
 - Clearlake 13F; Blackbaud 2026 DEF 14A and Q3-2026 10-Q
 - SEC Form D and submissions JSON
 - GivingTech product pages [TA12,TA13]; data/provider-technology-evidence-matrix-2026.csv
+
+**Contradictory and qualifying evidence:** 
+
+- R-CAC-034-F02 (qualifies): Ren received a Bain Capital Tech Opportunities-led growth investment in July 2023 and a Great Hill Partners growth investment announced 2025-10-28; Blackbaud's EVERFI purchase price of about $742.8M is confirmed by its FY2023 10-K, while the YourCause price a…
 
 <a id="DAF-AP.06"></a>
 
@@ -964,9 +969,9 @@
 
 - Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
-**Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (3 high, 4 medium-high, 4 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,500 words. **Scope:** independent-industry.
 
-**Evidence base:** 10 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 11 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Recommended exhibits:** EXH-037 State instruments affecting DAFs (map)
 
@@ -982,11 +987,11 @@
 
 - What evidence supports, qualifies or contradicts the claim: Tables list federal provisions, pending rules and state instruments, using the statutory terms: taxable distributions under section 4966 and prohibited benefits under section 4967
 
-**Claim class:** observation. **Evidence strength:** medium-high (3 high, 3 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (3 high, 4 medium-high, 4 medium).
 
-**Evidence base:** 10 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 11 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, inference, medium-high) — Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. Manager-tax cap per CON-045 is not in a traced finding.
+**Governing finding:** [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, inference, medium-high) — Research's reading: six federal tax duties (sections 4966, 4967, 4958(c)(2), 4943(e), 170(f)(18)/(f)(8), 6033(k)) plus forms, OFAC and state registration. The $10,000 manager-tax cap is R-MIS-005-F01 (CON-045).
 
 **Evidence basis:** desk-legal-reading
 
@@ -998,6 +1003,7 @@
 - R-AIN-043 [regulatory-applicability-map.md](../../../research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md): [§ 0. Answers in brief, L42–52](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L42-L52) (R-AIN-043-F01, supports, medium-high)
 - R-AIN-068 [W10-compliance-evidence.md](../../../research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md): [§ W10: compliance evidence, audit, filings and state registra…, L5–11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/workflow-innovation/03-alternative-designs/W10-compliance-evidence.md#L5-L11) (R-AIN-068-F02, context, medium)
 - R-CAC-107 [architecture-obligations.md](../../../research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md): [§ 4. Assurance, L52–54](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/data/evidence/architecture-obligations.md#L52-L54) (R-CAC-107-F05, supports, medium)
+- R-MIS-005 [ai-governance-failure-modes.md](../../../research/mission-2026-11-14/ai-governance-failure-modes.md): [§ 1. Executive findings, L14–14](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14) (R-MIS-005-F01, supports, medium-high)
 - R-MIS-012 [b3946-02-canada-carry-forward.md](../../../research/mission-2026-11-14/b3946-02-canada-carry-forward.md): [§ 1.3 Law (primary text), L71–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b3946-02-canada-carry-forward.md#L71-L75) (R-MIS-012-F07, context, high)
 - R-MIS-016 [b39n3-0406-canada-netting-dq.md](../../../research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md): [§ 1.3 DQ rules (primary sources), L61–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-0406-canada-netting-dq.md#L61-L78) (R-MIS-016-F13, context, high)
 - R-MIS-017 [b39n3-canada-australia.md](../../../research/mission-2026-11-14/b39n3-canada-australia.md): [§ 1.2 Canada, L66–78](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n3-canada-australia.md#L66-L78) (R-MIS-017-F13, context, medium-high)
@@ -1008,11 +1014,11 @@
 - IRC; REG rows
 - REG-053, REG-054
 - 31 CFR 501.601; Phase II event model
+- 26 USC 4966, 4967, 4958
 - ITA s.149.1(1),(20),(21); CRA dictionary 1.4.5
 - Income Tax Act s.149.1 (current to 2026-10-29); Regulations s.3701; CRA data dictionary v2.0
 - CRA open-data dictionary v2.0; T3010 guide quoted via Blumberg-Pasha
 - P.L. 119-21 section 70426 (govinfo, 139 Stat. 237-238); 26 USC 170(a)(2), (b)(2), (d)(2)
-- state-daf-law-50-state-check CSV
 
 **Contradictory and qualifying evidence:**  Registered: [CON-045](../../evidence/contradictory-evidence.md#CON-045) (resolved).
 
@@ -1243,7 +1249,7 @@
 
 **Contradictory and qualifying evidence:**  Registered: [CON-039](../../evidence/contradictory-evidence.md#CON-039) (disclosed), [CON-040](../../evidence/contradictory-evidence.md#CON-040) (disclosed).
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-AP.07.02.01"></a>
 
@@ -1255,7 +1261,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No single cost model governs: the zero-based operational model, the rebuilt zero-based model and the capital-minimisation model give different break-even figures and are not reconciled; superseded models must not be cited by component
 
-**Claim class:** observation. **Evidence strength:** medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
+**Claim class:** observation. **Evidence strength:** low-medium (6 high, 6 medium-high, 27 medium, 8 low-medium, 19 low).
 
 **Evidence base:** 69 trace rows; 2 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
 
@@ -1294,7 +1300,7 @@
 - Reconstruction of Phase II results.md s2b
 - Code trace of Phase II Enterprise.fs / Registry.fs
 
-**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed).
 
 - R-CAC-004-F02 (qualifies): Phase II's G1 $1.0-1.5M cumulative figure has no line-item derivation and is not reproducible; the full evidence budget's low end is ~$95k short of its stated $0.35M; PR #87 Gate 1/2 stated ranges do not match component sums ($45-240k vs stated $0.12-0.15M; $…
 - R-CAC-107-F01 (qualifies): Volume parameters contradict across the corpus's own models: grants per account-year are 7.1 (synthetic year), 8 (work inventory), 9 (event model; observed 5.6-18.5) or 10 (servicing economics); assets per account are $250k in model inputs against an industry…
@@ -1337,7 +1343,7 @@
 
 **Research limitations:** Read from the models' own documents; none of the inputs is measured (GAP-002).
 
-**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-AP.07.03"></a>
 
@@ -1357,7 +1363,7 @@
 
 **Evidence base:** 46 trace rows; 3 independent supporting documents (3 Echelon-commercial); strength ceiling low-medium.
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-AP.07.03.01"></a>
 
@@ -1854,7 +1860,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Automation moves authority to those who write rules and set parameters
 
-**Claim class:** inference. **Evidence strength:** medium (2 low-medium, 4 low).
+**Claim class:** inference. **Evidence strength:** low-medium (2 low-medium, 4 low).
 
 **Evidence base:** 6 trace rows; 3 independent supporting documents (2 Echelon-commercial); strength ceiling low-medium.
 
@@ -1922,7 +1928,7 @@
 
 - Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets
 - Sponsors averaging under $10,000 per account hold most accounts and almost no assets
-- In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+- In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
 **Evidence strength:** low-medium (3 high, 5 medium-high, 16 medium, 11 low-medium, 18 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** mixed.
 
@@ -1934,7 +1940,7 @@
 
 **Synthesised insights (inference):** [SYN-003](../../reviews/cross-disciplinary-synthesis.md#SYN-003)
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-07.05.01.01"></a>
 
@@ -2037,13 +2043,13 @@
 
 <a id="DAF-07.05.01.03"></a>
 
-#### DAF-07.05.01.03 — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+#### DAF-07.05.01.03 — In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
+- What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis
 
 **Claim class:** estimate. **Evidence strength:** low (6 medium, 4 low-medium, 11 low).
 
@@ -2103,19 +2109,19 @@
 **Expected findings and arguments:**
 
 - In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed
-- Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
+- Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 
 **Evidence strength:** low (3 high, 31 medium, 27 low-medium, 23 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** echelon-commercial (labelled).
 
 **Evidence base:** 84 trace rows; 29 independent supporting documents (17 Echelon-commercial); strength ceiling medium.
 
-**Contradictory and qualifying evidence:** Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (open), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
+**Contradictory and qualifying evidence:** Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed), [CON-049](../../evidence/contradictory-evidence.md#CON-049) (resolved).
 
 **Research limitations:** Provenance: more than about half the supporting rows come from models or analyses built for the commissioning party (packages COM, CAC, CAD, CDP, AIN, ZBE, TEV, FIS, DCP); none is an independent measurement. Break-even figures are modelled for a hypothetical firm at an owner-assumed price.
 
-**Recommended exhibits:** EXH-035 Modelled break-even by price (labelled model) (heat map)
+**Recommended exhibits:** EXH-035 Modelled break-even assets by model, mean balance and cost basis (model outputs) (grouped range chart with bridge panel)
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured
 
 <a id="DAF-07.05.02.01"></a>
 
@@ -2181,13 +2187,13 @@
 
 <a id="DAF-07.05.02.02"></a>
 
-#### DAF-07.05.02.02 — Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
+#### DAF-07.05.02.02 — Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below
+- What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 3 low-medium, 17 low).
 
@@ -2228,7 +2234,7 @@
 - integrated model section 11
 - integrated model
 
-**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open).
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed).
 
 - R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
 - R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
@@ -2239,7 +2245,7 @@
 - R-COM-019-F04 (qualifies): Decisive variables in order: buyer price at high balances (7 bps puts break-even above $3.8B); platform scope and engineering staffing ($0.6-1.0B swing); December capacity; build productivity multiple; handling minutes (halving them moves break-even by only a…
 - R-COM-023-F03 (qualifies): Theoretical lower bound of servicing cost: variable about 12 minutes per account-year (~$13 labour) plus $30-40 external cost; fixed about $1.5M a year plus platform ($0.7M minimum to $1.8M full scope); lower-bound break-even about $1.0B operating and about $…
 
-**Research limitations:** Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020).
+**Research limitations:** Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.
 
 <a id="DAF-07.05.03"></a>
 
@@ -2604,7 +2610,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The 20 basis-point price is an owner assumption above some observed comparators
 
-**Claim class:** assumption. **Evidence strength:** medium-high (2 medium, 3 low-medium, 4 low).
+**Claim class:** assumption. **Evidence strength:** medium (2 medium, 3 low-medium, 4 low).
 
 **Evidence base:** 9 trace rows; 1 independent supporting documents (1 Echelon-commercial); strength ceiling medium.
 
@@ -2652,7 +2658,7 @@
 
 **Expected findings and arguments:**
 
-- Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+- Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 - Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital
 - The cost models in the corpus disagree on core parameters and are not reconciled line by line
 
@@ -2660,21 +2666,21 @@
 
 **Evidence base:** 80 trace rows; 14 independent supporting documents (13 Echelon-commercial); strength ceiling medium.
 
-**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (open), [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
+**Contradictory and qualifying evidence:** Break-even estimates moved from $0.46bn to $2.65bn across revisions. Registered: [CON-014](../../evidence/contradictory-evidence.md#CON-014) (disclosed), [CON-016](../../evidence/contradictory-evidence.md#CON-016) (resolved).
 
-**Recommended exhibits:** EXH-035 Modelled break-even by price (labelled model) (heat map)
+**Recommended exhibits:** EXH-035 Modelled break-even assets by model, mean balance and cost basis (model outputs) (grouped range chart with bridge panel)
 
-**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party disagree by a factor of five or more and are not reconciled line by line; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
+**Additional research required:** [GAP-002](../../planning/research-gaps.md#GAP-002) (critical) No measured operating data: exception rates, handling times, review routing, re-verification cadence, error rates; [GAP-015](../../planning/research-gaps.md#GAP-015) (significant) No buyer or demand evidence for any entry model; [GAP-020](../../planning/research-gaps.md#GAP-020) (significant) Break-even models built for the commissioning party differ about six-fold on a common basis; the difference is traced to assumed staffing cost, which is unmeasured; [GAP-030](../../planning/research-gaps.md#GAP-030) (critical) No product or prototype was tested; all AI and automation economics are modelled
 
 <a id="DAF-11.04.02.01"></a>
 
-#### DAF-11.04.02.01 — Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+#### DAF-11.04.02.01 — Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled
+- What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even
 
 **Claim class:** estimate. **Evidence strength:** low (4 medium, 4 low-medium, 24 low).
 
@@ -2715,7 +2721,7 @@
 - bottom-up decomposition (16 capability groups, 136 person-months) by the DEV pass
 - analyst estimate
 
-**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (open), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
+**Contradictory and qualifying evidence:**  Registered: [CON-027](../../evidence/contradictory-evidence.md#CON-027) (disclosed), [CON-037](../../evidence/contradictory-evidence.md#CON-037) (disclosed).
 
 - R-AIN-045-F04 (qualifies): Modelled break-even is about 3,000 accounts at a $300k average balance, about 9,000 at $150k and about 60,000 at $50k (governing update); average balance matters more than account count.
 - R-CAC-093-F05 (contradicts): Full-service DAF administration by a third party costs about 7 bps of assets in cash at 10-25 customers (median 9, P90 10-13; 9-15 fully loaded); a 5 bps fee never breaks even, 10 bps needs about $0.67B across 5 customers, and a single customer needs about $1…
@@ -2726,7 +2732,7 @@
 - R-COM-020-F02 (qualifies): At reference scale (10,000 accounts, $1.5B, $3.0M revenue): price falling to 15 bps removes $750,000 revenue; a 30% market fall removes $900,000 and turns profit to -$817,000; measured minutes at 2x model add $814,263/yr; wages +15% add $305,608; vendor price…
 - R-COM-023-F04 (qualifies): Conditions under which a different economic structure becomes possible: measured agent-assisted development >=2x on accepted capabilities; auditor and board acceptance of a deterministic release gate and generated evidence; the platform winning about 19-21k e…
 
-**Research limitations:** Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002).
+**Research limitations:** Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.
 
 <a id="DAF-11.04.02.02"></a>
 
@@ -2923,7 +2929,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The reviews are self-criticism by the same model family that wrote the analysis; none is an independent review
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 1 medium-high, 3 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** low (2 high, 1 medium-high, 3 medium, 1 low-medium).
 
 **Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -3056,7 +3062,7 @@
 
 - The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
-**Evidence strength:** high (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (3 high, 3 medium, 2 low). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -3072,7 +3078,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research applied earlier pinned versions of the two frameworks; this architecture applies the current versions (Clarity at commit 200a9eb, diagnostic framework at commit 2ec513e), whose policy has seven claim states
 
-**Claim class:** observation. **Evidence strength:** high (3 high, 3 medium, 2 low).
+**Claim class:** observation. **Evidence strength:** low (3 high, 3 medium, 2 low).
 
 **Evidence base:** 9 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -3124,7 +3130,7 @@
 - Process documents are inventoried and dispositioned as apparatus
 - The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Evidence strength:** high (9 high, 6 medium-high, 16 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
+**Evidence strength:** medium (9 high, 6 medium-high, 16 medium, 1 low-medium, 4 low). **Publication readiness:** ready. **Estimated length:** 400 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 45 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -3140,7 +3146,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Process documents are inventoried and dispositioned as apparatus
 
-**Claim class:** observation. **Evidence strength:** high (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
+**Claim class:** observation. **Evidence strength:** low (9 high, 3 medium-high, 10 medium, 1 low-medium, 4 low).
 
 **Evidence base:** 36 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -3189,7 +3195,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The research's evidence-quadrant scoring cannot rank providers; positions are sensitive to the rubric
 
-**Claim class:** observation. **Evidence strength:** high (3 medium-high, 6 medium).
+**Claim class:** observation. **Evidence strength:** medium (3 medium-high, 6 medium).
 
 **Evidence base:** 9 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -3240,7 +3246,7 @@
 
 - Terms follow the report vocabulary and the research's state glossary
 
-**Evidence strength:** medium-high (1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
+**Evidence strength:** low (1 medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 1,200 words. **Scope:** method-and-apparatus.
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -3256,7 +3262,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Terms follow the report vocabulary and the research's state glossary
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium).
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 

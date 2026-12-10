@@ -90,7 +90,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A DAF is a separately identified fund owned and controlled by a sponsoring organisation, over which a donor holds advisory privileges only
 
-**Claim class:** fact. **Evidence strength:** high (6 high, 4 medium-high).
+**Claim class:** fact. **Evidence strength:** medium-high (6 high, 4 medium-high).
 
 **Evidence base:** 10 trace rows; 6 independent supporting documents (1 Echelon-commercial); strength ceiling medium-high.
 
@@ -181,7 +181,7 @@
 
 **Expected findings and arguments:**
 
-- Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed
+- Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3
 - On the research's reading of the statute and the 2023 proposed regulations, one giving platform's credit balances may meet the three-part DAF definition although not reported as DAFs; no IRS guidance was found; this is an open classification question, not a finding of non-compliance
 - Sweepstakes and auction agents' gross receipts are booked as DAF contributions at some sponsors
 - Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
@@ -209,19 +209,19 @@
 
 <a id="DAF-02.01.02.01"></a>
 
-#### DAF-02.01.02.01 — Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed
+#### DAF-02.01.02.01 — Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Boundary cases: what is counted as a DAF and what is not', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice that two processors appear to have reversed
+- What evidence supports, qualifies or contradicts the claim: Counting micro-donation balances as DAFs is a filing choice: one processor's latest return moves 751,746 accounts to the other-funds column, a second states the same intent without yet changing its schedule, and a third's reported DAF count fell from 7,268 to 3
 
 **Claim class:** observation. **Evidence strength:** medium-high (13 high, 4 medium-high, 5 medium).
 
 **Evidence base:** 22 trace rows; 9 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
-**Governing finding:** [§ 1.2 Reclassification: AOGF and BBGF move employee and micro…, L61–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-pass-through-channels.md#L61-L75) (R-MIS-203-F02, established-fact, high) — AOGF's FYE 2026-03 Form 990 moved 751,746 accounts and $935.7m of grants to the 'other funds' column, leaving 695 DAFs; a second processor states the same intent but has not yet changed its schedule.
+**Governing finding:** [§ 1.2 Reclassification: AOGF and BBGF move employee and micro…, L61–75](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch34-pass-through-channels.md#L61-L75) (R-MIS-203-F02, established-fact, high) — One processor's FYE 2026-03 return moved 751,746 accounts and $935.7m of grants to the other-funds column, leaving 695 DAFs; a second states the intent, schedule unchanged. A third's count fell from 7,268 to 3 (R-MIS-216-F06).
 
 **Evidence basis:** filed-document
 
@@ -357,7 +357,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Giving-circle funds vary in legal vehicle and are rarely labelled; institutionally hosted DAFs are reported as DAFs but usually require a minimum share for the host
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 4 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 4 medium, 1 low-medium).
 
 **Evidence base:** 7 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -462,7 +462,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: This report uses a nine-role classification and a staged workflow vocabulary taken from the research; both are the research's own framework, not an industry standard
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 2 medium).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -545,7 +545,7 @@
 
 **Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
-**Governing finding:** R-MIS-006 (unresolved) — Document-level trace only (no extracted finding; statute text not quoted): source table cites Pub. L. 109-280 (2006) as enacting sections 4966, 4967, 4958(c)(2), 4943(e) and 170(f)(18).
+**Governing finding:** none — No finding states the 2006 statutory framework: only two document-level rows (R-MIS-005, R-MIS-006 source tables citing Pub. L. 109-280) exist. Pre-2021 history was not researched (GAP-010).
 
 **Evidence basis:** desk-legal-reading
 
@@ -598,7 +598,7 @@
 
 **Expected findings and arguments:**
 
-- Contributions track market conditions and tax-law changes
+- One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only
 - Part of reported growth is the same dollars circulating between sponsors
 - From 2026 the non-itemiser deduction excludes gifts to DAFs
 - A DAF gives no larger deduction than a direct gift; the tax advantage is timing and asset type
@@ -615,13 +615,13 @@
 
 <a id="DAF-02.02.02.01"></a>
 
-#### DAF-02.02.02.01 — Contributions track market conditions and tax-law changes
+#### DAF-02.02.02.01 — One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Growth drivers since 2021', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Contributions track market conditions and tax-law changes
+- What evidence supports, qualifies or contradicts the claim: One sponsor's crypto contributions rose and fell with the market from 2021 to 2025; evidence that contributions respond to tax-law changes is narrative only
 
 **Claim class:** observation. **Evidence strength:** medium (2 high, 2 medium-high, 9 medium, 2 low-medium).
 
@@ -1202,7 +1202,7 @@
 - A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
 - Intake is pooled receipt followed by attribution to a fund
 
-**Evidence strength:** medium-high (2 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 450 words. **Scope:** independent-industry.
+**Evidence strength:** medium (2 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 450 words. **Scope:** independent-industry.
 
 **Evidence base:** 3 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1220,7 +1220,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A contribution is a completed gift to the sponsor; a grant is the sponsor's payment on a donor's recommendation
 
-**Claim class:** fact. **Evidence strength:** medium-high (1 high, 1 medium-high).
+**Claim class:** fact. **Evidence strength:** medium (1 high, 1 medium-high).
 
 **Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1250,7 +1250,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Intake is pooled receipt followed by attribution to a fund
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 high).
+**Claim class:** observation. **Evidence strength:** medium (1 high).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1433,7 +1433,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Private foundations pay material sums into DAF sponsors
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 high, 5 medium-high, 4 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 5 medium-high, 4 medium).
 
 **Evidence base:** 10 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -2209,7 +2209,7 @@
 
 **Evidence base:** 8 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ 2. Headline flags: findings that could change the report's …, L45–45](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-academic-literature.md#L45) (R-MIS-096-F01, industry-reported-claim, medium) — Compiler's 2024 national study (111 voluntary programmes, 50,000+ accounts, 2020-22): median account three-year payout about 9% (15% excluding inactive accounts; mean 18%); denominator unstated.
+**Governing finding:** [§ 3.2 Asset retention: no fund-level payout rule; sponsor-lev…, L79–89](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/industry-incentives-structural-analysis.md#L79-L89) (R-MIS-161-F03, established-fact, medium-high) — Compiler's voluntary sample (111 sponsor programmes): median account-level three-year payout 9% (15% for active accounts); about 22% of accounts made no grant. Sample of 50,000+ accounts and unstated denominator are in R-MIS-287-F04.
 
 **Evidence basis:** secondary-report
 
@@ -2251,7 +2251,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Every payout figure in this report is stated with its definition, numerator, denominator and year
 
-**Claim class:** observation. **Evidence strength:** high (1 high, 2 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 3 medium).
 
 **Evidence base:** 6 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 

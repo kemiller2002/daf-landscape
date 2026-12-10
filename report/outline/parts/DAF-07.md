@@ -67,7 +67,7 @@
 - Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance
 - Community-foundation fee medians did not change over the tracking period
 
-**Evidence strength:** high (9 high, 15 medium-high, 14 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (9 high, 15 medium-high, 14 medium, 2 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Evidence base:** 40 trace rows; 10 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -111,7 +111,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Among the minority of community foundations that publish schedules, the median fee is about 100 basis points at $100,000, a multiple of the nationals that widens with balance
 
-**Claim class:** fact. **Evidence strength:** high (8 high, 11 medium-high, 9 medium, 1 low-medium).
+**Claim class:** fact. **Evidence strength:** medium-high (8 high, 11 medium-high, 9 medium, 1 low-medium).
 
 **Evidence base:** 29 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -171,7 +171,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Community-foundation fee medians did not change over the tracking period
 
-**Claim class:** observation. **Evidence strength:** high (3 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (3 medium-high).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1025,7 +1025,7 @@
 
 **Expected findings and arguments:**
 
-- On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+- On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 - Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book
 - Nationals that run in-house show operating cost in the low tens of basis points
 - Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced
@@ -1058,13 +1058,13 @@
 
 <a id="DAF-07.03.01.01"></a>
 
-#### DAF-07.03.01.01 — On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+#### DAF-07.03.01.01 — On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Editorial purpose:** Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
+- What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors
 
 **Claim class:** estimate. **Evidence strength:** medium (1 high, 8 medium-high, 9 medium, 1 low-medium, 1 low).
 
@@ -1114,7 +1114,7 @@
 - R-MIS-197-F03 (qualifies): Other nationals publish expense ratios but not pool assets, giving only bounds: Vanguard all-in 19-77 bps, DAFgiving360 37-100 bps, NPT 40-94 bps, MS GIFT up to about 135 bps plus fund fees; even the upper bounds stay below the 196 bps community-foundation me…
 - R-MIS-324-F08 (qualifies): Community-foundation list fees (100/100/67 bps) are 1.7-4.5x national sponsors' reported cost, but the national 23 bps is a floor, so 'CFs are not pricing above cost relative to nationals' is weakly supported.
 
-**Research limitations:** Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository.
+**Research limitations:** Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository. The 78.7 in the source used a separate compensation extraction; from the cost-structure file the figure recomputes to 75.9 to 77.6 (CALC-023). Across all 796 community foundations in that file the pooled figure is about 179 basis points. The 5.6 sponsor has no TY2024 row in the file and was not recomputed.
 
 <a id="DAF-07.03.01.02"></a>
 
@@ -1382,7 +1382,7 @@
 
 - No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
-**Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low). **Publication readiness:** ready. **Estimated length:** 300 words. **Scope:** independent-industry.
 
 **Evidence base:** 39 trace rows; 19 independent supporting documents (6 Echelon-commercial); strength ceiling medium-high.
 
@@ -1398,7 +1398,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No time study of any DAF activity was found in the research read; every model minute in the research is an assumption
 
-**Claim class:** observation. **Evidence strength:** high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
+**Claim class:** observation. **Evidence strength:** medium-high (7 high, 3 medium-high, 17 medium, 5 low-medium, 7 low).
 
 **Evidence base:** 39 trace rows; 19 independent supporting documents (6 Echelon-commercial); strength ceiling medium-high.
 
@@ -1479,15 +1479,15 @@
 
 **Expected findings and arguments:**
 
-- Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
-- On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
+- Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
+- On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 - Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m
 
 **Evidence strength:** medium (13 high, 12 medium-high, 7 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 800 words. **Scope:** independent-industry.
 
 **Evidence base:** 33 trace rows; 10 independent supporting documents (3 Echelon-commercial); strength ceiling high.
 
-**Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.
+**Contradictory and qualifying evidence:** Two bands (13 to 19 and 15 to 40 basis points) appear in different packages. Registered: [CON-050](../../evidence/contradictory-evidence.md#CON-050) (resolved).
 
 **Research limitations:** Derived from filings; no price list or executed contract.
 
@@ -1497,13 +1497,13 @@
 
 <a id="DAF-07.04.01.01"></a>
 
-#### DAF-07.04.01.01 — Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
+#### DAF-07.04.01.01 — Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points
+- What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points
 
 **Claim class:** estimate. **Evidence strength:** medium (4 high, 6 medium-high, 4 medium, 1 low-medium).
 
@@ -1555,13 +1555,13 @@
 
 <a id="DAF-07.04.01.02"></a>
 
-#### DAF-07.04.01.02 — On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
+#### DAF-07.04.01.02 — On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base
+- What evidence supports, qualifies or contradicts the claim: On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base
 
 **Claim class:** estimate. **Evidence strength:** low-medium (1 high, 3 medium-high).
 
@@ -1587,7 +1587,7 @@
 - IRS Form 990 contractor lines over Schedule D averages
 - RCF Form 990 Schedule D; IRS-derived series (furp.org)
 
-**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed.
+**Research limitations:** Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed. Ratios re-computed over the same four observations that define the band (CALC-028); earlier ratios of 1.9, 2.2 and 4.6 times were not from one consistent set (CON-050). Two of the four observations are consecutive years of one contract.
 
 <a id="DAF-07.04.01.03"></a>
 
@@ -1939,7 +1939,7 @@
 **Expected findings and arguments:**
 
 - Administrative and advisory fees are charged mainly on assets
-- Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
+- Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
 
 **Evidence strength:** medium (3 high, 8 medium-high, 7 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
@@ -2007,15 +2007,15 @@
 
 <a id="DAF-02.06.01.02"></a>
 
-#### DAF-02.06.01.02 — Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
+#### DAF-02.06.01.02 — Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
 
 **Editorial purpose:** Establish, qualify or reject this inference within 'Asset-based fees and what they reward', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic, and the cross-section of sponsors does not show fee-linked sponsors paying out less
+- What evidence supports, qualifies or contradicts the claim: Asset-based pay falls when payout rises; this is incentive logic rated suggestive only: no evidence shows fee structure slows grants, and no cross-sectional test of fee basis against payout is traced
 
-**Claim class:** inference. **Evidence strength:** medium (2 medium-high, 4 medium, 2 low-medium).
+**Claim class:** inference. **Evidence strength:** low (2 medium-high, 4 medium, 2 low-medium).
 
 **Evidence base:** 8 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 

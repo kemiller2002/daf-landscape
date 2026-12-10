@@ -69,13 +69,13 @@
 **Expected findings and arguments:**
 
 - A sponsor can, without new law, require a callback before changing a payee's bank details and make disclosure of donor details by consent its default; whether to check charity status on change rather than on a schedule is for each sponsor's counsel and auditor, and neither was consulted
-- The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
+- This report assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
 - For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like
 - Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind
 
-**Evidence strength:** medium (2 high, 4 medium-high, 15 medium, 10 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium (3 high, 4 medium-high, 15 medium, 10 low-medium, 3 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
 
-**Evidence base:** 34 trace rows; 14 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 35 trace rows; 15 independent supporting documents (3 Echelon-commercial); strength ceiling medium-high.
 
 **Supporting research:**
 
@@ -146,13 +146,13 @@
 
 <a id="DAF-11.01.01.02"></a>
 
-#### DAF-11.01.01.02 — The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
+#### DAF-11.01.01.02 — This report assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
 
 **Editorial purpose:** Establish, qualify or reject this recommendation within 'Sponsors and community foundations', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: The research assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
+- What evidence supports, qualifies or contradicts the claim: This report assigns a posture to each option: disclosure by donor consent and agent-submitted grant requests as guarded changes, an open grant record and a shared community-foundation back office as experiments, and a change of system of record as a strategic commitment
 
 **Claim class:** recommendation. **Evidence strength:** medium (1 high, 3 medium, 2 low-medium).
 
@@ -191,9 +191,9 @@
 
 - What evidence supports, qualifies or contradicts the claim: For community foundations the research's options are a shared back office (experimental) and, separately, a change of system of record (strategic); the cost gap they address is classed mixed, leaning structural, on low-to-medium confidence and a comparison that is not like-for-like
 
-**Claim class:** inference. **Evidence strength:** low-medium (1 low-medium).
+**Claim class:** inference. **Evidence strength:** low-medium (1 high, 1 low-medium).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
 **Governing finding:** [§ 1. Results in brief, L48–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L48) (R-MIS-150-F01, inference, low-medium) — Inference from a restating synthesis: community-foundation DAF fees sit well above nationals'; the gap is classed mixed, leaning structural on cost level, low-to-medium confidence.
 
@@ -203,7 +203,12 @@
 
 **Supporting research:**
 
+- R-MIS-098 [direction-cf-consolidation-fees.md](../../../research/mission-2026-11-14/direction-cf-consolidation-fees.md): [§ Validation corrections (wave 25A, 2026-11-15) — governing, L273–275](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-cf-consolidation-fees.md#L273-L275) (R-MIS-098-F02, supports, high)
 - R-MIS-150 [gap19-clarity-edf-new-findings.md](../../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md): [§ 1. Results in brief, L48–48](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L48) (R-MIS-150-F01, supports, low-medium)
+
+**Original external evidence:**
+
+- CF fee census vs repo sponsor-fee-schedules.csv (Fidelity, Vanguard, DAFgiving360, Charityvest, BofA)
 
 **Research limitations:** Signal: not evidenced; Trade-off: loss of local control and a migration freeze, cost not evidenced; Posture: experimental for a shared back office, strategic for a system-of-record change; Reconsider if: a DAF-allocated cost comparison is produced.
 
@@ -219,7 +224,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Several options in this chapter coincide with the commissioning party's ratified strategy, which includes change-triggered renewal of charity checks and a partner-first entry; readers should weigh them with that in mind
 
-**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium-high, 1 medium).
 
 **Evidence base:** 2 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -526,11 +531,11 @@
 **Expected findings and arguments:**
 
 - Distribution control, fixed assurance cost and migration friction are the barriers; eligibility data is a commodity, while verified payee destinations take years to replicate
-- 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
+- 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; about 160 sponsors hold $100m or more (164 on one panel; 156 addressable sponsors in another package)
 
-**Evidence strength:** medium (3 medium-high, 24 medium, 11 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (3 medium-high, 25 medium, 11 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Evidence base:** 40 trace rows; 19 independent supporting documents (5 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 41 trace rows; 19 independent supporting documents (5 Echelon-commercial); strength ceiling medium-high.
 
 **Synthesised insights (inference):** [SYN-006](../../reviews/cross-disciplinary-synthesis.md#SYN-006)
 
@@ -594,19 +599,19 @@
 
 <a id="DAF-11.02.01.02"></a>
 
-#### DAF-11.02.01.02 — 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
+#### DAF-11.02.01.02 — 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; about 160 sponsors hold $100m or more (164 on one panel; 156 addressable sponsors in another package)
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Barriers observed', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; 156 to 164 sponsors hold $100m or more, depending on the panel
+- What evidence supports, qualifies or contradicts the claim: 33 sponsors report at least 2,646 accounts, a threshold taken from the commissioning party's revenue requirement; its screens leave 10 to 17 plausible platform buyers on one test and far fewer on another; about 160 sponsors hold $100m or more (164 on one panel; 156 addressable sponsors in another package)
 
-**Claim class:** estimate. **Evidence strength:** low-medium (3 medium-high, 9 medium, 1 low-medium, 1 low).
+**Claim class:** estimate. **Evidence strength:** low-medium (3 medium-high, 10 medium, 1 low-medium, 1 low).
 
-**Evidence base:** 14 trace rows; 6 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
+**Evidence base:** 15 trace rows; 6 independent supporting documents (2 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ Answer in brief, L36–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L40) (R-CAC-018-F01, direct-observation, medium-high) — In the corrected FY2024 panel 33 sponsors report at least 2,646 accounts (threshold from the party's revenue requirement); 17 or 10 plausible buyers per R-CAC-073-F01; about 160 hold $100m or more (CON-042).
+**Governing finding:** [§ Answer in brief, L36–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L40) (R-CAC-018-F01, direct-observation, medium-high) — Corrected FY2024 panel: 33 sponsors report at least 2,646 accounts (threshold from the party's revenue requirement); 17 or 10 plausible buyers per R-CAC-073-F01; 164 (R-CDP-013-F01) or 156 addressable (R-COM-048-F05) hold $100m or more (CON-042).
 
 **Evidence basis:** computed-from-public-data
 
@@ -614,9 +619,9 @@
 
 **Supporting research:**
 
+- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Integrator conclusions, L15–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L15-L18) (R-COM-048-F01, context, medium); [§ Integrator conclusions, L19–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L19-L22) (R-COM-048-F05, qualifies, medium); [§ Integrator conclusions, L22–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L22-L27) (R-COM-048-F06, supports, medium)
 - R-CAC-018 [17-clarity-and-edf-assessment.md](../../../research/competitive-advantage-creation/17-clarity-and-edf-assessment.md): [§ Answer in brief, L36–40](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L40) (R-CAC-018-F01, supports, medium-high); [§ Answer in brief, L36–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/17-clarity-and-edf-assessment.md#L36-L44) (R-CAC-018-F03, qualifies, medium)
 - R-CAC-046 [REV4-round2.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md): [§ 4. Product strategist, L81–81](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md#L81) (R-CAC-046-F03, qualifies, medium); [§ 4. Product strategist, L82–82](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV4-round2.md#L82) (R-CAC-046-F04, qualifies, low-medium)
-- R-COM-048 [02-sponsor-market-analysis.md](../../../research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md): [§ Integrator conclusions, L15–18](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L15-L18) (R-COM-048-F01, context, medium); [§ Integrator conclusions, L22–27](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L22-L27) (R-COM-048-F06, supports, medium)
 - R-CAC-032 [REV1-customer-unwilling-to-switch.md](../../../research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md): [§ 4. Contract windows decide timing, and they are not in the …, L23–23](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-customer-unwilling-to-switch.md#L23) (R-CAC-032-F03, qualifies, low)
 - R-CAC-073 [platform-classes.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/platform-classes.md): [L1–6](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/platform-classes.md#L1-L6) (R-CAC-073-F01, qualifies, medium)
 - R-CAC-087 [sponsor-size.md](../../../research/competitive-advantage-creation/data/model-outputs/tables/sponsor-size.md): [L1–8](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/model-outputs/tables/sponsor-size.md#L1-L8) (R-CAC-087-F01, method, medium)
@@ -645,6 +650,7 @@
 - R-CAC-046-F04 (qualifies): Classifying national sponsors as captive is mis-specified: several bank- and brokerage-affiliated national sponsors outsource administration to third-party administrators, so sponsors should be classified by platform (own, third-party administrator, unknown) …
 - R-CAC-073-F01 (qualifies): FY2024 sponsors with at least 2,646 / 3,000 / 5,291 / 10,582 DAF accounts number 33 / 31 / 25 / 15 in total; excluding donation processors and presumed own-platform sponsors leaves 17 / 15 / 10 / 6; with third-party platform evidence only, 13 / 12 / 7 / 5.
 - R-CDP-013-F01 (qualifies): Segment counts (FY2024): 82 national DAF sponsors (38 with $100M or more), 804 community foundations with DAFs ($63.8bn; 102 with $100M+), 184 religious sponsors ($18.8bn; 24 with $100M+).
+- R-COM-048-F05 (qualifies): At a 20 bps servicing fee, 224 of 1,430 addressable sponsors would cover their own incremental cost; none of the 1,179 sponsors under $50M ($9B of assets) is positive, while every sponsor at $100M or more is (156 sponsors, $135B).
 
 **Research limitations:** Screen built for the commissioning party; 'plausible buyer' is the analyst's classification and the status of national sponsors as not in the market is presumed. Counts differ between packages (registered as a contradiction). No demand evidence (GAP-015).
 
@@ -1077,9 +1083,9 @@
 - Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history
 - A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read
 
-**Evidence strength:** medium (4 medium-high, 9 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (1 high, 5 medium-high, 9 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Evidence base:** 16 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 18 trace rows; 7 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
 **Additional research required:** [GAP-017](../../planning/research-gaps.md#GAP-017) (significant) Half of the top-twenty sponsors' terms unread and one major sponsor's site unreadable; [GAP-033](../../planning/research-gaps.md#GAP-033) (significant) What a platform migration costs the sponsor is not measured
 
@@ -1171,11 +1177,11 @@
 
 - What evidence supports, qualifies or contradicts the claim: Exit: ask for the outbound procedure, the years of history carried over, the export format and price, and the length of the grant freeze at the provider's past cutovers; the freezes found ran from 4 days to about 9 weeks and one carried only three years of history
 
-**Claim class:** observation. **Evidence strength:** medium (1 medium-high, 2 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 2 medium).
 
-**Evidence base:** 3 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 5 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 1.4 American Endowment Foundation (043–048): migration evid…, L103–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md#L103-L113) (R-FIS-003-F06, direct-observation, medium-high) — One 2026 cutover: blackout 23 March to 6 April, only 2024-2026 grant history carried over. The '4 days to about 9 weeks' range is in no finding traced to this item.
+**Governing finding:** [§ 1.4 American Endowment Foundation (043–048): migration evid…, L103–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md#L103-L113) (R-FIS-003-F06, direct-observation, medium-high) — One 2026 cutover: blackout 23 March to 6 April, only 2024-2026 grant history carried over. Freezes of 4 days to about 9 weeks are R-CAD-011-F03 and R-CDP-030-F04.
 
 **Evidence basis:** first-party-documentation
 
@@ -1183,13 +1189,16 @@
 
 **Supporting research:**
 
-- R-CAD-011 [10-institutional-onboarding-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md): [§ Adversarial review response (ADVB, 2026-11-26), L306–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L306-L323) (R-CAD-011-F12, supports, medium)
+- R-CAD-011 [10-institutional-onboarding-landscape.md](../../../research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md): [§ Summary, L34–36](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L34-L36) (R-CAD-011-F03, supports, high); [§ Adversarial review response (ADVB, 2026-11-26), L306–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage/charity-network-and-onboarding/10-institutional-onboarding-landscape.md#L306-L323) (R-CAD-011-F12, supports, medium)
+- R-CDP-030 [trackC-notes.md](../../../research/competitive-displacement/data/evidence/trackC-notes.md): [§ The strongest verified incumbent weaknesses, L99–103](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L99-L103) (R-CDP-030-F04, supports, medium-high)
 - R-FIS-003 [02-INDUSTRY-EVIDENCE-CATALOG.md](../../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md): [§ 1.4 American Endowment Foundation (043–048): migration evid…, L103–113](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md#L103-L113) (R-FIS-003-F06, supports, medium-high)
 - R-ROOT-046 [historical-daf-sponsor-technology-lifecycle-2011-2026.md](../../../research/historical-daf-sponsor-technology-lifecycle-2011-2026.md): [§ Direct technology continuity: American Endowment Foundation, L44–44](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/historical-daf-sponsor-technology-lifecycle-2011-2026.md#L44) (R-ROOT-046-F04, supports, medium)
 
 **Original external evidence:**
 
+- six sponsor migration notices ONB-011, -013, -015, -016
 - vendor pages ONB-020, -021, -025
+- sponsor migration notices
 - AEF press release and notices; repo attrition file (FIE-A-043-048, 054)
 - researcher recommendation from AEF case
 
@@ -1207,7 +1216,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A bank, trust company or broker-dealer deciding whether to build, white-label or refer has no published comparison of sponsor-of-record terms to work from; half the top-twenty sponsors' terms were not read
 
-**Claim class:** observation. **Evidence strength:** low-medium (1 medium).
+**Claim class:** observation. **Evidence strength:** low (1 medium).
 
 **Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 

@@ -2065,7 +2065,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Two federal audits found conventional automation realising a small part of planned savings (7% of estimated hours in one; 9 of 10 bots off estimate in the other); the hours are expected or user-reported, not measured
 
-**Claim class:** fact. **Evidence strength:** medium-high (5 high, 1 medium).
+**Claim class:** fact. **Evidence strength:** medium (5 high, 1 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -2104,7 +2104,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Outside evidence for AI in vetting is confined to sanctions matching on other data
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 6 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 6 medium).
 
 **Evidence base:** 9 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -2171,7 +2171,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Deterministic name resolution covers 77.0% of 18,222 labelled FY2023 lines at 99.3% precision; lines without a filed identifier, the hard cases, are outside the sample
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 medium-high, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (2 medium-high, 1 low-medium).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 

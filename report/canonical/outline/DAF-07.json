@@ -71,7 +71,7 @@
    "Community-foundation fee medians did not change over the tracking period"
   ],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 700,
@@ -92,7 +92,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 350,
@@ -113,7 +113,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 350,
@@ -613,7 +613,7 @@
    "What does it cost to run a DAF programme?"
   ],
   "arguments": [
-   "On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
+   "On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
    "Community-foundation cost rises less than proportionately with size, tracking whole-foundation size rather than the DAF book",
    "Nationals that run in-house show operating cost in the low tens of basis points",
    "Allocated sponsor operating cost is about 67 basis points of DAF assets on an asset allocation and 89 on a grant allocation ($2.1bn to $2.8bn, FY2024, excluding university and hospital sponsors); affiliate-borne cost is not in the filings; cost per grant is weakly sourced"
@@ -633,15 +633,15 @@
  },
  {
   "id": "DAF-07.03.01.01",
-  "title": "On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
+  "title": "On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors",
   "purpose": "Establish, qualify or reject this estimate within 'Cost by segment', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis community-foundation staff cost is 78.7 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors"
+   "What evidence supports, qualifies or contradicts the claim: On a whole-organisation basis staff cost at the 21 community foundations in the top 50 is about 76 to 79 basis points of DAF assets against 5.6 to 15.0 at the four self-staffed nationals (about 3.5 to 9 times), not the 27 times given by pooling affiliate-staffed sponsors"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "medium",
-  "limitations": "Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository.",
+  "limitations": "Not like-for-like: the numerator is whole-organisation staff cost (Form 990 Part IX lines 5–10) and the denominator DAF assets only; community foundations run non-DAF funds on the same staff. A DAF-allocated comparison is not established in the repository. The 78.7 in the source used a separate compensation extraction; from the cost-structure file the figure recomputes to 75.9 to 77.6 (CALC-023). Across all 796 community foundations in that file the pooled figure is about 179 basis points. The 5.6 sponsor has no TY2024 row in the file and was not recomputed.",
   "depends_on": [],
   "words": 200,
   "readiness": "ready-with-caveats",
@@ -794,7 +794,7 @@
    "No time study of any DAF activity was found in the research read; every model minute in the research is an assumption"
   ],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "",
   "depends_on": [],
   "words": 300,
@@ -815,7 +815,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "Absence finding bounded by the documents read; most supporting rows are commissioning-party model documents stating their own assumptions.",
   "depends_on": [],
   "words": 300,
@@ -864,8 +864,8 @@
    "What does outsourced administration cost?"
   ],
   "arguments": [
-   "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
-   "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base",
+   "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points",
+   "On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base",
    "Two observations anchor the range: a wealth-firm programme with no employees paying its administrator about $15m, and a related sponsor paying about $19m"
   ],
   "contradictory": "Two bands (13 to 19 and 15 to 40 basis points) appear in different packages.",
@@ -883,10 +883,10 @@
  },
  {
   "id": "DAF-07.04.01.01",
-  "title": "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points",
+  "title": "Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points",
   "purpose": "Establish, qualify or reject this fact within 'Staffed administration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability contracts (FY2023–24); partial-scope contracts start at about 13 basis points"
+   "What evidence supports, qualifies or contradicts the claim: Full staffed administration is observed at about 15 to 40 basis points of average assets, or about $390 to $815 per average account-year, on four high-comparability observations from three payer relationships (FY2023–24); partial-scope contracts start at about 13 basis points"
   ],
   "arguments": [],
   "contradictory": "",
@@ -904,15 +904,15 @@
  },
  {
   "id": "DAF-07.04.01.02",
-  "title": "On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base",
+  "title": "On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base",
   "purpose": "Establish, qualify or reject this observation within 'Staffed administration', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: On four comparable contracts the per-account price spread (1.9 times) is marginally narrower than the basis-point spread (2.2 times); across all seven observed lines, whose scopes differ, per-account payments run from about $429 to about $1,198; the sample is too small to prefer either base"
+   "What evidence supports, qualifies or contradicts the claim: On the four comparable observations the per-account price spread is 2.1 times ($389 to $815) and the basis-point spread 2.6 times (15.4 to 40.1); across staffed lines of high or medium comparability per-account prices span 4.4 times; the sample is too small to prefer either base"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low-medium",
-  "limitations": "Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed.",
+  "limitations": "Four observations. The source's statement that the per-account figure is 'more stable' is not adopted. The two ratios are derived by the report from the per-account and basis-point figures in one finding (R-COM-015-F01), which comes from a package built for the commissioning party; an earlier '4.6 times' figure is in no finding and was removed. Ratios re-computed over the same four observations that define the band (CALC-028); earlier ratios of 1.9, 2.2 and 4.6 times were not from one consistent set (CON-050). Two of the four observations are consecutive years of one contract.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -1123,7 +1123,7 @@
   "arguments": [
    "Administration is priced mainly on assets; that cost follows accounts and grants is the premise of the commissioning party's activity models, not a measured result, and at community foundations cost tracks whole-foundation size rather than DAF accounts or assets",
    "Sponsors averaging under $10,000 per account hold most accounts and almost no assets",
-   "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
+   "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
   ],
   "contradictory": "",
   "strength": "low-medium",
@@ -1182,10 +1182,10 @@
  },
  {
   "id": "DAF-07.05.01.03",
-  "title": "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis",
+  "title": "In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis",
   "purpose": "Establish, qualify or reject this inference within 'The unit mismatch', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
+   "What evidence supports, qualifies or contradicts the claim: In the commissioning party's models, basis-point pricing does not cover cost at mean balances near $100,000 to $141,000 (model inputs; no single threshold balance is common to the models); the filing-derived FY2024 mean is $97,680 on all corrected accounts and $124,808 on the ongoing-advisory basis"
   ],
   "arguments": [],
   "contradictory": "",
@@ -1210,7 +1210,7 @@
   ],
   "arguments": [
    "In the commissioning party's models the cost floor is set by engineering upkeep, assurance obligations and indivisible dual control rather than by hosting or variable processing; no operator's fixed cost was observed",
-   "Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below"
+   "Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even"
   ],
   "contradictory": "Three model families are not reconciled (CON-014, CON-027); break-even is reported as a range across named models.",
   "strength": "low",
@@ -1248,15 +1248,15 @@
  },
  {
   "id": "DAF-07.05.02.02",
-  "title": "Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below",
+  "title": "Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even",
   "purpose": "Establish, qualify or reject this estimate within 'Fixed obligations and minimum scale', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Three models built for the commissioning party put break-even assets at 20 basis points at $0.33bn (two customers with mean balances of about $183,000, on a cash basis with founder labour unpaid; $0.67bn fully loaded), and at $1.4bn to $1.9bn and $2.5bn to $2.9bn at a $250,000 mean balance; they are not reconciled; at a $100,000 balance the latter two give $1.6bn to $9.8bn and the zero-based operational model never breaks even at $50,000 or below"
+   "What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020).",
+  "limitations": "Model outputs, not estimates of any firm's costs. Inputs by model: constraint-led commercial model (R-CAC-100) two customers and $0.33bn, identical from 15 to 30 basis points because the grid steps by one customer; revised capital-minimisation model (R-COM-019) five sponsors, $1.44bn–$1.85bn on a managed platform and $2.46bn–$2.65bn at full scope, conventional operation $7.84bn; zero-based model (R-ZBE) one sponsor per $500m, $1.85bn cash, $2.47bn with investment, $2.85bn standalone, Monte Carlo P10–P90 $1.44bn–$4.10bn (standalone P90 $5.40bn), $13.8bn at 10 basis points, never for sponsors of $25m–$100m; the earlier displacement model gives $3.86bn for conventional administration, a correlated P90 of $7.26bn and $5.1bn at a $100,000 balance. All share one model family and assumed minutes (GAP-002, GAP-020). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.",
   "depends_on": [],
   "words": 350,
   "readiness": "ready-with-caveats",

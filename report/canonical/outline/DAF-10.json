@@ -81,7 +81,7 @@
    "The framework is the commissioning party's own; its labels are internal, not an industry standard; its own record says three preregistered benchmarks found it did not improve a language model's diagnoses and that its value to human analysts is untested"
   ],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 500,
@@ -102,7 +102,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "The test is this report's rule. The research applied earlier versions of the framework and did not record a system context or a sufficiency statement for every outcome; where it did not, the chapter says so.",
   "depends_on": [],
   "words": 250,
@@ -123,7 +123,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "Source for the evidence boundary is the framework repository's own statement of evidence maturity (commit 2ec513e), which is outside the research inventory, so no inventory finding supports that clause. The structural, habit or mixed test is the research programme's addition and is not part of the framework.",
   "depends_on": [],
   "words": 250,
@@ -425,7 +425,7 @@
    "Where could the outcome be changed, by whom, and is the evidence sufficient?"
   ],
   "arguments": [
-   "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+   "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)",
    "Diagnostic sufficiency: the evidence is sufficient to advise readers to use netted figures and to ask compilers for a netted series; it is insufficient to explain why gross reporting persists"
   ],
   "contradictory": "",
@@ -443,10 +443,10 @@
  },
  {
   "id": "DAF-10.02.03.01",
-  "title": "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants",
+  "title": "Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)",
   "purpose": "Establish, qualify or reject this inference within 'Control points and sufficiency', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 11% to 14% of gross FY2024 grants"
+   "What evidence supports, qualifies or contradicts the claim: Candidate control points: a netted series published by the dataset compiler, a transfer line reported by the largest sponsors, or a change to the return; the first two need no rule change, and the research estimates transfers at about 10% to 14% of corrected gross FY2024 grants (central 12%)"
   ],
   "arguments": [],
   "contradictory": "",
@@ -556,7 +556,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "Three different bases (assets, one sponsor's grants, sponsor count) that must not be merged. The undocumented 44.6% is 20.9% with no stated default and 23.7% not determinable from documents read; withholding could reach 54.4% on one reading. Charity reports of being unable to identify donors come from vendor surveys and complaint samples (GAP-014).",
   "depends_on": [],
   "words": 250,
@@ -687,7 +687,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
+  "strength": "low",
   "limitations": "Mechanism inferred from complaint samples and vendor material (GAP-014); frequency unmeasured.",
   "depends_on": [],
   "words": 150,
@@ -1683,7 +1683,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 250,

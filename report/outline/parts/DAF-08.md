@@ -76,7 +76,7 @@
 - Group-exemption procedures were replaced in 2026 (Rev. Proc. 2026-8), with a transition for existing group rulings ending 22 January 2027; under the reliance procedure for grantors (Rev. Proc. 2018-32) an IRS listing gives no reliance for group-exemption subordinates
 - Reliance on a charity-status listing depends on a retained record; one data licence requires all use of its data to cease on termination, and a public sample status report shows gaps against the procedure on its face
 
-**Evidence strength:** high (12 high, 8 medium-high, 3 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (12 high, 8 medium-high, 3 medium, 1 low-medium). **Publication readiness:** ready. **Estimated length:** 700 words. **Scope:** independent-industry.
 
 **Evidence base:** 24 trace rows; 12 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -100,7 +100,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Federal law taxes taxable distributions (section 4966) and prohibited benefits (section 4967); it sets no payout or account-level reporting requirement
 
-**Claim class:** fact. **Evidence strength:** high (6 high, 5 medium-high, 1 medium, 1 low-medium).
+**Claim class:** fact. **Evidence strength:** medium-high (6 high, 5 medium-high, 1 medium, 1 low-medium).
 
 **Evidence base:** 13 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -512,7 +512,7 @@
 - A handful of returns a year report sponsor-level excise tax, in small amounts
 - No donor-level penalty count was found in the IRS data read
 
-**Evidence strength:** high (9 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium-high (9 high, 1 medium-high). **Publication readiness:** ready. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Evidence base:** 10 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -530,7 +530,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Examination coverage of exempt returns is a fraction of 1% a year
 
-**Claim class:** fact. **Evidence strength:** high (4 high).
+**Claim class:** fact. **Evidence strength:** medium (4 high).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -562,7 +562,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A handful of returns a year report sponsor-level excise tax, in small amounts
 
-**Claim class:** fact. **Evidence strength:** high (5 high).
+**Claim class:** fact. **Evidence strength:** medium-high (5 high).
 
 **Evidence base:** 5 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -598,7 +598,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No donor-level penalty count was found in the IRS data read
 
-**Claim class:** observation. **Evidence strength:** high (1 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -885,7 +885,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A reported state DAF reporting law and form were not found in the sources checked
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (1 medium-high).
 
 **Evidence base:** 1 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -909,7 +909,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: States touch DAFs through tax credits and disclosure rather than mandates
 
-**Claim class:** observation. **Evidence strength:** medium-high (1 high, 2 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 2 medium-high, 1 medium).
 
 **Evidence base:** 4 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1348,7 +1348,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: The leading fee case is limited to disclosed, agreed fees
 
-**Claim class:** fact. **Evidence strength:** medium-high (3 high).
+**Claim class:** fact. **Evidence strength:** medium (3 high).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1866,9 +1866,9 @@
 - Recipient enrolment limits the retreat from cheques, on the evidence of one sponsor's reversal and one foundation's mandate; the community-foundation fee gap is classed mixed, leaning structural on cost level, with low-to-medium confidence
 - Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it
 
-**Evidence strength:** medium (6 high, 5 medium-high, 16 medium, 6 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (6 high, 6 medium-high, 16 medium, 6 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
-**Evidence base:** 34 trace rows; 20 independent supporting documents (4 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 35 trace rows; 21 independent supporting documents (4 Echelon-commercial); strength ceiling medium-high.
 
 **Recommended exhibits:** EXH-039 Convention or necessity (table)
 
@@ -1985,11 +1985,11 @@
 
 - What evidence supports, qualifies or contradicts the claim: Several practices are coordination problems: no single sponsor gains by supplying a common grant-request or remittance standard, so the practice persists without any party choosing it
 
-**Claim class:** inference. **Evidence strength:** low-medium (1 low-medium).
+**Claim class:** inference. **Evidence strength:** low-medium (1 medium-high, 1 low-medium).
 
-**Evidence base:** 1 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
+**Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
-**Governing finding:** [§ 1. Results in brief, L50–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L50-L58) (R-MIS-150-F03, inference, low-medium) — Research classification, restating an earlier document: no open multi-sponsor grant-request standard exists; classed as a coordination gap no single sponsor has a financial reason to close.
+**Governing finding:** [§ 0. Answers in brief, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-data-standards-interoperability.md#L22) (R-MIS-101-F01, direct-observation, medium-high) — No open multi-sponsor grant-request standard was found: the one shared widget is closed, with three sponsors and no public specification. The coordination-gap classification is the research's own (R-MIS-150-F03, a restating synthesis).
 
 **Evidence basis:** web-observation
 
@@ -1997,7 +1997,12 @@
 
 **Supporting research:**
 
+- R-MIS-101 [direction-data-standards-interoperability.md](../../../research/mission-2026-11-14/direction-data-standards-interoperability.md): [§ 0. Answers in brief, L22–22](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-data-standards-interoperability.md#L22) (R-MIS-101-F01, supports, medium-high)
 - R-MIS-150 [gap19-clarity-edf-new-findings.md](../../../research/mission-2026-11-14/gap19-clarity-edf-new-findings.md): [§ 1. Results in brief, L50–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-clarity-edf-new-findings.md#L50-L58) (R-MIS-150-F03, supports, low-medium)
+
+**Original external evidence:**
+
+- dafdirect.org; Chariot docs v2026-04-01
 
 **Research limitations:** The research's own classification (coordination gap with a financial origin in vendor-governed payment routes); an absence finding.
 
@@ -2422,7 +2427,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: A screen finds few other candidates
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 1 medium).
 
 **Evidence base:** 3 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -2642,7 +2647,7 @@
 - Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support
 - No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read
 
-**Evidence strength:** medium (3 medium-high, 6 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** low (3 medium-high, 6 medium, 1 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
 **Evidence base:** 10 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -2672,7 +2677,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Two advocate-commissioned opt-in polls show about 70% support for a 10% payout rule; the one probability panel traced here measured familiarity with donor-advised funds (11.4%), not support
 
-**Claim class:** industry-claim. **Evidence strength:** medium (2 medium-high, 1 medium, 1 low-medium).
+**Claim class:** industry-claim. **Evidence strength:** low (2 medium-high, 1 medium, 1 low-medium).
 
 **Evidence base:** 4 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 
@@ -2708,7 +2713,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No causal evidence on crowd-out and no academic work on the vendor layer were found in the literature read
 
-**Claim class:** observation. **Evidence strength:** medium (3 medium).
+**Claim class:** observation. **Evidence strength:** low (3 medium).
 
 **Evidence base:** 3 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling low.
 

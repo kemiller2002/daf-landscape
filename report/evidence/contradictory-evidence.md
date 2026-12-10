@@ -4,7 +4,7 @@
 
 Part 1 is the curated register of contradictions that matter to the report's arguments (`report/canonical/contradictions.json`). Status `resolved` means the repository itself states which figure governs; `disclosed` means both readings must be shown to the reader; `open` means the question is tied to a research gap. Part 2 lists every contradiction the inventory reviewers recorded at document level.
 
-Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
+Curated: 51 (20 resolved, 31 disclosed, 0 open). Document-level records: 937.
 
 ## Part 1 — Curated register
 
@@ -39,13 +39,13 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 ### CON-003 — Largest administrator's share of DAF assets
 
 - Vendor's own claim of more than half of DAF assets
-- Named as a top-five contractor in latest returns by sponsors holding 9.6% of FY2024 assets
+- Named as a top-five contractor in latest returns by sponsors holding 9.2% of FY2024 assets (9.6% counting a merged sponsor's final return)
 - Any documented technology or administration link: about 19.4%
 - Hosting evidence only, one sponsor that says the platform is its own: a further 12.8%
 
 - **Status:** disclosed
-- **Governing reading:** No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: legal review and right of reply required before publication.
-- **Evidence:** [R-MIS-238-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L138-L184), [R-MIS-238-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L179-L184), [R-MIS-156-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123), [R-CDP-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L34-L37), [R-MIS-234-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L215-L237), [R-MIS-245-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55)
+- **Governing reading:** No single share governs. Report the three evidence tiers on one denominator (the $327.87bn published FY2024 panel) and keep the hosting-only tier separate; the filed tier is 9.2% (18 sponsors) on the primary harvest (R-MIS-132-F07) and 9.6% (19 sponsors) when a merged sponsor's final return is counted; the 32.2% figure is the sum of the last two tiers and must not be called confirmed. The vendor's claim is an industry claim. Named-party statement: disposition recorded in the publication risk register.
+- **Evidence:** [R-MIS-238-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L138-L184), [R-MIS-238-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-vendor-scope-ren-denominator.md#L179-L184), [R-MIS-156-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-graph-consolidation.md#L109-L123), [R-CDP-030-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/data/evidence/trackC-notes.md#L34-L37), [R-MIS-234-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-ren-iphi-attrition.md#L215-L237), [R-MIS-245-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L28-L55), [R-MIS-132-F07](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/full-universe-990-harvest-and-corrected-totals.md#L338-L344), [R-MIS-277-F11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33b-report.md#L119-L130)
 - **Outline items:** [DAF-03.05.02](../../report/outline/parts/DAF-03.md#DAF-03.05.02), [DAF-10.06](../../report/outline/parts/DAF-10.md#DAF-10.06)
 - **Research gaps:** [GAP-003](../planning/research-gaps.md#GAP-003)
 
@@ -177,8 +177,8 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 - About $3,200 per account when frame-scaled
 
 - **Status:** disclosed
-- **Governing reading:** No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes the 203 to 323 basis-point range with the allocation rule named, and does not quote a point estimate.
-- **Evidence:** [R-MIS-070-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L74-L80), [R-MIS-068-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md#L21-L25), [R-MIS-318-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L55-L60), [R-MIS-318-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L74-L101)
+- **Governing reading:** No single figure governs: the bases differ (whole-entity cost on total assets against allocated cost on DAF assets). The report quotes 205 and 285 basis points for the asset and grant rules on one sample (R-MIS-070-F02) and notes 203 to 323 on the fund-count sample (R-MIS-068-F03), with the rule named each time, and does not quote a point estimate.
+- **Evidence:** [R-MIS-070-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L74-L80), [R-MIS-068-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-02-01-01-fund-totals-from-990.md#L21-L25), [R-MIS-318-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L55-L60), [R-MIS-318-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L74-L101), [R-MIS-070-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90)
 - **Outline items:** [DAF-03.04.02](../../report/outline/parts/DAF-03.md#DAF-03.04.02), [DAF-09.03.01](../../report/outline/parts/DAF-09.md#DAF-09.03.01), [DAF-07.03.02](../../report/outline/parts/DAF-07.md#DAF-07.03.02)
 - **Research gaps:** [GAP-019](../planning/research-gaps.md#GAP-019)
 
@@ -186,16 +186,16 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 
 ### CON-014 — Break-even assets for a staffed servicer at 20 basis points
 
-- $0.46bn to $0.73bn in superseded memos
-- $1.1bn to $1.5bn in the first study
-- $1.44bn to $2.65bn in later studies; about $1.85bn in the governing zero-based model
+- $0.30bn cash / $0.48bn fully loaded (constraint-led commercial model, common definition; own definition $0.33bn / $0.67bn)
+- $1.2bn to $2.0bn cash / $1.9bn to $2.3bn fully loaded (first study, capital-minimisation, displacement and zero-based enterprise models, common definition)
+- $0.46bn to $0.73bn in memos withdrawn by their authors
 
-- **Status:** open
-- **Governing reading:** Still unreconciled. The figures are outputs of different cost models, not readings of any filing, so no primary source can settle them. Re-reading the model outputs confirms each number and shows the bases differ: the constraint-led model's $0.33bn is a cash figure for two customers with mean balances of about $183,000 and unpaid founder labour ($0.67bn fully loaded); the zero-based operational model's $1.85bn is for a staffed operation at $250,000 balances with one sponsor per $500m. On near-comparable five-sponsor configurations at $250,000 balances the first puts annual cost at about $0.94m cash ($1.29m fully loaded) for 10,000 accounts and the second at about $3.9m for 7,695 accounts. Report the range and name the model and its basis each time (see CON-027).
+- **Status:** disclosed
+- **Governing reading:** No model governs. Each model's own figures reproduce from its own code (report/validation/reproduction/Reproduce.fsx; re-computed within the research programme). On one common definition (five equal sponsors, $250,000 mean balance, persistent break-even) the spread remains about six-fold, so the definition is not the cause. At 7,696 accounts and five sponsors the constraint-led model costs $0.84m a year in cash and the zero-based enterprise model $3.89m; $2.56m of the $3.05m difference is labour (paid hours 7,650 against 19,765; $95 against $166 a paid hour, the latter mostly minimum named staff held on the payroll). This is an unmeasured staffing assumption, not an arithmetic error. Report the range, name the model and basis each time, and do not present any one figure as the estimate. See report/planning/cost-model-reconciliation.md and EXH-035.
 - **Evidence:** [R-COM-046-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/00-source-baseline.md#L25-L33), [R-COM-023-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/18-executive-findings.md#L7-L9), [R-CDP-021-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/20-adversarial-review.md#L39-L58), [R-ZBE-024](../../research/zero-based-operational-economics/23-adversarial-review.md), [R-ZBE-036](../../research/zero-based-operational-economics/data/evidence/original-cost-trace-notes.md), [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46)
 - **Outline items:** [DAF-07.05.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02), [DAF-11.04.02](../../report/outline/parts/DAF-AP.md#DAF-11.04.02)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
-- **Primary source re-read (2026-12-10):** Model outputs re-read. Constraint-led model, full service, mixed sponsors, 20 bps: cash break-even 2 customers and $330m; fully loaded 5 customers and $669m; identical from 15 to 30 bps on cash. The two customers are a 300-account foundation at $200,000 and a 1,500-account sponsor at $180,000 (mean $183,333), not $250,000. Zero-based operational model, full administration (CFG-5), 20 bps, one sponsor per $500m: $1,853,331,257 at $250,000; $9,817,951,142 at $100,000; never at $50,000; $1.36bn at $500,000; $1.32bn at $1m. Neither package contains a reconciliation to the other. What would settle it: a line-by-line reconciliation of expenses and staffing on the shared 5 x 2,000-account configuration, or an operator's observed cost.; sources: [research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv](../../research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv), [research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv](../../research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv), [research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv](../../research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv), [research/competitive-advantage-creation/zero-based-economics/data/outputs/prior-estimates-revised.csv](../../research/competitive-advantage-creation/zero-based-economics/data/outputs/prior-estimates-revised.csv), [research/zero-based-operational-economics/data/model-outputs/break-even.csv](../../research/zero-based-operational-economics/data/model-outputs/break-even.csv), [research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv](../../research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv), [research/zero-based-operational-economics/18-break-even-analysis.md](../../research/zero-based-operational-economics/18-break-even-analysis.md), [research/zero-based-operational-economics/23-adversarial-review.md](../../research/zero-based-operational-economics/23-adversarial-review.md)
+- **Primary source re-read (2026-12-10):** Each model's own code was re-run within the research programme and reproduces its published figures; on a common definition the spread remains about six-fold and is traced to assumed staffing cost. No filing or measurement can settle it.; sources: [report/validation/reproduction/Reproduce.fsx](../../report/validation/reproduction/Reproduce.fsx), [report/planning/cost-model-reconciliation.md](../../report/planning/cost-model-reconciliation.md)
 
 <a id="CON-015"></a>
 
@@ -291,8 +291,8 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 - The commissioning party's own adversarial review says typical sponsors do not perform it (R-CAC-033-F03), and its architecture note calls the cycle a sponsor or platform policy choice (R-CDP-005-F01)
 
 - **Status:** resolved
-- **Governing reading:** Both sides are commissioning-party material. R-CAC-033-F03 governs: the practice is not observed. No rule requires periodic re-review; how sponsors re-check is unmeasured (GAP-002).
-- **Evidence:** [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46), [R-CDP-006-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L56-L63), [R-CDP-026](../../research/competitive-displacement/25-owner-approval-record.md), [R-COM-050-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L94-L125), [R-CAC-033-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md#L23)
+- **Governing reading:** Both sides are commissioning-party material. On the legal point the desk reading in R-CDP-005-F01 governs: no rule read requires periodic re-review, and reliance under Rev. Proc. 2018-32 turns on published status at the time of each grant (a research reading, not legal advice). That typical sponsors do not perform a 180-day re-review is a role-play reviewer's judgement (R-CAC-033-F03), not an observation; no sponsor publishes its review routing (R-MIS-153-F06), so practice is unmeasured (GAP-002).
+- **Evidence:** [R-CDP-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/04-charity-intelligence-architecture.md#L46), [R-CDP-006-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/05-charity-registry-economics.md#L56-L63), [R-CDP-026](../../research/competitive-displacement/25-owner-approval-record.md), [R-COM-050-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/04-activity-cost-and-capacity.md#L94-L125), [R-CAC-033-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-daf-sponsor-executive.md#L23), [R-MIS-153-F06](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/gap19-exception-load-proxy.md#L311-L314)
 - **Outline items:** [DAF-10.05.01.01](../../report/outline/parts/DAF-10.md#DAF-10.05.01.01), [DAF-10.08.01](../../report/outline/parts/DAF-08.md#DAF-10.08.01), [DAF-04.04.02.01](../../report/outline/parts/DAF-04.md#DAF-04.04.02.01)
 - **Research gaps:** [GAP-002](../planning/research-gaps.md#GAP-002), [GAP-027](../planning/research-gaps.md#GAP-027)
 
@@ -356,15 +356,15 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 
 ### CON-027 — Break-even assets for full-service administration: two rebuilt cost models
 
-- $0.33bn to $0.67bn at 10 to 30 basis points with as few as two to five customers (constraint-led commercial model)
-- $1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)
+- $0.33bn cash, two customers, about $183,000 mean balance; $0.67bn fully loaded, five customers (constraint-led commercial model, own definition). On five sponsors at $250,000: $0.30bn cash, $0.48bn loaded
+- $1.85bn at $250,000 with one sponsor per $500m; $9.8bn at $100,000 (zero-based enterprise model, own definition). On five sponsors: $1.95bn cash, $2.33bn loaded at $250,000; $5.1bn at $100,000
 
-- **Status:** open
-- **Governing reading:** Still unreconciled, and re-reading the model outputs shows the gap is in cost, not only in definition. Constraint-led commercial model: cash break-even at 15 to 30 basis points is two customers and $0.33bn (a 300-account and a 1,500-account sponsor, mean balance about $183,000, founder labour unpaid, platform assumed complete); fully loaded at 20 basis points it is five customers and $0.67bn. Zero-based enterprise model: $1.85bn at $250,000 balances with one sponsor per $500m and eight staff; $1.3bn to $1.4bn at $500,000 to $1m; $9.8bn at $100,000. On near-comparable five-sponsor configurations at $250,000 balances the first model costs about $0.94m a year in cash for 10,000 accounts and the second about $3.9m for 7,695 accounts. Until the expense and staffing lines are reconciled, every break-even statement gives the range and names the model, its cost basis and its mean balance. The $0.33bn figure must not be described as a $250,000-balance result.
+- **Status:** disclosed
+- **Governing reading:** Bridged but not reconciled. The $3.05m annual cost difference at the common operating point is: platform engineering $0.73m; operations, finance, control and support $0.91m; compliance analysis $0.52m; management and sales $0.28m; recruiting and turnover $0.17m; assurance, insurance and counsel $0.16m; other fixed lines $0.15m; per-event external cost $0.13m (payment-rail fees placed with the sponsor in one model, the servicer in the other); infrastructure $0.01m. Applying these in turn moves break-even from $0.30bn to $1.95bn. The models differ on whether cover is bought by the hour or held as named staff, and on unpaid founder hours (1,200 against 400); no measurement in the research decides between them. The constraint-led package itself says full service is not a first-release offer. The $0.33bn figure must not be described as a $250,000-balance result.
 - **Evidence:** [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-COM-012-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/07-minimum-viable-organization.md#L24-L30), [R-COM-019-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60)
 - **Outline items:** [DAF-07.05.02.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02.02), [DAF-11.04.02.01](../../report/outline/parts/DAF-AP.md#DAF-11.04.02.01), [DAF-AP.07.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.07.02.01)
 - **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
-- **Primary source re-read (2026-12-10):** Model outputs re-read (no filing exists for these figures). break-even.csv, mix 'mixed', model F: 5 bps not within 400 customers; 10 bps 5 customers cash ($669m) and 7 loaded ($1,449m); 15 and 20 bps 2 customers cash ($330m) and 5 loaded ($669m); 25 and 30 bps 2 customers on both views ($330m). The mixed pattern starts with profile S (300 accounts at $200,000 = $60m) and profile M (1,500 accounts at $180,000 = $270m). Prior-estimate comparison at 5 x 2,000 accounts and $250,000: full service $937,604 cash (corners $202,445 to $4,178,936), $1,294,140 fully loaded. Zero-based enterprise model, CFG-5 at 20 bps: $1,853,331,257 at $250,000 (7,413 accounts, four sponsors of $500m); its adversarial review records $3.89m at 7,695 accounts and five sponsors. Neither package cites or reconciles to the other. What would settle it: one reconciliation table on the shared configuration, by expense line and role, or observed operator costs.; sources: [research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md](../../research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md), [research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md](../../research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md), [research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv](../../research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv), [research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv](../../research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv), [research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv](../../research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv), [research/zero-based-operational-economics/00-executive-findings.md](../../research/zero-based-operational-economics/00-executive-findings.md), [research/zero-based-operational-economics/data/model-outputs/break-even.csv](../../research/zero-based-operational-economics/data/model-outputs/break-even.csv), [research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv](../../research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv)
+- **Primary source re-read (2026-12-10):** Each model's own code was re-run within the research programme and reproduces its published figures; on a common definition the spread remains about six-fold and is traced to assumed staffing cost. No filing or measurement can settle it.; sources: [report/validation/reproduction/Reproduce.fsx](../../report/validation/reproduction/Reproduce.fsx), [report/planning/cost-model-reconciliation.md](../../report/planning/cost-model-reconciliation.md)
 
 <a id="CON-028"></a>
 
@@ -439,7 +439,7 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 - Use permitted with qualified consent (R-MIS-055-F03, R-MIS-330-F04)
 
 - **Status:** resolved
-- **Governing reading:** The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: legal review and right of reply required before publication.
+- **Governing reading:** The later direct reads of the terms govern: use requires the provider's consent on stated conditions. Named-party statement: disposition recorded in the publication risk register.
 - **Evidence:** [R-AIN-037-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/07-technology-architecture/vendor-api-assessment.md#L174-L202), [R-MIS-055-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b43n26-03-charity-data-terms-ai.md#L118-L146), [R-MIS-330-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave9-report.md#L56-L66)
 - **Outline items:** [DAF-05.02.02](../../report/outline/parts/DAF-05.md#DAF-05.02.02)
 - **Research gaps:** [GAP-016](../planning/research-gaps.md#GAP-016)
@@ -452,7 +452,7 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 - Not established; depends on structure and affiliates (R-MIS-005-F04, R-AIN-006-F02, R-AIN-011-F02)
 
 - **Status:** disclosed
-- **Governing reading:** The cautious reading governs: applicability is not established and needs counsel.
+- **Governing reading:** The cautious reading governs: applicability is not established on the research's desk reading, which no lawyer has reviewed.
 - **Evidence:** [R-AIN-043-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/08-governance-and-compliance/regulatory-applicability-map.md#L211-L230), [R-MIS-005-F04](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L43), [R-AIN-006-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/B-donor-onboarding.md#L21-L27), [R-AIN-011-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/ai-native-daf-enterprise/02-business-capabilities/functional-areas/G-compliance-and-legal.md#L56-L68)
 - **Outline items:** [DAF-AP.06.02.02](../../report/outline/parts/DAF-AP.md#DAF-AP.06.02.02), [DAF-04.04.02.03](../../report/outline/parts/DAF-04.md#DAF-04.04.02.03), [DAF-08.03.04.01](../../report/outline/parts/DAF-08.md#DAF-08.03.04.01)
 - **Research gaps:** [GAP-016](../planning/research-gaps.md#GAP-016)
@@ -479,7 +479,7 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 
 - **Status:** resolved
 - **Governing reading:** The source table governs (queue-batch36-metrics-rails.md:29): 9.7% with 0.79m accounts, 20.6% with 3.31m, 32.1% with 2.59m. Never pair a rate with another basis.
-- **Evidence:** [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84), [R-MIS-245-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L25)
+- **Evidence:** [R-MIS-209-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L79-L84), [R-MIS-245-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/strategic-synthesis.md#L25), [R-MIS-209-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch36-metrics-rails.md#L29)
 - **Outline items:** [DAF-02.05.03](../../report/outline/parts/DAF-02.md#DAF-02.05.03), [DAF-10.02.01.01](../../report/outline/parts/DAF-10.md#DAF-10.02.01.01), [DAF-AP.03.02.01](../../report/outline/parts/DAF-AP.md#DAF-AP.03.02.01)
 - **Research gaps:** [GAP-009](../planning/research-gaps.md#GAP-009)
 
@@ -556,11 +556,11 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 ### CON-042 — Number of sponsors holding $100m or more
 
 - 164 (R-CDP-013-F01)
-- 156 in another package
+- 156 addressable (non-captive) sponsors with $100m or more in another package (R-COM-048-F05)
 
 - **Status:** disclosed
-- **Governing reading:** Panel and year differ; write 'about 160' with the range.
-- **Evidence:** [R-CDP-013-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/12-market-entry-segments.md#L9-L18)
+- **Governing reading:** The two counts are of different populations (all sponsors in three segments; addressable sponsors only) on different panels; write 'about 160' and name both.
+- **Evidence:** [R-CDP-013-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-displacement/12-market-entry-segments.md#L9-L18), [R-COM-048-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/02-sponsor-market-analysis.md#L19-L22)
 - **Outline items:** [DAF-11.02.01.02](../../report/outline/parts/DAF-11.md#DAF-11.02.01.02)
 
 <a id="CON-043"></a>
@@ -598,7 +598,7 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 
 - **Status:** resolved
 - **Governing reading:** The capped statement governs; confirm against the statute text when writing.
-- **Evidence:** [R-MIS-003-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L74), [R-MIS-291-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L69-L76)
+- **Evidence:** [R-MIS-003-F05](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-economics-replacement-analysis.md#L74), [R-MIS-291-F08](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave38b-report.md#L69-L76), [R-MIS-005-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/ai-governance-failure-modes.md#L14)
 - **Outline items:** [DAF-08.01.01.01](../../report/outline/parts/DAF-08.md#DAF-08.01.01.01), [DAF-AP.06.01.01](../../report/outline/parts/DAF-AP.md#DAF-AP.06.01.01)
 
 <a id="CON-046"></a>
@@ -640,6 +640,44 @@ Curated: 48 (17 resolved, 29 disclosed, 2 open). Document-level records: 937.
 - **Evidence:** [R-CAC-031-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md#L31), [R-CAC-006-F11](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/05-untapped-institutional-markets.md#L223-L228)
 - **Outline items:** [DAF-06.04.02](../../report/outline/parts/DAF-06.md#DAF-06.04.02)
 - **Primary source re-read (2026-12-10):** Federal Register API record read 2026-12-10: document 2026-18859, 'Proposed Third-Party Risk Management Guidance', type Notice, action 'Proposed interagency guidance and request for comment', citation 91 FR 58536, publication date 2026-09-15, comments close 2026-11-16; agencies OCC, Federal Reserve, FDIC, NCUA; the abstract says the agencies plan to rescind and replace existing third-party risk management guidance. Federal Reserve joint press release read 2026-12-10: dated September 11, 2026, 'Agencies seek comment on proposed third-party risk management guidance', comments due 60 days after publication in the Federal Register. The full text of the notice was not read. The research's own evidence note already records both dates.; sources: <https://www.federalregister.gov/api/v1/documents/2026-18859.json>, <https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm>, research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md:31
+
+<a id="CON-049"></a>
+
+### CON-049 — Summary cost inputs do not regenerate the models' break-even figures
+
+- Documents quote a fixed cost and a marginal cost per account for each model
+- Closed forms from those pairs miss the engines' published break-even by -1.5% to -10% at $250,000 and about +50% at $100,000; 26 of 34 rebuilds differ
+
+- **Status:** resolved
+- **Governing reading:** The engines' figures govern; the fixed-plus-marginal pairs describe one operating point of a stepped cost curve and must not be presented as the model. Re-computed within the research programme (CALC-036).
+- **Evidence:** [R-COM-019-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/ai-native-capital-minimization/14-revised-economic-model.md#L46-L60), [R-ZBE-001-F03](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/zero-based-operational-economics/00-executive-findings.md#L46), [R-CAC-100-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md#L25-L34)
+- **Outline items:** [DAF-07.05.02](../../report/outline/parts/DAF-AP.md#DAF-07.05.02)
+- **Research gaps:** [GAP-020](../planning/research-gaps.md#GAP-020)
+
+<a id="CON-050"></a>
+
+### CON-050 — Spread of staffed-administration prices: per account against basis points
+
+- Per-account spread 1.9 times, basis-point spread 2.2 times, all staffed lines 4.6 times (earlier outline wording)
+- On all four high-comparability observations: per account 2.1 times ($389 to $815), basis points 2.6 times (15.4 to 40.1); staffed lines of high or medium comparability 4.4 times
+
+- **Status:** resolved
+- **Governing reading:** The ratios computed over the same four observations that define the band govern (2.1 and 2.6 times); the outline was corrected (CALC-028).
+- **Evidence:** [R-COM-047-F01](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/commercial-opportunity/servicing-economics/01-pricing-and-scope.md#L61-L91)
+- **Outline items:** [DAF-07.04.01](../../report/outline/parts/DAF-07.md#DAF-07.04.01)
+
+<a id="CON-051"></a>
+
+### CON-051 — Donor-portal map version for community foundations
+
+- First map 361 of 803 (45.0%), closure pass 373 (46.5%) counting high- and medium-evidence rows
+- A later map file: 418 of 803 (52.1%), 247 with no signal
+
+- **Status:** resolved
+- **Governing reading:** The later file's summary shows its added closures are mostly low-evidence rows (44 of 65). The outline's rule that only high- and medium-evidence rows count governs, so 373 of 803 stands and the 418 count is reported only as the figure including low-evidence signals (CALC-032).
+- **Evidence:** [R-MIS-218-F02](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-cf-vendor-map.md#L128-L149)
+- **Outline items:** [DAF-03.05.01](../../report/outline/parts/DAF-03.md#DAF-03.05.01)
+- **Primary source re-read (2026-12-10):** Summary file read: 65 closures of 315 unmapped, by confidence low 44, high 15, medium 6.; sources: [data/mission-2026-11-14/cf-vendor-map-summary-v2.json](../../data/mission-2026-11-14/cf-vendor-map-summary-v2.json)
 
 ## Part 2 — Document-level contradictions recorded during inventory
 

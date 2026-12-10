@@ -165,7 +165,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "Disclosure of interest from the party's own decision record.",
   "depends_on": [],
   "words": 150,
@@ -789,7 +789,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -809,7 +809,7 @@
    "What did the venture models find?"
   ],
   "arguments": [
-   "Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled",
+   "Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even",
    "Platform-supplier variants disagree by an order of magnitude: one prices at tens of dollars per account with first-customer cost in the low hundreds of thousands on an unpaid founder; others need $150 to $300 per account and several million dollars of capital",
    "The cost models in the corpus disagree on core parameters and are not reconciled line by line"
   ],
@@ -828,15 +828,15 @@
  },
  {
   "id": "DAF-11.04.02.01",
-  "title": "Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled",
+  "title": "Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even",
   "purpose": "Establish, qualify or reject this estimate within 'What the models concluded', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: Models built for the commissioning party put break-even assets for staffed administration at 20 basis points at $0.33bn (two customers, mean balance about $183,000, cash basis with founder labour unpaid), or at $1.4bn to $1.9bn or $2.5bn to $2.9bn at $250,000 mean balances, depending on model and scope, and at $1.6bn to $9.8bn at $100,000 balances; the models are not reconciled"
+   "What evidence supports, qualifies or contradicts the claim: Five cost models built for the commissioning party put cash break-even for staffed administration, at 20 basis points, a $250,000 mean balance and five sponsors, at $0.30bn in one model and $1.2bn to $2.0bn in the other four ($0.48bn against $1.9bn to $2.3bn fully loaded); the gap is in assumed staffing cost, not in the break-even definition, and is not reconciled; at $100,000 the four need $1.7bn to $5.1bn and at $50,000 three never break even"
   ],
   "arguments": [],
   "contradictory": "",
   "strength": "low",
-  "limitations": "Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002).",
+  "limitations": "Model output, not measurement: inputs are an assumed 20 basis-point price, mean balance, sponsor count and size, and assumed handling minutes. Named models: rebuilt zero-based model ($0.33bn at 15 to 30 basis points; $0.67bn at 10), zero-based operational model ($1.85bn cash, $2.85bn standalone, about $9.8bn at $100,000 balances, never below about $50,000), capital-minimisation model ($1.44bn to $1.85bn lean, $2.46bn to $2.65bn full scope, $1.59bn to $3.96bn at $100,000) and displacement model ($1.92bn operating; simulation 90th percentile $4.25bn to $7.26bn). Registered as an open contradiction (GAP-020). No sponsor's review routing, handling time or exception rate was measured (GAP-002). Common-basis figures are re-computed within the research programme from the models' own code (CALC-034, CALC-035; cost-model reconciliation); each model's own-definition headline ($0.33bn; $1.20bn; $1.58bn to $1.85bn; $1.92bn; $1.85bn) also reproduces. The constraint-led model's common-basis figure uses a synthetic five-customer profile, a re-cut by the reproduction and not a source figure.",
   "depends_on": [],
   "words": 250,
   "readiness": "ready-with-caveats",
@@ -943,7 +943,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 250,
@@ -1126,7 +1126,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "low-medium",
+  "strength": "low",
   "limitations": "Absence finding bounded by the terms read (GAP-017).",
   "depends_on": [],
   "words": 150,

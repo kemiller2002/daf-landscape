@@ -326,9 +326,9 @@
   "id": "CON-014",
   "topic": "Break-even assets for a staffed servicer at 20 basis points",
   "sides": [
-   "$0.46bn to $0.73bn in superseded memos",
-   "$1.1bn to $1.5bn in the first study",
-   "$1.44bn to $2.65bn in later studies; about $1.85bn in the governing zero-based model"
+   "$0.30bn cash / $0.48bn fully loaded (constraint-led commercial model, common definition; own definition $0.33bn / $0.67bn)",
+   "$1.2bn to $2.0bn cash / $1.9bn to $2.3bn fully loaded (first study, capital-minimisation, displacement and zero-based enterprise models, common definition)",
+   "$0.46bn to $0.73bn in memos withdrawn by their authors"
   ],
   "refs": [
    "R-COM-046-F01",
@@ -339,8 +339,8 @@
    "R-CAC-100-F02",
    "R-ZBE-001-F03"
   ],
-  "status": "open",
-  "governing": "Still unreconciled. The figures are outputs of different cost models, not readings of any filing, so no primary source can settle them. Re-reading the model outputs confirms each number and shows the bases differ: the constraint-led model's $0.33bn is a cash figure for two customers with mean balances of about $183,000 and unpaid founder labour ($0.67bn fully loaded); the zero-based operational model's $1.85bn is for a staffed operation at $250,000 balances with one sponsor per $500m. On near-comparable five-sponsor configurations at $250,000 balances the first puts annual cost at about $0.94m cash ($1.29m fully loaded) for 10,000 accounts and the second at about $3.9m for 7,695 accounts. Report the range and name the model and its basis each time (see CON-027).",
+  "status": "disclosed",
+  "governing": "No model governs. Each model's own figures reproduce from its own code (report/validation/reproduction/Reproduce.fsx; re-computed within the research programme). On one common definition (five equal sponsors, $250,000 mean balance, persistent break-even) the spread remains about six-fold, so the definition is not the cause. At 7,696 accounts and five sponsors the constraint-led model costs $0.84m a year in cash and the zero-based enterprise model $3.89m; $2.56m of the $3.05m difference is labour (paid hours 7,650 against 19,765; $95 against $166 a paid hour, the latter mostly minimum named staff held on the payroll). This is an unmeasured staffing assumption, not an arithmetic error. Report the range, name the model and basis each time, and do not present any one figure as the estimate. See report/planning/cost-model-reconciliation.md and EXH-035.",
   "outline_ids": [
    "DAF-07.05.02",
    "DAF-11.04.02"
@@ -351,16 +351,10 @@
   "reread": {
    "date": "2026-12-10",
    "sources": [
-    "research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv",
-    "research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv",
-    "research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv",
-    "research/competitive-advantage-creation/zero-based-economics/data/outputs/prior-estimates-revised.csv",
-    "research/zero-based-operational-economics/data/model-outputs/break-even.csv",
-    "research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv",
-    "research/zero-based-operational-economics/18-break-even-analysis.md",
-    "research/zero-based-operational-economics/23-adversarial-review.md"
+    "report/validation/reproduction/Reproduce.fsx",
+    "report/planning/cost-model-reconciliation.md"
    ],
-   "result": "Model outputs re-read. Constraint-led model, full service, mixed sponsors, 20 bps: cash break-even 2 customers and $330m; fully loaded 5 customers and $669m; identical from 15 to 30 bps on cash. The two customers are a 300-account foundation at $200,000 and a 1,500-account sponsor at $180,000 (mean $183,333), not $250,000. Zero-based operational model, full administration (CFG-5), 20 bps, one sponsor per $500m: $1,853,331,257 at $250,000; $9,817,951,142 at $100,000; never at $50,000; $1.36bn at $500,000; $1.32bn at $1m. Neither package contains a reconciliation to the other. What would settle it: a line-by-line reconciliation of expenses and staffing on the shared 5 x 2,000-account configuration, or an operator's observed cost."
+   "result": "Each model's own code was re-run within the research programme and reproduces its published figures; on a common definition the spread remains about six-fold and is traced to assumed staffing cost. No filing or measurement can settle it."
   }
  },
  {
@@ -649,8 +643,8 @@
   "id": "CON-027",
   "topic": "Break-even assets for full-service administration: two rebuilt cost models",
   "sides": [
-   "$0.33bn to $0.67bn at 10 to 30 basis points with as few as two to five customers (constraint-led commercial model)",
-   "$1.3bn to $1.85bn at 20 basis points depending on mean balance, and about $10bn at $100,000 balances (zero-based enterprise model)"
+   "$0.33bn cash, two customers, about $183,000 mean balance; $0.67bn fully loaded, five customers (constraint-led commercial model, own definition). On five sponsors at $250,000: $0.30bn cash, $0.48bn loaded",
+   "$1.85bn at $250,000 with one sponsor per $500m; $9.8bn at $100,000 (zero-based enterprise model, own definition). On five sponsors: $1.95bn cash, $2.33bn loaded at $250,000; $5.1bn at $100,000"
   ],
   "refs": [
    "R-CAC-100-F02",
@@ -658,8 +652,8 @@
    "R-COM-012-F04",
    "R-COM-019-F01"
   ],
-  "status": "open",
-  "governing": "Still unreconciled, and re-reading the model outputs shows the gap is in cost, not only in definition. Constraint-led commercial model: cash break-even at 15 to 30 basis points is two customers and $0.33bn (a 300-account and a 1,500-account sponsor, mean balance about $183,000, founder labour unpaid, platform assumed complete); fully loaded at 20 basis points it is five customers and $0.67bn. Zero-based enterprise model: $1.85bn at $250,000 balances with one sponsor per $500m and eight staff; $1.3bn to $1.4bn at $500,000 to $1m; $9.8bn at $100,000. On near-comparable five-sponsor configurations at $250,000 balances the first model costs about $0.94m a year in cash for 10,000 accounts and the second about $3.9m for 7,695 accounts. Until the expense and staffing lines are reconciled, every break-even statement gives the range and names the model, its cost basis and its mean balance. The $0.33bn figure must not be described as a $250,000-balance result.",
+  "status": "disclosed",
+  "governing": "Bridged but not reconciled. The $3.05m annual cost difference at the common operating point is: platform engineering $0.73m; operations, finance, control and support $0.91m; compliance analysis $0.52m; management and sales $0.28m; recruiting and turnover $0.17m; assurance, insurance and counsel $0.16m; other fixed lines $0.15m; per-event external cost $0.13m (payment-rail fees placed with the sponsor in one model, the servicer in the other); infrastructure $0.01m. Applying these in turn moves break-even from $0.30bn to $1.95bn. The models differ on whether cover is bought by the hour or held as named staff, and on unpaid founder hours (1,200 against 400); no measurement in the research decides between them. The constraint-led package itself says full service is not a first-release offer. The $0.33bn figure must not be described as a $250,000-balance result.",
   "outline_ids": [
    "DAF-07.05.02.02",
    "DAF-11.04.02.01",
@@ -671,16 +665,10 @@
   "reread": {
    "date": "2026-12-10",
    "sources": [
-    "research/competitive-advantage-creation/zero-based-economics/07-commercial-models.md",
-    "research/competitive-advantage-creation/zero-based-economics/08-prior-estimate-challenges.md",
-    "research/competitive-advantage-creation/zero-based-economics/data/outputs/break-even.csv",
-    "research/competitive-advantage-creation/zero-based-economics/data/inputs/mixes.csv",
-    "research/competitive-advantage-creation/zero-based-economics/data/inputs/profiles.csv",
-    "research/zero-based-operational-economics/00-executive-findings.md",
-    "research/zero-based-operational-economics/data/model-outputs/break-even.csv",
-    "research/zero-based-operational-economics/data/model-outputs/break-even-by-sponsor-size.csv"
+    "report/validation/reproduction/Reproduce.fsx",
+    "report/planning/cost-model-reconciliation.md"
    ],
-   "result": "Model outputs re-read (no filing exists for these figures). break-even.csv, mix 'mixed', model F: 5 bps not within 400 customers; 10 bps 5 customers cash ($669m) and 7 loaded ($1,449m); 15 and 20 bps 2 customers cash ($330m) and 5 loaded ($669m); 25 and 30 bps 2 customers on both views ($330m). The mixed pattern starts with profile S (300 accounts at $200,000 = $60m) and profile M (1,500 accounts at $180,000 = $270m). Prior-estimate comparison at 5 x 2,000 accounts and $250,000: full service $937,604 cash (corners $202,445 to $4,178,936), $1,294,140 fully loaded. Zero-based enterprise model, CFG-5 at 20 bps: $1,853,331,257 at $250,000 (7,413 accounts, four sponsors of $500m); its adversarial review records $3.89m at 7,695 accounts and five sponsors. Neither package cites or reconciles to the other. What would settle it: one reconciliation table on the shared configuration, by expense line and role, or observed operator costs."
+   "result": "Each model's own code was re-run within the research programme and reproduces its published figures; on a common definition the spread remains about six-fold and is traced to assumed staffing cost. No filing or measurement can settle it."
   }
  },
  {
@@ -1166,6 +1154,68 @@
     "research/competitive-advantage-creation/data/evidence/adversarial/REV1-bank-procurement-executive.md:31"
    ],
    "result": "Federal Register API record read 2026-12-10: document 2026-18859, 'Proposed Third-Party Risk Management Guidance', type Notice, action 'Proposed interagency guidance and request for comment', citation 91 FR 58536, publication date 2026-09-15, comments close 2026-11-16; agencies OCC, Federal Reserve, FDIC, NCUA; the abstract says the agencies plan to rescind and replace existing third-party risk management guidance. Federal Reserve joint press release read 2026-12-10: dated September 11, 2026, 'Agencies seek comment on proposed third-party risk management guidance', comments due 60 days after publication in the Federal Register. The full text of the notice was not read. The research's own evidence note already records both dates."
+  }
+ },
+ {
+  "id": "CON-049",
+  "topic": "Summary cost inputs do not regenerate the models' break-even figures",
+  "sides": [
+   "Documents quote a fixed cost and a marginal cost per account for each model",
+   "Closed forms from those pairs miss the engines' published break-even by -1.5% to -10% at $250,000 and about +50% at $100,000; 26 of 34 rebuilds differ"
+  ],
+  "refs": [
+   "R-COM-019-F01",
+   "R-ZBE-001-F03",
+   "R-CAC-100-F02"
+  ],
+  "status": "resolved",
+  "governing": "The engines' figures govern; the fixed-plus-marginal pairs describe one operating point of a stepped cost curve and must not be presented as the model. Re-computed within the research programme (CALC-036).",
+  "outline_ids": [
+   "DAF-07.05.02"
+  ],
+  "gap_ids": [
+   "GAP-020"
+  ]
+ },
+ {
+  "id": "CON-050",
+  "topic": "Spread of staffed-administration prices: per account against basis points",
+  "sides": [
+   "Per-account spread 1.9 times, basis-point spread 2.2 times, all staffed lines 4.6 times (earlier outline wording)",
+   "On all four high-comparability observations: per account 2.1 times ($389 to $815), basis points 2.6 times (15.4 to 40.1); staffed lines of high or medium comparability 4.4 times"
+  ],
+  "refs": [
+   "R-COM-047-F01"
+  ],
+  "status": "resolved",
+  "governing": "The ratios computed over the same four observations that define the band govern (2.1 and 2.6 times); the outline was corrected (CALC-028).",
+  "outline_ids": [
+   "DAF-07.04.01"
+  ],
+  "gap_ids": []
+ },
+ {
+  "id": "CON-051",
+  "topic": "Donor-portal map version for community foundations",
+  "sides": [
+   "First map 361 of 803 (45.0%), closure pass 373 (46.5%) counting high- and medium-evidence rows",
+   "A later map file: 418 of 803 (52.1%), 247 with no signal"
+  ],
+  "refs": [
+   "R-MIS-218-F02"
+  ],
+  "status": "resolved",
+  "governing": "The later file's summary shows its added closures are mostly low-evidence rows (44 of 65). The outline's rule that only high- and medium-evidence rows count governs, so 373 of 803 stands and the 418 count is reported only as the figure including low-evidence signals (CALC-032).",
+  "outline_ids": [
+   "DAF-03.05.01"
+  ],
+  "gap_ids": [],
+  "reread": {
+   "date": "2026-12-10",
+   "sources": [
+    "data/mission-2026-11-14/cf-vendor-map-summary-v2.json"
+   ],
+   "result": "Summary file read: 65 closures of 315 unmapped, by confidence low 44, high 15, medium 6."
   }
  }
 ]

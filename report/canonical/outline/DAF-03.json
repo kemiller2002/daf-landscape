@@ -119,7 +119,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium-high",
   "limitations": "The 9.7% growth rate belongs to the 0.79m-account basis, not the 2.59m basis (queue-batch36-metrics-rails.md:29); strategic-synthesis.md:505 and one trace note state it against the wrong basis.",
   "depends_on": [],
   "words": 400,
@@ -186,7 +186,7 @@
    "Netted DAF grants are about a tenth of US giving (9.9%; 11.2% un-netted); against individual giving, the published un-netted figure adds about 1.6 points; the ratios are not true shares because year bases differ and the giving series already counts DAF flows"
   ],
   "contradictory": "",
-  "strength": "medium",
+  "strength": "low",
   "limitations": "",
   "depends_on": [],
   "words": 500,
@@ -207,8 +207,8 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium",
-  "limitations": "The 1.6 points compares the published gross (about 16.5% of individual giving) with the corrected net (14.88%). A gap of about 2.1 points on a corrected-gross basis is arithmetic on two findings and appears in no source line or finding; it is not used. Source: direction-nonprofit-daf-benchmarks.md:148-175.",
+  "strength": "low",
+  "limitations": "The 1.6 points compares the published gross (about 16.5% of individual giving) with the corrected net (14.88%). A gap of about 2.0 points on a corrected-gross basis is arithmetic on two findings and appears in no source line or finding; it is not used. Source: direction-nonprofit-daf-benchmarks.md:148-175.",
   "depends_on": [],
   "words": 500,
   "readiness": "ready-with-caveats",
@@ -256,7 +256,7 @@
    "Who are the largest sponsors on corrected figures?"
   ],
   "arguments": [
-   "The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed",
+   "The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which rows marked imputed hold about 30% of assets and rows not sourced to a filed return 57%",
    "The three largest sponsors hold 45.5% of FY2024 assets on the published-panel total of $327.87bn (46.2% on the corrected $323.27bn); the three commercially affiliated sponsors among the top four hold 39.4%"
   ],
   "contradictory": "",
@@ -274,10 +274,10 @@
  },
  {
   "id": "DAF-03.02.01.01",
-  "title": "The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed",
+  "title": "The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which rows marked imputed hold about 30% of assets and rows not sourced to a filed return 57%",
   "purpose": "Establish, qualify or reject this fact within 'The league table', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which about 30% of assets are imputed"
+   "What evidence supports, qualifies or contradicts the claim: The top 50 sponsors hold 83% to 86% of FY2024 DAF assets depending on year and basis, and the largest about a fifth; the figures are computed from the compiler's panel, in which rows marked imputed hold about 30% of assets and rows not sourced to a filed return 57%"
   ],
   "arguments": [],
   "contradictory": "",
@@ -347,7 +347,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 350,
@@ -643,7 +643,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 350,
@@ -823,7 +823,7 @@
   ],
   "arguments": [
    "About four in five sponsors hold under $50m and together under 3% of assets",
-   "In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more"
+   "In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more, counting micro-account processors (31 and 23 on the screened account column)"
   ],
   "contradictory": "",
   "strength": "high",
@@ -861,14 +861,14 @@
  },
  {
   "id": "DAF-03.04.01.02",
-  "title": "In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more",
+  "title": "In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more, counting micro-account processors (31 and 23 on the screened account column)",
   "purpose": "Establish, qualify or reject this fact within 'Scale of the tail', citing the mapped findings and stating its limits.",
   "questions": [
-   "What evidence supports, qualifies or contradicts the claim: In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more"
+   "What evidence supports, qualifies or contradicts the claim: In the corrected FY2024 panel 33 sponsors report 2,646 or more DAF accounts and 25 report 5,291 or more, counting micro-account processors (31 and 23 on the screened account column)"
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "high",
+  "strength": "medium",
   "limitations": "The counts are from the public panel; the two thresholds come from a commissioning-party screen and have no industry meaning of their own. Provenance: more than half the supporting rows come from research packages built for the commissioning party.",
   "depends_on": [],
   "words": 300,
@@ -1057,7 +1057,7 @@
   "arguments": [],
   "contradictory": "",
   "strength": "medium-high",
-  "limitations": "Portal vendor, not ledger. Two passes: first map 2026-11-14 (361 of 803; 315 unmapped), closure pass 2026-11-15 (373; 250 unmapped); state which pass a figure comes from. Only high- and medium-evidence rows count towards shares.",
+  "limitations": "Portal vendor, not ledger. Two passes: first map 2026-11-14 (361 of 803; 315 unmapped), closure pass 2026-11-15 (373; 250 unmapped); state which pass a figure comes from. Only high- and medium-evidence rows count towards shares. A later map file in the repository counts 418 of 803 because it also admits low-evidence closures; those are excluded here (CALC-032). Asset share on the first map recomputes to 32.8% against the quoted 32.7%.",
   "depends_on": [],
   "words": 300,
   "readiness": "ready-with-caveats",
@@ -1077,7 +1077,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 300,
@@ -1210,7 +1210,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 300,
@@ -1371,7 +1371,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "Named-party statement: disposition recorded in the publication risk register.",
   "depends_on": [],
   "words": 250,
@@ -2159,7 +2159,7 @@
   ],
   "arguments": [],
   "contradictory": "",
-  "strength": "medium-high",
+  "strength": "medium",
   "limitations": "",
   "depends_on": [],
   "words": 250,

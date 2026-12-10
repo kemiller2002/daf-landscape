@@ -162,7 +162,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Recipient concentration is falling
 
-**Claim class:** observation. **Evidence strength:** medium-high (5 high, 8 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (5 high, 8 medium-high, 1 medium).
 
 **Evidence base:** 14 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -262,7 +262,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Recipients that report any lobbying receive about 42% of covered DAF dollars, but lobbying is about 0.25% of their spending; recipients disclosing campaign activity receive 0.13%. The measure describes recipients, not the use of DAF grants
 
-**Claim class:** observation. **Evidence strength:** medium-high (2 high, 3 medium-high, 1 medium).
+**Claim class:** observation. **Evidence strength:** medium (2 high, 3 medium-high, 1 medium).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -326,7 +326,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Five states receive half of dollars
 
-**Claim class:** observation. **Evidence strength:** medium-high (4 high, 2 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high).
 
 **Evidence base:** 6 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -709,7 +709,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Dated monthly history of the IRS master file is public from a third-party archive from mid-2023; Publication 78 history is not
 
-**Claim class:** observation. **Evidence strength:** high (1 high, 1 medium-high).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 1 medium-high).
 
 **Evidence base:** 2 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -945,7 +945,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: No commercial charity-data licence read permits AI use without conditions: 11 of 24 provider-use cells are prohibited or need a licence, 8 could not be read, and only the IRS file is free of limits
 
-**Claim class:** observation. **Evidence strength:** medium-high (4 high, 2 medium-high, 2 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (4 high, 2 medium-high, 2 medium, 1 low-medium).
 
 **Evidence base:** 9 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -1238,7 +1238,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: About a quarter of recipient names are hard to resolve deterministically
 
-**Claim class:** observation. **Evidence strength:** high (2 high, 4 medium-high, 2 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium-high (2 high, 4 medium-high, 2 medium, 1 low-medium).
 
 **Evidence base:** 9 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
@@ -1279,7 +1279,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: One in three 'recently ruled' grantees is not a new organisation
 
-**Claim class:** observation. **Evidence strength:** high (1 high, 4 medium-high, 3 medium).
+**Claim class:** observation. **Evidence strength:** medium (1 high, 4 medium-high, 3 medium).
 
 **Evidence base:** 8 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -2294,7 +2294,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: In the complaint records and published policies read, the delays nonprofits report trace to workplace processors' written policies rather than to DAF sponsors
 
-**Claim class:** inference. **Evidence strength:** medium-high (4 medium, 1 low-medium).
+**Claim class:** inference. **Evidence strength:** medium (4 medium, 1 low-medium).
 
 **Evidence base:** 5 trace rows; 3 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 

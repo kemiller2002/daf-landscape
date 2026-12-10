@@ -299,7 +299,7 @@
 **Expected findings and arguments:**
 
 - Feature availability varies and over half the comparison cells could not be assessed publicly
-- Sponsors' tax pages and calculators contain errors and lag 2026 law
+- Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named
 
 **Evidence strength:** low-medium (7 high, 11 medium-high, 10 medium, 2 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 400 words. **Scope:** independent-industry.
 
@@ -375,19 +375,19 @@
 
 <a id="DAF-09.01.03.02"></a>
 
-#### DAF-09.01.03.02 — Sponsors' tax pages and calculators contain errors and lag 2026 law
+#### DAF-09.01.03.02 — Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'What donors are offered', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Sponsors' tax pages and calculators contain errors and lag 2026 law
+- What evidence supports, qualifies or contradicts the claim: Of 42 classified statements on the tax pages of sponsors ranked 11 to 25, 13 were outdated for 2026 law and one was an arithmetic error at the read date; sponsors are not named
 
 **Claim class:** observation. **Evidence strength:** low-medium (5 medium-high, 2 medium).
 
 **Evidence base:** 7 trace rows; 2 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 0. Answers in brief, L34–34](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b41n16-b42n20-daf-tax-guidance.md#L34) (R-MIS-044-F07, direct-observation, medium-high) — Three of the seven fully read top-10 sponsors carry a misstatement on 2026 tax pages (examples: a $655 against $2,450 arithmetic error; a deduction wrongly called inflation-adjusted).
+**Governing finding:** [§ 0. Answers in brief, L35–35](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b4142-04-tax-page-audit-11-25.md#L35) (R-MIS-043-F04, direct-observation, medium-high) — Of 42 classified findings on rank 11-25 sponsor tax pages: 18 correct, 13 outdated (pre-2026 law), 1 arithmetic error, the rest ambiguous. A second base of 58 audited statements carries the same counts (CON-035).
 
 **Evidence basis:** web-observation
 
@@ -452,7 +452,7 @@
 **Expected findings and arguments:**
 
 - Policies on adviser pay from charitable assets range from nothing to 200 basis points
-- Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
+- Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 - Advisers are becoming the investment layer of the largest sponsor while running competing programmes
 
 **Evidence strength:** medium-high (10 high, 5 medium-high, 11 medium, 2 low-medium, 1 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 700 words. **Scope:** independent-industry.
@@ -528,15 +528,15 @@
 
 <a id="DAF-09.02.01.02"></a>
 
-#### DAF-09.02.01.02 — Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
+#### DAF-09.02.01.02 — Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'The adviser's economic position', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.2m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
+- What evidence supports, qualifies or contradicts the claim: Some sponsors' returns list wealth firms among their five highest-paid contractors, at $1.7m to $11.8m a year; the returns do not say whether this is investment advice on adviser-managed accounts or anything else
 
-**Claim class:** fact. **Evidence strength:** medium-high (4 high, 1 medium).
+**Claim class:** fact. **Evidence strength:** medium (4 high, 1 medium).
 
 **Evidence base:** 5 trace rows; 1 independent supporting documents (0 Echelon-commercial); strength ceiling medium.
 
@@ -767,7 +767,7 @@
 
 - What evidence supports, qualifies or contradicts the claim: Sponsor-of-record programmes can be compared on published fees, minimums, adviser-fee policy, donor-data default, export and transfer-out terms only where terms were read; half of the top-twenty sponsors' terms are unread and are shown as unread
 
-**Claim class:** observation. **Evidence strength:** low (no finding-level rows).
+**Claim class:** observation. **Evidence strength:** gap (no finding-level rows).
 
 **Evidence base:** 0 trace rows; 0 independent supporting documents (0 Echelon-commercial); strength ceiling gap.
 
@@ -952,9 +952,9 @@
 - Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 - DAFs sit alongside non-DAF funds, so DAF-only comparisons mislead
 
-**Evidence strength:** medium (3 high, 3 medium-high, 13 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
+**Evidence strength:** medium (3 high, 4 medium-high, 13 medium, 5 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 600 words. **Scope:** independent-industry.
 
-**Evidence base:** 24 trace rows; 13 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 25 trace rows; 13 independent supporting documents (2 Echelon-commercial); strength ceiling medium-high.
 
 **Contradictory and qualifying evidence:** Whether community foundations are attractive customers is disputed within the research. Registered: [CON-013](../../evidence/contradictory-evidence.md#CON-013) (disclosed).
 
@@ -970,11 +970,11 @@
 
 - What evidence supports, qualifies or contradicts the claim: Whole-organisation cost allocated to tail community-foundation DAF assets is 205 to 285 basis points under asset or grant allocation and 61 to 90 on an administration-only basis, against an estimated realised fee of about 81 (94% imputed); whether the tail loses money on DAFs depends on the allocation rule
 
-**Claim class:** estimate. **Evidence strength:** low-medium (3 medium, 5 low-medium).
+**Claim class:** estimate. **Evidence strength:** low-medium (1 medium-high, 3 medium, 5 low-medium).
 
-**Evidence base:** 8 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 9 trace rows; 4 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only). The 81 bps fee (94% imputed) is R-MIS-057-F03; 61 bps is untraced.
+**Governing finding:** [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, estimate, medium) — Allocated cost at tail community foundations: 205 bps of DAF assets (asset rule), 285 (grant rule), 90 (administration-only; 61 after removing investment fees, R-MIS-276-F08). The 81 bps fee (94% imputed) is R-MIS-057-F03.
 
 **Evidence basis:** model-estimate
 
@@ -987,6 +987,7 @@
 - R-MIS-067 [b45n33-01-long-tail-fee-census.md](../../../research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md): [§ 2.5 Fees against allocated operating cost (T7–T9), L155–168](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-01-long-tail-fee-census.md#L155-L168) (R-MIS-067-F05, context, low-medium)
 - R-MIS-070 [b45n33-long-tail-operating-cost.md](../../../research/mission-2026-11-14/b45n33-long-tail-operating-cost.md): [§ 2.1 Community foundations: DAFs are one fund type among sev…, L84–90](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b45n33-long-tail-operating-cost.md#L84-L90) (R-MIS-070-F02, supports, medium)
 - R-MIS-083 [b51-04-sponsor-operating-efficiency.md](../../../research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md): [§ 4.2 CF cost and fee gap (direction-cf-consolidation-fees.md…, L297–305](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b51-04-sponsor-operating-efficiency.md#L297-L305) (R-MIS-083-F09, supports, low-medium)
+- R-MIS-276 [validation-wave33a-report.md](../../../research/mission-2026-11-14/validation-wave33a-report.md): [§ Study 2: Long-tail operating cost (P-B45N33-02), L94–97](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave33a-report.md#L94-L97) (R-MIS-276-F08, qualifies, medium-high)
 - R-MIS-281 [validation-wave35a-report.md](../../../research/mission-2026-11-14/validation-wave35a-report.md): [§ Study 1 findings: tail fee pool, L38–43](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave35a-report.md#L38-L43) (R-MIS-281-F04, supports, medium)
 - R-MIS-318 [validation-wave48b-report.md](../../../research/mission-2026-11-14/validation-wave48b-report.md): [§ 3. Findings, L55–60](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave48b-report.md#L55-L60) (R-MIS-318-F02, supports, medium)
 
@@ -1003,6 +1004,7 @@
 **Contradictory and qualifying evidence:** 
 
 - R-MIS-064-F03 (qualifies): Applying the median published tail schedule to 603 usable tail CFs, 66.7% run DAFs below rule-A allocated cost, 73.1% below rule-G cost (n=579) and 24.9% below the admin-only floor; in aggregate the fee recovers a median 0.58 of rule-A cost, 0.36 of rule-G co…
+- R-MIS-276-F08 (qualifies): The admin-only (column C) cost 'floor' is not a floor: column C carries line 11f investment fees (69% of column C at one CF); removing them gives $829 per account and 61 bps for tail CFs vs stated $1,179 and 90 bps.
 
 **Research limitations:** Fees cover 36% to 58% of fully allocated cost and more than the administration-only cost at the median schedule; the asset and grant rules load non-DAF activity onto DAFs, so loss shares are upper-leaning. Realised fee is $49.4m on $6.10bn with an observed floor of $3.2m (GAP-019).
 
@@ -1282,13 +1284,13 @@
 
 **Expected findings and arguments:**
 
-- Workplace giving runs through pass-through charities controlled by platform owners
+- Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links
 - Matching policies treat DAF gifts inconsistently
 - Corporate-advised funds are a small niche, about 3% to 4% of grants at the two sponsors that publish a split; about a third of identified programmes are funded with company shares; their asset share cannot be estimated
 
-**Evidence strength:** medium (17 high, 9 medium-high, 10 medium, 4 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
+**Evidence strength:** medium (17 high, 9 medium-high, 11 medium, 4 low-medium, 2 low). **Publication readiness:** ready-with-caveats. **Estimated length:** 500 words. **Scope:** independent-industry.
 
-**Evidence base:** 42 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
+**Evidence base:** 43 trace rows; 8 independent supporting documents (0 Echelon-commercial); strength ceiling high.
 
 **Supporting research:**
 
@@ -1318,26 +1320,27 @@
 
 <a id="DAF-09.05.01.01"></a>
 
-#### DAF-09.05.01.01 — Workplace giving runs through pass-through charities controlled by platform owners
+#### DAF-09.05.01.01 — Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links
 
 **Editorial purpose:** Establish, qualify or reject this fact within 'Programme structure', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities controlled by platform owners
+- What evidence supports, qualifies or contradicts the claim: Workplace giving runs through pass-through charities tied to giving-software platforms; three of the five largest are affiliated with the platform owner and two are vendor-customer links
 
-**Claim class:** fact. **Evidence strength:** medium (7 high, 3 medium-high, 4 medium, 1 low-medium).
+**Claim class:** observation. **Evidence strength:** medium (7 high, 3 medium-high, 5 medium, 1 low-medium).
 
-**Evidence base:** 15 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
+**Evidence base:** 16 trace rows; 6 independent supporting documents (0 Echelon-commercial); strength ceiling medium-high.
 
-**Governing finding:** [§ 4.2 The processors' own descriptions [F], L185–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md#L185-L203) (R-MIS-040-F10, direct-observation, high) — A workplace-giving processor's service terms name a foundation as its US giving vehicle; the foundation describes a micro-donation model whose donors give without ongoing advisory privileges.
+**Governing finding:** [§ Validation corrections (wave 19, 2026-11-15) — governing, L313–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L313-L323) (R-MIS-198-F05, estimate, medium) — Five pass-through sponsors tied to giving-software owners made about $4.32bn of FY2024 DAF grants; three are affiliated with the platform owner and two are vendor-customer links (home statement DAF-03.03.05.01).
 
-**Evidence basis:** first-party-documentation
+**Evidence basis:** computed-from-public-data
 
-**Would change if:** Governance documents showing the pass-through charities' boards are independent of the platform owners.
+**Would change if:** Later returns after one sponsor's reclassification of point-of-donation accounts; ownership or control filings.
 
 **Supporting research:**
 
+- R-MIS-198 [queue-batch33-market-structure.md](../../../research/mission-2026-11-14/queue-batch33-market-structure.md): [§ 1.2 Lessons for DAF entrants that partner with a distributi…, L43–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L43-L58) (R-MIS-198-F02, supports, medium); [§ Validation corrections (wave 19, 2026-11-15) — governing, L313–323](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L313-L323) (R-MIS-198-F05, supports, medium)
 - R-MIS-284 [validation-wave36a-report.md](../../../research/mission-2026-11-14/validation-wave36a-report.md): [§ Study 2: corporate DAF segment, L79–95](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36a-report.md#L79-L95) (R-MIS-284-F07, context, high); [§ Study 2: corporate DAF segment, L78–111](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave36a-report.md#L78-L111) (R-MIS-284-F09, context, low-medium)
 - R-FIS-003 [02-INDUSTRY-EVIDENCE-CATALOG.md](../../../research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md): [§ 2. Cross-organisation synthesis, L281–281](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/file-ingestion-and-straight-through-processing/02-INDUSTRY-EVIDENCE-CATALOG.md#L281) (R-FIS-003-F10, context, medium)
 - R-MIS-020 [b39n603-02-g191302-03-bright-funds-svcf.md](../../../research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md): [§ 2.1 Filings, L59–79](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b39n603-02-g191302-03-bright-funds-svcf.md#L59-L79) (R-MIS-020-F05, supports, high)
@@ -1345,7 +1348,6 @@
 - R-MIS-040 [b40n13-03-g1913-03-schema-and-processor-accounts.md](../../../research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md): [§ 4.2 The processors' own descriptions [F], L185–203](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b40n13-03-g1913-03-schema-and-processor-accounts.md#L185-L203) (R-MIS-040-F10, supports, high)
 - R-MIS-072 [b49-02-matching-gifts-dafs.md](../../../research/mission-2026-11-14/b49-02-matching-gifts-dafs.md): [§ 3.1 Link to the corporate-DAF direction, L158–168](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/b49-02-matching-gifts-dafs.md#L158-L168) (R-MIS-072-F06, supports, medium)
 - R-MIS-100 [direction-corporate-dafs.md](../../../research/mission-2026-11-14/direction-corporate-dafs.md): [§ 3. Sponsor-side corporate programs (CSV SA rows), L105–105](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/direction-corporate-dafs.md#L105) (R-MIS-100-F04, supports, high)
-- R-MIS-198 [queue-batch33-market-structure.md](../../../research/mission-2026-11-14/queue-batch33-market-structure.md): [§ 1.2 Lessons for DAF entrants that partner with a distributi…, L43–58](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-batch33-market-structure.md#L43-L58) (R-MIS-198-F02, supports, medium)
 - R-MIS-222 [queue-fidelity-chariot-goodstack-vanguard.md](../../../research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md): [§ 4.3 Is Goodstack used by a DAF sponsor or grant platform?, L150–162](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-fidelity-chariot-goodstack-vanguard.md#L150-L162) (R-MIS-222-F07, context, high)
 - R-MIS-224 [queue-infrastructure-nonprofit-costs-emerging.md](../../../research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md): [§ 1.1 Givinga: one sponsor, a technology company, many channe…, L95–99](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/queue-infrastructure-nonprofit-costs-emerging.md#L95-L99) (R-MIS-224-F02, supports, medium)
 - R-MIS-266 [validation-wave26-report.md](../../../research/mission-2026-11-14/validation-wave26-report.md): [§ Headline, L60–67](https://github.com/kemiller2002/daf-landscape/blob/d09da332d9d6ae49f395832d0a635d30a07e2758/research/mission-2026-11-14/validation-wave26-report.md#L60-L67) (R-MIS-266-F09, context, high)
@@ -1362,7 +1364,7 @@
 - Company guideline documents
 - AOGF Form 990 FYE 2026-03 Schedule D and O (XML)
 - Chronicle of Philanthropy 2023-10-10; Irish Times 2024-04-26
-- Goodstack Donation Delivery Policy 2024-11-15; Form 990 FY2024-25
+- DAFRC dataset; filed 990s
 
 <a id="DAF-09.05.01.02"></a>
 
@@ -1870,7 +1872,7 @@
 
 - Ten of the 22 people named on the credential's page work for a DAF sponsor or a sponsor's administrator, six at one administrator firm; the count is rated medium confidence and college-published employers bound the share between 0 and 68%
 - Sponsor influence is structurally enabled, not demonstrated
-- No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
+- No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch
 
 **Evidence strength:** medium (11 high, 13 medium-high, 25 medium, 3 low-medium). **Publication readiness:** ready-with-caveats. **Estimated length:** 300 words. **Scope:** independent-industry.
 
@@ -2015,13 +2017,13 @@
 
 <a id="DAF-09.07.01.03"></a>
 
-#### DAF-09.07.01.03 — No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
+#### DAF-09.07.01.03 — No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch
 
 **Editorial purpose:** Establish, qualify or reject this observation within 'The credential', citing the mapped findings and stating its limits.
 
 **Questions answered:**
 
-- What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch; its commercial value cannot be assessed from public sources
+- What evidence supports, qualifies or contradicts the claim: No enrolment, completion or holder figure had been published about eleven weeks after the credential's launch
 
 **Claim class:** observation. **Evidence strength:** low (1 high, 1 medium-high, 6 medium, 1 low-medium).
 
