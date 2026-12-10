@@ -14,7 +14,9 @@
   "existing_evidence": "Public documents, filings, published terms and web observation only; persona-based reasoning in two packages.",
   "question": "Why do sponsors stay with or leave administrators, what do buyers value, and how do operations staff actually work?",
   "investigation": "Structured interviews with at least: 6 sponsor operations leads across segments, 4 community-foundation CFOs, 4 advisers, 6 nonprofit development or finance staff, 3 vendor executives; win/loss interviews for the 44 recorded switch events.",
-  "disclosure": "This report draws on public documents only. No sponsor, vendor, adviser, donor or nonprofit was interviewed, so statements about motives, satisfaction and purchase decisions are inferences."
+  "disclosure": "This report draws on public documents only. No sponsor, vendor, adviser, donor or nonprofit was interviewed, so statements about motives, satisfaction and purchase decisions are inferences.",
+  "compensating_evidence": "Partial, for stated positions and observed outcomes only. Held: sponsors' and trade bodies' own comment letters on the 2023 proposed regulations and the 2026 docket (index only: data/mission-2026-11-14/daf-regs-2023-comments-summary.csv, data/mission-2026-11-14/docket-2026-submissions-2026-11-20.csv); dated switch and exit events with any reason the party itself published (research/competitive-displacement/data/evidence/trackC-switches.csv, data/mission-2026-11-14/tier-b-daf-exit-reasons.csv, data/mission-2026-11-14/cf-vendor-migrations-2022-2026.csv); public complaint and app-review corpora (data/mission-2026-11-14/daf-user-complaints-corpus.csv, data/mission-2026-11-14/play-store-reviews-2021plus.csv); hiring signals (data/mission-2026-11-14/daf-hiring-signals-2026.csv). Obtainable: the comment letters themselves, Form 990 Schedule O narratives and Part VII-B contractor changes year on year, published board minutes of community foundations. These show what organisations said in public and what they did; they cannot show why a sponsor stayed or left, what a buyer values, or how staff work. For motives and working practice: None: only interviews answer this.",
+  "would_change": "Win/loss interviews showing that the 44 recorded switches were driven by price or service rather than ownership change or migration burden would revise DAF-03.07.04 and the diagnosis in DAF-10.04. Buyer interviews showing willingness (or refusal) to pay would move DAF-09.06.01 and DAF-11.03.02 from hypothesis to evidenced, in either direction. Operations interviews contradicting the published procedures would revise the practice descriptions in Part 4."
  },
  {
   "id": "GAP-002",
@@ -62,7 +64,9 @@
   "existing_evidence": "A recipient-based review-need proxy from Schedule I; modelled minutes; field studies from other sectors; audited public-sector automation outcomes.",
   "question": "What do sponsors actually do at approval and between grants: how are grants routed, how long does each step take, how often is charity status re-checked, and how often do errors occur?",
   "investigation": "Obtain operating data from at least two sponsors under confidentiality, or run a time-and-motion study; obtain nonprofit-side reconciliation time from a sample of finance teams.",
-  "disclosure": "No sponsor's or administrator's operating data was available. Exception rates, handling times, how often charity status is re-checked and error rates in this report are screens of public filings or assumptions in models; none is measured. No rule requires periodic re-review, and how sponsors re-check is unknown."
+  "disclosure": "No sponsor's or administrator's operating data was available. Exception rates, handling times, how often charity status is re-checked and error rates in this report are screens of public filings or assumptions in models; none is measured. No rule requires periodic re-review, and how sponsors re-check is unknown.",
+  "compensating_evidence": "Partial, for scale and base rates only. Held: Form 990 Part IX functional expenses, staff counts and pay per employee (data/mission-2026-11-14/sponsor-cost-structure.csv, data/mission-2026-11-14/sponsor-pay-per-fte.csv, data/sponsor-expense-category-comparison-2024.csv); Schedule I recipient-type screens used as the review-need proxy (data/mission-2026-11-14/exception-proxy-refined-2026-11-19.csv, data/mission-2026-11-14/recipient-compliance-screen-top50.csv); grant-count denominators (data/mission-2026-11-14/grant-count-denominators-2026-11-20.csv); sponsors' published service levels and processing statements (data/mission-2026-11-14/sponsor-service-levels-2026.csv, data/mission-2026-11-14/grant-latency-statements-2026.csv); voided-grant lines where itemised (data/mission-2026-11-14/daf-grant-voids-top200.csv). Obtainable: IRS Exempt Organizations Business Master File monthly extracts and the TEOS auto-revocation list, which give the rate at which recipients' status actually changes (the base rate any re-check policy faces); IRS Data Book examination counts and SOI exempt-organisation statistics for enforcement frequency. These bound whole-organisation cost per grant and how many recipients might need review. They cannot show handling time, routing, how often status is re-checked, error rates, or how filed cost divides between DAF and non-DAF work: filed costs are accounting figures for the whole organisation, and every unit cost in the research is an allocation or a model output. For those quantities: None: only sponsor operating data or a time study answers this.",
+  "would_change": "Measured routing and handling times would replace the modelled minutes behind DAF-04.04.03, DAF-07.03.03 and DAF-10.07.03. If measured review effort is small or already change-driven, the candidate diagnosis DAF-10.05 falls and the options in DAF-11.01.01 lose their basis; if it is large and calendar-driven, DAF-10.05 could be promoted to a diagnosis. Measured error rates would settle DAF-04.07.01 and the saving claims in DAF-06.06.01."
  },
  {
   "id": "GAP-003",
@@ -84,12 +88,14 @@
   "existing_evidence": "Form 990 contractor lines, audited related-party notes for one sponsor, template agreements, DNS and hosting observation, vendor marketing.",
   "question": "What do administrators actually charge, and is the largest national programme administered or only hosted by the largest administrator?",
   "investigation": "Seek confirmation from the parties; request state-filed contracts and audit notes; examine FY2025 and FY2026 contractor schedules; obtain one executed agreement under confidentiality.",
-  "disclosure": "Vendor market shares are evidence-tiered floors. The largest single relationship in the estimate rests on hosting evidence alone, and no executed contract or price list was seen."
+  "disclosure": "Vendor market shares are evidence-tiered floors. The largest single relationship in the estimate rests on hosting evidence alone, and no executed contract or price list was seen.",
+  "compensating_evidence": "Partial, and the strongest compensation in the register. Held: Form 990 Part VII-B contractor payments harvested across sponsors (data/mission-2026-11-14/form990-contractors-harvest-full.csv, data/mission-2026-11-14/vendor-footprint-from-990-top250.csv); audited related-party administration payments for one sponsor (data/rcf-ren-audited-admin-payments-2020-2024.csv, data/mission-2026-11-14/sponsor-audit-notes.csv); the administrator's published template agreements (data/terms-snapshots/ren-rcf-msa-v1/2026-11-14.txt, data/ren-public-contract-clauses-2026.csv); hosting and certificate observations (data/watchlist-snapshots/2026-11-14/ct-give-all.json); a second-source pass (data/mission-2026-11-14/gap19-second-source-pass.csv). Obtainable: FY2025 and FY2026 Part VII-B and Schedule O, Schedule R related organisations, audited statements' related-party and concentration notes, state charity-registration filings that attach contracts with professional service providers, SEC filings where a public parent or adviser describes the programme. Part VII-B lists only the five highest-paid contractors above $100,000 and gives one total per payee with a short description, so it cannot show the price basis, the scope of service or relationships below the threshold; a template is not an executed agreement; hosting shows where a site is served, not who administers the programme.",
+  "would_change": "A filed contractor line, audit note or executed agreement showing that the largest national programme is administered (not only hosted) by the largest administrator would move the hosting-only tier into the evidenced share in DAF-03.05.02 and DAF-03.02.03; evidence that it is self-administered would cap the share at the lower tiers and weaken the concentration reading in DAF-10.06. An executed price list would replace the inferred prices in DAF-07.04.01 and DAF-07.04.03."
  },
  {
   "id": "GAP-004",
-  "class": "critical",
-  "title": "All validation was performed by AI agents of one model family; no independent human or expert review",
+  "class": "significant",
+  "title": "All validation was performed by AI agents of one model family; no independent human or expert review has taken place",
   "outline_ids": [
    "DAF-AP.03.01",
    "DAF-01.01.02",
@@ -100,9 +106,12 @@
    "DAF-AP.08.01"
   ],
   "existing_evidence": "Over fifty internal validation waves that re-read sources and recorded corrections; adversarial reviews by the same model family.",
-  "question": "Do the findings survive review by independent human experts in DAF operations, tax law and nonprofit accounting?",
-  "investigation": "Commission independent review: a tax-exempt-organisations lawyer for Parts 2, 8 and 10; a sponsor operations practitioner for Parts 4 to 6; an economist for Part 7; a statistician for the Schedule I analyses.",
-  "disclosure": "All checking of this research was re-checking within the research programme by AI agents of one model family. No person independent of the programme, and no subject expert, has reviewed it."
+  "question": "Would the findings survive review by people outside the programme with expertise in DAF operations, tax law, nonprofit accounting and statistics?",
+  "investigation": "Desirable, not required for publication, and subject to owner confirmation: review by a tax-exempt-organisations specialist (Parts 2, 8 and 10), a sponsor operations practitioner (Parts 4 to 6), an economist (Part 7) and a statistician (the Schedule I analyses). Within the programme and without outreach: publish the calculation register and return identifiers so that any reader can recompute the filed-data figures; keep same-family re-checks out of evidence strength.",
+  "disclosure": "All checking of this research was re-checking within the research programme by AI agents of one model family. No person independent of the programme, and no subject expert, has reviewed it. Independent review has not been commissioned; the report should be read as unreviewed desk research.",
+  "compensating_evidence": "Partial, for reproducibility only, not for review. Most quantitative findings rest on public filings (IRS e-file XML, audited statements, SEC filings) with return identifiers recorded, so any outside reader can recompute them; the calculation register (CALC- entries, being built in this round) is to record which headline figures were recomputed and with what result, and the contradictions register records what re-reading at source changed (report/canonical/contradictions.json). The research's corrections to a published third-party dataset are itemised for that publisher to accept or reject (data/mission-2026-11-14/dafrc-corrections-itemized.csv). None of this is independent review: the recomputation and re-reading were done by the same model family, which can repeat its own misreading. For interpretive, legal and model-design judgements: None: only review by people outside the programme answers this.",
+  "would_change": "An independent recomputation that failed to reproduce the corrected market totals would change DAF-03.01 and the diagnosis in DAF-10.02. A practitioner's finding that the lifecycle description is wrong in practice would change DAF-04.04.02 and DAF-10.01.01. An expert reading that contradicts a desk legal reading would change the affected items in Part 8 (DAF-08.01). The validation account in DAF-AP.03.01 and the confidence bands in DAF-12.02.01 would be restated whichever way review came out.",
+  "class_reason": "The register's critical class is rendered as 'publication blocker' and its listed remedy was a commissioned review. The owner decision of 2026-12-10 makes independent human review desirable, not mandatory, subject to owner confirmation, so the gap can no longer be stated as a blocker. It is not moved to 'desirable': the weakness itself is unchanged and bears on every conclusion, so it stays a significant weakness with a mandatory, prominent disclosure. Only the remedy's status changed, not the evidence. The disclosure must stay non-empty even though the validator enforces that only for critical gaps."
  },
  {
   "id": "GAP-005",
@@ -122,7 +131,9 @@
   "existing_evidence": "Compliance notes in the research record lapses (robots.txt and site terms); some material was withdrawn; an owner decision of 2026-11-20 resolved part; one sponsor's Program Agreement clauses cited in dozens of files remain uncleared.",
   "question": "Which cited material must be withdrawn, re-obtained by a permitted route or cleared by the owner before publication?",
   "investigation": "Build a register of every host read, with its robots rule and terms on the read date, the route used and each finding that depends on it; add a provenance flag to each such finding in the inventory; for each, obtain the operator's written permission, re-obtain by hand through a permitted route, or remove. Owner approval alone does not clear a third party's access rules.",
-  "disclosure": "Some material was collected by automated means from websites whose robots rules or terms disallow it. The owner authorised part of this on 2026-11-20; the site operators did not. Findings that rest on such material are marked and have not been cleared with the operators."
+  "disclosure": "Some material was collected by automated means from websites whose robots rules or terms disallow it. The owner authorised part of this on 2026-11-20; the site operators did not. Findings that rest on such material are marked and have not been cleared with the operators.",
+  "compensating_evidence": "Partial, by substitution of source. Where the same fact appears in a filing or other source that permits access (Form 990 and schedules, audited statements, SEC filings, state registries, regulations.gov, court records), the finding can be re-based on that source and the restricted read dropped. Held: logs of which hosts were read and under which rule (data/mission-2026-11-14/giving-circles-robots-log-2026-11-20.csv, data/mission-2026-11-14/owner-fetch-targets-2026-11-20.csv, data/mission-2026-11-14/owner-refetch-results-2026-11-20.csv, data/mission-2026-11-14/terms-lifted-fetch-2026-11-20.csv, data/terms-snapshots/manifest.csv). Filings do not reproduce a sponsor's or vendor's terms, programme agreement clauses or page content, so findings that quote those have no public substitute. This is a provenance question, not an evidence question: no dataset clears a third party's access rules.",
+  "would_change": "This gap changes what may be published, not what is true. If the register of restricted reads shows that the administrator-share evidence (DAF-03.05.02), the rail-cost findings (DAF-05.04.02) or the integration findings (DAF-06.02.02) depend on material that must be withdrawn and cannot be re-based on filings, those items lose support and their strength falls; DAF-AP.04.01 would record each withdrawal."
  },
  {
   "id": "GAP-006",
@@ -144,7 +155,9 @@
   "existing_evidence": "Validators flagged individual donor names in a private-foundation-to-DAF flow file, in lobbying material and in URL slugs of a log; prospect notes name individuals.",
   "question": "Which datasets and passages contain names of private individuals, and have they been redacted?",
   "investigation": "Inventory all natural-person names in the repository by class (donor or other private individual; officer, director or employee named in a public filing; public official; credential expert); remove the first class everywhere including exports; record a decision for each other class. Publication must use a redacted evidence export, since the names remain in the repository history.",
-  "disclosure": "The research files contain names of individuals taken from public filings and other sources. Names of donors and other private individuals are removed from this edition; officers and directors are named only where their public role is the point."
+  "disclosure": "The research files contain names of individuals taken from public filings and other sources. Names of donors and other private individuals are removed from this edition; officers and directors are named only where their public role is the point.",
+  "compensating_evidence": "None: only a name inventory of the repository answers this. No external dataset compensates. Public filings are the origin of many of the names (Form 990 Part VII officers, Schedule I recipients, Form 990-PF grant lines, lobbying disclosures), which bears on the decision for officers named in a public role but does not show where names of donors or other private individuals sit in the repository. Files known to need the inventory include data/mission-2026-11-14/pf-to-daf-flows-2026-11-20.csv and data/mission-2026-11-14/daf-lobbying-lda-2021plus.csv.",
+  "would_change": "No conclusion changes. The result changes which datasets and passages can appear in a public edition: DAF-02.04.02, DAF-08.06.03 and DAF-08.03.02 would cite aggregates in place of named lines, and DAF-AP.04.02 would state the redaction applied."
  },
  {
   "id": "GAP-007",
@@ -158,7 +171,9 @@
   "existing_evidence": "Four largest sponsors' FY2025 figures; 26 of the top 50 not indexed at the research date.",
   "question": "Do FY2025 totals confirm the corrected FY2024 picture, the concentration trend and post-2025 contribution behaviour?",
   "investigation": "Re-run the league table and netting when FY2025 returns are indexed; repeat for FY2026.",
-  "disclosure": "FY2025 and FY2026 filings were incomplete at the research date; FY2024 is the last full year."
+  "disclosure": "FY2025 and FY2026 filings were incomplete at the research date; FY2024 is the last full year.",
+  "compensating_evidence": "Partial. Held: FY2025 returns indexed at the research date (data/mission-2026-11-14/daf-sponsor-league-table-fy2025-refresh.csv, data/mission-2026-11-14/form990-harvest-fy2025-refresh.csv, data/mission-2026-11-14/dafrc-market-totals-netted-fy2025-refresh.csv). Obtainable before the remaining returns are indexed: sponsors' audited financial statements and annual giving reports for fiscal years ending in 2025, which give assets, contributions and grants for the largest sponsors; the DAF Research Collaborative's next annual dataset. Audited statements do not report the Schedule D Part I account count or the Schedule I lines needed for netting, and giving reports are self-reported on the sponsor's own definitions. For the netted FY2025 totals, only the remaining returns answer this, and they will be public when filed.",
+  "would_change": "FY2025 totals that reverse the corrected FY2024 picture (for example a fall in net-of-transfer grants or a break in the concentration trend) would revise DAF-03.01.02 and DAF-03.02.02 and the starting point of the scenarios in DAF-12.01.03."
  },
  {
   "id": "GAP-008",
@@ -173,7 +188,9 @@
   "existing_evidence": "Conflicting values recorded for a large sponsor-to-university grant, one sponsor's grant count, one sponsor's foreign-grant basis and the sponsor of record of a wealth-firm programme.",
   "question": "Which value is correct in each recorded conflict?",
   "investigation": "Re-read the filed XML and audited statements for each item; record the governing value in the superseded-figures register.",
-  "disclosure": "Some filed figures conflict between returns and are unresolved; each is shown in the contradictions register."
+  "disclosure": "Some filed figures conflict between returns and are unresolved; each is shown in the contradictions register.",
+  "compensating_evidence": "Substantial: the missing evidence is itself public. Each conflict is between filed figures, so re-reading the IRS e-file XML, any amended return and the audited statements for the same year resolves most of them. Held: data/mission-2026-11-14/bofa-cgf-conflict-2026-11-20.csv, data/mission-2026-11-14/aum-npt-foreign-2026-11-20.csv, data/mission-2026-11-14/npt-foreign-grants-breakdown-2026-11-19.csv and the contradictions register (report/canonical/contradictions.json). A filing cannot resolve a conflict where the two returns are each internally consistent and differ because of the filers' own classification; then only the filer can say which is right.",
+  "would_change": "Resolution of the sponsor-to-university grant value and the sponsor-of-record question would fix the figures in DAF-02.04.02 and DAF-03.03.02; the foreign-grant basis would fix DAF-05.05.01. None of the recorded conflicts is large enough to change a market total or a diagnosis."
  },
  {
   "id": "GAP-009",
@@ -186,7 +203,9 @@
   "existing_evidence": "Validation documents list corrections that were never applied to all affected files; older documents carry superseded figures.",
   "question": "Which documents still carry superseded figures that a writer could pick up?",
   "investigation": "Writers cite governing findings from the finding register only; optionally apply the outstanding correction lists to the research corpus.",
-  "disclosure": "Corrections found by later re-checks were not applied to every earlier research document; the report uses the governing figure in each case."
+  "disclosure": "Corrections found by later re-checks were not applied to every earlier research document; the report uses the governing figure in each case.",
+  "compensating_evidence": "Not an external-evidence gap; no filing or dataset bears on it. The compensating control is internal: the governing-finding field per argument (report/canonical/governing) and the contradictions register (report/canonical/contradictions.json) tell a writer which figure governs. They do not correct the older research documents, which still carry superseded figures.",
+  "would_change": "No conclusion changes if writers cite governing findings only. If a superseded figure were carried into a draft, the affected numbers in the corrections log DAF-AP.03.02 and the validation account DAF-AP.03.01 would be wrong, not the underlying finding."
  },
  {
   "id": "GAP-010",
@@ -200,7 +219,9 @@
   "existing_evidence": "Owner scope rule set the research window at 2021 onward; only incidental history exists.",
   "question": "What history is needed to explain present structure, and what are the primary sources?",
   "investigation": "Short sourced history from statute, Treasury and JCT reports, and the standard literature.",
-  "disclosure": "History before 2021 was not researched, so statements about how practices arose are hypotheses."
+  "disclosure": "History before 2021 was not researched, so statements about how practices arose are hypotheses.",
+  "compensating_evidence": "Substantial for dates and totals; the sources are public and were out of scope, not unavailable. Obtainable: the Pension Protection Act of 2006 and its Joint Committee on Taxation technical explanation, the Treasury report to Congress on DAFs and supporting organisations (2011), IRS SOI exempt-organisation statistics on DAF sponsors from tax year 2006, Notice 2006-109 and Notice 2017-73, and archived sponsor annual reports. Held: a partial event history from 2008 (data/historical-daf-lifecycle-events-2011-2026.csv) and an annual market series (data/mission-2026-11-14/daf-market-annual-series.csv). These show what the law and the totals were; they do not show why operating practices such as cheque payment or fee schedules arose.",
+  "would_change": "A sourced history showing that a practice the report classes as habit was adopted to meet a legal or audit requirement would change its structural-or-habit classification in DAF-10.02.02 and DAF-10.07.02; DAF-02.02.01 would move from hypothesis to sourced account."
  },
  {
   "id": "GAP-011",
@@ -214,7 +235,9 @@
   "existing_evidence": "Sponsor reports, convenience-sample surveys (some sponsor-funded), account-level payout from a research dataset.",
   "question": "Who holds DAFs, why, and how do they behave over time?",
   "investigation": "Locate academic account-level datasets; commission or license a probability survey; otherwise disclose.",
-  "disclosure": "Evidence on donor behaviour comes from sponsors' own reports and non-probability surveys."
+  "disclosure": "Evidence on donor behaviour comes from sponsors' own reports and non-probability surveys.",
+  "compensating_evidence": "Partial. Held: sponsors' published donor statistics (data/mission-2026-11-14/donor-behaviour-metrics-2021-2026.csv), opinion polls, some on probability panels, which measure public attitudes and not the behaviour of DAF holders (data/mission-2026-11-14/daf-opinion-polls-positions-2021-2026.csv), account counts and payout by sponsor from Schedule D Part I (data/mission-2026-11-14/dafrc-sponsor-schedule-d-fy2019-2024.csv, data/mission-2026-11-14/net-payout-by-sponsor.csv). Obtainable: the DAF Research Collaborative account-level dataset and donor survey, IRS SOI individual-return statistics on itemised charitable deductions, the Federal Reserve Survey of Consumer Finances and the Philanthropy Panel Study for household giving. Schedule D gives one account count and one total per sponsor, so filings show nothing about who holds accounts or how one account behaves over time; the household surveys do not identify DAF holders reliably; sponsor reports are self-selected.",
+  "would_change": "A probability sample showing that most accounts are small and pay out quickly, or the reverse, would change the description in DAF-09.01.01 and DAF-09.01.02 and the adviser-channel reading in DAF-09.02.03."
  },
  {
   "id": "GAP-012",
@@ -239,7 +262,9 @@
   "existing_evidence": "Published sponsor terms and pages; one intake study from public documents; vendor lists.",
   "question": "How do these lifecycle stages work in practice and what do they cost?",
   "investigation": "Targeted desk research on sponsor guides and audit notes plus practitioner interviews (see GAP-001).",
-  "disclosure": "Account opening, contribution intake, complex assets, investment operations and fund accounting are described from published policies only; practice was not observed."
+  "disclosure": "Account opening, contribution intake, complex assets, investment operations and fund accounting are described from published policies only; practice was not observed.",
+  "compensating_evidence": "Partial, for what is done and at what scale, not how. Held: audited statements' notes on investments, custody and related parties (data/mission-2026-11-14/sponsor-audit-notes.csv); investment menus (data/mission-2026-11-14/sponsor-investment-menus-2026.csv); non-cash vendors and volumes (data/mission-2026-11-14/noncash-gift-vendors-2026.csv, data/mission-2026-11-14/noncash-vendor-volumes-2026-11-20.csv); in-fund expenses (data/mission-2026-11-14/infund-expense-nationals-2026.csv). Obtainable: Form 990 Schedule M (non-cash contributions by type, with counts and method of valuation), Form 8283 and 8282 rules, Schedule D Part VII to IX investment detail, Part IX line 11f investment-management fees. Schedule M shows how many non-cash gifts of each type a sponsor received and their reported value; it does not show the steps, time or cost of accepting, valuing and liquidating them. Practice is unobserved.",
+  "would_change": "Evidence that complex-asset intake or fund accounting carries a large share of operating cost would change the cost description in DAF-04.02.02 and DAF-04.06.01 and the segment contrasts in DAF-03.03.04; evidence that onboarding is largely automated at national sponsors would revise DAF-04.01."
  },
  {
   "id": "GAP-013",
@@ -256,7 +281,9 @@
   "existing_evidence": "Vendor-published timing study; void rates where itemised in filings; a handful of fraud disclosures.",
   "question": "How long do grants take by rail, and how often do they fail?",
   "investigation": "Request data from sponsors; analyse nonprofit bank-receipt data from a partner; otherwise disclose vendor provenance.",
-  "disclosure": "No sponsor publishes grant timing, void, reissue or fraud rates; loss cases cited are from adjacent sectors."
+  "disclosure": "No sponsor publishes grant timing, void, reissue or fraud rates; loss cases cited are from adjacent sectors.",
+  "compensating_evidence": "Partial. Held: voided and returned grant lines where sponsors itemise them (data/mission-2026-11-14/daf-grant-voids-top200.csv, data/mission-2026-11-14/daf-grant-voids-disclosures.csv); sponsors' stated processing times, which are policy statements (data/mission-2026-11-14/grant-latency-statements-2026.csv); fraud and loss disclosures (data/mission-2026-11-14/sponsor-fraud-loss-disclosures.csv, data/mission-2026-11-14/daf-security-incidents-2021plus.csv); state unclaimed-property rules for uncashed grants (data/mission-2026-11-14/uncashed-grant-rules-2026.csv). Obtainable: Form 990 Part VI line 5 and Schedule O disclosures of significant diversion of assets, state unclaimed-property holder reports where published, audited statements' notes on grants payable. A stated minimum or range is not a measured time; itemised voids exist for a minority of sponsors and do not distinguish cause; a diversion disclosure shows that a loss above the reporting threshold occurred, not a rate.",
+  "would_change": "Measured timing by rail showing that cheque grants are not materially slower than electronic ones would weaken DAF-04.05.02 and DAF-04.05.03; a measured fraud or reissue rate materially above the adjacent-sector cases would raise the weight of DAF-05.07.01 and DAF-08.07.01 and strengthen the option in DAF-11.01.03."
  },
  {
   "id": "GAP-014",
@@ -274,7 +301,9 @@
   "existing_evidence": "Studies published by a payments vendor and partners; filings-based matched sample.",
   "question": "What do nonprofits experience and what does DAF revenue cost them to process?",
   "investigation": "Neutral nonprofit survey or interviews; time study of reconciliation.",
-  "disclosure": "Evidence on recipients' experience comes mainly from vendors that sell a remedy and from complaint samples, not from a probability sample of charities."
+  "disclosure": "Evidence on recipients' experience comes mainly from vendors that sell a remedy and from complaint samples, not from a probability sample of charities.",
+  "compensating_evidence": "Partial. Held: a filings-based matched sample of recipients and DAF revenue share (data/mission-2026-11-14/daf-share-of-recipient-revenue-2026-11-19.csv, data/mission-2026-11-14/nonprofit-daf-revenue-benchmarks-2021-2026.csv); what recipients are charged by rail, from published fee schedules (data/mission-2026-11-14/nonprofit-daf-receipt-fees-2026.csv, data/mission-2026-11-14/nonprofit-receipt-cost-by-rail.csv); a scan of recipients' own donation pages and gift-office policies (data/mission-2026-11-14/nonprofit-donate-page-daf-scan-2026.csv, data/mission-2026-11-14/gift-office-daf-policies-2026.csv); which sponsors pass donor details by default (data/mission-2026-11-14/donor-info-defaults-top20-2026-11-19.csv). Obtainable: recipients' Form 990 Part VIII and Schedule B totals (public copies omit donor names), neutral sector surveys of nonprofit finance staff. Filings show how much a charity received and what a rail charges; they do not show staff time spent identifying, acknowledging and reconciling a grant, nor what recipients experience. For that: None: only a neutral survey or time study answers this.",
+  "would_change": "A neutral study showing that reconciliation time per DAF grant is small would weaken DAF-05.06.01 and the diagnosis in DAF-10.03; one showing it is large and concentrated in grants without donor details would strengthen DAF-10.03.01 and DAF-10.03.02."
  },
  {
   "id": "GAP-015",
@@ -291,12 +320,14 @@
   "existing_evidence": "Spend medians, absence of tenders, modelled economics; the research itself corrected an ability-to-pay reading.",
   "question": "Would any segment buy advisory, software or administration from a new provider, at what price?",
   "investigation": "Buyer discovery interviews; pilot pricing conversations; treat all demand statements as hypotheses until then.",
-  "disclosure": "No buyer was interviewed and no tender or quoted price was seen; statements about demand are hypotheses."
+  "disclosure": "No buyer was interviewed and no tender or quoted price was seen; statements about demand are hypotheses.",
+  "compensating_evidence": "None: only buyer evidence (interviews, tenders, quoted or paid prices) answers this. Filings show what sponsors spend now, not what they would buy: Part VII-B contractor payments and Part IX lines 11 and 14 give current outsourced and technology spend (data/mission-2026-11-14/form990-contractors-harvest-full.csv, data/mission-2026-11-14/sponsor-cost-structure.csv); public procurement portals would show any tender by a public-body foundation, and none was found in the scope read. Current spend is an upper reference for budget, not evidence of willingness to switch or pay.",
+  "would_change": "Any observed purchase, tender or refusal would change the standing of every demand statement: evidence of paid demand in a segment would move DAF-11.03.01 and DAF-11.03.02 from hypothesis to evidenced and alter the comparison in DAF-11.02.01; consistent refusal would remove that entry model. DAF-09.06.01 and DAF-09.06.02 would be rewritten on observed decision criteria."
  },
  {
   "id": "GAP-016",
-  "class": "critical",
-  "title": "Open legal questions without counsel's opinion",
+  "class": "significant",
+  "title": "Legal statements are the research's own desk readings; several legal questions are open",
   "outline_ids": [
    "DAF-08.03.04",
    "DAF-08.01.04",
@@ -319,9 +350,12 @@
    "DAF-10.08.01.03"
   ],
   "existing_evidence": "Desk readings of statute, regulations and terms; a regulatory applicability map with points marked unconfirmed.",
-  "question": "Money-transmission status of shared infrastructure; earmarking and public support; classification of giving credits; enforceability of credential warranties; which controls are legally required.",
-  "investigation": "Obtain written counsel's review of the legal chapters and the applicability map.",
-  "disclosure": "Legal statements in this report are desk readings by the research programme. No lawyer has reviewed them; they are not legal advice and must not be relied on to change a control."
+  "question": "Money-transmission status of shared infrastructure; earmarking and public support; classification of giving credits; enforceability of credential warranties; which controls are legally required. On each, what does the primary text read by the research support, and how far may the report word it?",
+  "investigation": "Within the programme: word every legal statement as a desk reading with the primary text cited; class it as inference unless the statute or regulation text is itself the claim; enter each open question and each legal claim about a named party in the publication risk register (category regulatory-interpretation) with its disposition; read the primary texts still unread (GAP-034); pass the legal chapters through the assurance process. This is not legal advice and is not a substitute for it.",
+  "disclosure": "Legal statements in this report are desk readings of statute, regulations and published terms by the research programme. They are not legal advice, no lawyer has reviewed them, and they must not be relied on to change a control or take a legal position. Questions the research could not settle from the texts read are marked as open.",
+  "compensating_evidence": "Partial, for the text of the law only. Held and cited: desk readings of the Internal Revenue Code sections, Treasury regulations and IRS notices, a fifty-state check (data/mission-2026-11-14/state-daf-law-50-state-check-2026-11-19.csv, data/mission-2026-11-14/state-intermediary-registration-2026.csv) and published terms. Obtainable: IRS private letter rulings and revenue procedures on reliance and earmarking, FinCEN administrative rulings on money transmission, state money-transmitter statutes and regulator interpretive letters, court opinions. Primary text and published rulings show what the rule says and how an agency applied it to stated facts. They cannot show how the rule applies to a particular organisation's facts, how a regulator or court would decide an untested question, or whether a warranty is enforceable; a desk reading by the research does not become stronger by being repeated.",
+  "would_change": "An authoritative ruling or decision that shared grant-payment infrastructure is money transmission would change DAF-05.04.02 and DAF-08.03.04; one that a control now treated as policy is legally required (or the reverse) would change the classification in DAF-10.08.02 and the options in DAF-11.01.01; a contrary reading of earmarking and public support would change DAF-08.01.04 and DAF-02.01.02.",
+  "class_reason": "The critical class is rendered as 'publication blocker' and this gap's only listed remedy was written counsel's review. Under the owner decision of 2026-12-10 that review is not required for publication, so the gap cannot stand as a blocker whose closure is counsel review. The weakness is not reduced: the legal statements remain the research's own desk readings and the open questions remain open. It is recorded as a significant weakness with a mandatory disclosure, and the publication risk of each legal claim is carried item by item in the publication risk register, which is where blocking, if any, is decided. If the lead prefers to keep the class, the proposed text still applies."
  },
  {
   "id": "GAP-017",
@@ -345,7 +379,9 @@
   "existing_evidence": "Terms for about ten of the top twenty sponsors; one sponsor's 2026 documents inaccessible throughout.",
   "question": "Do the unread terms change the findings on access restrictions, export and loss allocation?",
   "investigation": "Manual reading of the remaining terms by a permitted route.",
-  "disclosure": "Terms were read for about half the twenty largest sponsors, and one major sponsor's 2026 policies could not be read; statements about that sponsor's payment methods are not determinable from the documents read."
+  "disclosure": "Terms were read for about half the twenty largest sponsors, and one major sponsor's 2026 policies could not be read; statements about that sponsor's payment methods are not determinable from the documents read.",
+  "compensating_evidence": "Partial. The missing evidence is public documents not yet read by a permitted route; nothing substitutes for reading them. Held: terms and clause census for the sponsors read (data/mission-2026-11-14/sponsor-terms-census-top20-2026.csv, data/mission-2026-11-14/sponsor-terms-clauses-2026.csv, data/mission-2026-11-14/sponsor-transfer-portability-terms-v2.csv, data/mission-2026-11-14/sponsor-grant-payment-policies.csv). Filings add little: Form 990 Schedule D Part I lines 5 and 6 record only whether the sponsor tells donors in writing that assets are its property and that grants must be for charitable purposes, and Schedule O may describe policies in general terms. They do not show access restrictions, export rights or loss allocation.",
+  "would_change": "If the unread terms grant export or outbound-transfer rights that the read half lacks, the absence findings in DAF-06.03.01 and the diagnosis DAF-10.04 would be narrowed to the sponsors read; if they contain the same restrictions, DAF-06.02.02 and DAF-08.04.02 could be stated for the top twenty. The buyer questions in DAF-11.05.01 would follow."
  },
  {
   "id": "GAP-018",
@@ -358,7 +394,9 @@
   "existing_evidence": "Ledger identified for about a fifth of portal-layer assets.",
   "question": "Which ledgers do large community foundations run?",
   "investigation": "Job postings, audit notes, vendor case studies and direct enquiry.",
-  "disclosure": "The ledger and system of record are unknown for most community-foundation DAF assets."
+  "disclosure": "The ledger and system of record are unknown for most community-foundation DAF assets.",
+  "compensating_evidence": "Partial. Held: vendor and ledger signals by sponsor (data/mission-2026-11-14/cf-ledger-families-2026-v2.csv, data/mission-2026-11-14/cf-ledger-vendors-2026.csv, data/mission-2026-11-14/cf-vendor-map-by-ein-v2.csv), hiring signals (data/mission-2026-11-14/daf-hiring-signals-2026.csv), Part VII-B contractor lines (data/mission-2026-11-14/form990-contractors-harvest-full.csv). Obtainable: FY2025 and FY2026 Part VII-B and Part IX line 14 (information technology), audited statements where a system change is noted, vendors' published client lists. A contractor line names a payee only if it is among the five highest paid above $100,000, which most ledger licences are not; a job posting or client list is a signal, not a record of the system in use.",
+  "would_change": "A ledger identified for most assets and concentrated in one or two products would add a second concentration layer to DAF-03.05.03 and bear on switching cost in DAF-04.06.01; a dispersed picture would leave both as written."
  },
  {
   "id": "GAP-019",
@@ -375,7 +413,9 @@
   "existing_evidence": "Two estimates of tail community-foundation cost on different bases; realised fees from a handful of schedules.",
   "question": "What does DAF administration cost a small community foundation, on one stated basis?",
   "investigation": "Reconcile the two estimates in one table; widen the fee-schedule sample.",
-  "disclosure": "Estimates of what DAF administration costs small community foundations conflict; they allocate whole-organisation cost by rule, rest on 34 fee schedules, and the fee pool for the smallest sponsors is largely imputed."
+  "disclosure": "Estimates of what DAF administration costs small community foundations conflict; they allocate whole-organisation cost by rule, rest on 34 fee schedules, and the fee pool for the smallest sponsors is largely imputed.",
+  "compensating_evidence": "Partial, and improvable from public sources alone. Held: fee schedules and realised fee rates (data/mission-2026-11-14/cf-daf-fee-census-refresh-2026-11-19.csv, data/mission-2026-11-14/tail-realised-fees-all-2026-11-20.csv, data/mission-2026-11-14/tail-cf-fee-sample-2026-11-20.csv, data/mission-2026-11-14/long-tail-fee-census-2026-11-19.csv), whole-organisation cost from Part IX (data/mission-2026-11-14/long-tail-operating-cost-2026-11-19.csv, data/mission-2026-11-14/sponsor-cost-structure.csv), fund counts (data/mission-2026-11-14/tail-cf-fund-counts-2026-11-20.csv). Obtainable: more published fee schedules, audited statements that show administrative-fee revenue by fund type, Schedule D Part I and Part V (endowment) to separate DAF from other funds. A community foundation's return reports one set of functional expenses for all fund types, so any DAF cost is an allocation by rule; widening the sample narrows the fee estimate, not the cost estimate.",
+  "would_change": "A reconciled estimate showing that DAF administration at small community foundations costs more than the fees charged would support the cross-subsidy reading in DAF-03.04.02 and DAF-09.03.01 and the option in DAF-11.01.01; one showing fees cover cost would remove it and change the classification in DAF-10.08.02."
  },
  {
   "id": "GAP-020",
@@ -392,7 +432,9 @@
   "existing_evidence": "Rebuilt zero-based model: $0.33bn at 15 to 30 basis points (R-CAC-100-F02). Zero-based operational model: $1.85bn at $250,000 balances, about $10bn at $100,000 (R-ZBE-001-F03). Capital-minimisation model: $1.85bn standalone, $2.46bn to $2.65bn full scope (R-COM-019-F01). Displacement model: $1.92bn operating (R-CDP-016-F02).",
   "question": "Which inputs differ and why?",
   "investigation": "Line-by-line reconciliation, or cite only the governing model with ranges.",
-  "disclosure": "The break-even figures come from several models built for the commissioning party that give results between $0.33bn and about $10bn depending on model, scope and mean balance. They have not been reconciled and none uses measured inputs."
+  "disclosure": "The break-even figures come from several models built for the commissioning party that give results between $0.33bn and about $10bn depending on model, scope and mean balance. They have not been reconciled and none uses measured inputs.",
+  "compensating_evidence": "Partial, for the model inputs that are filed quantities. Held: the models' inputs and outputs (research/zero-based-operational-economics/data/model-inputs, research/zero-based-operational-economics/data/model-outputs, research/competitive-advantage-creation/zero-based-economics/data/inputs/expenses.csv, research/competitive-displacement/data/model-inputs/registry-parameters.csv) and filed cost per account and per dollar at existing sponsors (data/mission-2026-11-14/sponsor-operating-efficiency-2026-11-20.csv, data/mission-2026-11-14/sponsor-fee-revenue-margin-2026-11-19.csv). Filed figures can test whether a model's fee yield and whole-organisation cost per account are inside the range of real sponsors, including recent entrants (data/mission-2026-11-14/daf-startup-cohort-2021-2026.csv). They cannot supply the inputs that drive the disagreement: handling minutes, automation rates, staffing at a new operator and mean balance of accounts not yet won. A line-by-line reconciliation is internal work that needs no new evidence but removes none of the assumptions.",
+  "would_change": "A reconciliation showing that the spread comes from one or two inputs (mean balance, scope) would let DAF-11.04.02 and DAF-07.05.02 state one range with its drivers; measured inputs from an operating sponsor could place the figure anywhere in or outside the current $0.33bn to about $10bn range and would replace the model documentation in DAF-AP.07.02."
  },
  {
   "id": "GAP-021",
@@ -404,7 +446,9 @@
   "existing_evidence": "Advertising lines and indirect evidence.",
   "question": "What does it cost to acquire an account?",
   "investigation": "Interviews; analysis of digital-first sponsors' filings over time.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Partial. Held: Part IX line 12 advertising and promotion and related lines by sponsor and year (data/mission-2026-11-14/sponsor-marketing-spend-2021-2025.csv), new-account frames (data/mission-2026-11-14/new-daf-holders-frame-2022-2026.csv), account counts from Schedule D Part I. Dividing advertising spend by the net change in accounts gives an upper or lower reference depending on closures, not an acquisition cost: affiliated national sponsors acquire through a parent whose marketing is not in the sponsor's return, and the net change in accounts hides closures.",
+  "would_change": "A measured acquisition cost that is high relative to fee revenue per account would strengthen the barrier described in DAF-07.02.04; a low one would weaken it."
  },
  {
   "id": "GAP-022",
@@ -416,7 +460,9 @@
   "existing_evidence": "One line per recipient on Schedule I.",
   "question": "How many transfers and of what kind lie behind each large line?",
   "investigation": "Sponsor enquiry; FY2025 counterpart analysis.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Partial. Held: Schedule I lines between sponsors and their FY2025 counterparts (data/mission-2026-11-14/daf-to-daf-flows-990.csv, data/mission-2026-11-14/daf-to-daf-fy2025-counterparts.csv, data/mission-2026-11-14/daf-to-daf-flows-top50.csv). Schedule I gives one total per recipient per return, so the number and kind of transfers behind a line (account moves, donor-directed grants to another sponsor's fund, programme migrations) cannot be recovered from filings. Sponsor annual reports occasionally state transfer counts.",
+  "would_change": "A breakdown showing that most of a large line is programme migration rather than donor-directed transfers would change the interpretation of sponsor-to-sponsor flows in DAF-02.04.02, not the netted totals."
  },
  {
   "id": "GAP-023",
@@ -429,7 +475,9 @@
   "existing_evidence": "Lenders' public filings; one vendor's owner unconfirmed.",
   "question": "Who owns each vendor and how is it financed?",
   "investigation": "Corporate registry searches; direct enquiry.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Partial. Held: lenders' SEC filings naming vendor borrowers (N-PORT holdings and business-development-company schedules of investments: data/mission-2026-11-14/vendor-lenders-nport-2026.csv, data/mission-2026-11-14/bdc-loans-daf-ecosystem-v2.csv, data/mission-2026-11-14/bdc-loans-latest-marks-v2.csv), ownership and funding tables (data/mission-2026-11-14/pe-ownership-by-company.csv, data/mission-2026-11-14/company-funding.csv). Obtainable: state corporate registries, SEC Form D notices, UCC financing statements, filings of public parents. A lender's fair-value mark shows how that lender values a loan at a date; it does not show the vendor's revenue, profitability or covenant position, and private vendors file no accounts.",
+  "would_change": "Evidence of distress at a vendor serving a large share of sponsors (a deeply marked-down loan, a default) would raise the continuity risk stated in DAF-03.06.02; confirmation of the unconfirmed owner would complete DAF-03.06.01."
  },
  {
   "id": "GAP-024",
@@ -441,7 +489,9 @@
   "existing_evidence": "Press coverage from 2015 and sponsor statements.",
   "question": "How concentrated is grant volume at year end today?",
   "investigation": "Sponsor reports and interviews.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Partial. Held: sponsors' published grant statistics (data/mission-2026-11-14/sponsor-published-grant-stats-2026-11-19.csv). Obtainable: sponsor annual giving reports that state the share of grants or contributions in the fourth quarter or December. Form 990 reports annual totals only, so filings show no within-year pattern; the published figures are self-reported by a few large sponsors.",
+  "would_change": "A current figure showing year-end concentration much higher or lower than the 2015 press accounts would change the capacity description in DAF-04.05.04."
  },
  {
   "id": "GAP-025",
@@ -454,7 +504,9 @@
   "existing_evidence": "Docket index; 50 of 51 jurisdictions checked.",
   "question": "What do the 2026 docket letters say, and does the remaining state have a DAF rule?",
   "investigation": "Manual retrieval.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "The missing evidence is itself public and obtainable: the comment letters are on regulations.gov and the remaining state's code is published. Held: the docket index and metadata (data/mission-2026-11-14/docket-2026-submissions-2026-11-20.csv, data/mission-2026-11-14/docket-2026-comment-metadata-2026-11-20.csv) and the state check (data/mission-2026-11-14/state-daf-law-50-state-check-2026-11-19.csv). An index shows who commented, not what they said.",
+  "would_change": "Letters showing organised sponsor opposition or support on a specific rule would sharpen DAF-08.01.02; a DAF-specific rule in the unchecked state would add a row to DAF-08.03.01."
  },
  {
   "id": "GAP-026",
@@ -467,7 +519,9 @@
   "existing_evidence": "Public pages only.",
   "question": "What do donors actually get at each sponsor?",
   "investigation": "Authenticated walkthroughs with donor consent.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Partial. Held: the feature census from public pages (data/mission-2026-11-14/donor-feature-census-2026.csv, data/mission-2026-11-14/portal-features-2026-11-19.csv) and published programme guides. Public pages and guides are product documentation: they show what a sponsor says its donor portal offers, not what a logged-in donor can do. No filing describes product features. For behaviour behind a login: None: only an authenticated walkthrough with donor consent answers this.",
+  "would_change": "A completed matrix showing little real difference between sponsors' donor features would weaken the differentiation account in DAF-03.08.02; large differences would support DAF-09.01.03."
  },
  {
   "id": "GAP-027",
@@ -483,7 +537,9 @@
   "existing_evidence": "Legal reading that periodic re-verification is policy.",
   "question": "Would auditors accept change-driven monitoring?",
   "investigation": "Enquiry of two audit firms with DAF sponsor clients.",
-  "disclosure": "No auditor was asked whether checking charity status on change, in place of scheduled re-checks, would be accepted."
+  "disclosure": "No auditor was asked whether checking charity status on change, in place of scheduled re-checks, would be accepted.",
+  "compensating_evidence": "None: only enquiry of auditors or a published audit-standard interpretation answers this. Sponsors' audited statements show that auditors issue unmodified opinions on sponsors as they operate now (data/mission-2026-11-14/sponsor-audit-notes.csv); auditing standards and the AICPA not-for-profit audit guide could be read for what evidence an auditor needs over grant eligibility. Neither shows whether an auditor would accept a change from scheduled re-checks to checks triggered by a status change, and no rule read requires scheduled re-checks in the first place.",
+  "would_change": "An auditor's statement that scheduled re-checks are expected would turn a practice the report treats as policy into a practical constraint, changing DAF-10.05.03 and DAF-10.08.02 and removing an option from DAF-11.01.01; acceptance would leave them as written with one caveat removed."
  },
  {
   "id": "GAP-028",
@@ -495,7 +551,9 @@
   "existing_evidence": "Notes on Canada, Australia and the UK.",
   "question": "What can be learned from other jurisdictions' experience of payout floors?",
   "investigation": "Literature review.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "Substantial; the sources are public. Held: Canadian registered-charity data and rules, Australian ancillary-fund rules and a list of vehicles (data/mission-2026-11-14/canada-daf-panel-2026-11-19.csv, data/mission-2026-11-14/australia-ancillary-fund-rules-2026-11-19.csv, data/mission-2026-11-14/international-daf-vehicles-2026.csv). Obtainable: Canada Revenue Agency T3010 data before and after the disbursement-quota increase that took effect in 2023, Australian Taxation Office ancillary-fund statistics, Charity Commission for England and Wales registers. These show payout before and after a rule change in another legal system; they cannot show what a floor would do under United States law and sponsor structure.",
+  "would_change": "Evidence that a payout floor abroad changed grant timing without changing totals, or reduced contributions, would add a qualified comparator to DAF-08.06.01; it would not change a conclusion about the United States."
  },
  {
   "id": "GAP-029",
@@ -507,7 +565,9 @@
   "existing_evidence": "Five documents linked from the education research do not exist in the repository.",
   "question": "Were these documents written?",
   "investigation": "Ask the owner; remove the links if not.",
-  "disclosure": ""
+  "disclosure": "",
+  "compensating_evidence": "None: only the owner or the repository history answers whether the documents were written. No external source bears on it.",
+  "would_change": "No conclusion changes; DAF-09.07.01 would drop or restore five links."
  },
  {
   "id": "GAP-030",
@@ -528,12 +588,14 @@
   "existing_evidence": "Model documents built for the commissioning party; vendor marketing; user-reported productivity. The research had no authenticated access to any sponsor or vendor system, and its own reviews found that simulations restate their parameters (R-ZBE-021-F03, R-AIN-094-F03, R-CDP-011-F04).",
   "question": "What does any automated or AI-assisted DAF operation actually save, at what error rate, when run on real grants at a sponsor?",
   "investigation": "A measured pilot at a sponsor or administrator with before-and-after handling time, exception rate and error rate, reviewed by someone outside the research programme.",
-  "disclosure": "No product, prototype or live system was tested in this research. Every figure for the cost or saving of automation or AI is the output of a model built for the commissioning party from assumed inputs."
+  "disclosure": "No product, prototype or live system was tested in this research. Every figure for the cost or saving of automation or AI is the output of a model built for the commissioning party from assumed inputs.",
+  "compensating_evidence": "Partial, at the margin. Held: two experiments by the research on public filed data, which measure the accuracy of recipient-name matching and sanctions-name screening methods on Schedule I lines (research/ai-native-daf-enterprise/charity-vetting-ai/README.md, data/charity-vetting-ai/resolution-eval-sample.csv); field studies of AI assistance and audited automation outcomes in other sectors (data/mission-2026-11-14/ai-calibration-evidence-2026-11-19.csv, data/mission-2026-11-14/manual-improvement-evidence-2026-11-20.csv); vendors' product documentation (data/mission-2026-11-14/philanthropy-ai-products-2026.csv, data/mission-2026-11-14/announced-vs-delivered.csv). An offline test of a matching method on public data is not a test of a product in operation; other sectors' results are not DAF results; documentation states what a product is said to do. No filing reports automation rates, savings or error rates. For the saving and error rate of any automated DAF operation: None: only a measured pilot on real grants answers this.",
+  "would_change": "A measured pilot showing savings near the modelled figures at an acceptable error rate would let DAF-06.06.01, DAF-06.06.02 and DAF-07.05.03 cite a measurement in place of model output and would support the case study in DAF-11.04.01; a pilot showing small savings or a material error rate would remove the economic basis of DAF-11.04.02 and the model results in DAF-AP.07.03."
  },
  {
   "id": "GAP-031",
   "class": "critical",
-  "title": "No legal review by counsel and no right of reply for statements about named organisations",
+  "title": "Statements about named organisations rest on the research's own reading of public records; no right of reply has been offered",
   "outline_ids": [
    "DAF-03.05.02",
    "DAF-03.06.02",
@@ -553,9 +615,12 @@
    "DAF-AP.05.02"
   ],
   "existing_evidence": "Public filings, published terms and press reports. The research rules barred outreach, so no named party has seen any statement; no lawyer has read any part (GAP-016 covers the open legal questions, this gap covers defamation, confidentiality and accuracy of statements about identifiable parties).",
-  "question": "Is each statement about a named organisation accurate on the record, fairly worded, and has the organisation had the chance to correct it?",
-  "investigation": "Counsel's pre-publication read of every item carrying the named-party marker; written right of reply to each named organisation with a stated period; record of replies and changes. Requires the owner to lift the research rule against outreach.",
-  "disclosure": "Statements about named organisations in this report are drawn from public records and have not been reviewed by counsel or put to the organisations concerned."
+  "question": "Is each statement about a named organisation accurate on the cited record at its date, worded no further than that record, and has its publication risk been assessed and disposed of?",
+  "investigation": "Enter every claim about a named organisation in the publication risk register with supporting and contrary findings, potential harm, mitigation and a disposition (publish as written, publish with qualification, rewrite, seek additional evidence, offer right of reply, or exclude from the public edition). Re-read the cited record for each before drafting. No outreach takes place without explicit owner authorisation, so 'offer right of reply' is a disposition that waits for that authorisation; until it is given such items are reworded to the filed record or held out of the public edition. The research's assessment of publication risk is not legal advice.",
+  "disclosure": "Statements about named organisations in this report are drawn from public records as read by the research programme at the dates cited. The organisations concerned have not been asked to comment and have not been offered a right of reply. The research's assessment of these statements is not legal advice.",
+  "compensating_evidence": "Partial, for accuracy on the record only. Each statement about a named organisation can be checked against that organisation's own public filings, which are its own statements: Form 990 and schedules, audited financial statements, SEC filings of public parents, state charity registrations, court dockets and regulator releases. Held: data/mission-2026-11-14/state-registration-2026-11-20.csv, data/mission-2026-11-14/daf-litigation-2026-11-20.csv, data/mission-2026-11-14/sponsor-audit-notes.csv, data/mission-2026-11-14/form990-contractors-harvest-full.csv. A filing can show that a statement matches the record at its date. It cannot show that the record is current, complete or correctly read, that an inference drawn from it is fair, or what the organisation would say in reply.",
+  "would_change": "A correction from a named organisation, or a later filing, showing that an administration relationship, ownership fact or incident is wrongly stated would change the affected items in DAF-03.05.02, DAF-03.06.02, DAF-08.07.01 and the reference profiles in DAF-AP.05.01 and DAF-AP.05.02. Absent a reply, those items stay worded to the cited record with no inference about motive.",
+  "class_reason": "Class kept, remedy changed. The exposure (possible inaccuracy or unfairness to identifiable organisations) is not reduced by the owner decisions, so the gap is not downgraded. What changes is the closing condition: no longer counsel's read and a right of reply as default gates, but a recorded disposition in the publication risk register for every named-party claim before publication, which the programme can complete itself. Counsel review is not required; right of reply is one possible disposition and needs explicit owner authorisation."
  },
  {
   "id": "GAP-032",
@@ -571,7 +636,9 @@
   "existing_evidence": "State breach-register entries and vendors' unscoped assurance statements (R-MIS-183-F01, R-MIS-308-F06); no privacy-law applicability analysis, no continuity or recovery plan read.",
   "question": "Which privacy and safeguards rules reach a sponsor, its affiliate and its vendors, what incidents have occurred, and what continuity arrangements exist?",
   "investigation": "Systematic read of state breach registers for the top fifty sponsors and main vendors; counsel's applicability note; request continuity summaries from vendors.",
-  "disclosure": "Privacy obligations, security incidents and business-continuity arrangements were not researched systematically; the report's assurance findings cover published assurance statements only."
+  "disclosure": "Privacy obligations, security incidents and business-continuity arrangements were not researched systematically; the report's assurance findings cover published assurance statements only.",
+  "compensating_evidence": "Partial, for incidents and published assurance only. Held: state breach-notification entries and incident lists (data/mission-2026-11-14/breach-notices-daf-parents-2026-11-20.csv, data/mission-2026-11-14/daf-security-incidents-2021plus.csv), scope of vendors' assurance statements (data/mission-2026-11-14/vendor-assurance-scope-2026.csv). Obtainable: state attorney-general breach registers read systematically for the top fifty sponsors and main vendors, SEC Form 8-K Item 1.05 cybersecurity disclosures of public parents and vendors, audited statements' subsequent-event notes. Registers show breaches that met a state's notification threshold and were filed; they do not show unreported incidents, the state of controls, or whether a continuity plan exists or works. SOC reports are not public.",
+  "would_change": "A systematic register read showing repeated incidents at a vendor serving many sponsors would raise the risk rating in DAF-08.07.01 and DAF-08.07.03 and qualify DAF-06.04.01; a clean read would leave them as written, stated as 'none found in the registers read'."
  },
  {
   "id": "GAP-033",
@@ -589,7 +656,9 @@
   "existing_evidence": "Freeze durations from public donor notices at six cutovers (R-CAD-011-F03, R-CDP-030-F04, R-FIS-003-F06); vendor marketing of migration services (R-CAD-011-F12). No project cost, staff time, error count or donor attrition figure.",
   "question": "What does a change of platform or administrator cost a sponsor in money, staff time, errors and lost donors?",
   "investigation": "Interviews with sponsors that migrated in 2023 to 2026; board papers or audit notes where published.",
-  "disclosure": "The cost to a sponsor of changing platform or administrator was not measured; the report gives only the length of grant-processing freezes from public notices."
+  "disclosure": "The cost to a sponsor of changing platform or administrator was not measured; the report gives only the length of grant-processing freezes from public notices.",
+  "compensating_evidence": "Partial, for timing and incidence only. Held: dated migrations and freeze periods from public notices (data/mission-2026-11-14/cf-vendor-migrations-2022-2026.csv, research/competitive-displacement/data/evidence/trackC-switches.csv, research/competitive-advantage/charity-network-and-onboarding/data/migration-failure-cases.csv). Obtainable: Part VII-B contractor payments and Part IX line 14 in the migration year and the years either side, which bound outside spend on a change where the payee is listed; Schedule D Part I account counts before and after, which bound net account loss. Neither separates migration cost from ordinary spend, shows staff time or errors, or distinguishes donors lost to the migration from ordinary closures.",
+  "would_change": "A measured migration cost that is small relative to annual administration spend would weaken the switching-cost reading in DAF-04.08.02 and the diagnosis DAF-10.04.02; a large one, or measured donor loss, would strengthen them and the buyer questions in DAF-11.05.01."
  },
  {
   "id": "GAP-034",
@@ -604,7 +673,9 @@
   "existing_evidence": "Secondary summaries (caveats on R-MIS-242-F02 and R-MIS-119-F04); press and regulator releases for the state action.",
   "question": "What do the 2023 proposed regulations and the state order and complaint actually say?",
   "investigation": "Read the Federal Register text and the docket letters; obtain the order and complaint from the state agency and court.",
-  "disclosure": "The proposed regulations and one state enforcement action are described from secondary summaries; the primary texts were not read."
+  "disclosure": "The proposed regulations and one state enforcement action are described from secondary summaries; the primary texts were not read.",
+  "compensating_evidence": "The missing evidence is itself public and obtainable: the notice of proposed rulemaking (REG-142338-07) is in the Federal Register, the comment letters are on regulations.gov, and the state order and complaint are agency and court records. Held: the comment index only (data/mission-2026-11-14/daf-regs-2023-comments-summary.csv). Secondary summaries do not compensate; they are what the gap is about.",
+  "would_change": "A reading of the proposed-regulation text that differs from the summaries (for example on the definition of a donor-advisor or of a distribution) would change DAF-08.01.02, the scenario in DAF-12.01.01 and the reference text in DAF-AP.06.01; the order and complaint would fix the facts stated in DAF-08.03.02."
  },
  {
   "id": "GAP-035",
@@ -619,6 +690,8 @@
   "existing_evidence": "Statute-level summaries and recipient-type screens (R-MIS-153-F01); one commissioning-party architecture note on non-cash processing. No sponsor procedure read.",
   "question": "How do sponsors determine supporting-organisation type, exercise expenditure responsibility, and accept, value and liquidate complex assets?",
   "investigation": "Read published procedures of the ten largest sponsors; practitioner interviews.",
-  "disclosure": "The report does not describe how sponsors handle grants to supporting organisations, expenditure-responsibility grants or contributions of complex assets beyond the legal framework."
+  "disclosure": "The report does not describe how sponsors handle grants to supporting organisations, expenditure-responsibility grants or contributions of complex assets beyond the legal framework.",
+  "compensating_evidence": "Partial, for incidence only. Held: Schedule I recipient-type screens showing how many grants go to supporting organisations, foreign and non-listed recipients (data/mission-2026-11-14/recipient-compliance-screen-top50.csv, data/mission-2026-11-14/non-bmf-recipients-2026-11-20.csv, data/mission-2026-11-14/daf-foreign-grants-schedule-f-2023-2024.csv), non-cash vendors (data/mission-2026-11-14/noncash-gift-vendors-2026.csv). Obtainable: Form 990 Schedule F Part II and Schedule O descriptions of grant-monitoring procedures, Schedule M non-cash counts by type, sponsors' published grant-making procedures, the IRS Business Master File foundation code for supporting-organisation type. Filings show how often these cases arise and a one-paragraph description of monitoring at best; they do not show how a sponsor determines type, exercises expenditure responsibility or handles a complex asset step by step.",
+  "would_change": "Published procedures showing that these cases are routed to specialist review at most large sponsors would give DAF-04.04.02 and DAF-04.04.03 an evidenced description and bear on the review-need proxy; evidence that they are handled like ordinary grants would raise the risk noted in DAF-05.05.03."
  }
 ]
